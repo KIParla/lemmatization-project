@@ -47,7 +47,7 @@
 -12-14	BO112	12	14	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -12-15	BO112	12	15	effe	effe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -12-16	BO112	12	16	u,	u	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=56.983	_	_	_	_
-+12-14	BO112	12	14	cieffeu	cieffeu	_	_	_	_	_	linguistic	_	_	_	End=56.983	_	_	_	_
++12-14	BO112	12	14	cieffeu	cieffeu	_	_	_	_	_	linguistic	NormForm=cfu	_	_	End=56.983	_	_	_	_
  13-0	BO112	13	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=57.696	_	_	_	_
  13-1	BO112	13	1	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  13-2	BO112	13	2	legato	legato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -388,6 +388,15 @@
  701-5	BO112	701	5	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  701-6	BO112	701	6	dal	dal	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  701-7	BO112	701	7	punto	punto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -5664,7 +5661,7 @@
+ 715-3	BO112	715	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 715-4	BO112	715	4	pool	pool	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 715-5	BO112	715	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-715-6	BO112	715	6	oennegi	oennegi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++715-6	BO112	715	6	oennegi	oennegi	_	_	_	_	_	linguistic	NormForm=ong	_	_	_	_	_	_	_
+ 715-7	BO112	715	7	internazionali	internazionali	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 715-8	BO112	715	8	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 715-9	BO112	715	9	avevano	avevano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -5793,7 +5790,7 @@
  733-2	BO112	733	2	sono	sono	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  733-3	BO112	733	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -406,7 +415,7 @@
  736-4	BO112	736	4	caldo.	caldo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=2457.396	_	_	_	_
  737-0	BO112	737	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=2458.423	_	_	_	_
  737-1	BO112	737	1	lei,	lei	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-@@ -5843,21 +5840,20 @@
+@@ -5843,26 +5840,25 @@
  743-3	BO112	743	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  743-4	BO112	743	4	casta	casta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  743-5	BO112	743	5	alta,	alta	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2473.87	_	_	_	_
@@ -442,21 +451,18 @@
  745-0	BO112	745	0	tu	tu	_	_	_	_	_	linguistic	_	_	_	Begin=2479.248	_	_	_	_
  745-1	BO112	745	1	lavori	lavori	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  745-2	BO112	745	2	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -6032,7 +6028,7 @@
- 768-5	BO112	768	5	preparo	preparo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 768-6	BO112	768	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 768-7	BO112	768	7	lavagna,	lavagna	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2545.105	_	_	_	_
--769-0	??	769	0	((brusio_diffuso))	((brusio_diffuso))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2545.301|End=2545.963	_	_	_	_
-+769-0	??	769	0	((brusio diffuso))	((brusio diffuso))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2545.301|End=2545.963	_	_	_	_
- 770-0	BO112	770	0	bene	bene	_	_	_	_	_	linguistic	_	_	_	Begin=2561.96	_	_	_	_
- 770-1	BO112	770	1	raga~	raga~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=2562.585	_	_	_	_
- 771-0	BO112	771	0	ragazzi	ragazzi	_	_	_	_	_	linguistic	_	_	_	Begin=2564.193	_	_	_	_
+ 745-3	BO112	745	3	un'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-745-4	BO112	745	4	oennegi,	oennegi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2481.28	_	_	_	_
++745-4	BO112	745	4	oennegi,	oennegi	_	_	_	_	_	linguistic	NormForm=ong	_	Intonation=WeaklyRising	End=2481.28	_	_	_	_
+ 746-0	BO112	746	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=2481.463	_	_	_	_
+ 746-1	BO112	746	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 746-2	BO112	746	2	occupa	occupa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -6234,7 +6230,8 @@
  804-0	BO112	804	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=2687.401	_	_	_	_
  804-1	BO112	804	1	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  804-2	BO112	804	2	senso.	senso	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 -804-3	BO112	804	3	daccordo.	daccordo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=2688.688	_	_	_	_
-+804-3	BO112	804	3	d'	d'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++804-3	BO112	804	3	d'	d'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +804-4	BO112	804	4	accordo.	accordo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=2688.688	_	_	_	_
  805-0	BO112	805	0	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=2689.4	_	_	_	_
  805-1	BO112	805	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -476,8 +482,8 @@
  842-5	BO112	842	5	sposa.	sposa	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=2804.741	_	_	_	_
 -843-0	BO112	843	0	bride	bride	_	_	_	_	_	linguistic	_	_	_	Begin=2805.595	_	_	_	_
 -843-1	BO112	843	1	welth	welth	_	_	_	_	_	linguistic	_	_	_	End=2806.731	_	_	_	_
-+843-0	BO112	843	0	bride	bride	_	_	_	_	_	linguistic	_	_	Lang=en	Begin=2805.595	_	_	_	_
-+843-1	BO112	843	1	welth	welth	_	_	_	_	_	linguistic	_	_	Lang=en	End=2806.731	_	_	_	_
++843-0	BO112	843	0	bride	bride	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=2805.595	_	_	_	_
++843-1	BO112	843	1	welth	welth	_	_	_	_	_	linguistic	_	Language=eng	_	End=2806.731	_	_	_	_
  844-0	BO112	844	0	una	una	_	_	_	_	_	linguistic	_	_	_	Begin=2807.07	_	_	_	_
  844-1	BO112	844	1	volta	volta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  844-2	BO112	844	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -527,7 +533,7 @@
  885-7	BO112	885	7	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  885-8	BO112	885	8	mettono	mettono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -885-9	BO112	885	9	daccordo,	daccordo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2930.21	_	_	_	_
-+885-9	BO112	885	9	d'	d'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++885-9	BO112	885	9	d'	d'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +885-10	BO112	885	10	accordo	accordo	_	_	_	_	_	linguistic	_	_	_	End=2930.21	_	_	_	_
  886-0	BO112	886	0	per	per	_	_	_	_	_	linguistic	_	_	_	Begin=2930.36	_	_	_	_
  886-1	BO112	886	1	far	far	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -537,7 +543,7 @@
  927-5	BO112	927	5	posso	posso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  927-6	BO112	927	6	andare	andare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -927-7	BO112	927	7	daccordo?	daccordo	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=3035.781	_	_	_	_
-+927-7	BO112	927	7	d'	d'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++927-7	BO112	927	7	d'	d'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +927-8	BO112	927	8	accordo?	accordo	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=3035.781	_	_	_	_
  928-0	BO112	928	0	questo	questo	_	_	_	_	_	linguistic	_	_	_	Begin=3036.396	_	_	_	_
  928-1	BO112	928	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -579,12 +585,7 @@
  1005-2	BO112	1005	2	comparativa.	comparativa	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3269.471	_	_	_	_
  1006-0	BO112	1006	0	dimensione	dimensione	_	_	_	_	_	linguistic	_	_	_	Begin=3276.308	_	_	_	_
  1006-1	BO112	1006	1	comparativa,	comparativa	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3277.568	_	_	_	_
-@@ -7635,11 +7631,11 @@
- 1013-0	BO112	1013	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=3298.04	_	_	_	_
- 1013-1	BO112	1013	1	nobiltà	nobiltà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1013-2	BO112	1013	2	antica,	antica	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3299.145	_	_	_	_
--1014-0	??	1014	0	((interviene_uno_studente_senza_microfono))	((interviene_uno_studente_senza_microfono))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=3299.294|End=3300.094	_	_	_	_
-+1014-0	??	1014	0	((interviene uno studente senza microfono))	((interviene uno studente senza microfono))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=3299.294|End=3300.094	_	_	_	_
+@@ -7639,7 +7635,7 @@
  1015-0	BO112	1015	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=3307.11	_	_	_	_
  1015-1	BO112	1015	1	parla	parla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1015-2	BO112	1015	2	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -593,29 +594,7 @@
  1015-4	BO112	1015	4	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1015-5	BO112	1015	5	inizi	inizi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1015-6	BO112	1015	6	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -8070,13 +8066,14 @@
- 1072-7	BO112	1072	7	cinico	cinico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1072-8	BO112	1072	8	che:	che	_	_	_	_	_	linguistic	_	_	_	End=3478.058	2x1	_	_	_
- 1073-0	BO112	1073	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=3479.106	_	_	_	_
--1073-1	BO112	1073	1	in~	in~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_
--1073-2	BO112	1073	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
--1073-3	BO112	1073	3	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1073-4	BO112	1073	4	veramente	veramente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1073-5	BO112	1073	5	non	non	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
--1073-6	BO112	1073	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
--1073-7	BO112	1073	7	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3481.42	_	_	_	_
-+1073-8	BO112	1073	1	~	~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+1073-1	BO112	1073	2	in~	in~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_
-+1073-2	BO112	1073	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-+1073-3	BO112	1073	4	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1073-4	BO112	1073	5	veramente	veramente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1073-5	BO112	1073	6	non	non	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-+1073-6	BO112	1073	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-+1073-7	BO112	1073	8	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3481.42	_	_	_	_
- 1074-0	??	1074	0	e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=3481.683|End=3482.578	0x2	_	_	_
- 1075-0	??	1075	0	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	Begin=3482.64	_	_	_	_
- 1075-1	??	1075	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -8300,7 +8297,7 @@
+@@ -8300,7 +8296,7 @@
  1107-7	BO112	1107	7	dal	dal	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1107-8	BO112	1107	8	punto	punto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1107-9	BO112	1107	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -624,7 +603,7 @@
  1107-11	BO112	1107	11	emico	emico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1107-12	BO112	1107	12	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1107-13	BO112	1107	13	esempio,	esempio	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-@@ -8352,7 +8349,7 @@
+@@ -8352,7 +8348,7 @@
  1112-13	BO112	1112	13	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  1112-14	BO112	1112	14	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1112-15	BO112	1112	15	uguale.	uguale	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3590.15	_	_	_	_
@@ -633,16 +612,16 @@
  1113-1	BO112	1113	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  1113-2	BO112	1113	2	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1113-3	BO112	1113	3	immaginiamo	immaginiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -8688,7 +8685,7 @@
+@@ -8688,7 +8684,7 @@
  1166-1	BO112	1166	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1166-2	BO112	1166	2	là	là	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1166-3	BO112	1166	3	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1166-4	BO112	1166	4	excursus	excursus	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1166-4	BO112	1166	4	excursus	excursus	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
++1166-4	BO112	1166	4	excursus	excursus	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
  1166-5	BO112	1166	5	storici,	storici	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
  1166-6	BO112	1166	6	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1166-7	BO112	1166	7	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -8792,7 +8789,7 @@
+@@ -8792,7 +8788,7 @@
  1178-3	BO112	1178	3	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1178-4	BO112	1178	4	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1178-5	BO112	1178	5	s'	s'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -651,7 +630,7 @@
  1178-7	BO112	1178	7	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1178-8	BO112	1178	8	matrimonio	matrimonio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1178-9	BO112	1178	9	combinato.	combinato	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3785.226	_	_	_	_
-@@ -8861,7 +8858,7 @@
+@@ -8861,7 +8857,7 @@
  1188-10	??	1188	10	stesso	stesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1188-11	??	1188	11	motivo.	motivo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3817.82	_	_	_	_
  1189-0	??	1189	0	passionale	passionale	_	_	_	_	_	linguistic	_	_	_	Begin=3818.608	_	_	_	_
@@ -660,7 +639,7 @@
  1190-0	??	1190	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=3820.848	_	_	_	_
  1190-1	??	1190	1	qualcosa	qualcosa	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  1190-2	??	1190	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-@@ -9096,7 +9093,7 @@
+@@ -9096,7 +9092,7 @@
  1231-3	BO112	1231	3	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1231-4	BO112	1231	4	coinvolti	coinvolti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1231-5	BO112	1231	5	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -669,7 +648,7 @@
  1231-7	BO112	1231	7	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1231-8	BO112	1231	8	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1231-9	BO112	1231	9	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -9174,7 +9171,7 @@
+@@ -9174,7 +9170,7 @@
  1241-0	BO112	1241	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=3958.2	_	_	_	_
  1241-1	BO112	1241	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1241-2	BO112	1241	2	possibile	possibile	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -678,7 +657,7 @@
  1241-4	BO112	1241	4	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1241-5	BO112	1241	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1241-6	BO112	1241	6	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -9293,7 +9290,7 @@
+@@ -9293,7 +9289,7 @@
  1255-6	BO112	1255	6	giro	giro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1255-7	BO112	1255	7	lungo	lungo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1255-8	BO112	1255	8	dell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -687,7 +666,7 @@
  1256-0	BO112	1256	0	quindi,	quindi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=4011.233	_	_	_	_
  1256-1	BO112	1256	1	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1256-2	BO112	1256	2	domanda	domanda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -9303,7 +9300,7 @@
+@@ -9303,7 +9299,7 @@
  1256-6	BO112	1256	6	essere,	essere	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=4012.936	_	_	_	_
  1257-0	BO112	1257	0	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	Begin=4013.007	_	_	_	_
  1257-1	BO112	1257	1	s'	s'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -696,7 +675,7 @@
  1257-3	BO112	1257	3	per	per	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  1257-4	BO112	1257	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  1257-5	BO112	1257	5	giro	giro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -9359,7 +9356,7 @@
+@@ -9359,7 +9355,7 @@
  1263-6	BO112	1263	6	nostre,	nostre	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=4032.366	_	_	_	_
  1264-0	BO112	1264	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=4033.323	_	_	_	_
  1264-1	BO112	1264	1	poi,	poi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
@@ -705,7 +684,7 @@
  1264-3	BO112	1264	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1264-4	BO112	1264	4	casa,	casa	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=4035.243	_	_	_	_
  1265-0	BO112	1265	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=4036.085	_	_	_	_
-@@ -9403,7 +9400,7 @@
+@@ -9403,7 +9399,7 @@
  1270-3	BO112	1270	3	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1270-4	BO112	1270	4	porta	porta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1270-5	BO112	1270	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -714,7 +693,7 @@
  1271-0	BO112	1271	0	prego.	prego	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=4056.605|End=4057.111	_	_	_	_
  1272-0	??	1272	0	ci	ci	_	_	_	_	_	linguistic	_	_	_	Begin=4057.179	_	_	_	_
  1272-1	??	1272	1	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -9771,7 +9768,7 @@
+@@ -9771,7 +9767,7 @@
  1331-0	BO112	1331	0	da	da	_	_	_	_	_	linguistic	_	_	_	Begin=4218.258	_	_	_	_
  1331-1	BO112	1331	1	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1331-2	BO112	1331	2	dipende?	dipende	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=4219.385	_	_	_	_
@@ -723,7 +702,7 @@
  1332-1	BO112	1332	1	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1332-2	BO112	1332	2	an~	an~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
  1332-3	BO112	1332	3	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -9781,7 +9778,7 @@
+@@ -9781,7 +9777,7 @@
  1332-7	BO112	1332	7	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1332-8	BO112	1332	8	portato	portato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1332-9	BO112	1332	9	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -732,7 +711,7 @@
  1332-11	BO112	1332	11	su	su	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1332-12	BO112	1332	12	questo.	questo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
  1332-13	BO112	1332	13	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -10117,7 +10114,7 @@
+@@ -10117,7 +10113,7 @@
  1371-8	BO112	1371	8	esterno,	esterno	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=4357.281	_	_	_	_
  1372-0	BO112	1372	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=4357.453	_	_	_	_
  1372-1	BO112	1372	1	penserebbe	penserebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -741,7 +720,7 @@
  1372-3	BO112	1372	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1372-4	BO112	1372	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1372-5	BO112	1372	5	matrimonio	matrimonio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -10670,7 +10667,7 @@
+@@ -10670,7 +10666,7 @@
  1447-7	??	1447	7	che	che	_	_	_	_	_	linguistic	_	_	_	End=4601.75	_	_	_	_
  1448-0	??	1448	0	sono	sono	_	_	_	_	_	linguistic	_	_	_	Begin=4601.986	_	_	_	_
  1448-1	??	1448	1	pratiche	pratiche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -750,7 +729,7 @@
  1448-3	??	1448	3	(di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
  1448-4	??	1448	4	determinati)	determinati	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-11(0)	_
  1448-5	??	1448	5	popoli,	popoli	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=4604.858	_	_	_	_
-@@ -10947,18 +10944,14 @@
+@@ -10947,18 +10943,14 @@
  1500-6	BO112	1500	6	tutta	tutta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1500-7	BO112	1500	7	un'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  1500-8	BO112	1500	8	altra	altra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -767,7 +746,7 @@
 -1500-19	BO112	1500	19	riguarda	riguarda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1500-20	BO112	1500	20	la	la	_	_	_	_	_	linguistic	_	_	_	End=4760.641	_	_	_	_
 +1500-11	BO112	1500	9	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1500-12	BO112	1500	10	emmegieffe	emmegieffe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1500-12	BO112	1500	10	emmegieffe	emmegieffe	_	_	_	_	_	linguistic	NormForm=mgf	_	_	_	_	_	_	_
 +1500-15	BO112	1500	11	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1500-16	BO112	1500	12	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1500-17	BO112	1500	13	fenomeno	fenomeno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -777,7 +756,7 @@
  1501-0	BO112	1501	0	decine	decine	_	_	_	_	_	linguistic	_	_	_	Begin=4760.735	_	_	_	_
  1501-1	BO112	1501	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1501-2	BO112	1501	2	milioni	milioni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -11119,7 +11112,7 @@
+@@ -11119,7 +11111,7 @@
  1527-3	BO112	1527	3	conferenza	conferenza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1527-4	BO112	1527	4	ve	ve	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1527-5	BO112	1527	5	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -786,7 +765,7 @@
  1528-0	BO112	1528	0	innanzi	innanzi	_	_	_	_	_	linguistic	_	_	_	Begin=4828.635	_	_	_	_
  1528-1	BO112	1528	1	tutto,	tutto	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=4829.655	_	_	_	_
  1529-0	BO112	1529	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=4829.7	_	_	_	_
-@@ -11250,10 +11243,8 @@
+@@ -11250,10 +11242,8 @@
  1546-7	BO112	1546	7	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1546-8	BO112	1546	8	contrario	contrario	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1546-9	BO112	1546	9	alle	alle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -794,12 +773,12 @@
 -1546-11	BO112	1546	11	gi	gi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1546-12	BO112	1546	12	effe,	effe	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 -1546-13	BO112	1546	13	no?	no	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=4878.66	_	_	_	_
-+1546-10	BO112	1546	10	emmegieffe,	emmegieffe	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++1546-10	BO112	1546	10	emmegieffe,	emmegieffe	_	_	_	_	_	linguistic	NormForm=mgf	_	Intonation=WeaklyRising	_	_	_	_	_
 +1546-13	BO112	1546	11	no?	no	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=4878.66	_	_	_	_
  1547-0	BO112	1547	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=4878.731	_	_	_	_
  1547-1	BO112	1547	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1547-2	BO112	1547	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -11262,7 +11253,7 @@
+@@ -11262,7 +11252,7 @@
  1547-5	BO112	1547	5	discussione	discussione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1547-6	BO112	1547	6	questo.	questo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=4880.276	_	_	_	_
  1548-0	BO112	1548	0	però,	però	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=4880.3	_	_	_	_
@@ -808,7 +787,7 @@
  1548-2	BO112	1548	2	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1548-3	BO112	1548	3	sia	sia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1548-4	BO112	1548	4	contrario,	contrario	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-@@ -11334,7 +11325,7 @@
+@@ -11334,7 +11324,7 @@
  1554-5	BO112	1554	5	pratica.	pratica	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=4908.153	_	_	_	_
  1555-0	BO112	1555	0	anzi.	anzi	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=4908.245	_	_	_	_
  1555-1	BO112	1555	1	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -817,7 +796,7 @@
  1555-3	BO112	1555	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  1555-4	BO112	1555	4	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1555-5	BO112	1555	5	antropologia	antropologia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -11379,17 +11370,16 @@
+@@ -11379,17 +11369,16 @@
  1562-5	BO112	1562	5	effe.	effe	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
  1562-6	BO112	1562	6	tutti	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1562-7	BO112	1562	7	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -845,7 +824,7 @@
  1563-0	BO112	1563	0	un	un	_	_	_	_	_	linguistic	_	_	_	Begin=4933.068	_	_	_	_
  1563-1	BO112	1563	1	mediatore	mediatore	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1563-2	BO112	1563	2	culturale,	culturale	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-@@ -11406,10 +11396,8 @@
+@@ -11406,10 +11395,8 @@
  1564-7	BO112	1564	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1564-8	BO112	1564	8	favorevole	favorevole	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1564-9	BO112	1564	9	alle	alle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -853,25 +832,25 @@
 -1564-11	BO112	1564	11	gi	gi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1564-12	BO112	1564	12	effe	effe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1564-13	BO112	1564	13	no.	no	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=4939.996	_	_	_	_
-+1564-10	BO112	1564	10	emmegieffe	emmegieffe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1564-10	BO112	1564	10	emmegieffe	emmegieffe	_	_	_	_	_	linguistic	NormForm=mgf	_	_	_	_	_	_	_
 +1564-13	BO112	1564	11	no.	no	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=4939.996	_	_	_	_
  1565-0	BO112	1565	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=4940.17	_	_	_	_
  1565-1	BO112	1565	1	cultura,	cultura	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
  1565-2	BO112	1565	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -11473,9 +11461,9 @@
+@@ -11473,9 +11460,9 @@
  1573-8	BO112	1573	8	esempio,	esempio	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=4964.35	_	_	_	_
  1574-0	BO112	1574	0	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=4964.576	_	_	_	_
  1574-1	BO112	1574	1	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1574-2	BO112	1574	2	save	save	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1574-3	BO112	1574	3	the	the	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1574-4	BO112	1574	4	children	children	_	_	_	_	_	linguistic	_	_	_	End=4965.876	_	_	_	_
-+1574-2	BO112	1574	2	save	save	_	_	_	_	_	linguistic	_	_	Lang=ang	_	_	_	_	_
-+1574-3	BO112	1574	3	the	the	_	_	_	_	_	linguistic	_	_	Lang=ang	_	_	_	_	_
-+1574-4	BO112	1574	4	children	children	_	_	_	_	_	linguistic	_	_	Lang=ang	End=4965.876	_	_	_	_
++1574-2	BO112	1574	2	save	save	_	_	_	_	_	linguistic	_	Language=ang	_	_	_	_	_	_
++1574-3	BO112	1574	3	the	the	_	_	_	_	_	linguistic	_	Language=ang	_	_	_	_	_	_
++1574-4	BO112	1574	4	children	children	_	_	_	_	_	linguistic	_	Language=ang	_	End=4965.876	_	_	_	_
  1575-0	BO112	1575	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=4966.0	_	_	_	_
  1575-1	BO112	1575	1	doveva	doveva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1575-2	BO112	1575	2	combattere	combattere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -11585,7 +11573,7 @@
+@@ -11585,7 +11572,7 @@
  1592-5	BO112	1592	5	abusa	abusa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1592-6	BO112	1592	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1592-7	BO112	1592	7	lei.	lei	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=5011.623	_	_	_	_
@@ -880,7 +859,7 @@
  1593-1	BO112	1593	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1593-2	BO112	1593	2	normale.	normale	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=5013.868	_	_	_	_
  1594-0	BO112	1594	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=5014.405	_	_	_	_
-@@ -11652,11 +11640,9 @@
+@@ -11652,11 +11639,9 @@
  1603-3	BO112	1603	3	dire,	dire	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=5036.158	_	_	_	_
  1604-0	BO112	1604	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=5036.31	_	_	_	_
  1604-1	BO112	1604	1	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -889,13 +868,13 @@
 -1604-4	BO112	1604	4	effe,	effe	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 -1604-5	BO112	1604	5	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1604-6	BO112	1604	6	esempio	esempio	_	_	_	_	_	linguistic	_	_	_	End=5038.78	_	_	_	_
-+1604-2	BO112	1604	2	emmegieffe,	emmegieffe	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++1604-2	BO112	1604	2	emmegieffe,	emmegieffe	_	_	_	_	_	linguistic	NormForm=mgf	_	Intonation=WeaklyRising	_	_	_	_	_
 +1604-5	BO112	1604	3	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1604-6	BO112	1604	4	esempio	esempio	_	_	_	_	_	linguistic	_	_	_	End=5038.78	_	_	_	_
  1605-0	BO112	1605	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=5039.276	0x1	_	_	_
  1605-1	BO112	1605	1	limitavano	limitavano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1605-2	BO112	1605	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -11723,7 +11709,7 @@
+@@ -11723,7 +11708,7 @@
  1612-1	BO112	1612	1	permettere	permettere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1612-2	BO112	1612	2	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1612-3	BO112	1612	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -904,7 +883,7 @@
  1612-5	BO112	1612	5	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1612-6	BO112	1612	6	sangue	sangue	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1612-7	BO112	1612	7	mestruale,	mestruale	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-@@ -11946,13 +11932,13 @@
+@@ -11946,13 +11931,13 @@
  1644-3	BO112	1644	3	riflettere	riflettere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1644-4	BO112	1644	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1644-5	BO112	1644	5	modo	modo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

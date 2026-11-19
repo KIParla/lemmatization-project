@@ -18,6 +18,15 @@
  28-0	??	28	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=112.861	_	_	_	_
  28-1	??	28	1	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  28-2	??	28	2	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -349,7 +349,7 @@
+ 61-5	TO070	61	5	regime	regime	_	_	_	_	_	linguistic	_	_	_	End=195.57	_	_	_	_
+ 62-0	TO070	62	0	eh?	eh	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=195.941|End=196.3	_	_	_	_
+ 63-0	TO070	63	0	momenti	momenti	_	_	_	_	_	linguistic	_	_	_	Begin=196.735	_	_	_	_
+-63-1	TO070	63	1	in~	in~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=197.4	_	_	_	_
++63-1	TO070	63	1	in	in	_	_	_	_	_	linguistic	_	_	_	End=197.4	_	_	_	_
+ 64-0	TO070	64	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=198.216	_	_	_	_
+ 64-1	TO070	64	1	cui	cui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 64-2	TO070	64	2	veniva	veniva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -808,7 +808,7 @@
  122-5	TO070	122	5	orecchio	orecchio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  122-6	TO070	122	6	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -27,6 +36,15 @@
  122-9	TO070	122	9	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  122-10	TO070	122	10	>ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
  122-11	TO070	122	11	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
+@@ -2613,7 +2613,7 @@
+ 380-6	TO070	380	6	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 380-7	TO070	380	7	potevano	potevano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 380-8	TO070	380	8	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-380-9	TO070	380	9	permetersi	permetersi	_	_	_	_	_	linguistic	_	_	_	End=1158.28	_	_	_	_
++380-9	TO070	380	9	permettersi	permettersi	_	_	_	_	_	linguistic	_	_	_	End=1158.28	_	_	_	_
+ 381-0	TO070	381	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=1158.585	_	_	_	_
+ 381-1	TO070	381	1	aspettare	aspettare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 381-2	TO070	381	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2905,7 +2905,7 @@
  418-4	TO070	418	4	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  418-5	TO070	418	5	figaro	figaro	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
@@ -104,7 +122,7 @@
  570-1	TO070	570	1	solo:	solo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	3x1	_	_	_
  570-2	TO070	570	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -570-3	TO070	570	3	ques'	ques'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+570-3	TO070	570	3	ques'	quest'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++570-3	TO070	570	3	ques'	quest'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  570-4	TO070	570	4	aria	aria	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  570-5	TO070	570	5	qua,	qua	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2041.757	_	_	_	_
  571-0	TO070	571	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=2042.183	_	_	_	_
@@ -144,6 +162,15 @@
  657-10	TO070	657	10	lie~	lie~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
  657-11	TO070	657	11	lievemente	lievemente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  657-12	TO070	657	12	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -4616,7 +4617,7 @@
+ 673-1	TO070	673	1	scusate	scusate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 673-2	TO070	673	2	m::h	mh	_	_	_	_	_	linguistic	_	_	_	End=2370.621	0x2	_	_	_
+ 674-0	TO070	674	0	forse	forse	_	_	_	_	_	linguistic	_	_	_	Begin=2370.73	_	_	_	_
+-674-1	TO070	674	1	xx~	xx~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
++674-1	TO070	674	1	xx	xx	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 674-2	TO070	674	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 674-3	TO070	674	3	ho	ho	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
+ 674-4	TO070	674	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 @@ -4935,7 +4936,7 @@
  719-1	TO070	719	1	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  719-2	TO070	719	2	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -171,6 +198,15 @@
  748-16	TO070	748	16	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  748-17	TO070	748	17	seguito	seguito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  748-18	TO070	748	18	((legge))	((legge))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2585.982	_	_	_	_
+@@ -5202,7 +5203,7 @@
+ 753-8	TO070	753	8	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 753-9	TO070	753	9	quella	quella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 753-10	TO070	753	10	vuo'	vuo'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
+-753-11	TO070	753	11	amoreggia	amoreggia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++753-11	TO070	753	11	amoreggia'	amoreggia'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
+ 753-12	TO070	753	12	vuo'	vuo'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
+ 753-13	TO070	753	13	amoreggiar	amoreggiar	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 753-14	TO070	753	14	vuo'	vuo'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
 @@ -5254,7 +5255,7 @@
  756-10	TO070	756	10	aumentar	aumentar	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  756-11	TO070	756	11	((legge))	((legge))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2621.549	_	_	_	_
@@ -306,8 +342,8 @@
  1242-4	TO070	1242	4	mostrarsi	mostrarsi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1242-5	TO070	1242	5	compos	compos	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1242-6	TO070	1242	6	sui,	sui	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=4588.333	_	_	_	_
-+1242-5	TO070	1242	5	compos	compos	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+1242-6	TO070	1242	6	sui,	sui	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Lang=la	End=4588.333	_	_	_	_
++1242-5	TO070	1242	5	compos	compos	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++1242-6	TO070	1242	6	sui,	sui	_	_	_	_	_	linguistic	_	Language=lat	Intonation=WeaklyRising	End=4588.333	_	_	_	_
  1243-0	TO070	1243	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=4588.369	_	_	_	_
  1243-1	TO070	1243	1	fare	fare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1243-2	TO070	1243	2	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -365,6 +401,15 @@
  1380-3	TO070	1380	3	suoni	suoni	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  1380-4	TO070	1380	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  1380-5	TO070	1380	5	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -9732,7 +9734,7 @@
+ 1393-0	TO070	1393	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=5150.91	_	_	_	_
+ 1393-1	TO070	1393	1	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	End=5151.901	_	_	_	_
+ 1394-0	TO070	1394	0	e::::	e	_	_	_	_	_	linguistic	_	_	_	Begin=5152.141	0x4	_	_	_
+-1394-1	TO070	1394	1	l::	l	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
++1394-1	TO070	1394	1	l~	l~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	0x2	_	_	_
+ 1394-2	TO070	1394	2	m:::h	mh	_	_	_	_	_	linguistic	_	_	_	End=5153.971	0x3	_	_	_
+ 1395-0	TO070	1395	0	usare	usare	_	_	_	_	_	linguistic	_	_	_	Begin=5154.02	_	_	_	_
+ 1395-1	TO070	1395	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -9789,7 +9791,7 @@
  1402-2	TO070	1402	2	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1402-3	TO070	1402	3	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -383,3 +428,12 @@
  1411-11	TO070	1411	11	mai	mai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1411-12	TO070	1411	12	né	né	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1411-13	TO070	1411	13	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -10342,7 +10344,7 @@
+ 1474-5	TO070	1474	5	ottavio?	ottavio	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=5808.108	_	_	_	_
+ 1475-0	??	1475	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=5808.153	_	_	_	_
+ 1475-1	??	1475	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1475-2	??	1475	2	l::	l	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
++1475-2	??	1475	2	l~	l~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	0x2	_	_	_
+ 1475-3	??	1475	3	l~	l~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
+ 1475-4	??	1475	4	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 1475-5	??	1475	5	ultima	ultima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

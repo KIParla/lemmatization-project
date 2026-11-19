@@ -1,0 +1,30 @@
+--- a/tsv/BOA1011.vert.tsv
++++ b/tsv/BOA1011.vert.tsv
+@@ -555,7 +555,7 @@
+ 95-1b	BO026	95	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
+ 95-2	BO026	95	2	anno	anno	anno	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 95-3	BO026	95	3	scor[so]?	scorso	scorso	ADJ	_	_	_	linguistic	_	_	Intonation=Rising	End=217.536	_	_	_	4-6(32)
+-96-0	BO041	96	0	[s]sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=217.396|End=217.77	_	_	_	0-1(32)
++96-0	BO041	96	0	[s]ì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=217.396|End=217.77	_	_	_	0-1(32)
+ 97-0	BO026	97	0	°sì.°	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=217.891|End=218.153	_	_	_	_
+ 98-0	BO026	98	0	s[ì].	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=218.761|End=219.0	_	_	_	1-2(33)
+ 99-0	BO041	99	0	[°o]kay.°	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=218.97|End=219.291	_	_	_	0-1(33)
+@@ -642,11 +642,13 @@
+ 112-0	BO040	112	0	°sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=243.49	_	_	_	_
+ 112-1	BO040	112	1	(i[nfatti).°]	infatti	infatti	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	End=244.43	_	_	0-7(0)	1-7(39)
+ 113-0	BO026	113	0	[la	la	il	DET	_	_	_	linguistic	_	_	_	Begin=243.9	_	_	_	0-2(39)
+-113-2	BO026	113	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-113-3	BO026	113	2	xx	x	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
+-113-4	BO026	113	3	[xx	x	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	0-2(40)
+-113-5	BO026	113	4	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(40)
+-113-6	BO026	113	5	orale].	orale	orale	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=247.045	_	_	_	0-5(40)
++113-1	BO026	113	1	parte]	parte	parte	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++113-7	BO026	113	2	comune	comune	comune	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++113-2	BO026	113	3	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++113-3	BO026	113	4	xx	x	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
++113-4	BO026	113	5	[xx	x	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	0-2(40)
++113-5	BO026	113	6	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(40)
++113-6	BO026	113	7	orale].	orale	orale	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=247.045	_	_	_	0-5(40)
+ 114-0	BO040	114	0	[<io	io	io	PRON	_	_	_	linguistic	_	_	_	Begin=245.796	_	Slow=0-2(0)	_	0-2(40)
+ 114-1	BO040	114	1	ho	ho	avere	VERB	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	0-2(40)
+ 114-2	BO040	114	2	già	già	già	ADV	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	0-3(40)

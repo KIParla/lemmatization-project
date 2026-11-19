@@ -1,42 +1,41 @@
 # Patch recap — TOD1005bis.vert.tsv
-CSV `TOD1005bis.csv` · 2026-10-30 · 287 modifiche · 41 eliminazioni · 37 aggiunte · **109 da verificare** (4 conflitti)
+CSV `TOD1005bis.csv` · 2026-11-17 · 215 modifiche · 40 eliminazioni · 37 aggiunte · **36 da verificare** (0 conflitti)
 
-- [ ] `5-1` mod form `altrim~` → `altrimenti` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [ ] `11-3` mod form `richierebbe` → `richiederebbe` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [ ] `17-3` mod form `ochhiata` → `occhiata` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `29-0` mod span `°xxxxxx°` → `madha` · form `xxxxxx` → `madha` — type: `unknown` → `linguistic` · jefferson_feats: `Volume=Low|Syllables=6` → `Syllables=6` · align: `Begin=65.931|End=67.11` → `Begin=65.931`
-- [x] `29-1` agg form `turid` — speaker: `???` · type: `linguistic` · align: `End=67.11`
-- [x] `29-2` agg form `alan` — speaker: `???` · type: `linguistic` · align: `End=67.11`
+- [x] `29-1` agg `turid` — speaker: `???` · type: `linguistic` · align: `End=67.11`
+- [x] `29-2` agg `alan` — speaker: `???` · type: `linguistic` · align: `End=67.11`
 - [x] `34-0` mod span `e:::h` → `=e:::h`
-- [ ] `39-3` mod form `di~` → `dice` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `39-3` mod `di~` → `dice` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `102-0` del `è` — speaker: `TO017` · type: `linguistic` · align: `Begin=227.489`
-- [ ] `104-1` mod form `ve~` → `verbo` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [x] `114-2` mod `xxx` → `'aarada` — type: `unknown` → `linguistic` · jefferson_feats: `Syllables=3` → `Syllables=3|Truncated=Yes|Lang=ar` · align: `End=248.97` → `_`
-- [x] `114-3` agg form `yurid` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Lang=ar` · align: `End=248.97`
+- [x] `114-2` mod `xxx` → `'aarada` — type: `unknown` → `linguistic` · code_variation: `_` → `Language=ara` · jefferson_feats: `Syllables=3` → `Syllables=3|Truncated=Yes` · align: `End=248.97` → `_`
+- [x] `114-3` agg `yurid` — speaker: `TO017` · type: `linguistic` · code_variation: `Language=ara` · align: `End=248.97`
 - [x] `122-3` mod span `tutti` → `tutti=`
-- [ ] `144-6` mod form `reti` → `dialetti` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `127-0` mod span `okay,` → `okay` — jefferson_feats: `Intonation=WeaklyRising` → `_`
+- [x] `144-6` mod `reti` → `dialetti`
 - [x] `146-0` del `d` — speaker: `TO017` · type: `linguistic` · align: `Begin=320.77`
-- [x] `158-1` agg form `dice` — speaker: `TO017` · type: `linguistic` · align: `Begin=351.62`
+- [x] `158-1` agg `dice` — speaker: `TO017` · type: `linguistic` · align: `Begin=351.62`
 - [x] `164-1` mod `xxx` → `najd` — type: `unknown` → `linguistic`
 - [x] `167-0` mod `xxx` → `najd` — type: `unknown` → `linguistic`
 - [x] `175-6` del `qu~` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Interrupted=Yes` · guesses: `0-3(0)`
+- [x] `175-7` mod span `questo)` → `questo`
 - [x] `175-19` agg span `questo)` · form `questo` — speaker: `TO017` · type: `linguistic`
-- [ ] `175-15` mod form `xxx` → `x` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato
-- [ ] `175-17` mod form `xxx` → `x` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato
+- [x] `175-15` mod `xxx` → `x`
+- [x] `175-17` mod `xxx` → `x`
 - [x] `176-0` mod span `xxx,` → `xxx.` — jefferson_feats: `Intonation=WeaklyRising` → `Intonation=Falling`
-- [ ] `177-1` mod form `xxx` → `x` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `177-1` mod span `xxx.` → `x` · form `xxx` → `x` — jefferson_feats: `Intonation=Falling` → `_`
 - [x] `181-4` mod `xxx` → `hassaniya` — type: `unknown` → `linguistic`
-- [ ] `200-6` mod form `o` → `oh` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `200-6` mod `o` → `oh`
 - [x] `206-1` mod `non` → `no`
-- [ ] `212-3` mod form `gli` → `degli` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `212-3` mod `gli` → `degli`
 - [x] `223-5` mod span `tris` → `trisnonna,` · form `tris` → `trisnonna` — jefferson_feats: `_` → `Intonation=WeaklyRising` · align: `_` → `End=521.576`
 - [x] `223-6` del span `nonna,` · form `nonna` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=WeaklyRising` · align: `End=521.576`
 - [ ] `227-0` mod form `indo` → `indoeuropeo` — align: `Begin=527.711` → `Begin=527.711|End=529.782` · prolongations: `0x2` → `0x2,9x1` · ⚠️ forma non derivabile dallo span — verifica manuale
 - [ ] `227-1` del span `e:uro>,` · form `euro` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=WeaklyRising` · align: `End=529.782` · prolongations: `0x1` · pace: `Slow=0-4(0)` · ⚠️ prolongations=`0x1` · ⚠️ pace=`Slow=0-4(0)` · nel CSV vicino a `227-0`
-- [ ] `228-0` del span `pe:o.` · form `peo` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=Falling` · align: `Begin=530.532|End=531.111` · prolongations: `1x1` · ❌ End conflict: End=531.111 but `227-0` already has End=529.782 · ❌ Begin=530.532 conflict: `229-0` already has Begin=531.549 · nel CSV vicino a `227-0`
+- [x] `228-0` del span `pe:o.` · form `peo` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=Falling` · align: `Begin=530.532|End=531.111` · prolongations: `1x1` · ℹ️ unità 228 eliminata per intero: tempi Begin=530.532|End=531.111 non riportati
 - [ ] `233-7` mod form `meotodo` → `metodo` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `239-17` mod `scritti~` → `scritti` — jefferson_feats: `Interrupted=Yes` → `_`
-- [ ] `239-19` mod form `abb~` → `abbiamo` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [ ] `240-8` mod form `indo` → `indoeuropeo` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `240-9` del `europeo` — speaker: `TO017` · type: `linguistic`
 - [x] `242-1` mod `proto` → `protoarabo` — align: `_` → `End=572.443` · prolongations: `_` → `5x1`
@@ -46,49 +45,46 @@ CSV `TOD1005bis.csv` · 2026-10-30 · 287 modifiche · 41 eliminazioni · 37 agg
 - [x] `250-0` mod `a~` → `a` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `275-5` mod span `pre` → `preislamica,` · form `pre` → `preislamica` — jefferson_feats: `_` → `Intonation=WeaklyRising` · align: `_` → `End=654.788`
 - [x] `275-6` del span `islamica,` · form `islamica` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=WeaklyRising` · align: `End=654.788`
-- [x] `276-5` del `al` — speaker: `??` · type: `linguistic`
-- [x] `277-5` del `al` — speaker: `TO017` · type: `linguistic`
 - [x] `284-1` mod span `pre` → `preislamica,` · form `pre` → `preislamica` — jefferson_feats: `_` → `Intonation=WeaklyRising` · align: `_` → `End=672.847`
 - [x] `284-2` del span `islamica,` · form `islamica` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=WeaklyRising` · align: `End=672.847`
 - [x] `285-3` mod `xxx` → `jahiliyya` — type: `unknown` → `linguistic`
 - [x] `289-11` mod span `xxx>` → `hegiaz>` · form `xxx` → `hegiaz` — type: `unknown` → `linguistic`
 - [x] `294-2` mod span `amo` → `=amo` · form `amo` → `amorreo` — prolongations: `_` → `4x1`
 - [x] `294-3` del span `rr:eo` · form `rreo` — speaker: `TO017` · type: `linguistic` · prolongations: `1x1`
-- [ ] `313-0` mod form `questo~` → `questo` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `314-0` mod form `la~` → `la` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `314-3` mod form `da~` → `da` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `318-4` mod form `la~` → `la` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `318-5` mod form `la~` → `la` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `313-0` mod `questo~` → `questo` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `314-0` mod `la~` → `la` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `314-3` mod `da~` → `da` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `318-4` mod `la~` → `la` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `318-5` mod `la~` → `la` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `319-9` del `i~` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Interrupted=Yes`
-- [x] `319-12` agg span `anni` · form `in` — speaker: `TO017` · type: `linguistic`
+- [x] `319-11` del `anni` — speaker: `TO017` · type: `linguistic` · align: `End=772.561`
+- [x] `319-12` agg `anni` — speaker: `TO017` · type: `linguistic` · align: `End=772.561`
 - [x] `323-5` mod `ripercorre` → `ripercorrere`
 - [x] `326-3` mod span `pre` → `preislamico,` · form `pre` → `preislamico` — jefferson_feats: `_` → `Intonation=WeaklyRising` · align: `_` → `End=801.141`
 - [x] `326-4` del span `islamico,` · form `islamico` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=WeaklyRising` · align: `End=801.141`
 - [x] `327-5` mod span `pre-islamico?` → `preislamico?` · form `pre-islamico` → `preislamico`
 - [x] `331-2` mod `seice~` → `seicentonovantadue` — jefferson_feats: `Interrupted=Yes` → `_`
-- [ ] `332-0` del `~ntonovantadue` — speaker: `??` · type: `linguistic` · jefferson_feats: `Interrupted=Yes` · align: `Begin=812.187|End=813.329` · ❌ End conflict: End=813.329 but `331-2` already has End=812.072 · ❌ Begin=812.187 conflict: `333-0` already has Begin=813.329 · nel CSV vicino a `331-2`
+- [x] `332-0` del `~ntonovantadue` — speaker: `??` · type: `linguistic` · jefferson_feats: `Interrupted=Yes` · align: `Begin=812.187|End=813.329` · ℹ️ unità 332 eliminata per intero: tempi Begin=812.187|End=813.329 non riportati
 - [ ] `333-2` mod form `seicento` → `seicentodieci` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `334-0` del span `dieci,` · form `dieci` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=WeaklyRising` · align: `Begin=816.48|End=816.91` · ❌ End conflict: End=816.91 but `333-2` already has End=814.721 · ❌ Begin=816.48 conflict: `335-0` already has Begin=816.974 · nel CSV vicino a `333-2`
+- [x] `334-0` del span `dieci,` · form `dieci` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=WeaklyRising` · align: `Begin=816.48|End=816.91` · ℹ️ unità 334 eliminata per intero: tempi Begin=816.48|End=816.91 non riportati
 - [ ] `336-3` mod form `caledario` → `calendario` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `341-0` mod span `islamico` → `=islamico`
-- [ ] `342-2` mod form `pri~` → `prima` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `342-9` mod `sur~` → `sura` — jefferson_feats: `Interrupted=Yes` → `_`
-- [ ] `342-11` mod form `gru~` → `grumo` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [x] `353-5` agg form `i` — speaker: `TO017` · type: `linguistic`
+- [x] `353-5` agg `i` — speaker: `TO017` · type: `linguistic`
 - [x] `353-4` mod span `xxx,` → `rāshidūn,` · form `xxx` → `rāshidūn`
 - [x] `355-0` mod `xxxxxx` → `abū` — type: `unknown` → `linguistic` · align: `Begin=863.527|End=865.348` → `Begin=863.527`
-- [x] `355-1` agg form `bakr` — speaker: `TO017` · type: `linguistic` · align: `End=865.348`
-- [x] `355-2` agg form `ʿuthmān` — speaker: `TO017` · type: `linguistic` · align: `End=865.348`
+- [x] `355-1` agg `bakr` — speaker: `TO017` · type: `linguistic` · align: `End=865.348`
+- [x] `355-2` agg `ʿuthmān` — speaker: `TO017` · type: `linguistic` · align: `End=865.348`
 - [x] `356-1` mod `xxxxx` → `'umar` — type: `unknown` → `linguistic` · jefferson_feats: `Syllables=5` → `Syllables=5|Truncated=Yes`
-- [x] `356-5` agg form `ʿuthmān` — speaker: `TO017` · type: `linguistic`
-- [x] `356-6` agg form `e` — speaker: `TO017` · type: `linguistic`
-- [x] `356-7` agg form `ʿalī` — speaker: `TO017` · type: `linguistic`
+- [x] `356-5` agg `ʿuthmān` — speaker: `TO017` · type: `linguistic`
+- [x] `356-6` agg `e` — speaker: `TO017` · type: `linguistic`
+- [x] `356-7` agg `ʿalī` — speaker: `TO017` · type: `linguistic`
 - [x] `359-16` mod `proto` → `protoislamico`
 - [x] `359-17` del `islamico` — speaker: `TO017` · type: `linguistic`
 - [x] `364-0` mod span `che` → `he` · form `che` → `eh`
 - [x] `373-4` mod `xxx` → `namara` — type: `unknown` → `linguistic`
 - [x] `376-1` mod `e` → `eh`
-- [ ] `379-5` mod form `xxx` → `namara` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato
+- [x] `379-5` mod `xxx` → `namara` — type: `unknown` → `linguistic`
 - [x] `390-7` mod span `proto` → `protoarabo,` · form `proto` → `protoarabo` — jefferson_feats: `_` → `Intonation=WeaklyRising`
 - [x] `390-8` del span `arabo,` · form `arabo` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=WeaklyRising`
 - [x] `414-13` mod `in` → `di`
@@ -100,41 +96,30 @@ CSV `TOD1005bis.csv` · 2026-10-30 · 287 modifiche · 41 eliminazioni · 37 agg
 - [x] `416-9` del `ics` — speaker: `TO017` · type: `linguistic` · pace: `Fast=0-3(0)`
 - [x] `416-11` agg `tvb` — speaker: `TO017` · type: `linguistic`
 - [x] `416-10` mod span `ics<` → `icsicsics` · form `ics` → `icsicsics`
-- [ ] `423-0` mod form `la~` → `la` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `423-1` mod form `la~` → `la` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [x] `432-13` agg form `non` — speaker: `TO017` · type: `linguistic`
+- [x] `423-0` mod `la~` → `la` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `423-1` mod `la~` → `la` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `432-13` agg `non` — speaker: `TO017` · type: `linguistic`
 - [x] `432-12` del `queste` — speaker: `TO017` · type: `linguistic` · align: `End=1119.774`
 - [x] `433-0` mod span `e:h` → `e:hm` · form `eh` → `ehm` — align: `Begin=1119.861` → `Begin=1119.861|End=1121.176`
 - [ ] `433-1` del span `m:::h` · form `mh` — speaker: `TO017` · type: `linguistic` · align: `End=1121.176` · prolongations: `0x3` · ⚠️ prolongations=`0x3` · nel CSV vicino a `433-0`
-- [ ] `435-2` mod form `vien~` → `viene` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `435-2` mod `vien~` → `viene` — jefferson_feats: `Interrupted=Yes` → `_`
 - [ ] `436-7` mod form `albibocche` → `albicocche` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `436-9` mod `no~` → `no` — jefferson_feats: `Interrupted=Yes` → `_`
-- [x] `440-10` agg form `gli` — speaker: `TO017` · type: `linguistic`
-- [ ] `440-9` mod form `xxx` → `hadith` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato
+- [x] `440-10` agg `gli` — speaker: `TO017` · type: `linguistic`
+- [x] `440-9` mod `xxx` → `hadith` — type: `unknown` → `linguistic`
 - [x] `451-5` del `al` — speaker: `TO017` · type: `linguistic`
-- [x] `451-6` mod `kitab` → `al-kitāb` — jefferson_feats: `_` → `Lang=ara`
+- [x] `451-6` mod `kitab` → `al-kitāb` — code_variation: `_` → `Language=ara`
 - [x] `453-0` mod `xxx` → `sībawayh` — type: `unknown` → `linguistic`
 - [x] `455-8` mod `xxx` → `sībawayh` — type: `unknown` → `linguistic`
 - [x] `457-0` mod `xxx` → `sībawayh` — type: `unknown` → `linguistic`
 - [x] `482-3` mod span `xxx.` → `kurkh.` · form `xxx` → `kurkh`
-- [ ] `485-2` mod form `il~` → `il` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `485-2` mod `il~` → `il` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `485-3` del `i~` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Interrupted=Yes`
-- [ ] `485-5` mod form `re` → `il` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `485-6` mod form `neo` → `re` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `485-5` mod `re` → `il`
+- [x] `485-6` mod `neo` → `re`
 - [x] `485-7` mod `assiro` → `neoassiro`
 - [x] `485-8` mod `xxx` → `salmanassar` — type: `unknown` → `linguistic`
-- [x] `485-10` mod span `non` → `è::`
-- [x] `485-11` mod span `so` → `u:na`
-- [x] `485-12` mod span `se` → `stele`
-- [x] `485-13` mod span `lo` → `che`
-- [x] `485-14` mod span `pronuncio` → `celebra`
-- [x] `485-15` mod span `bene,` → `il~` — jefferson_feats: `Intonation=WeaklyRising` → `Interrupted=Yes`
-- [x] `485-16` mod span `ma` → `i~` — jefferson_feats: `_` → `Interrupted=Yes`
-- [x] `485-17` mod span `io` → `il`
-- [x] `485-18` mod span `non` → `re`
-- [x] `485-19` mod span `so` → `neo`
-- [x] `485-20` mod span `il` → `assiro`
-- [x] `485-21` mod span `neo` → `terzo.` · form `neo` → `neoassiro` — jefferson_feats: `_` → `Intonation=Falling` · align: `_` → `End=1286.331`
+- [x] `485-21` mod `neo` → `neoassiro` — align: `_` → `End=1286.331`
 - [x] `485-22` del `assiro` — speaker: `TO017` · type: `linguistic` · align: `End=1286.331`
 - [x] `486-10` del `neo` — speaker: `TO017` · type: `linguistic`
 - [x] `488-7` mod `xxx` → `gindibu` — type: `unknown` → `linguistic`
@@ -143,77 +128,42 @@ CSV `TOD1005bis.csv` · 2026-10-30 · 287 modifiche · 41 eliminazioni · 37 agg
 - [x] `495-1` mod `xxx` → `qarqar` — type: `unknown` → `linguistic`
 - [x] `498-1` mod `xxx` → `salmanassar` — type: `unknown` → `linguistic`
 - [x] `499-0` mod `xxx` → `gindibu` — type: `unknown` → `linguistic`
-- [x] `499-7` agg form `l'` — speaker: `TO017` · type: `linguistic`
-- [x] `499-8` agg form `arabo` — speaker: `TO017` · type: `linguistic`
+- [x] `499-7` agg `l'` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Truncated=Yes`
+- [x] `499-8` agg `arabo` — speaker: `TO017` · type: `linguistic`
 - [x] `499-2` mod `xxx` → `gindibu` — type: `unknown` → `linguistic`
-- [x] `500-0` mod `xxx` → `arbâi` — type: `unknown` → `linguistic` · jefferson_feats: `Syllables=3` → `Syllables=3|Lang=ar`
-- [ ] `500-5` mod form `l~` → `la` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `502-6` mod form `eh~` → `eh` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `500-0` mod `xxx` → `arbâi` — type: `unknown` → `linguistic` · code_variation: `_` → `Language=ara`
+- [x] `502-6` mod `eh~` → `eh` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `502-9` mod span `(kurk)` → `kurkh` · form `kurk` → `kurkh`
 - [x] `502-14` del `a` — speaker: `TO017` · type: `linguistic`
 - [x] `502-15` del `xxx` — speaker: `TO017` · type: `unknown` · jefferson_feats: `Syllables=3`
 - [x] `502-22` mod span `(kurk)` → `kurkh` · form `kurk` → `kurkh`
 - [x] `503-0` mod `eh` → `e`
 - [x] `508-0` mod span `e:::h~` → `e:::h` · form `eh~` → `eh` — jefferson_feats: `Interrupted=Yes` → `_`
-- [ ] `508-1` mod form `da~` → `da` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `508-1` mod `da~` → `da` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `511-1` mod `è` → `era`
 - [x] `512-1` mod `poi` → `voi`
 - [ ] `516-11` mod form `napolentano` → `napoletano` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `517-0` mod `e` → `eh`
 - [ ] `518-8` mod form `napolentano` → `napoletano` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `519-16` mod `xxx` → `gindibu` — type: `unknown` → `linguistic`
-- [x] `526-17` agg form `è` — speaker: `TO017` · type: `linguistic`
+- [x] `526-17` agg `è` — speaker: `TO017` · type: `linguistic`
 - [x] `528-16` mod `grattuggiarne` → `grattugiarne`
 - [x] `551-0` mod `eh` → `e`
 - [x] `551-2` mod `eh` → `e`
 - [x] `554-0` del `u~` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Interrupted=Yes` · align: `Begin=1455.006`
-- [x] `554-20` agg span `migliaio` · form `un` — speaker: `TO017` · type: `linguistic`
-- [x] `554-2` mod span `migliaio` → `di`
-- [x] `554-3` mod span `di` → `anni`
-- [x] `554-4` mod span `anni` → `prima`
-- [x] `554-5` mod span `prima` → `dell'` — jefferson_feats: `_` → `Truncated=Yes`
-- [x] `554-6` mod span `dell'` → `iscrizione`
-- [x] `554-7` mod span `iscrizione` → `di`
-- [x] `554-8` mod span `di` → `xxx`
-- [x] `554-9` mod span `xxx` → `(.)` · form `xxx` → `namar` — type: `unknown` → `linguistic` · jefferson_feats: `PauseAfter=Yes|Syllables=3` → `PauseAfter=Yes|Syllables=3|Intonation=Falling`
-- [x] `554-11` mod span `quella` → `e::h`
-- [x] `554-12` mod span `che` → `della`
-- [x] `554-13` mod span `mi` → `u~` — jefferson_feats: `_` → `Interrupted=Yes`
-- [x] `554-14` mod span `avete` → `un`
-- [x] `554-15` mod span `citato` → `migliaio`
-- [x] `554-16` mod span `voi` → `di`
-- [x] `554-17` mod span `come` → `anni`
-- [x] `554-19` mod span `attestazione,` → `dell'` — jefferson_feats: `Intonation=WeaklyRising` → `Truncated=Yes`
+- [x] `554-20` agg `un` — speaker: `TO017` · type: `linguistic`
+- [x] `554-9` mod `xxx` → `namar` — type: `unknown` → `linguistic`
 - [x] `558-0` del `i~` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Interrupted=Yes` · align: `Begin=1466.458`
-- [x] `558-23` agg span `documento` · form `il` — speaker: `TO017` · type: `linguistic`
-- [x] `558-2` mod span `documento` → `dopo`
-- [x] `558-3` mod span `dopo` → `che`
-- [x] `558-4` mod span `che` → `abbiamo`
-- [x] `558-5` mod span `abbiamo` → `nella`
-- [x] `558-6` mod span `nella` → `storia`
-- [x] `558-7` mod span `storia` → `sono`
-- [x] `558-8` mod span `sono` → `gli`
-- [x] `558-9` mod span `gli` → `annali`
-- [x] `558-10` mod span `annali` → `di`
-- [x] `558-11` mod span `di` → `un`
-- [x] `558-12` mod span `un` → `altro`
-- [x] `558-13` mod span `altro` → `ass:iro`
-- [x] `558-14` mod span `ass:iro` → `con`
-- [x] `558-15` mod span `con` → `un`
-- [x] `558-16` mod span `un` → `nome`
-- [x] `558-17` mod span `nome` → `impronunciabile`
-- [x] `558-18` mod span `impronunciabile` → `che`
-- [x] `558-19` mod span `che` → `è`
-- [x] `558-20` mod span `è` → `xxx`
+- [x] `558-23` agg `il` — speaker: `TO017` · type: `linguistic`
 - [x] `558-21` mod `xxx` → `tiglath-pileser` — type: `unknown` → `linguistic`
 - [ ] `571-15` mod form `tempoa` → `tempo` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [x] `578-0` mod `xxx` → `nāqat` — type: `unknown` → `linguistic` · jefferson_feats: `Syllables=3` → `Syllables=3|Lang=ar`
-- [x] `579-1` mod `xxx` → `bakr` — type: `unknown` → `linguistic` · jefferson_feats: `Syllables=3` → `Syllables=3|Lang=ar`
-- [x] `582-0` mod `xxx` → `nāqat` — type: `unknown` → `linguistic` · jefferson_feats: `Syllables=3` → `Syllables=3|Lang=ar`
-- [x] `584-0` mod `xxx` → `bakr` — type: `unknown` → `linguistic` · jefferson_feats: `Syllables=3` → `Syllables=3|Lang=ar`
-- [x] `587-8` agg form `è` — speaker: `TO017` · type: `linguistic`
+- [x] `578-0` mod `xxx` → `nāqat` — type: `unknown` → `linguistic` · code_variation: `_` → `Language=ara`
+- [x] `579-1` mod `xxx` → `bakr` — type: `unknown` → `linguistic` · code_variation: `_` → `Language=ara`
+- [x] `582-0` mod `xxx` → `nāqat` — type: `unknown` → `linguistic` · code_variation: `_` → `Language=ara`
+- [x] `584-0` mod `xxx` → `bakr` — type: `unknown` → `linguistic` · code_variation: `_` → `Language=ara`
+- [x] `587-8` agg `è` — speaker: `TO017` · type: `linguistic`
 - [x] `587-5` mod `iscritto` → `scritto`
-- [x] `590-12` agg form `parola` — speaker: `TO017` · type: `linguistic`
+- [x] `590-12` agg `parola` — speaker: `TO017` · type: `linguistic`
 - [x] `590-11` mod span `xxx.` → `araba.` · form `xxx` → `araba`
 - [x] `591-0` mod `xxx` → `cammella` — type: `unknown` → `linguistic`
 - [x] `592-0` mod `è` → `e`
@@ -222,63 +172,61 @@ CSV `TOD1005bis.csv` · 2026-10-30 · 287 modifiche · 41 eliminazioni · 37 agg
 - [x] `608-0` mod `e` → `eh`
 - [x] `621-0` mod span `e::h` → `=e::h`
 - [ ] `662-0` mod form `oaky` → `okay` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `673-0` mod form `eh~` → `eh` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `678-0` mod form `((parla_in_arabo))` → `fun` — jefferson_feats: `_` → `Lang=en` · align: `Begin=1721.941|End=1722.406` → `Begin=1721.941` · ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato
-- [x] `678-1` agg form `fact` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Lang=en` · align: `End=1722.406`
+- [x] `673-0` mod span `e:h~` → `e:h` · form `eh~` → `eh` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `678-0` mod `((parla_in_arabo))` → `fun` — code_variation: `_` → `Language=eng` · align: `Begin=1721.941|End=1722.406` → `Begin=1721.941`
+- [x] `678-1` agg `fact` — speaker: `TO017` · type: `linguistic` · code_variation: `Language=eng` · align: `End=1722.406`
 - [ ] `680-1` mod form `ricchì` → `ricchi` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `681-0` mod form `settecento~` → `settecento` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `681-0` mod `settecento~` → `settecento` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `683-0` mod `è~` → `è` — jefferson_feats: `Interrupted=Yes` → `_`
-- [ ] `718-1` mod form `si~` → `si` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [x] `718-5` mod — jefferson_feats: `Intonation=Falling` → `Intonation=Falling|Lang=ar`
+- [x] `718-1` mod `si~` → `si` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `718-5` mod — code_variation: `_` → `Language=ara`
 - [ ] `722-2` mod form `un` → `una` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [ ] `722-3` mod form `sarei` → `serie` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `724-0` mod form `((parla_in_arabo))` → `laam` — align: `Begin=1845.837|End=1847.805` → `Begin=1845.837` · ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato
+- [x] `724-0` mod `((parla_in_arabo))` → `laam` — align: `Begin=1845.837|End=1847.805` → `Begin=1845.837`
 - [x] `725-0` del `i~` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Interrupted=Yes` · align: `Begin=1848.807`
-- [x] `724-1` agg form `baab` — speaker: `TO017` · type: `linguistic` · align: `End=1847.805`
-- [x] `724-2` agg form `nuun` — speaker: `TO017` · type: `linguistic` · align: `End=1847.805`
+- [x] `724-1` agg `baab` — speaker: `TO017` · type: `linguistic` · align: `End=1847.805`
+- [x] `724-2` agg `nuun` — speaker: `TO017` · type: `linguistic` · align: `End=1847.805`
 - [x] `725-6` agg `il` — speaker: `TO017` · type: `linguistic`
-- [ ] `725-3` mod form `in~` → `in` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `725-3` mod `in~` → `in` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `727-3` mod span `(xxx)` → `xxx`
 - [ ] `727-7` mod form `iil` → `il` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `728-2` mod `in` → `il`
 - [x] `728-8` mod span `(xxx)` → `lubnaan` · form `xxx` → `lubnaan` — type: `unknown` → `linguistic`
-- [ ] `739-1` mod form `pote~` → `potete` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `743-0` mod span `e:::h` → `=e:::h`
-- [ ] `746-5` mod form `oppue` → `oppure` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `746-5` mod `oppue` → `oppure`
 - [x] `746-16` mod `mastica` → `masticare`
 - [ ] `762-0` mod form `li` → `glielo` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `766-10` mod form `sudarabic~` → `sudarabico` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `787-3` mod form `lingua~` → `lingua` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `795-1` mod form `si~` → `si` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `787-3` mod span `>lingua<~` → `>lingua<` · form `lingua~` → `lingua` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `795-1` mod span `s:i~` → `s:i` · form `si~` → `si` — jefferson_feats: `Interrupted=Yes` → `_`
 - [ ] `795-16` mod form `parlat` → `parlate` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `797-0` mod form `in~` → `in` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `797-1` mod form `nel~` → `nel` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [x] `797-17` agg form `è` — speaker: `TO017` · type: `linguistic`
+- [x] `797-0` mod `in~` → `in` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `797-1` mod `nel~` → `nel` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `797-17` agg `è` — speaker: `TO017` · type: `linguistic`
 - [ ] `797-7` mod form `discen` → `discendente` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `797-8` mod form `antico~` → `antico` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `797-8` mod `antico~` → `antico` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `797-9` mod `discen~` → `discendente` — jefferson_feats: `Interrupted=Yes` → `_`
-- [ ] `797-11` mod form `di~` → `di` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `797-12` mod form `di~` → `di` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `797-11` mod `di~` → `di` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `797-12` mod `di~` → `di` — jefferson_feats: `Interrupted=Yes` → `_`
 - [ ] `798-0` mod form `vabè` → `vabbè` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `813-2` mod form `far~` → `far` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [x] `814-2` agg form `che` — speaker: `TO017` · type: `linguistic` · align: `Begin=2080.146`
-- [ ] `824-0` mod form `in~` → `in` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `824-1` mod form `in~` → `in` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `814-2` agg `che` — speaker: `TO017` · type: `linguistic` · align: `Begin=2080.146`
+- [x] `824-0` mod `in~` → `in` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `824-1` mod `in~` → `in` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `828-0` mod span `e::h` → `=e::h`
 - [ ] `829-3` mod form `iscri` → `iscrizioni` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [ ] `831-4` mod form `archeologici` → `archeologi` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `831-16` mod `de` → `de~` — jefferson_feats: `_` → `Interrupted=Yes`
 - [ ] `832-7` mod form `le` → `lo` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `834-3` mod form `una~` → `una` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `834-3` mod `una~` → `una` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `839-0` mod span `e:::h` → `=e:::h`
 - [x] `855-0` mod `in` → `il`
-- [x] `855-3` agg form `mio` — speaker: `TO017` · type: `linguistic`
-- [ ] `872-7` mod form `il~` → `il` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `875-1` mod form `la~` → `la` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `876-0` mod form `si~` → `si` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `876-5` mod form `specie~` → `specie` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `880-0` mod form `inovazione` → `invocazione` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `881-3` mod form `non~` → `non` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `881-11` mod form `o~` → `o` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `855-3` agg `mio` — speaker: `TO017` · type: `linguistic`
+- [x] `872-7` mod `il~` → `il` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `875-1` mod `la~` → `la` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `876-0` mod `si~` → `si` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `876-5` mod `specie~` → `specie` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `880-0` mod span `inovazione,` → `invocazione` · form `inovazione` → `invocazione` — jefferson_feats: `Intonation=WeaklyRising` → `_`
+- [x] `881-3` mod `non~` → `non` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `881-11` mod `o~` → `o` — jefferson_feats: `Interrupted=Yes` → `_`
 - [ ] `906-5` mod form `e` → `è` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `908-0` mod span `<continuauna` → `<continua>` · form `continuauna` → `continua`
 - [x] `908-1` mod span `continua>` → `<una` · form `continua` → `una`
@@ -288,9 +236,9 @@ CSV `TOD1005bis.csv` · 2026-10-30 · 287 modifiche · 41 eliminazioni · 37 agg
 - [x] `908-5` mod span `di` → `bu:chi` · form `di` → `buchi`
 - [x] `908-6` mod `informazioni` → `di`
 - [x] `908-7` mod `di` → `informazioni`
-- [x] `908-13` agg form `che` — speaker: `TO017` · type: `linguistic`
-- [x] `908-14` agg form `ci` — speaker: `TO017` · type: `linguistic`
-- [x] `908-15` agg form `mancano` — speaker: `TO017` · type: `linguistic`
+- [x] `908-13` agg `che` — speaker: `TO017` · type: `linguistic`
+- [x] `908-14` agg `ci` — speaker: `TO017` · type: `linguistic`
+- [x] `908-15` agg `mancano` — speaker: `TO017` · type: `linguistic`
 - [x] `908-8` mod `cose` → `di`
 - [x] `908-9` mod `che` → `cose`
 - [x] `908-10` mod `non` → `che`
@@ -298,71 +246,59 @@ CSV `TOD1005bis.csv` · 2026-10-30 · 287 modifiche · 41 eliminazioni · 37 agg
 - [x] `908-12` agg span `sappiamo,` · form `sappiamo` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=WeaklyRising` · align: `End=2322.302`
 - [x] `913-5` mod `circostanze~` → `circostanze` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `920-0` mod `sì~` → `sì` — jefferson_feats: `Interrupted=Yes` → `_`
-- [ ] `921-3` mod form `col~` → `collezioni` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `921-8` mod form `abbiam~` → `abbiamo` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `922-0` mod span `e::h` → `=e::h`
 - [ ] `936-0` mod form `neghev` → `negev` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [x] `936-1` mod span `(des~` → `is~)` · form `des~` → `is~`
-- [x] `936-2` mod span `deserto)` → `israeliano`
-- [x] `936-3` mod span `israeliano` → `e`
-- [x] `936-4` mod span `e` → `nord`
-- [x] `936-5` mod span `nord` → `dell'` — jefferson_feats: `_` → `Truncated=Yes`
-- [x] `936-6` mod span `dell'` → `arabia`
-- [x] `936-7` mod span `arabia` → `saudita,` — jefferson_feats: `_` → `Intonation=WeaklyRising`
+- [x] `936-1` mod span `(des~` → `(is~` · form `des~` → `is~`
 - [ ] `945-8` mod form `safaritico` → `safaitico` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `954-6` mod `già~` → `già` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `956-0` mod span `e:h` → `=e:h`
-- [ ] `969-9` mod form `sono~` → `sono` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `971-0` mod form `allora` → `al` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `969-9` mod `sono~` → `sono` — jefferson_feats: `Interrupted=Yes` → `_`
+- [x] `971-0` mod span `(allora)` → `(al)` · form `allora` → `al`
 - [x] `982-0` mod `e` → `che`
 - [x] `984-6` mod span `>datati` → `>databili` · form `datati` → `databili`
 - [x] `984-7` mod `di` → `in`
 - [ ] `985-3` mod form `è` → `é` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [ ] `985-6` mod form `pù` → `più` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [ ] `988-1` mod form `ques` → `questa` — prolongations: `3x3` → `3x3,5x2` · ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `989-0` del span `°ta::°` · form `ta` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Volume=Low` · align: `Begin=2527.556|End=2527.962` · prolongations: `1x2` · ❌ End conflict: End=2527.962 but `988-1` already has End=2526.559 · ❌ Begin=2527.556 conflict: `990-0` already has Begin=2529.397 · nel CSV vicino a `988-1`
-- [ ] `992-5` mod form `alfabe~` → `alfabeto` — ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `989-0` del span `°ta::°` · form `ta` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Volume=Low` · align: `Begin=2527.556|End=2527.962` · prolongations: `1x2` · ℹ️ unità 989 eliminata per intero: tempi Begin=2527.556|End=2527.962 non riportati
 - [x] `993-0` mod span `e::h` → `=e::h`
 - [ ] `994-12` mod form `iscri` → `iscrizione` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [x] `994-13` del `zione` — speaker: `TO017` · type: `linguistic`
 - [x] `994-19` mod span `(xxx)` → `wadi` · form `xxx` → `wadi` — type: `unknown` → `linguistic` · align: `End=2544.425` → `_`
-- [x] `994-20` agg form `sirhan` — speaker: `TO017` · type: `linguistic` · align: `End=2544.425`
-- [x] `995-3` mod span `(xxx)` → `ḥā` · form `xxx` → `ḥā` — type: `unknown` → `linguistic` · jefferson_feats: `Syllables=3` → `Syllables=3|Lang=ar`
+- [x] `994-20` agg `sirhan` — speaker: `TO017` · type: `linguistic` · align: `End=2544.425`
+- [x] `995-3` mod span `(xxx)` → `ḥā` · form `xxx` → `ḥā` — type: `unknown` → `linguistic` · code_variation: `_` → `Language=ara`
+- [x] `999-13` mod span `detto,` → `detto` — jefferson_feats: `Intonation=WeaklyRising` → `_`
 - [x] `1005-3` mod span `(xxx)` → `edom,` · form `xxx` → `edom` — type: `unknown` → `linguistic` · jefferson_feats: `Syllables=3` → `Syllables=3|Intonation=WeaklyRising`
 - [x] `1005-4` del `il` — speaker: `TO017` · type: `linguistic`
 - [x] `1005-7` mod span `(xxx)` → `moab` · form `xxx` → `moab` — type: `unknown` → `linguistic`
-- [ ] `1011-6` mod form `ess~` → `essere` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `1011-14` mod form `xxx` → `wadhi` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato
-- [x] `1011-20` agg form `sirhan` — speaker: `TO017` · type: `linguistic`
+- [x] `1011-14` mod span `(xxx)` → `wadhi` · form `xxx` → `wadhi` — type: `unknown` → `linguistic`
+- [x] `1011-20` agg `sirhan` — speaker: `TO017` · type: `linguistic`
 - [ ] `1012-2` mod form `ingua` → `lingua` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `1012-3` mod form `safaidica` → `safaitica` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `1029-7` mod form `de~` → `deserto` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `1042-10` mod form `pri~` → `prima` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [x] `1045-0` mod — jefferson_feats: `Intonation=WeaklyRising` → `Intonation=WeaklyRising|Lang=ar`
+- [x] `1012-3` mod `safaidica` → `safaitica`
+- [x] `1045-0` mod — code_variation: `_` → `Language=ara`
 - [x] `1047-8` agg `l'` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Truncated=Yes`
 - [x] `1047-5` mod `((l_ismaico))` → `ismaico`
-- [ ] `1049-4` mod form `xxx` → `x` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato
+- [x] `1049-4` mod `xxx` → `x`
 - [x] `1051-0` mod `xxx` → `ilat` — type: `unknown` → `linguistic`
 - [x] `1052-8` mod span `xxx,` → `parola,` · form `xxx` → `parola` — align: `End=2723.126` → `_`
-- [x] `1052-9` agg form `araba` — speaker: `TO017` · type: `linguistic` · align: `End=2723.126`
+- [x] `1052-9` agg `araba` — speaker: `TO017` · type: `linguistic` · align: `End=2723.126`
 - [x] `1055-2` mod span `t,` → `ti,` · form `t` → `ti`
 - [x] `1066-0` mod `xxx` → `hamza` — type: `unknown` → `linguistic`
-- [ ] `1070-3` mod form `ess~` → `essere` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `1072-11` mod form `abbiao` → `abbiamo` — ⚠️ span `_` nel CSV: da compilare, span del TSV non toccato · ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `1072-11` mod `abbiao` → `abbiamo`
 - [ ] `1110-2` mod form `semra` → `sembra` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [x] `1114-5` mod span `tutt(a)` → `insomma`
-- [x] `1114-6` mod span `questa` → `tutto`
-- [x] `1114-7` mod span `storia` → `questo`
-- [x] `1114-8` mod span `mega` → `tutt(a)` · form `mega` → `meganoiosa`
+- [x] `1114-8` mod `mega` → `meganoiosa`
 - [x] `1114-9` del `noiosa` — speaker: `TO017` · type: `linguistic`
-- [x] `1114-11` mod span `dire` → `questa`
-- [x] `1114-12` mod span `che` → `storia`
-- [x] `1114-13` mod span `a` → `mega`
-- [x] `1114-14` mod span `quanto` → `noiosa`
-- [x] `1114-15` mod span `pare,` → `per` — jefferson_feats: `Intonation=WeaklyRising` → `_`
 - [x] `1131-3` mod `pascolavano` → `pasturavano`
 - [x] `1132-0` mod `e` → `che`
 - [x] `1135-4` del `e` — speaker: `TO017` · type: `linguistic`
 - [ ] `1141-0` mod form `sel` → `nel` — ⚠️ forma non derivabile dallo span — verifica manuale
-- [ ] `1141-1` mod form `setti~` → `settimo` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [ ] `1146-11` mod form `andata` → `andati` — ⚠️ forma non derivabile dallo span — verifica manuale
+
+## Lemma e upos
+
+Patch separata: `TOD1005bis.vert.tsv.pos.patch`, da applicare **dopo** la patch di trascrizione.
+
+- 6775 token annotati per la prima volta
+- 0 token con lemma/upos modificati
+- 596 righe sintattiche aggiunte, 0 tolte (parti dei token composti)
+

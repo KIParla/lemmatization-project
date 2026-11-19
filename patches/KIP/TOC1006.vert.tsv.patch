@@ -45,7 +45,7 @@
  41-12	TO022	41	12	°>ci	ci	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes|Volume=Low	_	_	Fast=0-2(0)	_	0-2(16)
  41-13	TO022	41	13	s'	s'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No|Volume=Low	_	_	Fast=0-2(0)	_	0-2(16)
 -41-14	TO022	41	14	(ispira~<°]	ispira~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|Volume=Low	End=199.039	_	Fast=0-7(0)	_	0-7(16)
-+41-14	TO022	41	14	ispira~<°]	ispira~	_	_	_	_	_	linguistic	_	_	Volume=Low|Interrupted=Yes	End=199.039	_	Fast=0-7(0)	_	0-7(16)
++41-14	TO022	41	14	ispira~<°]	ispira~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|Volume=Low	End=199.039	_	Fast=0-7(0)	_	0-7(16)
  42-0	TO024	42	0	[sì,	sì	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=197.272	_	_	_	0-2(16)
  42-1	TO024	42	1	certo.	certo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	0-5(16)
  42-2	TO024	42	2	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(16)
@@ -66,7 +66,7 @@
  87-5	TO022	87	5	periodo	periodo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  87-6	TO022	87	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -87-7	TO022	87	7	ius	ius	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+87-7	TO022	87	7	ius	ius	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
++87-7	TO022	87	7	ius	ius	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
  87-8	TO022	87	8	comune.	comune	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
  87-9	TO022	87	9	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  87-10	TO022	87	10	quale	quale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -84,7 +84,7 @@
  97-17	TO022	97	17	e::h	eh	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	0x2	_	_	_
  97-18	TO022	97	18	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -97-19	TO022	97	19	rta	rta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+97-19	TO022	97	19	rta	rta	_	_	_	_	_	linguistic	_	_	Lang=sa	_	_	_	_	_
++97-19	TO022	97	19	rta	rta	_	_	_	_	_	linguistic	_	Language=san	_	_	_	_	_	_
  97-20	TO022	97	20	°giusto?°	giusto	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Volume=Low	_	_	_	_	_
  97-21	TO022	97	21	e:h	eh	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	0x1	_	_	_
  97-22	TO022	97	22	che	che	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
@@ -121,7 +121,7 @@
  108-0	TO022	108	0	(mh.)	mh	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=570.015|End=570.566	_	_	0-2(0)	_
  109-0	TO024	109	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=570.799	_	_	_	_
 -109-1	TO024	109	1	dharma	dharma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+109-1	TO024	109	1	dharma	dharma	_	_	_	_	_	linguistic	_	_	Lang=sa	_	_	_	_	_
++109-1	TO024	109	1	dharma	dharma	_	_	_	_	_	linguistic	_	Language=san	_	_	_	_	_	_
  109-2	TO024	109	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  109-3	TO024	109	3	cos'	cos'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  109-4	TO024	109	4	è	è	_	_	_	_	_	linguistic	_	_	_	End=571.979	_	_	_	_
@@ -131,8 +131,8 @@
  117-3	TO024	117	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -117-4	TO024	117	4	kama	kama	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -117-5	TO024	117	5	sutra	sutra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+117-4	TO024	117	4	kama	kama	_	_	_	_	_	linguistic	_	_	Lang=sa	_	_	_	_	_
-+117-5	TO024	117	5	sutra	sutra	_	_	_	_	_	linguistic	_	_	Lang=sa	_	_	_	_	_
++117-4	TO024	117	4	kama	kama	_	_	_	_	_	linguistic	_	Language=san	_	_	_	_	_	_
++117-5	TO024	117	5	sutra	sutra	_	_	_	_	_	linguistic	_	Language=san	_	_	_	_	_	_
  117-6	TO024	117	6	riguarda	riguarda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  117-7	TO024	117	7	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  117-8	TO024	117	8	kama.	kama	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
@@ -141,12 +141,12 @@
  127-0	TO022	127	0	ehm:::	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=627.434|End=628.506	2x3	_	_	_
  128-0	TO024	128	0	i	i	_	_	_	_	_	linguistic	_	_	_	Begin=629.051	_	_	_	_
 -128-1	TO024	128	1	veda	veda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-1	TO024	128	1	veda	veda	_	_	_	_	_	linguistic	_	_	Lang=sa	_	_	_	_	_
++128-1	TO024	128	1	veda	veda	_	_	_	_	_	linguistic	_	Language=san	_	_	_	_	_	_
  128-2	TO024	128	2	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  128-3	TO024	128	3	sono.	sono	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=630.636	_	_	_	_
  129-0	TO022	129	0	i	i	_	_	_	_	_	linguistic	_	_	_	Begin=630.923	_	_	_	_
 -129-1	TO022	129	1	veda	veda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+129-1	TO022	129	1	veda	veda	_	_	_	_	_	linguistic	_	_	Lang=sa	_	_	_	_	_
++129-1	TO022	129	1	veda	veda	_	_	_	_	_	linguistic	_	Language=san	_	_	_	_	_	_
  129-2	TO022	129	2	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  129-3	TO022	129	3	la::	la	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	_	_
  129-4	TO022	129	4	rivelazione.	rivelazione	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=632.663	_	_	_	_
@@ -155,7 +155,7 @@
  134-14	TO024	134	14	abbiamo	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  134-15	TO024	134	15	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -134-16	TO024	134	16	dharma	dharma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+134-16	TO024	134	16	dharma	dharma	_	_	_	_	_	linguistic	_	_	Lang=sa	_	_	_	_	_
++134-16	TO024	134	16	dharma	dharma	_	_	_	_	_	linguistic	_	Language=san	_	_	_	_	_	_
  134-17	TO024	134	17	la:	la	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	1x1	_	_	_
  134-18	TO024	134	18	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  134-19	TO024	134	19	ciò	ciò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -164,7 +164,7 @@
  146-3	TO022	146	3	diffusione	diffusione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  146-4	TO022	146	4	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -146-5	TO022	146	5	common	common	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+146-5	TO022	146	5	common	common	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
++146-5	TO022	146	5	common	common	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
  146-6	TO022	146	6	law.	law	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
  146-7	TO022	146	7	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  146-8	TO022	146	8	india?	india	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=704.807	_	_	_	_
@@ -174,8 +174,8 @@
  150-14	TO022	150	14	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -150-15	TO022	150	15	common	common	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -150-16	TO022	150	16	law	law	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+150-15	TO022	150	15	common	common	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+150-16	TO022	150	16	law	law	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
++150-15	TO022	150	15	common	common	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++150-16	TO022	150	16	law	law	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
  150-17	TO022	150	17	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  150-18	TO022	150	18	india	india	_	_	_	_	_	linguistic	_	_	_	End=722.357	_	_	_	_
  151-0	TO024	151	0	guardi,	guardi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=723.112	_	_	_	_
@@ -185,8 +185,8 @@
  151-8	TO024	151	8	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -151-9	TO024	151	9	common	common	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -151-10	TO024	151	10	law	law	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+151-9	TO024	151	9	common	common	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+151-10	TO024	151	10	law	law	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
++151-9	TO024	151	9	common	common	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++151-10	TO024	151	10	law	law	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
  151-11	TO024	151	11	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  151-12	TO024	151	12	india.	india	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
  151-13	TO024	151	13	dall'	dall'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -195,7 +195,7 @@
  151-22	TO024	151	22	diversi	diversi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  151-23	TO024	151	23	dal	dal	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -151-24	TO024	151	24	common	common	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+151-24	TO024	151	24	common	common	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
++151-24	TO024	151	24	common	common	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
  151-25	TO024	151	25	law,	law	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
  151-26	TO024	151	26	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  151-27	TO024	151	27	tutto.	tutto	_	_	_	_	_	linguistic	_	_	Intonation=Falling|PauseAfter=Yes	_	_	_	_	_
@@ -205,8 +205,8 @@
  151-42	TO024	151	42	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -151-43	TO024	151	43	common	common	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -151-44	TO024	151	44	law	law	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+151-43	TO024	151	43	common	common	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+151-44	TO024	151	44	law	law	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
++151-43	TO024	151	43	common	common	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++151-44	TO024	151	44	law	law	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
  151-45	TO024	151	45	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  151-46	TO024	151	46	india,	india	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
  151-47	TO024	151	47	inizi	inizi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -216,8 +216,8 @@
  162-12	TO024	162	12	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -162-13	TO024	162	13	common	common	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -162-14	TO024	162	14	law	law	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+162-13	TO024	162	13	common	common	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+162-14	TO024	162	14	law	law	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
++162-13	TO024	162	13	common	common	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++162-14	TO024	162	14	law	law	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
  162-15	TO024	162	15	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  162-16	TO024	162	16	india	india	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  162-17	TO024	162	17	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

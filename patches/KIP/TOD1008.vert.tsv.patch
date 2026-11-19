@@ -14,15 +14,24 @@
  17-0	TO062	17	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=54.656	0x1	_	_	_
  17-1	TO062	17	1	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -17-2	TO062	17	2	erasmus,	erasmus	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+17-2	TO062	17	2	erasmus,	erasmus	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Lang=en	_	_	_	_	_
++17-2	TO062	17	2	erasmus,	erasmus	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	_	_	_	_	_
  17-3	TO062	17	3	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  17-4	TO062	17	4	studenti	studenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  17-5	TO062	17	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -17-6	TO062	17	6	erasmus	erasmus	_	_	_	_	_	linguistic	_	_	_	End=57.209	_	_	_	_
-+17-6	TO062	17	6	erasmus	erasmus	_	_	_	_	_	linguistic	_	_	Lang=en	End=57.209	_	_	_	_
++17-6	TO062	17	6	erasmus	erasmus	_	_	_	_	_	linguistic	_	Language=eng	_	End=57.209	_	_	_	_
  18-0	TO062	18	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=57.219	_	_	_	_
  18-1	TO062	18	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  18-2	TO062	18	2	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -495,7 +495,7 @@
+ 96-5	TO062	96	5	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 96-6	TO062	96	6	sento	sento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 96-7	TO062	96	7	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-96-8	TO062	96	8	abbonzanza	abbonzanza	_	_	_	_	_	linguistic	_	_	_	End=249.536	_	_	_	_
++96-8	TO062	96	8	abbondanza	abbondanza	_	_	_	_	_	linguistic	_	_	_	End=249.536	_	_	_	_
+ 97-0	TO062	97	0	son~	son~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=249.556	_	_	_	_
+ 97-1	TO062	97	1	tutte	tutte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 97-2	TO062	97	2	zeppe:	zeppe	_	_	_	_	_	linguistic	_	_	_	End=250.861	4x1	_	_	_
 @@ -863,9 +863,9 @@
  186-7	TO062	186	7	petrarca	petrarca	_	_	_	_	_	linguistic	_	_	_	End=453.761	_	_	_	_
  187-0	TO062	187	0	anzi	anzi	_	_	_	_	_	linguistic	_	_	_	Begin=455.152	_	_	_	_
@@ -30,9 +39,9 @@
 -187-2	TO062	187	2	rerum	rerum	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -187-3	TO062	187	3	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -187-4	TO062	187	4	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	_	End=457.569	_	_	_	_
-+187-2	TO062	187	2	rerum	rerum	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+187-3	TO062	187	3	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+187-4	TO062	187	4	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	Lang=la	End=457.569	_	_	_	_
++187-2	TO062	187	2	rerum	rerum	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++187-3	TO062	187	3	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++187-4	TO062	187	4	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	Language=lat	_	End=457.569	_	_	_	_
  188-0	TO062	188	0	sulla	sulla	_	_	_	_	_	linguistic	_	_	_	Begin=457.964	_	_	_	_
  188-1	TO062	188	1	base	base	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  188-2	TO062	188	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -42,14 +51,14 @@
  256-2	TO062	256	2	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -256-3	TO062	256	3	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -256-4	TO062	256	4	nova	nova	_	_	_	_	_	linguistic	_	_	_	End=633.58	_	_	_	_
-+256-3	TO062	256	3	vita	vita	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+256-4	TO062	256	4	nova	nova	_	_	_	_	_	linguistic	_	_	Lang=la	End=633.58	_	_	_	_
++256-3	TO062	256	3	vita	vita	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++256-4	TO062	256	4	nova	nova	_	_	_	_	_	linguistic	_	Language=lat	_	End=633.58	_	_	_	_
  257-0	TO062	257	0	eh,	eh	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=633.751|End=634.021	_	_	_	_
  258-0	TO062	258	0	nel	nel	_	_	_	_	_	linguistic	_	_	_	Begin=634.051	_	_	_	_
  258-1	TO062	258	1	racconto	racconto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  258-2	TO062	258	2	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -258-3	TO062	258	3	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+258-3	TO062	258	3	vita	vita	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
++258-3	TO062	258	3	vita	vita	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
  258-4	TO062	258	4	nova.	nova	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=635.238	_	_	_	_
  259-0	TO062	259	0	dante	dante	_	_	_	_	_	linguistic	_	_	_	Begin=636.065	_	_	_	_
  259-1	TO062	259	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -60,9 +69,9 @@
 -270-3	TO062	270	3	>rerum	rerum	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
 -270-4	TO062	270	4	vulgarum<	vulgarum	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
 -270-5	TO062	270	5	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	_	End=660.388	_	_	_	_
-+270-3	TO062	270	3	>rerum	rerum	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	Fast=0-5(0)	_	_
-+270-4	TO062	270	4	vulgarum<	vulgarum	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	Fast=0-8(0)	_	_
-+270-5	TO062	270	5	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	Lang=la	End=660.388	_	_	_	_
++270-3	TO062	270	3	>rerum	rerum	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-5(0)	_	_
++270-4	TO062	270	4	vulgarum<	vulgarum	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-8(0)	_	_
++270-5	TO062	270	5	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	Language=lat	_	End=660.388	_	_	_	_
  271-0	TO062	271	0	chi	chi	_	_	_	_	_	linguistic	_	_	_	Begin=660.816	_	_	_	_
  271-1	TO062	271	1	dice	dice	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  271-2	TO062	271	2	i:o,	io	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=661.963	0x1	_	_	_
@@ -72,8 +81,8 @@
  311-0	TO062	311	0	da	da	_	_	_	_	_	linguistic	_	_	_	Begin=771.182	_	_	_	_
 -311-1	TO062	311	1	google	google	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -311-2	TO062	311	2	books	books	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+311-1	TO062	311	1	google	google	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+311-2	TO062	311	2	books	books	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
++311-1	TO062	311	1	google	google	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++311-2	TO062	311	2	books	books	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
  311-3	TO062	311	3	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  311-4	TO062	311	4	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  311-5	TO062	311	5	un'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -82,7 +91,7 @@
  353-4	TO062	353	4	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  353-5	TO062	353	5	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -353-6	TO062	353	6	fi:le	file	_	_	_	_	_	linguistic	_	_	_	End=864.46	1x1	_	_	_
-+353-6	TO062	353	6	fi:le	file	_	_	_	_	_	linguistic	_	_	Lang=en	End=864.46	1x1	_	_	_
++353-6	TO062	353	6	fi:le	file	_	_	_	_	_	linguistic	_	Language=eng	_	End=864.46	1x1	_	_	_
  354-0	TO062	354	0	beh	beh	_	_	_	_	_	linguistic	_	_	_	Begin=864.486	_	_	_	_
  354-1	TO062	354	1	dipende	dipende	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  354-2	TO062	354	2	dal	dal	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
@@ -91,7 +100,7 @@
  356-0	TO062	356	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=868.336	_	_	_	_
  356-1	TO062	356	1	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -356-2	TO062	356	2	file	file	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+356-2	TO062	356	2	file	file	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
++356-2	TO062	356	2	file	file	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
  356-3	TO062	356	3	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  356-4	TO062	356	4	grossi,	grossi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
  356-5	TO062	356	5	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -102,16 +111,16 @@
 -418-0	TO062	418	0	<francisci>	francisci	_	_	_	_	_	linguistic	_	_	_	Begin=1026.429|End=1027.693	_	Slow=0-9(0)	_	_
 -419-0	TO062	419	0	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	_	Begin=1028.4|End=1029.435	_	_	_	_
 -420-0	TO062	420	0	laureati	laureati	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1030.31	_	_	_	_
-+418-0	TO062	418	0	<francisci>	francisci	_	_	_	_	_	linguistic	_	_	Lang=la	Begin=1026.429|End=1027.693	_	Slow=0-9(0)	_	_
-+419-0	TO062	419	0	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	Lang=la	Begin=1028.4|End=1029.435	_	_	_	_
-+420-0	TO062	420	0	laureati	laureati	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Lang=la	Begin=1030.31	_	_	_	_
++418-0	TO062	418	0	<francisci>	francisci	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=1026.429|End=1027.693	_	Slow=0-9(0)	_	_
++419-0	TO062	419	0	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=1028.4|End=1029.435	_	_	_	_
++420-0	TO062	420	0	laureati	laureati	_	_	_	_	_	linguistic	_	Language=lat	PauseAfter=Yes	Begin=1030.31	_	_	_	_
  420-1	TO062	420	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -420-2	TO062	420	2	poetae	poetae	_	_	_	_	_	linguistic	_	_	_	End=1032.626	_	_	_	_
 -421-0	TO062	421	0	rerum	rerum	_	_	_	_	_	linguistic	_	_	_	Begin=1033.49	_	_	_	_
 -421-1	TO062	421	1	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+420-2	TO062	420	2	poetae	poetae	_	_	_	_	_	linguistic	_	_	Lang=la	End=1032.626	_	_	_	_
-+421-0	TO062	421	0	rerum	rerum	_	_	_	_	_	linguistic	_	_	Lang=la	Begin=1033.49	_	_	_	_
-+421-1	TO062	421	1	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
++420-2	TO062	420	2	poetae	poetae	_	_	_	_	_	linguistic	_	Language=lat	_	End=1032.626	_	_	_	_
++421-0	TO062	421	0	rerum	rerum	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=1033.49	_	_	_	_
++421-1	TO062	421	1	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
  421-2	TO062	421	2	fragmenta.	fragmenta	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1035.608	_	_	_	_
  422-0	TO062	422	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1036.512	_	_	_	_
  422-1	TO062	422	1	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -122,9 +131,9 @@
 -426-0	TO062	426	0	rerum	rerum	_	_	_	_	_	linguistic	_	_	_	Begin=1044.636	_	_	_	_
 -426-1	TO062	426	1	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -426-2	TO062	426	2	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	_	End=1046.363	_	_	_	_
-+426-0	TO062	426	0	rerum	rerum	_	_	_	_	_	linguistic	_	_	Lang=la	Begin=1044.636	_	_	_	_
-+426-1	TO062	426	1	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+426-2	TO062	426	2	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	Lang=la	End=1046.363	_	_	_	_
++426-0	TO062	426	0	rerum	rerum	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=1044.636	_	_	_	_
++426-1	TO062	426	1	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++426-2	TO062	426	2	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	Language=lat	_	End=1046.363	_	_	_	_
  427-0	TO062	427	0	frammenti	frammenti	_	_	_	_	_	linguistic	_	_	_	Begin=1046.439	_	_	_	_
  427-1	TO062	427	1	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  427-2	TO062	427	2	cose	cose	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -133,7 +142,7 @@
  428-0	TO062	428	0	nominativo,	nominativo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=1049.938	_	_	_	_
  428-1	TO062	428	1	plurale,	plurale	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 -428-2	TO062	428	2	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	_	End=1052.278	_	_	_	_
-+428-2	TO062	428	2	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	Lang=la	End=1052.278	_	_	_	_
++428-2	TO062	428	2	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	Language=lat	_	End=1052.278	_	_	_	_
  429-0	TO062	429	0	attenzione	attenzione	_	_	_	_	_	linguistic	_	_	_	Begin=1052.535|End=1053.499	_	_	_	_
  430-0	TO062	430	0	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=1054.545	_	_	_	_
  430-1	TO062	430	1	unico	unico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -144,9 +153,9 @@
 -432-2	TO062	432	2	rerum	rerum	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -432-3	TO062	432	3	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -432-4	TO062	432	4	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	_	End=1062.097	_	_	_	_
-+432-2	TO062	432	2	rerum	rerum	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+432-3	TO062	432	3	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+432-4	TO062	432	4	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	Lang=la	End=1062.097	_	_	_	_
++432-2	TO062	432	2	rerum	rerum	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++432-3	TO062	432	3	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++432-4	TO062	432	4	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	Language=lat	_	End=1062.097	_	_	_	_
  433-0	TO062	433	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1062.189	_	_	_	_
  433-1	TO062	433	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  433-2	TO062	433	2	neutro	neutro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -157,9 +166,9 @@
 -436-0	TO062	436	0	rerum	rerum	_	_	_	_	_	linguistic	_	_	_	Begin=1070.021	_	_	_	_
 -436-1	TO062	436	1	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -436-2	TO062	436	2	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	_	End=1071.381	_	_	_	_
-+436-0	TO062	436	0	rerum	rerum	_	_	_	_	_	linguistic	_	_	Lang=la	Begin=1070.021	_	_	_	_
-+436-1	TO062	436	1	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+436-2	TO062	436	2	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	Lang=la	End=1071.381	_	_	_	_
++436-0	TO062	436	0	rerum	rerum	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=1070.021	_	_	_	_
++436-1	TO062	436	1	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++436-2	TO062	436	2	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	Language=lat	_	End=1071.381	_	_	_	_
  437-0	TO062	437	0	intendendo	intendendo	_	_	_	_	_	linguistic	_	_	_	Begin=1071.587	_	_	_	_
  437-1	TO062	437	1	il:	il	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
  437-2	TO062	437	2	canzoniere	canzoniere	_	_	_	_	_	linguistic	_	_	_	End=1073.151	_	_	_	_
@@ -170,9 +179,9 @@
 -443-0	TO062	443	0	rerum	rerum	_	_	_	_	_	linguistic	_	_	_	Begin=1081.463	_	_	_	_
 -443-1	TO062	443	1	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -443-2	TO062	443	2	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	_	End=1083.366	_	_	_	_
-+443-0	TO062	443	0	rerum	rerum	_	_	_	_	_	linguistic	_	_	Lang=la	Begin=1081.463	_	_	_	_
-+443-1	TO062	443	1	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+443-2	TO062	443	2	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	Lang=la	End=1083.366	_	_	_	_
++443-0	TO062	443	0	rerum	rerum	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=1081.463	_	_	_	_
++443-1	TO062	443	1	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++443-2	TO062	443	2	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	Language=lat	_	End=1083.366	_	_	_	_
  444-0	TO062	444	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1083.786	_	_	_	_
  444-1	TO062	444	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  444-2	TO062	444	2	frammenti:	frammenti	_	_	_	_	_	linguistic	_	_	_	_	8x1	_	_	_
@@ -182,13 +191,13 @@
  447-4	TO062	447	4	francesco?	francesco	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1093.699	_	_	_	_
 -448-0	TO062	448	0	francisci	francisci	_	_	_	_	_	linguistic	_	_	_	Begin=1093.738	_	_	_	_
 -448-1	TO062	448	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+448-0	TO062	448	0	francisci	francisci	_	_	_	_	_	linguistic	_	_	Lang=la	Begin=1093.738	_	_	_	_
-+448-1	TO062	448	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
++448-0	TO062	448	0	francisci	francisci	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=1093.738	_	_	_	_
++448-1	TO062	448	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
  448-2	TO062	448	2	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -448-3	TO062	448	3	laureati	laureati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -448-4	TO062	448	4	poetae	poetae	_	_	_	_	_	linguistic	_	_	_	End=1095.785	_	_	_	_
-+448-3	TO062	448	3	laureati	laureati	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+448-4	TO062	448	4	poetae	poetae	_	_	_	_	_	linguistic	_	_	Lang=la	End=1095.785	_	_	_	_
++448-3	TO062	448	3	laureati	laureati	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++448-4	TO062	448	4	poetae	poetae	_	_	_	_	_	linguistic	_	Language=lat	_	End=1095.785	_	_	_	_
  449-0	TO062	449	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=1096.718	_	_	_	_
  449-1	TO062	449	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  449-2	TO062	449	2	auto::re	autore	_	_	_	_	_	linguistic	_	_	_	End=1097.955	3x2	_	_	_
@@ -197,7 +206,7 @@
  506-2	TO062	506	2	sonetti	sonetti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  506-3	TO062	506	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -506-4	TO062	506	4	shakespeare,	shakespeare	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1246.989	_	_	_	_
-+506-4	TO062	506	4	shakespeare,	shakespeare	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Lang=en	End=1246.989	_	_	_	_
++506-4	TO062	506	4	shakespeare,	shakespeare	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=1246.989	_	_	_	_
  507-0	TO062	507	0	pensate	pensate	_	_	_	_	_	linguistic	_	_	_	Begin=1247.827	_	_	_	_
  507-1	TO062	507	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  507-2	TO062	507	2	tutta	tutta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -207,8 +216,8 @@
  618-8	TO062	618	8	chiamano	chiamano	_	_	_	_	_	linguistic	_	_	_	End=1497.013	_	_	_	_
 -619-0	TO062	619	0	retrival	retrival	_	_	_	_	_	linguistic	_	_	_	Begin=1497.221	_	_	_	_
 -619-1	TO062	619	1	practice,	practice	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1498.721	_	_	_	_
-+619-0	TO062	619	0	retrival	retrival	_	_	_	_	_	linguistic	_	_	Lang=en	Begin=1497.221	_	_	_	_
-+619-1	TO062	619	1	practice,	practice	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Lang=en	End=1498.721	_	_	_	_
++619-0	TO062	619	0	retrival	retrival	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=1497.221	_	_	_	_
++619-1	TO062	619	1	practice,	practice	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=1498.721	_	_	_	_
  620-0	TO062	620	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1498.908|End=1499.244	_	_	_	_
  621-0	TO062	621	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1499.836|End=1500.409	0x2	_	_	_
  622-0	TO062	622	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=1500.683	_	_	_	_
@@ -218,8 +227,8 @@
  770-3	TO062	770	3	apparve	apparve	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -770-4	TO062	770	4	primum	primum	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -770-5	TO062	770	5	apparvit	apparvit	_	_	_	_	_	linguistic	_	_	_	End=1843.358	_	_	_	_
-+770-4	TO062	770	4	primum	primum	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+770-5	TO062	770	5	apparvit	apparvit	_	_	_	_	_	linguistic	_	_	Lang=la	End=1843.358	_	_	_	_
++770-4	TO062	770	4	primum	primum	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++770-5	TO062	770	5	apparvit	apparvit	_	_	_	_	_	linguistic	_	Language=lat	_	End=1843.358	_	_	_	_
  771-0	TO062	771	0	ovviamente	ovviamente	_	_	_	_	_	linguistic	_	_	_	Begin=1843.803	_	_	_	_
  771-1	TO062	771	1	latino	latino	_	_	_	_	_	linguistic	_	_	_	End=1844.86	_	_	_	_
  772-0	TO062	772	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1845.246|End=1845.613	0x2	_	_	_
@@ -232,6 +241,15 @@
  781-3	TO062	781	3	storia?	storia	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1868.158	_	_	_	_
  782-0	TO062	782	0	guarda	guarda	_	_	_	_	_	linguistic	_	_	_	Begin=1868.507	_	_	_	_
  782-1	TO062	782	1	tu:tto	tutto	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
+@@ -4030,7 +4030,7 @@
+ 794-6	TO062	794	6	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 794-7	TO062	794	7	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 794-8	TO062	794	8	nota	nota	_	_	_	_	_	linguistic	_	_	_	End=1897.104	_	_	_	_
+-795-0	TO062	795	0	probalimente	probalimente	_	_	_	_	_	linguistic	_	_	_	Begin=1897.473	_	_	_	_
++795-0	TO062	795	0	probabilmente	probabilmente	_	_	_	_	_	linguistic	_	_	_	Begin=1897.473	_	_	_	_
+ 795-1	TO062	795	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 795-2	TO062	795	2	chia~	chia~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1898.4	_	_	_	_
+ 796-0	TO062	796	0	si	si	_	_	_	_	_	linguistic	_	_	_	Begin=1898.43	_	_	_	_
 @@ -4225,9 +4225,9 @@
  830-3	TO062	830	3	dell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  830-4	TO062	830	4	originale	originale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -239,9 +257,9 @@
 -830-6	TO062	830	6	>rerum	rerum	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
 -830-7	TO062	830	7	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9(0)	_	_
 -830-8	TO062	830	8	fragmenta<	fragmenta	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9(0)	_	_
-+830-6	TO062	830	6	>rerum	rerum	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	Fast=0-5(0)	_	_
-+830-7	TO062	830	7	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	Fast=0-9(0)	_	_
-+830-8	TO062	830	8	fragmenta<	fragmenta	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	Fast=0-9(0)	_	_
++830-6	TO062	830	6	>rerum	rerum	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-5(0)	_	_
++830-7	TO062	830	7	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-9(0)	_	_
++830-8	TO062	830	8	fragmenta<	fragmenta	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-9(0)	_	_
  830-9	TO062	830	9	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  830-10	TO062	830	10	faremo	faremo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  830-11	TO062	830	11	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -251,8 +269,8 @@
  837-7	TO062	837	7	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -837-8	TO062	837	8	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -837-9	TO062	837	9	nova,	nova	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+837-8	TO062	837	8	vita	vita	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+837-9	TO062	837	9	nova,	nova	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Lang=la	_	_	_	_	_
++837-8	TO062	837	8	vita	vita	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++837-9	TO062	837	9	nova,	nova	_	_	_	_	_	linguistic	_	Language=lat	Intonation=WeaklyRising	_	_	_	_	_
  837-10	TO062	837	10	parleremo	parleremo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  837-11	TO062	837	11	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  837-12	TO062	837	12	cino	cino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -262,8 +280,8 @@
  839-4	TO062	839	4	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -839-5	TO062	839	5	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -839-6	TO062	839	6	nova	nova	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+839-5	TO062	839	5	vita	vita	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+839-6	TO062	839	6	nova	nova	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
++839-5	TO062	839	5	vita	vita	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++839-6	TO062	839	6	nova	nova	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
  839-7	TO062	839	7	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  839-8	TO062	839	8	su	su	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  839-9	TO062	839	9	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	End=2004.294	_	_	_	_
@@ -273,8 +291,8 @@
  842-4	TO062	842	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -842-5	TO062	842	5	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -842-6	TO062	842	6	no:va	nova	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
-+842-5	TO062	842	5	vita	vita	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+842-6	TO062	842	6	no:va	nova	_	_	_	_	_	linguistic	_	_	Lang=la	_	1x1	_	_	_
++842-5	TO062	842	5	vita	vita	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++842-6	TO062	842	6	no:va	nova	_	_	_	_	_	linguistic	_	Language=lat	_	_	1x1	_	_	_
  842-7	TO062	842	7	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  842-8	TO062	842	8	intero	intero	_	_	_	_	_	linguistic	_	_	_	End=2010.67	_	_	_	_
  843-0	TO062	843	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=2010.77	_	_	_	_
@@ -287,20 +305,20 @@
 -846-2	TO062	846	2	dignitate	dignitate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -846-3	TO062	846	3	n:atura	natura	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 -846-4	TO062	846	4	moris	moris	_	_	_	_	_	linguistic	_	_	_	End=2018.624	_	_	_	_
-+846-0	TO062	846	0	degni	degni	_	_	_	_	_	linguistic	_	_	Lang=la	Begin=2016.368	_	_	_	_
-+846-1	TO062	846	1	de	de	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+846-2	TO062	846	2	dignitate	dignitate	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+846-3	TO062	846	3	n:atura	natura	_	_	_	_	_	linguistic	_	_	Lang=la	_	0x1	_	_	_
-+846-4	TO062	846	4	moris	moris	_	_	_	_	_	linguistic	_	_	Lang=la	End=2018.624	_	_	_	_
++846-0	TO062	846	0	degni	degni	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=2016.368	_	_	_	_
++846-1	TO062	846	1	de	de	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++846-2	TO062	846	2	dignitate	dignitate	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++846-3	TO062	846	3	n:atura	natura	_	_	_	_	_	linguistic	_	Language=lat	_	_	0x1	_	_	_
++846-4	TO062	846	4	moris	moris	_	_	_	_	_	linguistic	_	Language=lat	_	End=2018.624	_	_	_	_
  847-0	TO062	847	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=2018.649	_	_	_	_
 -847-1	TO062	847	1	guillaume	guillaume	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -847-2	TO062	847	2	de	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -847-3	TO062	847	3	saint	saint	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -847-4	TO062	847	4	thierry	thierry	_	_	_	_	_	linguistic	_	_	_	End=2019.9	_	_	_	_
-+847-1	TO062	847	1	guillaume	guillaume	_	_	_	_	_	linguistic	_	_	Lang=fr	_	_	_	_	_
-+847-2	TO062	847	2	de	de	_	_	_	_	_	linguistic	_	_	Lang=fr	_	_	_	_	_
-+847-3	TO062	847	3	saint	saint	_	_	_	_	_	linguistic	_	_	Lang=fr	_	_	_	_	_
-+847-4	TO062	847	4	thierry	thierry	_	_	_	_	_	linguistic	_	_	Lang=fr	End=2019.9	_	_	_	_
++847-1	TO062	847	1	guillaume	guillaume	_	_	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
++847-2	TO062	847	2	de	de	_	_	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
++847-3	TO062	847	3	saint	saint	_	_	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
++847-4	TO062	847	4	thierry	thierry	_	_	_	_	_	linguistic	_	Language=fra	_	End=2019.9	_	_	_	_
  848-0	TO062	848	0	delle	delle	_	_	_	_	_	linguistic	_	_	_	Begin=2019.962	_	_	_	_
  848-1	TO062	848	1	pa:rti	parti	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
  848-2	TO062	848	2	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -309,7 +327,7 @@
  984-6	TO062	984	6	<non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
  984-7	TO062	984	7	prendo>	prendo	_	_	_	_	_	linguistic	_	_	_	End=2329.895	_	Slow=0-6(0)	_	_
 -985-0	TO062	985	0	royalties	royalties	_	_	_	_	_	linguistic	_	_	_	Begin=2330.19|End=2330.957	_	_	_	_
-+985-0	TO062	985	0	royalties	royalties	_	_	_	_	_	linguistic	_	_	Lang=en	Begin=2330.19|End=2330.957	_	_	_	_
++985-0	TO062	985	0	royalties	royalties	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=2330.19|End=2330.957	_	_	_	_
  986-0	TO062	986	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=2330.964	_	_	_	_
  986-1	TO062	986	1	prendo	prendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  986-2	TO062	986	2	percentuali	percentuali	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -318,7 +336,7 @@
  1093-0	TO062	1093	0	politica,	politica	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=2591.071	_	_	_	_
  1093-1	TO062	1093	1	potere,	potere	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2592.827	_	_	_	_
 -1094-0	TO062	1094	0	senectus,	senectus	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=2592.855	_	_	_	_
-+1094-0	TO062	1094	0	senectus,	senectus	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Lang=la	Begin=2592.855	_	_	_	_
++1094-0	TO062	1094	0	senectus,	senectus	_	_	_	_	_	linguistic	_	Language=lat	Intonation=WeaklyRising	Begin=2592.855	_	_	_	_
  1094-1	TO062	1094	1	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1094-2	TO062	1094	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1094-3	TO062	1094	3	vecchiaia,	vecchiaia	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2594.51	_	_	_	_
@@ -328,8 +346,8 @@
  1119-5	TO062	1119	5	chiama	chiama	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1119-6	TO062	1119	6	oxymoron	oxymoron	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1119-7	TO062	1119	7	amoris	amoris	_	_	_	_	_	linguistic	_	_	_	End=2663.767	_	_	_	_
-+1119-6	TO062	1119	6	oxymoron	oxymoron	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+1119-7	TO062	1119	7	amoris	amoris	_	_	_	_	_	linguistic	_	_	Lang=la	End=2663.767	_	_	_	_
++1119-6	TO062	1119	6	oxymoron	oxymoron	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++1119-7	TO062	1119	7	amoris	amoris	_	_	_	_	_	linguistic	_	Language=lat	_	End=2663.767	_	_	_	_
  1120-0	TO062	1120	0	su	su	_	_	_	_	_	linguistic	_	_	_	Begin=2663.796	_	_	_	_
  1120-1	TO062	1120	1	cui	cui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1120-2	TO062	1120	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -338,7 +356,7 @@
  1280-1	??	1280	1	faccio	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1280-2	??	1280	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 -1280-3	??	1280	3	erasmus	erasmus	_	_	_	_	_	linguistic	_	_	_	End=3032.363	_	_	_	_
-+1280-3	??	1280	3	erasmus	erasmus	_	_	_	_	_	linguistic	_	_	Lang=en	End=3032.363	_	_	_	_
++1280-3	??	1280	3	erasmus	erasmus	_	_	_	_	_	linguistic	_	Language=eng	_	End=3032.363	_	_	_	_
  1281-0	TO062	1281	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=3032.421	_	_	_	_
  1281-1	TO062	1281	1	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1281-2	TO062	1281	2	e:	e	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
@@ -356,7 +374,7 @@
  1410-4	TO062	1410	4	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1410-5	TO062	1410	5	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1410-6	TO062	1410	6	facies	facies	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1410-6	TO062	1410	6	facies	facies	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
++1410-6	TO062	1410	6	facies	facies	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
  1410-7	TO062	1410	7	linguistica.	linguistica	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3420.445	_	_	_	_
  1411-0	TO062	1411	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=3422.234	_	_	_	_
  1411-1	TO062	1411	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -365,7 +383,7 @@
  1411-7	TO062	1411	7	toscani	toscani	_	_	_	_	_	linguistic	_	_	_	End=3424.543	_	_	_	_
  1412-0	TO062	1412	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=3424.554	_	_	_	_
 -1412-1	TO062	1412	1	facies	facies	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1412-1	TO062	1412	1	facies	facies	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
++1412-1	TO062	1412	1	facies	facies	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
  1412-2	TO062	1412	2	linguistica	linguistica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1412-3	TO062	1412	3	toscana	toscana	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1412-4	TO062	1412	4	si:ano	siano	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
@@ -379,21 +397,12 @@
  1434-0	TO062	1434	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=3482.75	_	_	_	_
  1434-1	TO062	1434	1	riproduco	riproduco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1434-2	TO062	1434	2	questo	questo	_	_	_	_	_	linguistic	_	_	_	End=3484.207	_	_	_	_
-@@ -7823,7 +7824,7 @@
- 1526-3	TO062	1526	3	versione	versione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1526-4	TO062	1526	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1526-5	TO062	1526	5	poteva	poteva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1526-6	TO062	1526	6	soddisfarlo	soddisfarlo	_	_	_	_	_	linguistic	_	_	_	End=3759.197	_	_	_	_
-+1526-6	TO062	1526	6	soddisfarlo	_	_	_	_	_	_	linguistic	_	_	_	End=3759.197	_	_	_	_
- 1527-0	TO062	1527	0	vedete	vedete	_	_	_	_	_	linguistic	_	_	_	Begin=3759.924	_	_	_	_
- 1527-1	TO062	1527	1	qui	qui	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
- 1527-2	TO062	1527	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 @@ -7868,7 +7869,7 @@
  1533-0	TO062	1533	0	°eh°	eh	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=3782.227	_	_	_	_
  1533-1	TO062	1533	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1533-2	TO062	1533	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1533-3	TO062	1533	3	vi:der	vider	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
-+1533-3	TO062	1533	3	vi:der	vider	_	_	_	_	_	linguistic	_	_	Lang=la	_	1x1	_	_	_
++1533-3	TO062	1533	3	vi:der	vider	_	_	_	_	_	linguistic	_	Language=lat	_	_	1x1	_	_	_
  1533-4	TO062	1533	4	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1533-5	TO062	1533	5	be:ne	bene	_	_	_	_	_	linguistic	_	_	_	End=3783.903	1x1	_	_	_
  1534-0	TO062	1534	0	>eccetera	eccetera	_	_	_	_	_	linguistic	_	_	_	Begin=3784.0	_	Fast=0-8(0)	_	_
@@ -417,13 +426,13 @@
 -1786-4	TO062	1786	4	rerum	rerum	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1786-5	TO062	1786	5	vulagarum	vulagarum	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1786-6	TO062	1786	6	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	_	End=4456.31	_	_	_	_
-+1786-0	TO062	1786	0	francisci	francisci	_	_	_	_	_	linguistic	_	_	Lang=la	Begin=4452.883	_	_	_	_
-+1786-1	TO062	1786	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+1786-2	TO062	1786	2	laureati	laureati	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+1786-3	TO062	1786	3	poetae::	poetae	_	_	_	_	_	linguistic	_	_	Lang=la	_	5x2	_	_	_
-+1786-4	TO062	1786	4	rerum	rerum	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+1786-5	TO062	1786	5	vulagarum	vulagarum	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+1786-6	TO062	1786	6	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	Lang=la	End=4456.31	_	_	_	_
++1786-0	TO062	1786	0	francisci	francisci	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=4452.883	_	_	_	_
++1786-1	TO062	1786	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++1786-2	TO062	1786	2	laureati	laureati	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++1786-3	TO062	1786	3	poetae::	poetae	_	_	_	_	_	linguistic	_	Language=lat	_	_	5x2	_	_	_
++1786-4	TO062	1786	4	rerum	rerum	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++1786-5	TO062	1786	5	vulagarum	vulagarum	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++1786-6	TO062	1786	6	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	Language=lat	_	End=4456.31	_	_	_	_
  1787-0	TO062	1787	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=4456.323	_	_	_	_
  1787-1	TO062	1787	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1787-2	TO062	1787	2	carta	carta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -433,8 +442,8 @@
  1862-0	TO062	1862	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=4643.384	_	_	_	_
 -1862-1	TO062	1862	1	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1862-2	TO062	1862	2	no:va	nova	_	_	_	_	_	linguistic	_	_	_	End=4644.227	1x1	_	_	_
-+1862-1	TO062	1862	1	vita	vita	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+1862-2	TO062	1862	2	no:va	nova	_	_	_	_	_	linguistic	_	_	Lang=la	End=4644.227	1x1	_	_	_
++1862-1	TO062	1862	1	vita	vita	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++1862-2	TO062	1862	2	no:va	nova	_	_	_	_	_	linguistic	_	Language=lat	_	End=4644.227	1x1	_	_	_
  1863-0	TO062	1863	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=4644.594	_	_	_	_
  1863-1	TO062	1863	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1863-2	TO062	1863	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -443,7 +452,7 @@
  1878-0	TO062	1878	0	boe:zio	boezio	_	_	_	_	_	linguistic	_	_	_	Begin=4680.304	2x1	_	_	_
  1878-1	TO062	1878	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1878-2	TO062	1878	2	consolatio	consolatio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1878-2	TO062	1878	2	consolatio	consolatio	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
++1878-2	TO062	1878	2	consolatio	consolatio	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
  1878-3	TO062	1878	3	fortu~	fortu~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
  1878-4	TO062	1878	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1878-5	TO062	1878	5	consolazione	consolazione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -453,8 +462,8 @@
  1883-2	TO062	1883	2	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1883-3	TO062	1883	3	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1883-4	TO062	1883	4	nova	nova	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-+1883-3	TO062	1883	3	vita	vita	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+1883-4	TO062	1883	4	nova	nova	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Lang=la	_	_	_	_	_
++1883-3	TO062	1883	3	vita	vita	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++1883-4	TO062	1883	4	nova	nova	_	_	_	_	_	linguistic	_	Language=lat	PauseAfter=Yes	_	_	_	_	_
  1883-5	TO062	1883	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  1883-6	TO062	1883	6	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1883-7	TO062	1883	7	ordinata	ordinata	_	_	_	_	_	linguistic	_	_	_	End=4693.746	_	_	_	_
@@ -464,8 +473,8 @@
  1885-4	TO062	1885	4	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
 -1885-5	TO062	1885	5	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
 -1885-6	TO062	1885	6	nova<	nova	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-+1885-5	TO062	1885	5	vita	vita	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	Fast=0-4(0)	_	_
-+1885-6	TO062	1885	6	nova<	nova	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	Fast=0-4(0)	_	_
++1885-5	TO062	1885	5	vita	vita	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-4(0)	_	_
++1885-6	TO062	1885	6	nova<	nova	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-4(0)	_	_
  1885-7	TO062	1885	7	s:ono	sono	_	_	_	_	_	linguistic	_	_	_	End=4697.503	0x1	_	_	_
  1886-0	TO062	1886	0	intanto	intanto	_	_	_	_	_	linguistic	_	_	_	Begin=4697.571	_	_	_	_
  1886-1	TO062	1886	1	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -475,8 +484,8 @@
  1891-4	TO062	1891	4	>della	della	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
 -1891-5	TO062	1891	5	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
 -1891-6	TO062	1891	6	nova<	nova	_	_	_	_	_	linguistic	_	_	_	End=4720.324	_	Fast=0-4(0)	_	_
-+1891-5	TO062	1891	5	vita	vita	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	Fast=0-4(0)	_	_
-+1891-6	TO062	1891	6	nova<	nova	_	_	_	_	_	linguistic	_	_	Lang=la	End=4720.324	_	Fast=0-4(0)	_	_
++1891-5	TO062	1891	5	vita	vita	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-4(0)	_	_
++1891-6	TO062	1891	6	nova<	nova	_	_	_	_	_	linguistic	_	Language=lat	_	End=4720.324	_	Fast=0-4(0)	_	_
  1892-0	??	1892	0	(in	in	_	_	_	_	_	linguistic	_	_	_	Begin=4720.675	_	_	0-2(0)	_
  1892-1	??	1892	1	ordine	ordine	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-6(0)	_
  1892-2	??	1892	2	cronologico?)	cronologico	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=4721.785	_	_	0-11(0)	_
@@ -486,8 +495,8 @@
  1912-2	TO062	1912	2	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1912-3	TO062	1912	3	v:ita	vita	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 -1912-4	TO062	1912	4	nova	nova	_	_	_	_	_	linguistic	_	_	_	End=4760.869	_	_	_	_
-+1912-3	TO062	1912	3	v:ita	vita	_	_	_	_	_	linguistic	_	_	Lang=la	_	0x1	_	_	_
-+1912-4	TO062	1912	4	nova	nova	_	_	_	_	_	linguistic	_	_	Lang=la	End=4760.869	_	_	_	_
++1912-3	TO062	1912	3	v:ita	vita	_	_	_	_	_	linguistic	_	Language=lat	_	_	0x1	_	_	_
++1912-4	TO062	1912	4	nova	nova	_	_	_	_	_	linguistic	_	Language=lat	_	End=4760.869	_	_	_	_
  1913-0	TO062	1913	0	in:cipit	incipit	_	_	_	_	_	linguistic	_	_	_	Begin=4760.89	1x1	_	_	_
  1913-1	TO062	1913	1	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1913-2	TO062	1913	2	nova	nova	_	_	_	_	_	linguistic	_	_	_	End=4762.574	_	_	_	_
@@ -497,13 +506,13 @@
  1922-5	TO062	1922	5	incipit	incipit	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1922-6	TO062	1922	6	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1922-7	TO062	1922	7	nova	nova	_	_	_	_	_	linguistic	_	_	_	End=4782.177	_	_	_	_
-+1922-6	TO062	1922	6	vita	vita	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+1922-7	TO062	1922	7	nova	nova	_	_	_	_	_	linguistic	_	_	Lang=la	End=4782.177	_	_	_	_
++1922-6	TO062	1922	6	vita	vita	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++1922-7	TO062	1922	7	nova	nova	_	_	_	_	_	linguistic	_	Language=lat	_	End=4782.177	_	_	_	_
  1923-0	TO062	1923	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=4783.267	_	_	_	_
 -1923-1	TO062	1923	1	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1923-2	TO062	1923	2	nova	nova	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1923-1	TO062	1923	1	vita	vita	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+1923-2	TO062	1923	2	nova	nova	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
++1923-1	TO062	1923	1	vita	vita	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++1923-2	TO062	1923	2	nova	nova	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
  1923-3	TO062	1923	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1923-4	TO062	1923	4	quella	quella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1923-5	TO062	1923	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -514,9 +523,9 @@
 -2004-3	TO062	2004	3	>rerum	rerum	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
 -2004-4	TO062	2004	4	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9(0)	_	_
 -2004-5	TO062	2004	5	fragmenta<	fragmenta	_	_	_	_	_	linguistic	_	_	_	End=5007.987	_	Fast=0-9(0)	_	_
-+2004-3	TO062	2004	3	>rerum	rerum	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	Fast=0-5(0)	_	_
-+2004-4	TO062	2004	4	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	Fast=0-9(0)	_	_
-+2004-5	TO062	2004	5	fragmenta<	fragmenta	_	_	_	_	_	linguistic	_	_	Lang=la	End=5007.987	_	Fast=0-9(0)	_	_
++2004-3	TO062	2004	3	>rerum	rerum	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-5(0)	_	_
++2004-4	TO062	2004	4	vulgarium	vulgarium	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-9(0)	_	_
++2004-5	TO062	2004	5	fragmenta<	fragmenta	_	_	_	_	_	linguistic	_	Language=lat	_	End=5007.987	_	Fast=0-9(0)	_	_
  2005-0	TO062	2005	0	sono	sono	_	_	_	_	_	linguistic	_	_	_	Begin=5008.001	_	_	_	_
  2005-1	TO062	2005	1	termini	termini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  2005-2	TO062	2005	2	tardissimi	tardissimi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -525,7 +534,7 @@
  2061-2	TO062	2061	2	numero	numero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  2061-3	TO062	2061	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -2061-4	TO062	2061	4	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	_	End=5138.897	_	_	_	_
-+2061-4	TO062	2061	4	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	Lang=la	End=5138.897	_	_	_	_
++2061-4	TO062	2061	4	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	Language=lat	_	End=5138.897	_	_	_	_
  2062-0	TO062	2062	0	su	su	_	_	_	_	_	linguistic	_	_	_	Begin=5138.92	_	_	_	_
  2062-1	TO062	2062	1	cui	cui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  2062-2	TO062	2062	2	lavora	lavora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -536,18 +545,9 @@
 -2135-0	TO062	2135	0	cappellanus	cappellanus	_	_	_	_	_	linguistic	_	_	_	Begin=5333.203	_	_	_	_
 -2135-1	TO062	2135	1	continus	continus	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -2135-2	TO062	2135	2	commensalis	commensalis	_	_	_	_	_	linguistic	_	_	_	End=5336.567	_	_	_	_
-+2135-0	TO062	2135	0	cappellanus	cappellanus	_	_	_	_	_	linguistic	_	_	Lang=la	Begin=5333.203	_	_	_	_
-+2135-1	TO062	2135	1	continuus	continuus	_	_	_	_	_	linguistic	_	_	Lang=la	_	_	_	_	_
-+2135-2	TO062	2135	2	commensalis	commensalis	_	_	_	_	_	linguistic	_	_	Lang=la	End=5336.567	_	_	_	_
++2135-0	TO062	2135	0	cappellanus	cappellanus	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=5333.203	_	_	_	_
++2135-1	TO062	2135	1	continuus	continuus	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++2135-2	TO062	2135	2	commensalis	commensalis	_	_	_	_	_	linguistic	_	Language=lat	_	End=5336.567	_	_	_	_
  2136-0	TO062	2136	0	era	era	_	_	_	_	_	linguistic	_	_	_	Begin=5336.912	_	_	_	_
  2136-1	TO062	2136	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  2136-2	TO062	2136	2	cappellano	cappellano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -11129,7 +11130,7 @@
- 2168-5	TO062	2168	5	allora	allora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 2168-6	TO062	2168	6	tu:	tu	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
- 2168-7	TO062	2168	7	potevi	potevi	_	_	_	_	_	linguistic	_	_	_	End=5415.587	_	_	_	_
--2169-0	TO062	2169	0	mostrarmi	mostrarmi	_	_	_	_	_	linguistic	_	_	_	Begin=5415.62	_	_	_	_
-+2169-0	TO062	2169	0	mostrarmi	_	_	_	_	_	_	linguistic	_	_	_	Begin=5415.62	_	_	_	_
- 2169-1	TO062	2169	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 2169-2	TO062	2169	2	tuo	tuo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 2169-3	TO062	2169	3	volto.	volto	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=5417.21	_	_	_	_

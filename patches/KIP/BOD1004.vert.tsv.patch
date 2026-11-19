@@ -264,6 +264,15 @@
  57-0	BO093	57	0	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	Begin=403.317	_	_	_	_
  57-1	BO093	57	1	vengono	vengono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  57-2	BO093	57	2	classificate	classificate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -801,7 +804,7 @@
+ 61-1	BO093	61	1	vi	vi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 61-2	BO093	61	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 61-3	BO093	61	3	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-61-4	BO093	61	4	tra~	tra~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
++61-4	BO093	61	4	tra	tra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 61-5	BO093	61	5	parleremo	parleremo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 61-6	BO093	61	6	poco	poco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 61-7	BO093	61	7	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -824,7 +827,8 @@
  62-5	BO093	62	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  62-6	BO093	62	6	xxxte	xxxte	_	_	_	_	_	linguistic	_	_	_	End=435.409	_	_	_	_
@@ -437,16 +446,35 @@
  149-0	BO093	149	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=935.566	_	_	_	_
  149-1	BO093	149	1	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  149-2	BO093	149	2	sistema	sistema	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1745,7 +1753,7 @@
+@@ -1745,16 +1753,17 @@
  149-8	BO093	149	8	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  149-9	BO093	149	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  149-10	BO093	149	10	entrambi.	entrambi	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=941.61	_	_	_	_
 -150-0	BO093	150	0	ehper	ehper	_	_	_	_	_	linguistic	_	_	_	Begin=942.519	_	_	_	_
+-150-1	BO093	150	1	cui	cui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-150-2	BO093	150	2	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
+-150-3	BO093	150	3	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-150-4	BO093	150	4	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-150-5	BO093	150	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-150-6	BO093	150	6	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-150-7	BO093	150	7	legame	legame	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-150-8	BO093	150	8	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-150-9	BO093	150	9	stretto	stretto	_	_	_	_	_	linguistic	_	_	_	End=948.673	_	_	_	_
 +150-0	BO093	150	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=942.519	_	_	_	_
- 150-1	BO093	150	1	cui	cui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 150-2	BO093	150	2	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
- 150-3	BO093	150	3	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1763,7 +1771,7 @@
++150-10	BO093	150	1	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++150-1	BO093	150	2	cui	cui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++150-2	BO093	150	3	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
++150-3	BO093	150	4	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++150-4	BO093	150	5	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++150-5	BO093	150	6	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++150-6	BO093	150	7	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++150-7	BO093	150	8	legame	legame	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++150-8	BO093	150	9	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++150-9	BO093	150	10	stretto	stretto	_	_	_	_	_	linguistic	_	_	_	End=948.673	_	_	_	_
+ 151-0	BO093	151	0	tra	tra	_	_	_	_	_	linguistic	_	_	_	Begin=949.625	_	_	_	_
+ 151-1	BO093	151	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 151-2	BO093	151	2	accumulo	accumulo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -1763,7 +1772,7 @@
  151-5	BO093	151	5	aggregati	aggregati	_	_	_	_	_	linguistic	_	_	_	End=952.27	_	_	_	_
  152-0	BO093	152	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=952.917	_	_	_	_
  152-1	BO093	152	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -455,7 +483,7 @@
  152-3	BO093	152	3	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  152-4	BO093	152	4	sistemi	sistemi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  152-5	BO093	152	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1797,7 +1805,8 @@
+@@ -1797,7 +1806,8 @@
  157-1	BO093	157	1	presenza	presenza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  157-2	BO093	157	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  157-3	BO093	157	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -465,7 +493,7 @@
  158-0	BO093	158	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=975.841|End=976.378	_	_	_	_
  159-0	BO093	159	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=976.956	0x2	_	_	_
  159-1	BO093	159	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-@@ -1807,8 +1816,8 @@
+@@ -1807,8 +1817,8 @@
  159-5	BO093	159	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  159-6	BO093	159	6	degradazione	degradazione	_	_	_	_	_	linguistic	_	_	_	End=981.092	_	_	_	_
  160-0	BO093	160	0	oppure	oppure	_	_	_	_	_	linguistic	_	_	_	Begin=981.659	_	_	_	_
@@ -476,7 +504,7 @@
  160-3	BO093	160	3	aggregato	aggregato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  160-4	BO093	160	4	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  160-5	BO093	160	5	forma	forma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1833,7 +1842,7 @@
+@@ -1833,7 +1843,7 @@
  161-11	BO093	161	11	parallelo.	parallelo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=993.512	_	_	_	_
  162-0	BO093	162	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=994.969	_	_	_	_
  162-1	BO093	162	1	s'	s'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -485,7 +513,7 @@
  162-3	BO093	162	3	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  162-4	BO093	162	4	vicenda.	vicenda	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=996.785	_	_	_	_
  163-0	BO093	163	0	per	per	_	_	_	_	_	linguistic	_	_	_	Begin=998.278	_	_	_	_
-@@ -2313,7 +2322,7 @@
+@@ -2313,7 +2323,7 @@
  222-2	BO093	222	2	nelle	nelle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  222-3	BO093	222	3	malattie	malattie	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  222-4	BO093	222	4	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -494,7 +522,7 @@
  222-6	BO093	222	6	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  222-7	BO093	222	7	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  222-8	BO093	222	8	huntington	huntington	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2339,20 +2348,18 @@
+@@ -2339,20 +2349,18 @@
  223-7	BO093	223	7	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  223-8	BO093	223	8	aggregati	aggregati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  223-9	BO093	223	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -512,7 +540,7 @@
 -223-21	BO093	223	21	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -223-22	BO093	223	22	demenze	demenze	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -223-23	BO093	223	23	frontotemporali.	frontotemporali	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1315.96	_	_	_	_
-+223-10	BO093	223	10	tidipi	tidipi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++223-10	BO093	223	10	tidipi	tidipi	_	_	_	_	_	linguistic	NormForm=tdp	_	_	_	_	_	_	_
 +223-13	BO093	223	11	quarantatré	quarantatré	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +223-14	BO093	223	12	soprattutto	soprattutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +223-15	BO093	223	13	nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -527,7 +555,7 @@
  224-0	BO093	224	0	ora	ora	_	_	_	_	_	linguistic	_	_	_	Begin=1316.765|End=1317.507	_	_	_	_
  225-0	BO093	225	0	questa	questa	_	_	_	_	_	linguistic	_	_	_	Begin=1318.901	_	_	_	_
  225-1	BO093	225	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2611,7 +2618,7 @@
+@@ -2611,7 +2619,7 @@
  250-8	BO093	250	8	protezione.	protezione	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1455.333	_	_	_	_
  251-0	BO093	251	0	perché?	perché	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=1455.608|End=1456.164	_	_	_	_
  252-0	BO093	252	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1456.963	_	_	_	_
@@ -536,16 +564,31 @@
  252-2	BO093	252	2	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  252-3	BO093	252	3	caratteristica	caratteristica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  252-4	BO093	252	4	comune	comune	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2656,7 +2663,7 @@
+@@ -2656,14 +2664,15 @@
  258-0	BO093	258	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1486.077	_	_	_	_
  258-1	BO093	258	1	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  258-2	BO093	258	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -258-3	BO093	258	3	ehlegano	ehlegano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+258-3	BO093	258	3	legano	legano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 258-4	BO093	258	4	fra	fra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 258-5	BO093	258	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 258-6	BO093	258	6	loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2720,11 +2727,11 @@
+-258-4	BO093	258	4	fra	fra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-258-5	BO093	258	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-258-6	BO093	258	6	loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-258-7	BO093	258	7	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-258-8	BO093	258	8	formano	formano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-258-9	BO093	258	9	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-258-10	BO093	258	10	aggregati	aggregati	_	_	_	_	_	linguistic	_	_	_	End=1490.8	_	_	_	_
++258-3	BO093	258	3	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++258-11	BO093	258	4	legano	legano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++258-4	BO093	258	5	fra	fra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++258-5	BO093	258	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++258-6	BO093	258	7	loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++258-7	BO093	258	8	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++258-8	BO093	258	9	formano	formano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++258-9	BO093	258	10	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++258-10	BO093	258	11	aggregati	aggregati	_	_	_	_	_	linguistic	_	_	_	End=1490.8	_	_	_	_
+ 259-0	BO093	259	0	dall'	dall'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=1491.361	_	_	_	_
+ 259-1	BO093	259	1	altra,	altra	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1492.236	_	_	_	_
+ 260-0	BO093	260	0	e::hm	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=1492.751	0x2	_	_	_
+@@ -2720,11 +2729,11 @@
  264-9	BO093	264	9	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  264-10	BO093	264	10	hanno	hanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  264-11	BO093	264	11	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -559,7 +602,7 @@
  266-0	BO093	266	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=1526.739	_	_	_	_
  266-1	BO093	266	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  266-2	BO093	266	2	riescono	riescono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2886,7 +2893,7 @@
+@@ -2886,7 +2895,7 @@
  284-2	BO093	284	2	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  284-3	BO093	284	3	cui	cui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  284-4	BO093	284	4	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -568,7 +611,7 @@
  284-6	BO093	284	6	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  284-7	BO093	284	7	protrae	protrae	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  284-8	BO093	284	8	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2938,7 +2945,7 @@
+@@ -2938,7 +2947,7 @@
  289-6	BO093	289	6	causa	causa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  289-7	BO093	289	7	genetica	genetica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  289-8	BO093	289	8	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -577,7 +620,7 @@
  289-10	BO093	289	10	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  289-11	BO093	289	11	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  289-12	BO093	289	12	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3254,7 +3261,7 @@
+@@ -3254,7 +3263,7 @@
  323-3	BO093	323	3	sembrano	sembrano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  323-4	BO093	323	4	riuscire	riuscire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  323-5	BO093	323	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -586,7 +629,7 @@
  323-7	BO093	323	7	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  323-8	BO093	323	8	folding	folding	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  323-9	BO093	323	9	sbagliato	sbagliato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3377,20 +3384,18 @@
+@@ -3377,20 +3386,18 @@
  332-19	BO093	332	19	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  332-20	BO093	332	20	parkinson,	parkinson	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
  332-21	BO093	332	21	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -604,7 +647,7 @@
 -332-33	BO093	332	33	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -332-34	BO093	332	34	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -332-35	BO093	332	35	via,	via	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1892.887	_	_	_	_
-+332-22	BO093	332	22	tidipi	tidipi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++332-22	BO093	332	22	tidipi	tidipi	_	_	_	_	_	linguistic	NormForm=tdp	_	_	_	_	_	_	_
 +332-25	BO093	332	23	quarantatré	quarantatré	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +332-26	BO093	332	24	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +332-27	BO093	332	25	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -619,7 +662,7 @@
  333-0	BO093	333	0	assumono	assumono	_	_	_	_	_	linguistic	_	_	_	Begin=1893.345	_	_	_	_
  333-1	BO093	333	1	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  333-2	BO093	333	2	struttura	struttura	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3498,10 +3503,8 @@
+@@ -3498,10 +3505,8 @@
  338-13	BO093	338	13	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  338-14	BO093	338	14	recentemente	recentemente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  338-15	BO093	338	15	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -632,7 +675,7 @@
  339-0	BO093	339	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1949.547	0x2	_	_	_
  339-1	BO093	339	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  339-2	BO093	339	2	topo	topo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3930,7 +3933,7 @@
+@@ -3930,7 +3935,7 @@
  381-1	BO093	381	1	necrosi	necrosi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  381-2	BO093	381	2	programmata	programmata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  381-3	BO093	381	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -641,7 +684,7 @@
  382-0	??	382	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=2173.66	_	_	_	_
  382-1	??	382	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  382-2	??	382	2	causa	causa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3995,7 +3998,7 @@
+@@ -3995,7 +4000,7 @@
  386-8	BO093	386	8	malattie	malattie	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  386-9	BO093	386	9	neurodegenerative	neurodegenerative	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  386-10	BO093	386	10	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -650,7 +693,7 @@
  386-12	BO093	386	12	contribuisce	contribuisce	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  386-13	BO093	386	13	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  386-14	BO093	386	14	minore	minore	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4104,7 +4107,7 @@
+@@ -4104,7 +4109,7 @@
  392-23	BO093	392	23	questi	questi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  392-24	BO093	392	24	tipi	tipi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  392-25	BO093	392	25	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -659,7 +702,7 @@
  392-27	BO093	392	27	programmata,	programmata	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2254.975	_	_	_	_
  393-0	BO093	393	0	tra	tra	_	_	_	_	_	linguistic	_	_	_	Begin=2255.287	_	_	_	_
  393-1	BO093	393	1	cui	cui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4190,10 +4193,8 @@
+@@ -4190,10 +4195,8 @@
  399-5	BO093	399	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  399-6	BO093	399	6	carico	carico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  399-7	BO093	399	7	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -667,12 +710,12 @@
 -399-9	BO093	399	9	enne	enne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -399-10	BO093	399	10	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -399-11	BO093	399	11	mitocondriale,	mitocondriale	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2303.888	_	_	_	_
-+399-8	BO093	399	8	diennea	diennea	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++399-8	BO093	399	8	diennea	diennea	_	_	_	_	_	linguistic	NormForm=dna	_	_	_	_	_	_	_
 +399-11	BO093	399	9	mitocondriale,	mitocondriale	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2303.888	_	_	_	_
  400-0	BO093	400	0	determinano	determinano	_	_	_	_	_	linguistic	_	_	_	Begin=2304.218	_	_	_	_
  400-1	BO093	400	1	quasi	quasi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  400-2	BO093	400	2	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4319,15 +4320,16 @@
+@@ -4319,15 +4322,16 @@
  408-16	BO093	408	16	protezione.	protezione	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=2370.977	_	_	_	_
  409-0	BO093	409	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=2371.89	_	_	_	_
  409-1	BO093	409	1	queste	queste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -693,7 +736,7 @@
  410-0	BO093	410	0	ed	ed	_	_	_	_	_	linguistic	_	_	_	Begin=2379.443	_	_	_	_
  410-1	BO093	410	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  410-2	BO093	410	2	stata	stata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4511,7 +4513,7 @@
+@@ -4511,7 +4515,7 @@
  421-11	BO093	421	11	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  421-12	BO093	421	12	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  421-13	BO093	421	13	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -702,7 +745,7 @@
  421-15	BO093	421	15	momento	momento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  421-16	BO093	421	16	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  421-17	BO093	421	17	cui	cui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4908,39 +4910,40 @@
+@@ -4908,39 +4912,40 @@
  444-17	BO093	444	17	nervoso	nervoso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  444-18	BO093	444	18	centrale	centrale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  444-19	BO093	444	19	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -765,7 +808,7 @@
  446-5	BO093	446	5	patologia	patologia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  446-6	BO093	446	6	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  446-7	BO093	446	7	negli	negli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4990,7 +4993,7 @@
+@@ -4990,7 +4995,7 @@
  450-1	BO093	450	1	e::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
  450-2	BO093	450	2	ovviamente	ovviamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  450-3	BO093	450	3	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -774,7 +817,7 @@
  450-5	BO093	450	5	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  450-6	BO093	450	6	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  450-7	BO093	450	7	attivazioni	attivazioni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -5029,7 +5032,7 @@
+@@ -5029,7 +5034,7 @@
  452-6	BO093	452	6	attivate	attivate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  452-7	BO093	452	7	contribuivano	contribuivano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  452-8	BO093	452	8	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -783,7 +826,7 @@
  452-10	BO093	452	10	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  452-11	BO093	452	11	carico	carico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  452-12	BO093	452	12	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -5148,8 +5151,9 @@
+@@ -5148,8 +5153,9 @@
  458-29	BO093	458	29	diffuso	diffuso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  458-30	BO093	458	30	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  458-31	BO093	458	31	livello	livello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -795,16 +838,16 @@
  459-0	BO093	459	0	queste	queste	_	_	_	_	_	linguistic	_	_	_	Begin=2837.479	_	_	_	_
  459-1	BO093	459	1	cellule	cellule	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  459-2	BO093	459	2	acquisiscono	acquisiscono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -5195,7 +5199,7 @@
+@@ -5195,7 +5201,7 @@
  461-0	BO093	461	0	neuroprotettiva	neuroprotettiva	_	_	_	_	_	linguistic	_	_	_	Begin=2855.65	_	_	_	_
  461-1	BO093	461	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  461-2	BO093	461	2	successivamente	successivamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -461-3	BO093	461	3	una'	una'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+461-3	BO093	461	3	un'	un'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++461-3	BO093	461	3	un'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  461-4	BO093	461	4	attivazione	attivazione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  461-5	BO093	461	5	emme	emme	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  461-6	BO093	461	6	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -5260,7 +5264,7 @@
+@@ -5260,7 +5266,7 @@
  465-22	BO093	465	22	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  465-23	BO093	465	23	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  465-24	BO093	465	24	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -813,7 +856,7 @@
  465-26	BO093	465	26	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  465-27	BO093	465	27	neuroni	neuroni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  465-28	BO093	465	28	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -5269,7 +5273,7 @@
+@@ -5269,7 +5275,7 @@
  465-31	BO093	465	31	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  465-32	BO093	465	32	carico	carico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  465-33	BO093	465	33	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -822,7 +865,7 @@
  465-35	BO093	465	35	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  465-36	BO093	465	36	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  465-37	BO093	465	37	xxxx	xxxx	_	_	_	_	_	unknown	_	_	Syllables=4	_	_	_	_	_
-@@ -5466,7 +5470,7 @@
+@@ -5466,7 +5472,7 @@
  475-7	BO093	475	7	invecchia	invecchia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  475-8	BO093	475	8	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  475-9	BO093	475	9	diventa	diventa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -831,7 +874,7 @@
  475-11	BO093	475	11	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  475-12	BO093	475	12	distrofica	distrofica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  475-13	BO093	475	13	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -5670,7 +5674,7 @@
+@@ -5670,12 +5676,10 @@
  487-5	BO093	487	5	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  487-6	BO093	487	6	proteine	proteine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  487-7	BO093	487	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -839,7 +882,13 @@
 +487-8	BO093	487	8	legano	legano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  487-9	BO093	487	9	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  487-10	BO093	487	10	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 487-11	BO093	487	11	erre	erre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-487-11	BO093	487	11	erre	erre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-487-12	BO093	487	12	enne	enne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-487-13	BO093	487	13	a.	a	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3119.569	_	_	_	_
++487-11	BO093	487	11	erreennea.	erreennea	_	_	_	_	_	linguistic	NormForm=rna	_	Intonation=Falling	End=3119.569	_	_	_	_
+ 488-0	BO093	488	0	tra	tra	_	_	_	_	_	linguistic	_	_	_	Begin=3120.524	_	_	_	_
+ 488-1	BO093	488	1	cui	cui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 488-2	BO093	488	2	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -5692,10 +5696,8 @@
  489-5	BO093	489	5	cui	cui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  489-6	BO093	489	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -848,7 +897,7 @@
 -489-9	BO093	489	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -489-10	BO093	489	10	pi	pi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -489-11	BO093	489	11	quarantatré.	quarantatré	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3129.519	_	_	_	_
-+489-8	BO093	489	8	tidipi	tidipi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++489-8	BO093	489	8	tidipi	tidipi	_	_	_	_	_	linguistic	NormForm=tdp	_	_	_	_	_	_	_
 +489-11	BO093	489	9	quarantatré.	quarantatré	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3129.519	_	_	_	_
  490-0	BO093	490	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=3130.188	_	_	_	_
  490-1	BO093	490	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -883,7 +932,7 @@
 -491-26	BO093	491	26	legame	legame	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -491-27	BO093	491	27	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -491-28	BO093	491	28	stretto.	stretto	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3156.417	_	_	_	_
-+491-3	BO093	491	3	tidipi	tidipi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++491-3	BO093	491	3	tidipi	tidipi	_	_	_	_	_	linguistic	NormForm=tdp	_	_	_	_	_	_	_
 +491-6	BO093	491	4	quarantatré	quarantatré	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +491-7	BO093	491	5	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +491-8	BO093	491	6	trova	trova	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -927,7 +976,7 @@
 -498-18	BO093	498	18	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -498-19	BO093	498	19	pi	pi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -498-20	BO093	498	20	quarantatré,	quarantatré	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3205.162	_	_	_	_
-+498-17	BO093	498	17	tidipi	tidipi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++498-17	BO093	498	17	tidipi	tidipi	_	_	_	_	_	linguistic	NormForm=tdp	_	_	_	_	_	_	_
 +498-20	BO093	498	18	quarantatré,	quarantatré	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3205.162	_	_	_	_
  499-0	BO093	499	0	andrebbero	andrebbero	_	_	_	_	_	linguistic	_	_	_	Begin=3205.632	_	_	_	_
  499-1	BO093	499	1	ad	ad	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

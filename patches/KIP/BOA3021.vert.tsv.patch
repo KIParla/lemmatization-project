@@ -5,7 +5,7 @@
  0-1	BO156	0	1	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  0-2	BO156	0	2	alma	alma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -0-3	BO156	0	3	english?	english	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=51.878	_	_	_	_
-+0-3	BO156	0	3	english?	english	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Lang=en	End=51.878	_	_	_	_
++0-3	BO156	0	3	english?	english	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Rising	End=51.878	_	_	_	_
  1-0	BO157	1	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=52.132	_	_	_	_
  1-1	BO157	1	1	niente	niente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1-2	BO157	1	2	che::	che	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	2x2	_	_	_
@@ -75,47 +75,6 @@
  83-3	BO156	83	3	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  83-4	BO156	83	4	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  83-5	BO156	83	5	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -568,19 +570,19 @@
- 86-1	BO158	86	1	già	già	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 86-2	BO158	86	2	sai	sai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 86-3	BO158	86	3	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--86-4	BO158	86	4	((fa_un_segno_con_la_mano))	((fa_un_segno_con_la_mano))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=313.147	_	_	_	_
-+86-4	BO158	86	4	((fa un segno con la mano))	((fa un segno con la mano))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=313.147	_	_	_	_
- 87-0	BO158	87	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=313.52	_	_	_	_
- 87-1	BO158	87	1	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 87-2	BO158	87	2	[così]	così	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-4(18)
- 87-3	BO158	87	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 87-4	BO158	87	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 87-5	BO158	87	5	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--87-6	BO158	87	6	((fa_un_segno_con_la_mano))	((fa_un_segno_con_la_mano))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=315.649	_	_	_	_
-+87-6	BO158	87	6	((fa un segno con la mano))	((fa un segno con la mano))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=315.649	_	_	_	_
- 88-0	BO157	88	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=314.121	_	_	_	0-2(18)
- 88-1	BO157	88	1	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(18)
- 88-2	BO157	88	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(18)
- 88-3	BO157	88	3	così]	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(18)
--88-4	BO157	88	4	((fa_un_segno_con_la_mano))	((fa_un_segno_con_la_mano))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=315.649	_	_	_	_
-+88-4	BO157	88	4	((fa un segno con la mano))	((fa un segno con la mano))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=315.649	_	_	_	_
- 89-0	BO155	89	0	configurazione	configurazione	_	_	_	_	_	linguistic	_	_	_	Begin=315.649	_	_	_	_
- 89-1	BO155	89	1	ics	ics	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 89-2	BO155	89	2	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -588,7 +590,7 @@
- 89-4	BO155	89	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 89-5	BO155	89	5	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 89-6	BO155	89	6	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--89-7	BO155	89	7	((fa_un_segno_con_la_mano))	((fa_un_segno_con_la_mano))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=318.618	_	_	_	_
-+89-7	BO155	89	7	((fa un segno con la mano))	((fa un segno con la mano))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=318.618	_	_	_	_
- 90-0	BO158	90	0	[il	il	_	_	_	_	_	linguistic	_	_	_	Begin=318.614	_	_	_	0-2(20)
- 90-1	BO158	90	1	linguaggio	linguaggio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-10(20)
- 90-2	BO158	90	2	tecnico	tecnico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(20)
-@@ -610,7 +612,7 @@
- 94-2	BO155	94	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 94-3	BO155	94	3	lettera	lettera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 94-4	BO155	94	4	ics	ics	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--94-5	BO155	94	5	((fa_un_gesto_con_la_mano))	((fa_un_gesto_con_la_mano))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=323.997	_	_	_	_
-+94-5	BO155	94	5	((fa un gesto con la mano))	((fa un gesto con la mano))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=323.997	_	_	_	_
- 95-0	BO158	95	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=325.924	_	_	_	_
- 95-1	BO158	95	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 95-2	BO158	95	2	[lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(647)
 @@ -721,7 +723,7 @@
  125-3	BO156	125	3	certo	certo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  125-4	BO156	125	4	punto	punto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -142,7 +101,7 @@
 +239-9	BO155	239	10	pentol[a:]	pentola	_	_	_	_	_	linguistic	_	_	_	End=573.41	6x1	_	_	6-7(60)
  240-0	BO157	240	0	[ah]	ah	_	_	_	_	_	linguistic	_	_	_	Begin=572.944	_	_	_	0-2(60)
 -240-1	BO157	240	1	bane	bane	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+240-1	BO157	240	1	bane	bane	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
++240-1	BO157	240	1	bane	bane	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
  240-2	BO157	240	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=574.211	_	_	_	_
  241-0	BO158	241	0	c(io)è	cioè	_	_	_	_	_	linguistic	_	_	Reduced=Yes	Begin=574.21	_	_	_	_
  241-1	BO158	241	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -160,7 +119,7 @@
  265-9	BO157	265	9	fatta]	fatta	_	_	_	_	_	linguistic	_	_	_	End=623.31	_	_	_	0-5(70)
  266-0	BO158	266	0	[quel	quel	_	_	_	_	_	linguistic	_	_	_	Begin=621.418	_	_	_	0-4(70)
 -266-1	BO158	266	1	roito	roito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(70)
-+266-1	BO158	266	1	roito	roito	_	_	_	_	_	linguistic	_	_	Lang=und	_	_	_	_	0-5(70)
++266-1	BO158	266	1	roito	roito	_	_	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	0-5(70)
  266-2	BO158	266	2	x]	x	_	_	_	_	_	unknown	_	_	Syllables=1	End=623.31	_	_	_	0-1(70)
  267-0	BO156	267	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=624.165|End=624.717	_	_	_	_
  268-0	BO158	268	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=624.165|End=624.717	_	_	_	_
@@ -169,7 +128,7 @@
  290-2	BO158	290	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  290-3	BO158	290	3	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -290-4	BO158	290	4	BUDRIONA	budriona	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
-+290-4	BO158	290	4	BUDRIONA	budriona	_	_	_	_	_	linguistic	_	_	Volume=High|Lang=und	_	_	_	_	_
++290-4	BO158	290	4	BUDRIONA	budriona	_	_	_	_	_	linguistic	_	Dialect=Yes	Volume=High	_	_	_	_	_
  290-5	BO158	290	5	(incredi[bile)]	incredibile	_	_	_	_	_	linguistic	_	_	_	End=666.672	_	_	0-11(0)	7-11(80)
  291-0	BO157	291	0	[ma]	ma	_	_	_	_	_	linguistic	_	_	_	Begin=666.368	_	_	_	0-2(80)
  291-1	BO157	291	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -245,19 +204,6 @@
  497-0	BO157	497	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=1029.385	_	_	_	_
  497-1	BO157	497	1	andato	andato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  497-2	BO157	497	2	bene	bene	_	_	_	_	_	linguistic	_	_	_	End=1030.558	_	_	_	_
-@@ -2676,10 +2680,10 @@
- 500-2	BO158	500	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 500-3	BO158	500	3	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 500-4	BO158	500	4	[x]	x	_	_	_	_	_	unknown	_	_	Syllables=1	_	_	_	_	0-1(670)
--500-5	BO158	500	5	((fa_un_gesto))	((fa_un_gesto))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1035.028	_	_	_	_
-+500-5	BO158	500	5	((fa un gesto))	((fa un gesto))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1035.028	_	_	_	_
- 501-0	BO157	501	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1034.412|End=1034.962	_	_	_	0-2(670)
- 502-0	BO155	502	0	[così]	così	_	_	_	_	_	linguistic	_	_	_	Begin=1034.794	_	_	_	0-4(670)
--502-1	BO155	502	1	((fa_un_gesto))	((fa_un_gesto))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1035.376	_	_	_	_
-+502-1	BO155	502	1	((fa un gesto))	((fa un gesto))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1035.376	_	_	_	_
- 503-0	BO158	503	0	così?	così	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=1035.449|End=1036.211	_	_	_	_
- 504-0	BO158	504	0	no	no	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1036.211	_	_	_	_
- 504-1	BO158	504	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 @@ -2895,9 +2899,9 @@
  540-0	BO155	540	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1109.463|End=1109.759	_	_	_	_
  541-0	BO158	541	0	le	le	_	_	_	_	_	linguistic	_	_	_	Begin=1110.095	_	_	_	_
@@ -293,11 +239,11 @@
  549-9	BO157	549	9	s~	s~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 -549-10	BO157	549	10	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 -549-11	BO157	549	11	è	è	_	_	_	_	_	linguistic	_	_	_	End=1130.639	_	_	_	_
-+549-10	BO157	549	10	cè	cè	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	End=1130.639	_	_	_	_
++549-10	BO157	549	10	cè	cè	_	_	_	_	_	linguistic	_	_	_	End=1130.639	_	_	_	_
  550-0	BO158	550	0	quello	quello	_	_	_	_	_	linguistic	_	_	_	Begin=1130.653	_	_	_	_
  550-1	BO158	550	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  550-2	BO158	550	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3119,10 +3122,10 @@
+@@ -3119,17 +3122,17 @@
  571-0	BO157	571	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1191.368	_	_	_	_
  571-1	BO157	571	1	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  571-2	BO157	571	2	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -310,6 +256,23 @@
  571-7	BO157	571	7	mandato	mandato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  571-8	BO157	571	8	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  571-9	BO157	571	9	screen	screen	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 571-10	BO157	571	10	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 571-11	BO157	571	11	cellulare	cellulare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 571-12	BO157	571	12	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-571-13	BO157	571	13	pidieffe	pidieffe	_	_	_	_	_	linguistic	_	_	_	End=1195.221	_	_	_	_
++571-13	BO157	571	13	pidieffe	pidieffe	_	_	_	_	_	linguistic	NormForm=pdf	_	_	End=1195.221	_	_	_	_
+ 572-0	BO156	572	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1193.3|End=1194.868	_	_	_	_
+ 573-0	BO157	573	0	del::	del	_	_	_	_	_	linguistic	_	_	_	Begin=1195.438	2x2	_	_	_
+ 573-1	BO157	573	1	dell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+@@ -3207,7 +3210,7 @@
+ 579-7	BO157	579	7	zoom	zoom	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 579-8	BO157	579	8	del:	del	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
+ 579-9	BO157	579	9	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-579-10	BO157	579	10	pidieffe	pidieffe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++579-10	BO157	579	10	pidieffe	pidieffe	_	_	_	_	_	linguistic	NormForm=pdf	_	_	_	_	_	_	_
+ 579-11	BO157	579	11	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 579-12	BO157	579	12	tagliato	tagliato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 579-13	BO157	579	13	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3272,9 +3275,8 @@
  585-1	BO158	585	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(159)
  585-2	BO158	585	2	tuoi	tuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(159)
@@ -322,6 +285,15 @@
  586-1	BO157	586	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  586-2	BO157	586	2	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  586-3	BO157	586	3	non:	non	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
+@@ -3451,7 +3453,7 @@
+ 612-3	BO157	612	3	essere	essere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 612-4	BO157	612	4	diventato	diventato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 612-5	BO157	612	5	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-612-6	BO157	612	6	esseoesse	esseoesse	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++612-6	BO157	612	6	esseoesse	esseoesse	_	_	_	_	_	linguistic	NormForm=S.O.S	_	_	_	_	_	_	_
+ 612-7	BO157	612	7	dislessici	dislessici	_	_	_	_	_	linguistic	_	_	_	End=1308.221	_	_	_	_
+ 613-0	BO156	613	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1308.221|End=1310.375	_	_	_	_
+ 614-0	BO157	614	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1308.221|End=1310.375	_	_	_	_
 @@ -3888,7 +3890,7 @@
  716-11	BO157	716	11	fa:	fa	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
  716-12	BO157	716	12	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -340,15 +312,6 @@
  725-1	BO158	725	1	[era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(681)
  725-2	BO158	725	2	ubriaco].	ubriaco	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1501.36	_	_	_	0-7(681)
  726-0	BO157	726	0	[giuseppe	giuseppe	_	_	_	_	_	linguistic	_	_	_	Begin=1499.974	_	_	_	0-8(681)
-@@ -4034,7 +4036,7 @@
- 735-8	BO156	735	8	presen~]	presen~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-7(206)
- 735-9	BO156	735	9	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 735-10	BO156	735	10	esatto	esatto	_	_	_	_	_	linguistic	_	_	_	End=1521.419	_	_	_	_
--736-0	BO157	736	0	((mostra_un_video_con_il_cellulare))	((mostra_un_video_con_il_cellulare))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1521.413|End=1524.78	_	_	_	_
-+736-0	BO157	736	0	((mostra un video con il cellulare))	((mostra un video con il cellulare))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1521.413|End=1524.78	_	_	_	_
- 737-0	BO155	737	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=1522.36	_	_	_	_
- 737-1	BO155	737	1	okay	okay	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
- 737-2	BO155	737	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 @@ -4191,13 +4193,13 @@
  768-0	BO157	768	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1591.926|End=1596.24	_	_	_	_
  769-0	BO156	769	0	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	Begin=1598.097	_	_	_	_
@@ -360,13 +323,13 @@
 -770-4	BO158	770	4	to	to	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(219)
 -770-5	BO158	770	5	be	be	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(219)
 -770-6	BO158	770	6	retar]ded	retarded	_	_	_	_	_	linguistic	_	_	_	End=1601.314	_	_	_	0-5(219)
-+770-0	BO158	770	0	[i]	i	_	_	_	_	_	linguistic	_	_	Lang=en	Begin=1598.754	_	_	_	0-1(218)
-+770-1	BO158	770	1	was	was	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+770-2	BO158	770	2	only	only	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+770-3	BO158	770	3	[pretending	pretending	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	0-10(219)
-+770-4	BO158	770	4	to	to	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	0-2(219)
-+770-5	BO158	770	5	be	be	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	0-2(219)
-+770-6	BO158	770	6	retar]ded	retarded	_	_	_	_	_	linguistic	_	_	Lang=en	End=1601.314	_	_	_	0-5(219)
++770-0	BO158	770	0	[i]	i	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=1598.754	_	_	_	0-1(218)
++770-1	BO158	770	1	was	was	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++770-2	BO158	770	2	only	only	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++770-3	BO158	770	3	[pretending	pretending	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-10(219)
++770-4	BO158	770	4	to	to	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-2(219)
++770-5	BO158	770	5	be	be	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-2(219)
++770-6	BO158	770	6	retar]ded	retarded	_	_	_	_	_	linguistic	_	Language=eng	_	End=1601.314	_	_	_	0-5(219)
  771-0	BO157	771	0	[ha	ha	_	_	_	_	_	linguistic	_	_	_	Begin=1599.49	_	_	_	0-2(219)
  771-1	BO157	771	1	detto]	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(219)
  771-2	BO157	771	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1600.72	_	_	_	_
@@ -465,17 +428,6 @@
  1008-0	BO156	1008	0	poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=2115.628	_	_	_	_
  1008-1	BO156	1008	1	esce	esce	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1008-2	BO156	1008	2	(tut~	tut~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	0-4(0)	_
-@@ -5940,8 +5943,8 @@
- 1063-5	BO157	1063	5	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1063-6	BO157	1063	6	te	te	_	_	_	_	_	linguistic	_	_	_	End=2229.14	_	_	_	_
- 1064-0	BO155	1064	0	o:h	oh	_	_	_	_	_	linguistic	_	_	_	Begin=2229.14|End=2230.126	0x1	_	_	_
--1065-0	BO157	1065	0	((manda_bacio_a_SM_BO155))	((manda_bacio_a_SM_BO155))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2229.534|End=2230.12	_	_	_	_
--1066-0	BO155	1066	0	((manda_bacio_a_FT_BO157))	((manda_bacio_a_FT_BO157))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2230.126|End=2230.665	_	_	_	_
-+1065-0	BO157	1065	0	((manda bacio a SM BO155))	((manda bacio a SM BO155))	_	_	_	_	_	nonverbalbehavior	_	_	Volume=High	Begin=2229.534|End=2230.12	_	_	_	_
-+1066-0	BO155	1066	0	((manda bacio a FT BO157))	((manda bacio a FT BO157))	_	_	_	_	_	nonverbalbehavior	_	_	Volume=High	Begin=2230.126|End=2230.665	_	_	_	_
- 1067-0	BO155	1067	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2231.493|End=2232.74	_	_	_	_
- 1068-0	BO158	1068	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=2232.776	_	_	_	_
- 1068-1	BO158	1068	1	diabete	diabete	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -6110,7 +6113,7 @@
  1098-0	BO157	1098	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2299.661|End=2300.854	_	_	_	_
  1099-0	BO158	1099	0	oh	oh	_	_	_	_	_	linguistic	_	_	_	Begin=2300.927	_	_	_	_
@@ -485,168 +437,26 @@
  1099-3	BO158	1099	3	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1099-4	BO158	1099	4	visti	visti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1099-5	BO158	1099	5	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -6144,7 +6147,7 @@
- 1102-0	BO157	1102	0	(non	non	_	_	_	_	_	linguistic	_	_	_	Begin=2318.22	_	_	0-3(0)	_
- 1102-1	BO157	1102	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
- 1102-2	BO157	1102	2	ricordo)	ricordo	_	_	_	_	_	linguistic	_	_	_	End=2319.568	_	_	0-7(0)	_
--1103-0	BO158	1103	0	((mostra_un_contenuto_sul_cellulare))	((mostra_un_contenuto_sul_cellulare))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2320.374|End=2325.532	_	_	_	_
-+1103-0	BO158	1103	0	((mostra un contenuto sul cellulare))	((mostra un contenuto sul cellulare))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2320.374|End=2325.532	_	_	_	_
- 1104-0	BO157	1104	0	[mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=2325.527	_	_	_	0-2(712)
- 1104-1	BO157	1104	1	sembra	sembra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(712)
- 1104-2	BO157	1104	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(712)
-@@ -6184,7 +6187,7 @@
- 1111-14	BO157	1111	14	suoi	suoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1111-15	BO157	1111	15	cittadini	cittadini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1111-16	BO157	1111	16	israele	israele	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1111-17	BO157	1111	17	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2342.814	_	_	_	_
-+1111-17	BO157	1111	17	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2342.814	_	_	_	_
- 1112-0	BO158	1112	0	[che	che	_	_	_	_	_	linguistic	_	_	_	Begin=2337.619	_	_	_	0-3(319)
- 1112-1	BO158	1112	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(319)
- 1112-2	BO158	1112	2	saranno	saranno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(319)
-@@ -6206,20 +6209,20 @@
- 1113-11	BO157	1113	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 1113-12	BO157	1113	12	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1113-13	BO157	1113	13	basta	basta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1113-14	BO157	1113	14	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2348.172	_	_	_	_
-+1113-14	BO157	1113	14	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2348.172	_	_	_	_
- 1114-0	BO157	1114	0	delle	delle	_	_	_	_	_	linguistic	_	_	_	Begin=2348.354	_	_	_	_
- 1114-1	BO157	1114	1	persone	persone	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -6212,8 +6215,8 @@
  1114-2	BO157	1114	2	eb~	eb~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
  1114-3	BO157	1114	3	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1114-4	BO157	1114	4	ebrei:	ebrei	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 -1114-5	BO157	1114	5	jewish	jewish	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1114-6	BO157	1114	6	people	people	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1114-5	BO157	1114	5	jewish	jewish	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+1114-6	BO157	1114	6	people	people	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
++1114-5	BO157	1114	5	jewish	jewish	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++1114-6	BO157	1114	6	people	people	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
  1114-7	BO157	1114	7	com'	com'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  1114-8	BO157	1114	8	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1114-9	BO157	1114	9	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1114-10	BO157	1114	10	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1114-11	BO157	1114	11	traduce,	traduce	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
--1114-12	BO157	1114	12	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2352.04	_	_	_	_
-+1114-12	BO157	1114	12	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2352.04	_	_	_	_
- 1115-0	BO158	1115	0	[ebrei]	ebrei	_	_	_	_	_	linguistic	_	_	_	Begin=2352.04|End=2352.831	_	_	_	0-5(320)
- 1116-0	BO155	1116	0	[ebr~]	ebr~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=2352.049|End=2352.76	_	_	_	0-4(320)
- 1117-0	BO156	1117	0	[ebrei]	ebrei	_	_	_	_	_	linguistic	_	_	_	Begin=2352.77|End=2353.341	_	_	_	0-5(322)
-@@ -6227,13 +6230,13 @@
- 1118-1	BO157	1118	1	eb]rei	ebrei	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-2(322)
- 1118-2	BO157	1118	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 1118-3	BO157	1118	3	vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1118-4	BO157	1118	4	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2354.214	_	_	_	_
-+1118-4	BO157	1118	4	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2354.214	_	_	_	_
- 1119-0	BO157	1119	0	poi	poi	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=2355.056	_	_	_	_
- 1119-1	BO157	1119	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 1119-2	BO157	1119	2	[queste	queste	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-6(323)
- 1119-3	BO157	1119	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(323)
- 1119-4	BO157	1119	4	persone]	persone	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(323)
--1119-5	BO157	1119	5	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2357.82	_	_	_	_
-+1119-5	BO157	1119	5	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2357.82	_	_	_	_
- 1120-0	BO158	1120	0	[delle	delle	_	_	_	_	_	linguistic	_	_	_	Begin=2355.562	_	_	_	0-5(323)
- 1120-1	BO158	1120	1	persone	persone	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(323)
- 1120-2	BO158	1120	2	ebraiche]	ebraiche	_	_	_	_	_	linguistic	_	_	_	End=2357.117	_	_	_	0-8(323)
-@@ -6242,7 +6245,7 @@
- 1122-1	BO157	1122	1	giud~	giud~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	_
- 1122-2	BO157	1122	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 1122-3	BO157	1122	3	vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1122-4	BO157	1122	4	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2360.616	_	_	_	_
-+1122-4	BO157	1122	4	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2360.616	_	_	_	_
- 1123-0	BO157	1123	0	poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=2360.632	_	_	_	_
- 1123-1	BO157	1123	1	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	_	_	_	_	_
- 1123-2	BO157	1123	2	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -6271,14 +6274,14 @@
- 1124-21	BO157	1124	21	s~	s~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-2(325)
- 1124-22	BO157	1124	22	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(325)
- 1124-23	BO157	1124	23	pi]etra.	pietra	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	0-2(325)
--1124-24	BO157	1124	24	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2371.64	_	_	_	_
-+1124-24	BO157	1124	24	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2371.64	_	_	_	_
- 1125-0	BO158	1125	0	[all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=2369.916	_	_	_	0-4(325)
- 1125-1	BO158	1125	1	età	età	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(325)
- 1125-2	BO158	1125	2	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(325)
- 1125-3	BO158	1125	3	pietra]	pietra	_	_	_	_	_	linguistic	_	_	_	End=2371.056	_	_	_	0-6(325)
- 1126-0	BO157	1126	0	poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=2371.96	_	_	_	_
- 1126-1	BO157	1126	1	lieberman	lieberman	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1126-2	BO157	1126	2	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2373.842	_	_	_	_
-+1126-2	BO157	1126	2	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2373.842	_	_	_	_
- 1127-0	BO157	1127	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2374.255	0x1	_	_	_
- 1127-1	BO157	1127	1	chi	chi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1127-2	BO157	1127	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -6298,7 +6301,7 @@
- 1127-16	BO157	1127	16	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1127-17	BO157	1127	17	un'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 1127-18	BO157	1127	18	accetta	accetta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1127-19	BO157	1127	19	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2380.84	_	_	_	_
-+1127-19	BO157	1127	19	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2380.84	_	_	_	_
- 1128-0	BO155	1128	0	(chi	chi	_	_	_	_	_	linguistic	_	_	_	Begin=2381.419	_	_	0-3(0)	_
- 1128-1	BO155	1128	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	_
- 1128-2	BO155	1128	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	_
-@@ -6309,11 +6312,11 @@
+@@ -6309,7 +6312,7 @@
  1130-1	BO157	1130	1	bene	bene	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  1130-2	BO157	1130	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  1130-3	BO157	1130	3	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1130-4	BO157	1130	4	shaked	shaked	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-+1130-4	BO157	1130	4	shaked	shaked	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Lang=en	_	_	_	_	_
++1130-4	BO157	1130	4	shaked	shaked	_	_	_	_	_	linguistic	_	Language=eng	PauseAfter=Yes	_	_	_	_	_
  1130-5	BO157	1130	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  1130-6	BO157	1130	6	quindi:	quindi	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
  1130-7	BO157	1130	7	scossa	scossa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1130-8	BO157	1130	8	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2387.165	_	_	_	_
-+1130-8	BO157	1130	8	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2387.165	_	_	_	_
- 1131-0	BO157	1131	0	e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2388.226	0x1	_	_	_
- 1131-1	BO157	1131	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1131-2	BO157	1131	2	cosa:	cosa	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	3x1	_	_	_
-@@ -6322,7 +6325,7 @@
- 1131-5	BO157	1131	5	orribile	orribile	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1131-6	BO157	1131	6	del:	del	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
- 1131-7	BO157	1131	7	capire	capire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1131-8	BO157	1131	8	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2392.279	_	_	_	_
-+1131-8	BO157	1131	8	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2392.279	_	_	_	_
- 1132-0	BO157	1132	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=2392.297	_	_	_	_
- 1132-1	BO157	1132	1	che:	che	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
- 1132-2	BO157	1132	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	PauseAfter=Yes	_	_	_	_	_
-@@ -6338,7 +6341,7 @@
- 1132-12	BO157	1132	12	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(326)
- 1132-13	BO157	1132	13	è]	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(326)
- 1132-14	BO157	1132	14	nien~	nien~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
--1132-15	BO157	1132	15	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2396.171	_	_	_	_
-+1132-15	BO157	1132	15	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2396.171	_	_	_	_
- 1133-0	BO158	1133	0	[no	no	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=2393.694	_	_	_	0-2(326)
- 1133-1	BO158	1133	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(326)
- 1133-2	BO158	1133	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(326)
-@@ -6353,7 +6356,7 @@
- 1134-5	BO157	1134	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1134-6	BO157	1134	6	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1134-7	BO157	1134	7	orribile	orribile	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1134-8	BO157	1134	8	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2398.768	_	_	_	_
-+1134-8	BO157	1134	8	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2398.768	_	_	_	_
- 1135-0	BO157	1135	0	nel	nel	_	_	_	_	_	linguistic	_	_	_	Begin=2398.865	_	_	_	_
- 1135-1	BO157	1135	1	capire	capire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1135-2	BO157	1135	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -6371,7 +6374,7 @@
- 1135-14	BO157	1135	14	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(327)
- 1135-15	BO157	1135	15	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(327)
- 1135-16	BO157	1135	16	nemico]	nemico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(327)
--1135-17	BO157	1135	17	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2404.679	_	_	_	_
-+1135-17	BO157	1135	17	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2404.679	_	_	_	_
- 1136-0	BO158	1136	0	[tutto	tutto	_	_	_	_	_	linguistic	_	_	_	Begin=2401.778	_	_	_	0-5(327)
- 1136-1	BO158	1136	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(327)
- 1136-2	BO158	1136	2	popolo	popolo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(327)
-@@ -6391,7 +6394,7 @@
- 1138-8	BO157	1138	8	nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1138-9	BO157	1138	9	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1138-10	BO157	1138	10	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1138-11	BO157	1138	11	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2408.995	_	_	_	_
-+1138-11	BO157	1138	11	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2408.995	_	_	_	_
- 1139-0	BO157	1139	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2409.031|End=2409.771	_	_	_	_
- 1140-0	BO157	1140	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=2409.771	_	_	_	_
- 1140-1	BO157	1140	1	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-@@ -6400,7 +6403,7 @@
- 1140-4	BO157	1140	4	problema	problema	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1140-5	BO157	1140	5	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1140-6	BO157	1140	6	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1140-7	BO157	1140	7	((legge_e_traduce))	((legge_e_traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2412.024	_	_	_	_
-+1140-7	BO157	1140	7	((legge e traduce))	((legge e traduce))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2412.024	_	_	_	_
- 1141-0	BO158	1141	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2412.042|End=2413.28	_	_	_	_
- 1142-0	BO157	1142	0	merda	merda	_	_	_	_	_	linguistic	_	_	_	Begin=2412.549	_	_	_	_
- 1142-1	BO157	1142	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2414.017	_	_	_	_
 @@ -6988,9 +6991,9 @@
  1230-1	BO157	1230	1	veramente	veramente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(363)
  1230-2	BO157	1230	2	gla]ciale	glaciale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(363)
@@ -660,6 +470,15 @@
  1233-0	BO158	1233	0	IL	il	_	_	_	_	_	linguistic	_	_	Volume=High	Begin=2602.473	_	_	_	_
  1233-1	BO158	1233	1	TUBO	tubo	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
  1233-2	BO158	1233	2	DI	di	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
+@@ -7328,7 +7331,7 @@
+ 1276-2	BO155	1276	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1276-3	BO155	1276	3	vanno	vanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1276-4	BO155	1276	4	col	col	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1276-5	BO155	1276	5	pi[ci]	pici	_	_	_	_	_	linguistic	_	_	_	End=2698.88	_	_	_	2-4(720)
++1276-5	BO155	1276	5	pi[ci]	pici	_	_	_	_	_	linguistic	NormForm=pc	_	_	End=2698.88	_	_	_	2-4(720)
+ 1277-0	BO158	1277	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=2698.026	_	_	_	0-2(720)
+ 1277-1	BO158	1277	1	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(720)
+ 1277-2	BO158	1277	2	compu]ter	computer	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(720)
 @@ -7364,18 +7367,18 @@
  1282-3	BO157	1282	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1282-4	BO157	1282	4	fenomeno	fenomeno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -696,7 +515,7 @@
  1437-3	BO156	1437	3	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(438)
  1437-4	BO156	1437	4	ebook	ebook	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(438)
 -1437-5	BO156	1437	5	reader]?	reader	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=3009.2	_	_	_	0-6(438)
-+1437-5	BO156	1437	5	reader]?	reader	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Lang=en	End=3009.2	_	_	_	0-6(438)
++1437-5	BO156	1437	5	reader]?	reader	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Rising	End=3009.2	_	_	_	0-6(438)
  1438-0	BO158	1438	0	[perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=3006.681	_	_	_	0-6(438)
  1438-1	BO158	1438	1	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(438)
  1438-2	BO158	1438	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(438)
@@ -756,7 +575,7 @@
  1464-8	BO156	1464	8	nell'	nell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-5(449)
  1464-9	BO156	1464	9	ebook	ebook	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(449)
 -1464-10	BO156	1464	10	reader]	reader	_	_	_	_	_	linguistic	_	_	_	End=3047.88	_	_	_	0-6(449)
-+1464-10	BO156	1464	10	reader]	reader	_	_	_	_	_	linguistic	_	_	Lang=en	End=3047.88	_	_	_	0-6(449)
++1464-10	BO156	1464	10	reader]	reader	_	_	_	_	_	linguistic	_	Language=eng	_	End=3047.88	_	_	_	0-6(449)
  1465-0	BO157	1465	0	[ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=3046.08	_	_	_	0-2(449)
  1465-1	BO157	1465	1	beh	beh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(449)
  1465-2	BO157	1465	2	sì	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-2(449)
@@ -765,7 +584,7 @@
  1467-1	BO155	1467	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(450)
  1467-2	BO155	1467	2	ebook]	ebook	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(450)
 -1467-3	BO155	1467	3	reader	reader	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1467-3	BO155	1467	3	reader	reader	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
++1467-3	BO155	1467	3	reader	reader	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
  1467-4	BO155	1467	4	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1467-5	BO155	1467	5	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1467-6	BO155	1467	6	kindle	kindle	_	_	_	_	_	linguistic	_	_	_	End=3052.325	_	_	_	_
@@ -800,24 +619,6 @@
  1477-0	BO157	1477	0	(figata)	figata	_	_	_	_	_	linguistic	_	_	_	Begin=3064.305|End=3065.061	_	_	0-6(0)	_
  1478-0	BO158	1478	0	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=3065.061	_	_	_	_
  1478-1	BO158	1478	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -9159,7 +9162,7 @@
- 1557-1	BO157	1557	1	eh	eh	_	_	_	_	_	linguistic	_	_	_	End=3259.944	_	_	_	_
- 1558-0	BO157	1558	0	ciao	ciao	_	_	_	_	_	linguistic	_	_	_	Begin=3260.047	_	_	_	_
- 1558-1	BO157	1558	1	[ted]	ted	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(486)
--1558-2	BO157	1558	2	((invia_un_messaggio_vocale))	((invia_un_messaggio_vocale))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=3260.803	_	_	_	_
-+1558-2	BO157	1558	2	((invia un messaggio vocale))	((invia un messaggio vocale))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=3260.803	_	_	_	_
- 1559-0	BO158	1559	0	[oh]	oh	_	_	_	_	_	linguistic	_	_	_	Begin=3260.447	_	_	_	0-2(486)
- 1559-1	BO158	1559	1	froci[o:::]	frocio	_	_	_	_	_	linguistic	_	_	_	End=3261.835	5x3	_	_	5-6(487)
- 1560-0	BO155	1560	0	[ciao:]	ciao	_	_	_	_	_	linguistic	_	_	_	Begin=3261.378|End=3262.7	3x1	_	_	0-4(?)
-@@ -9177,7 +9180,7 @@
- 1565-0	BO157	1565	0	ciao	ciao	_	_	_	_	_	linguistic	_	_	_	Begin=3268.574	_	_	_	_
- 1565-1	BO157	1565	1	ted	ted	_	_	_	_	_	linguistic	_	_	_	End=3269.271	_	_	_	_
- 1566-0	BO155	1566	0	ciao	ciao	_	_	_	_	_	linguistic	_	_	_	Begin=3269.491|End=3270.128	_	_	_	_
--1567-0	BO157	1567	0	((fa_un_verso))	((fa_un_verso))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=3270.128|End=3270.852	_	_	_	_
-+1567-0	BO157	1567	0	((fa un verso))	((fa un verso))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=3270.128|End=3270.852	_	_	_	_
- 1568-0	BO158	1568	0	(no	no	_	_	_	_	_	linguistic	_	_	_	Begin=3274.107	_	_	0-2(0)	_
- 1568-1	BO158	1568	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
- 1568-2	BO158	1568	2	sa	sa	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
 @@ -9614,14 +9617,14 @@
  1649-2	BO157	1649	2	PRIMO	primo	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
  1649-3	BO157	1649	3	ALBUM	album	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
@@ -825,16 +626,16 @@
 -1649-5	BO157	1649	5	kill	kill	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1649-6	BO157	1649	6	them	them	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1649-7	BO157	1649	7	all	all	_	_	_	_	_	linguistic	_	_	_	End=3456.556	_	_	_	_
-+1649-5	BO157	1649	5	kill	kill	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+1649-6	BO157	1649	6	them	them	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+1649-7	BO157	1649	7	all	all	_	_	_	_	_	linguistic	_	_	Lang=en	End=3456.556	_	_	_	_
++1649-5	BO157	1649	5	kill	kill	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++1649-6	BO157	1649	6	them	them	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++1649-7	BO157	1649	7	all	all	_	_	_	_	_	linguistic	_	Language=eng	_	End=3456.556	_	_	_	_
  1650-0	BO158	1650	0	ki~	ki~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=3456.74|End=3457.034	_	_	_	_
  1651-0	BO157	1651	0	chi	chi	_	_	_	_	_	linguistic	_	_	_	Begin=3457.034	_	_	_	_
  1651-1	BO157	1651	1	t'	t'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 -1651-2	BO157	1651	2	(è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1651-3	BO157	1651	3	muort	muort	_	_	_	_	_	linguistic	_	_	_	End=3458.043	_	_	_	_
 +1651-2	BO157	1651	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1651-3	BO157	1651	3	muort	muort	_	_	_	_	_	linguistic	_	_	Lang=und	End=3458.043	_	_	_	_
++1651-3	BO157	1651	3	muort	muort	_	_	_	_	_	linguistic	_	Dialect=Yes	_	End=3458.043	_	_	_	_
  1652-0	BO157	1652	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=3458.043|End=3459.85	_	_	_	_
  1653-0	BO158	1653	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=3458.043|End=3459.85	_	_	_	_
  1654-0	BO156	1654	0	siamo	siamo	_	_	_	_	_	linguistic	_	_	_	Begin=3459.01	_	_	_	_
@@ -845,18 +646,18 @@
 -1659-2	BO157	1659	2	ride	ride	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1659-3	BO157	1659	3	the	the	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1659-4	BO157	1659	4	lightning	lightning	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-+1659-2	BO157	1659	2	ride	ride	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+1659-3	BO157	1659	3	the	the	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+1659-4	BO157	1659	4	lightning	lightning	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Lang=en	_	_	_	_	_
++1659-2	BO157	1659	2	ride	ride	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++1659-3	BO157	1659	3	the	the	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++1659-4	BO157	1659	4	lightning	lightning	_	_	_	_	_	linguistic	_	Language=eng	PauseAfter=Yes	_	_	_	_	_
  1659-5	BO157	1659	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  1659-6	BO157	1659	6	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	End=3480.922	_	_	_	_
  1660-0	BO157	1660	0	o	o	_	_	_	_	_	linguistic	_	_	_	Begin=3481.734	_	_	_	_
 -1660-1	BO157	1660	1	master	master	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1660-2	BO157	1660	2	[of	of	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(512)
 -1660-3	BO157	1660	3	puppets]	puppets	_	_	_	_	_	linguistic	_	_	_	End=3483.239	_	_	_	0-7(512)
-+1660-1	BO157	1660	1	master	master	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+1660-2	BO157	1660	2	[of	of	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	0-2(512)
-+1660-3	BO157	1660	3	puppets]	puppets	_	_	_	_	_	linguistic	_	_	Lang=en	End=3483.239	_	_	_	0-7(512)
++1660-1	BO157	1660	1	master	master	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++1660-2	BO157	1660	2	[of	of	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-2(512)
++1660-3	BO157	1660	3	puppets]	puppets	_	_	_	_	_	linguistic	_	Language=eng	_	End=3483.239	_	_	_	0-7(512)
  1661-0	BO158	1661	0	[come	come	_	_	_	_	_	linguistic	_	_	_	Begin=3482.42	_	_	_	0-4(512)
  1661-1	BO158	1661	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(512)
  1661-2	BO158	1661	2	chia~]	chia~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|PauseAfter=Yes	_	_	_	_	0-5(512)
@@ -924,8 +725,8 @@
  1756-0	BO157	1756	0	[lo	lo	_	_	_	_	_	linguistic	_	_	_	Begin=3656.63	_	_	_	0-2(537)
 -1756-1	BO157	1756	1	stand	stand	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(537)
 -1756-2	BO157	1756	2	by::	by	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	_	0-2(537)
-+1756-1	BO157	1756	1	stand	stand	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	0-5(537)
-+1756-2	BO157	1756	2	by::	by	_	_	_	_	_	linguistic	_	_	Lang=en	_	1x2	_	_	0-2(537)
++1756-1	BO157	1756	1	stand	stand	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-5(537)
++1756-2	BO157	1756	2	by::	by	_	_	_	_	_	linguistic	_	Language=eng	_	_	1x2	_	_	0-2(537)
  1756-3	BO157	1756	3	del:]	del	_	_	_	_	_	linguistic	_	_	_	End=3659.216	2x1	_	_	0-3(537)
  1757-0	BO156	1757	0	NO	no	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Volume=High	Begin=3659.216	_	_	_	_
  1757-1	BO156	1757	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -934,7 +735,7 @@
  1777-4	BO158	1777	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(543)
  1777-5	BO158	1777	5	concerto	concerto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(543)
 -1777-6	BO158	1777	6	noise	noise	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(543)
-+1777-6	BO158	1777	6	noise	noise	_	_	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	0-5(543)
++1777-6	BO158	1777	6	noise	noise	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-5(543)
  1777-7	BO158	1777	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(543)
  1777-8	BO158	1777	8	abbiamo	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(543)
  1777-9	BO158	1777	9	fat]to	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(543)
@@ -1076,7 +877,7 @@
  1935-2	BO155	1935	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1935-3	BO155	1935	3	momen[to]	momento	_	_	_	_	_	linguistic	_	_	_	End=4012.684	_	_	_	5-7(584)
 -1936-0	BO157	1936	0	[famo]	famo	_	_	_	_	_	linguistic	_	_	_	Begin=4012.405	_	_	_	0-4(584)
-+1936-0	BO157	1936	0	[famo]	famo	_	_	_	_	_	linguistic	_	_	Lang=und	Begin=4012.405	_	_	_	0-4(584)
++1936-0	BO157	1936	0	[famo]	famo	_	_	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=fare	_	Begin=4012.405	_	_	_	0-4(584)
  1936-1	BO157	1936	1	metà	metà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1936-2	BO157	1936	2	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1936-3	BO157	1936	3	metà	metà	_	_	_	_	_	linguistic	_	_	_	End=4013.36	_	_	_	_
@@ -1135,11 +936,3 @@
  2065-9	BO157	2065	9	puntato	puntato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  2065-10	BO157	2065	10	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  2065-11	BO157	2065	11	coso	coso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -12107,6 +12110,7 @@
- 2081-0	BO157	2081	0	[x]	x	_	_	_	_	_	unknown	_	_	Syllables=1	Begin=4271.226|End=4272.29	_	_	_	0-1(640)
- 2082-0	BO158	2082	0	eh?	eh	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=4272.29|End=4272.954	_	_	_	_
- 2083-0	BO155	2083	0	proteggersi	proteggersi	_	_	_	_	_	linguistic	_	_	_	Begin=4273.044|End=4274.353	_	_	_	_
-+2083-a	_	_	0	_	protegger	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 2084-0	BO156	2084	0	[ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=4274.353	_	_	_	0-2(642)
- 2084-1	BO156	2084	1	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(642)
- 2084-2	BO156	2084	2	per:]	per	_	_	_	_	_	linguistic	_	_	_	End=4275.75	2x1	_	_	0-3(642)

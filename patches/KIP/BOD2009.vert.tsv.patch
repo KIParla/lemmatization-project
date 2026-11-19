@@ -14,7 +14,7 @@
  4-15	BO056	4	15	quindi:	quindi	_	_	_	_	_	linguistic	_	_	_	End=18.529	5x1	_	_	_
  5-0	BO056	5	0	ci	ci	_	_	_	_	_	linguistic	_	_	_	Begin=18.903	_	_	_	_
 -5-1	BO056	5	1	siam'	siam'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+5-1	BO056	5	1	siam'	siamo	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++5-1	BO056	5	1	siam	siamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  5-2	BO056	5	2	spostati	spostati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  5-3	BO056	5	3	lì::	lì	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	_	_
  5-4	BO056	5	4	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -23,7 +23,7 @@
  12-7	BO056	12	7	dove	dove	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  12-8	BO056	12	8	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -12-9	BO056	12	9	siam'	siam'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+12-9	BO056	12	9	siam'	siamo	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++12-9	BO056	12	9	siam	siamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  12-10	BO056	12	10	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  12-11	BO056	12	11	trovati	trovati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  12-12	BO056	12	12	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -32,10 +32,19 @@
  14-2	BO056	14	2	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  14-3	BO056	14	3	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -14-4	BO056	14	4	gigante~	gigante~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+14-4	BO056	14	4	gigante~	gigante	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
++14-4	BO056	14	4	gigante:	gigante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  14-5	BO056	14	5	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  14-6	BO056	14	6	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  14-7	BO056	14	7	miei	miei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -219,7 +219,7 @@
+ 16-13	BO056	16	13	generale	generale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 16-14	BO056	16	14	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 16-15	BO056	16	15	miei	miei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-16-16	BO056	16	16	son'	son'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++16-16	BO056	16	16	son	son	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 16-17	BO056	16	17	così	così	_	_	_	_	_	linguistic	_	_	_	End=52.803	_	_	_	_
+ 17-0	BO056	17	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=52.834	_	Fast=0-4(0)	_	_
+ 17-1	BO056	17	1	investo[no	investono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	7-9(2)
 @@ -371,7 +371,7 @@
  30-17	BO056	30	17	festa	festa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  30-18	BO056	30	18	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -54,21 +63,12 @@
  32-10	BO056	32	10	euro	euro	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
  32-11	BO056	32	11	piuttosto	piuttosto	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-9(0)	_	_
  32-12	BO056	32	12	vado	vado	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
-@@ -399,7 +399,7 @@
- 33-1	BO054	33	1	ce:rto	certo	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	0-5(7)
- 33-2	BO054	33	2	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(7)
- 33-3	BO054	33	3	stiamo	stiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(7)
--33-4	BO054	33	4	scherz~]	scherz~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=93.508	_	_	_	0-7(7)
-+33-4	BO054	33	4	scherz~]	scherzando	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=93.508	_	_	_	0-7(7)
- 34-0	BO056	34	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=93.549	_	_	_	_
- 34-1	BO056	34	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 34-2	BO056	34	2	esat[to]	esatto	_	_	_	_	_	linguistic	_	_	_	End=94.496	_	_	_	4-6(8)
 @@ -599,7 +599,7 @@
  55-1	BO056	55	1	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  55-2	BO056	55	2	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  55-3	BO056	55	3	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -55-4	BO056	55	4	siam'	siam'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+55-4	BO056	55	4	siam'	siamo	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++55-4	BO056	55	4	siam	siamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  55-5	BO056	55	5	spostati	spostati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  55-6	BO056	55	6	adesso	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  55-7	BO056	55	7	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -86,70 +86,61 @@
  57-2	BO054	57	2	(vive)	vive	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	_
  57-3	BO054	57	3	xxxxx	xxxxx	_	_	_	_	_	unknown	_	_	Syllables=5	End=149.886	_	_	_	_
 -58-0	BO056	58	0	son'	son'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	Begin=149.886	_	_	_	_
-+58-0	BO056	58	0	son'	sono	_	_	_	_	_	linguistic	_	_	Truncated=Yes	Begin=149.886	_	_	_	_
++58-0	BO056	58	0	son	sono	_	_	_	_	_	linguistic	_	_	_	Begin=149.886	_	_	_	_
  58-1	BO056	58	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  58-2	BO056	58	2	@nomeluogo	@nomeluogo	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
  58-3	BO056	58	3	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -717,7 +717,7 @@
- 66-0	BO056	66	0	e::::	e	_	_	_	_	_	linguistic	_	_	_	Begin=169.793	0x4	_	_	_
- 66-1	BO056	66	1	niente	niente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 66-2	BO056	66	2	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--66-3	BO056	66	3	ade~	ade~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+66-3	BO056	66	3	ade~	adesso	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 66-4	BO056	66	4	adesso	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 66-5	BO056	66	5	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 66-6	BO056	66	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -800,7 +800,7 @@
- 72-15	BO056	72	15	sorella	sorella	_	_	_	_	_	linguistic	_	_	_	End=193.404	_	_	_	_
- 73-0	BO056	73	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=193.469	_	_	_	_
- 73-1	BO056	73	1	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--73-2	BO056	73	2	avevam~	avevam~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+73-2	BO056	73	2	avevam~	avevamo	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 73-3	BO056	73	3	[e:ravamo	eravamo	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	0-7(17)
- 73-4	BO056	73	4	nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(17)
- 73-5	BO056	73	5	stessa	stessa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(17)
+@@ -845,7 +845,7 @@
+ 79-0	BO054	79	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=204.742	_	_	_	_
+ 79-1	BO054	79	1	loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 79-2	BO054	79	2	magari	magari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-79-3	BO054	79	3	han'	han'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++79-3	BO054	79	3	han	han	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 79-4	BO054	79	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 79-5	BO054	79	5	musica	musica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 79-6	BO054	79	6	[>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	0-4(20)
+@@ -917,7 +917,7 @@
+ 88-11	BO054	88	11	gusti	gusti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 88-12	BO054	88	12	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 88-13	BO054	88	13	[quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(26)
+-88-14	BO054	88	14	son']	son'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	0-4(26)
++88-14	BO054	88	14	son]	son	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(26)
+ 88-15	BO054	88	15	na~	na~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
+ 88-16	BO054	88	16	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	End=218.511	_	Fast=0-4(0)	_	_
+ 89-0	BO056	89	0	°[sì]°	sì	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=217.693|End=218.012	_	_	_	0-2(26)
 @@ -1103,7 +1103,7 @@
  120-7	BO054	120	7	allora	allora	_	_	_	_	_	linguistic	_	_	_	End=273.199	_	_	_	_
  121-0	BO054	121	0	noi	noi	_	_	_	_	_	linguistic	_	_	_	Begin=273.617	_	_	_	_
  121-1	BO054	121	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -121-2	BO054	121	2	siam'	siam'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+121-2	BO054	121	2	siam'	siamo	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++121-2	BO054	121	2	siam	siam	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  121-3	BO054	121	3	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  121-4	BO054	121	4	prese	prese	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  121-5	BO054	121	5	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1367,7 +1367,7 @@
- 163-6	BO054	163	6	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 163-7	BO054	163	7	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 163-8	BO054	163	8	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--163-9	BO054	163	9	vol~	vol~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+163-9	BO054	163	9	vol~	x	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 163-10	BO054	163	10	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
- 163-11	BO054	163	11	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 163-12	BO054	163	12	altre	altre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -1149,7 +1149,7 @@
+ 127-1	BO054	127	1	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 127-2	BO054	127	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 127-3	BO054	127	3	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-127-4	BO054	127	4	han'	han'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++127-4	BO054	127	4	han	han	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 127-5	BO054	127	5	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 127-6	BO054	127	6	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 127-7	BO054	127	7	così	così	_	_	_	_	_	linguistic	_	_	_	End=285.296	_	_	_	_
 @@ -1446,7 +1446,7 @@
  172-0	BO056	172	0	°mh	mh	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=357.756	_	_	_	_
  172-1	BO056	172	1	mh°	mh	_	_	_	_	_	linguistic	_	_	Volume=Low	End=358.214	_	_	_	_
  173-0	BO054	173	0	si	si	_	_	_	_	_	linguistic	_	_	_	Begin=358.221	_	_	_	_
 -173-1	BO054	173	1	tiran'	tiran'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+173-1	BO054	173	1	tiran'	tirano	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++173-1	BO054	173	1	tiran	tiran	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  173-2	BO054	173	2	giù	giù	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  173-3	BO054	173	3	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  173-4	BO054	173	4	serrande,	serrande	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
-@@ -1476,7 +1476,7 @@
- 174-5	BO054	174	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	0-2(57)
- 174-6	BO054	174	6	fai)]	fai	_	_	_	_	_	linguistic	_	_	_	End=364.098	_	_	0-3(0)	0-3(57)
- 175-0	BO056	175	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=363.509	_	_	_	0-2(57)
--175-1	BO056	175	1	maga~]	maga~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-5(57)
-+175-1	BO056	175	1	maga~]	magari	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-5(57)
- 175-2	BO056	175	2	dipende	dipende	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 175-3	BO056	175	3	quanto	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 175-4	BO056	175	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1502,7 +1502,7 @@
  176-15	BO054	176	15	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  176-16	BO054	176	16	vai	vai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  176-17	BO054	176	17	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -176-18	BO054	176	18	vestir'	vestir'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+176-18	BO054	176	18	vestir'	vestire	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++176-18	BO054	176	18	vestir	vestir	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  176-19	BO054	176	19	fuori	fuori	_	_	_	_	_	linguistic	_	_	_	End=370.233	_	_	_	_
  177-0	BO056	177	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=370.236	_	_	_	_
  177-1	BO056	177	1	beh	beh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -176,68 +167,43 @@
  205-0	BO054	205	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=412.901	_	_	_	_
  205-1	BO054	205	1	vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -205-2	BO054	205	2	lasciam'	lasciam'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+205-2	BO054	205	2	lasciam'	lasciamo	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++205-2	BO054	205	2	lasciam	lasciam	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  205-3	BO054	205	3	perdere	perdere	_	_	_	_	_	linguistic	_	_	_	End=414.104	_	_	_	_
  206-0	BO056	206	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=414.104|End=414.402	_	_	_	_
  207-0	BO054	207	0	°e:::hm°	ehm	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=414.793|End=416.358	0x3	_	_	_
-@@ -1699,7 +1699,7 @@
- 208-1	BO054	208	1	è	è	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
- 208-2	BO054	208	2	che	che	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
- 208-3	BO054	208	3	stavo	stavo	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
--208-4	BO054	208	4	dicen~°	dicen~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|Volume=Low	_	_	_	_	_
-+208-4	BO054	208	4	dicen~°	dicendo	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|Volume=Low	_	_	_	_	_
- 208-5	BO054	208	5	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 208-6	BO054	208	6	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 208-7	BO054	208	7	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1737,7 +1737,7 @@
  209-19	BO054	209	19	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	End=426.742	_	_	_	_
  210-0	BO056	210	0	[okay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=424.835|End=425.442	_	_	_	0-4(69)
  211-0	BO054	211	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=426.887	_	_	_	_
 -211-1	BO054	211	1	[abbiam'	abbiam'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	0-7(70)
-+211-1	BO054	211	1	[abbiam'	abbiamo	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	0-7(70)
++211-1	BO054	211	1	[abbiam	abbiam	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(70)
  211-2	BO054	211	2	comprato	comprato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(70)
  211-3	BO054	211	3	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(70)
  211-4	BO054	211	4	quattro]	quattro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(70)
-@@ -1750,12 +1750,12 @@
+@@ -1750,7 +1750,7 @@
  213-0	BO056	213	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=429.351	_	_	_	_
  213-1	BO056	213	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  213-2	BO056	213	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=429.837	_	_	_	_
 -214-0	BO054	214	0	abbiam'	abbiam'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	Begin=429.837	_	_	_	_
-+214-0	BO054	214	0	abbiam'	abbiamo	_	_	_	_	_	linguistic	_	_	Truncated=Yes	Begin=429.837	_	_	_	_
++214-0	BO054	214	0	abbiam	abbiam	_	_	_	_	_	linguistic	_	_	_	Begin=429.837	_	_	_	_
  214-1	BO054	214	1	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--214-2	BO054	214	2	prendia~	prendia~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=430.507	_	_	_	_
-+214-2	BO054	214	2	prendia~	prendiamo	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=430.507	_	_	_	_
+ 214-2	BO054	214	2	prendia~	prendia~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=430.507	_	_	_	_
  215-0	BO056	215	0	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=430.507	_	_	_	_
- 215-1	BO056	215	1	avete	avete	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--215-2	BO056	215	2	compra~	compra~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+215-2	BO056	215	2	compra~	comprata	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 215-3	BO056	215	3	beh	beh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 215-4	BO056	215	4	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 215-5	BO056	215	5	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1780,7 +1780,7 @@
  218-0	BO054	218	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=437.565	_	Fast=0-4(0)	_	_
  218-1	BO054	218	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  218-2	BO054	218	2	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -218-3	BO054	218	3	vogliam'	vogliam'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+218-3	BO054	218	3	vogliam'	vogliamo	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++218-3	BO054	218	3	vogliam	vogliam	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  218-4	BO054	218	4	[farne]	farne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(72)
  218-5	BO054	218	5	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  218-6	BO054	218	6	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1860,7 +1860,7 @@
- 230-7	BO054	230	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 230-8	BO054	230	8	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 230-9	BO054	230	9	miei	miei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--230-10	BO054	230	10	fratel~	fratel~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+230-10	BO054	230	10	fratel~	fratelli	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 230-11	BO054	230	11	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 230-12	BO054	230	12	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 230-13	BO054	230	13	giocarci	giocarci	_	_	_	_	_	linguistic	_	_	_	End=458.895	_	_	_	_
 @@ -1877,7 +1877,7 @@
  233-1	BO056	233	1	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  233-2	BO056	233	2	bene	bene	_	_	_	_	_	linguistic	_	_	_	End=464.404	_	_	_	_
  234-0	BO054	234	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=464.404	_	_	_	_
 -234-1	BO054	234	1	han'	han'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+234-1	BO054	234	1	han'	hanno	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++234-1	BO054	234	1	han	han	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  234-2	BO054	234	2	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  234-3	BO054	234	3	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  234-4	BO054	234	4	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -246,7 +212,7 @@
  244-0	BO054	244	0	invece	invece	_	_	_	_	_	linguistic	_	_	_	Begin=476.474	_	_	_	_
  244-1	BO054	244	1	loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -244-2	BO054	244	2	han'	han'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+244-2	BO054	244	2	han'	hanno	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++244-2	BO054	244	2	han	han	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  244-3	BO054	244	3	deciso	deciso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  244-4	BO054	244	4	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  244-5	BO054	244	5	fare:	fare	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
@@ -257,25 +223,16 @@
 -245-7	BO054	245	7	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 -245-8	BO054	245	8	accendevan'	accendevan'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
 +245-7	BO054	245	7	l'	la	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+245-8	BO054	245	8	accendevan'	accendevano	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++245-8	BO054	245	8	accendevan	accendevan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  245-9	BO054	245	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  245-10	BO054	245	10	notte	notte	_	_	_	_	_	linguistic	_	_	_	End=483.263	_	_	_	_
  246-0	BO056	246	0	ah,	ah	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=483.329	_	_	_	_
-@@ -2002,7 +2002,7 @@
- 252-9	BO054	252	9	xbox	xbox	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 252-10	BO054	252	10	a	a	_	_	_	_	_	linguistic	_	_	_	End=491.484	_	_	_	_
- 253-0	BO056	253	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=491.699	_	_	_	_
--253-1	BO056	253	1	dipe~	dipe~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+253-1	BO056	253	1	dipe~	dipende	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 253-2	BO056	253	2	[dipende	dipende	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(81)
- 253-3	BO056	253	3	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(81)
- 253-4	BO056	253	4	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(81)
 @@ -2115,7 +2115,7 @@
  272-4	BO054	272	4	settimana	settimana	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  272-5	BO054	272	5	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  272-6	BO054	272	6	dovuto	dovuto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -272-7	BO054	272	7	sopportar'	sopportar'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+272-7	BO054	272	7	sopportar'	sopportare	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++272-7	BO054	272	7	sopportar	sopportar	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  272-8	BO054	272	8	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  272-9	BO054	272	9	notte	notte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  272-10	BO054	272	10	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -284,32 +241,11 @@
  275-6	BO054	275	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  275-7	BO054	275	7	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -275-8	BO054	275	8	son'	son'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+275-8	BO054	275	8	son'	sono	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++275-8	BO054	275	8	son	son	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  275-9	BO054	275	9	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  275-10	BO054	275	10	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  275-11	BO054	275	11	bologna	bologna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2183,7 +2183,7 @@
- 278-6	BO054	278	6	però	però	_	_	_	_	_	linguistic	_	_	_	End=536.202	_	_	_	_
- 279-0	BO054	279	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=536.413	_	_	_	_
- 279-1	BO054	279	1	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--279-2	BO054	279	2	ragio~	ragio~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+279-2	BO054	279	2	ragio~	ragione	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 279-3	BO054	279	3	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
- 279-4	BO054	279	4	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 279-5	BO054	279	5	senso	senso	_	_	_	_	_	linguistic	_	_	_	End=537.691	_	_	_	_
-@@ -2216,9 +2216,9 @@
- 285-0	BO054	285	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=542.595	_	Fast=0-4(0)	_	_
- 285-1	BO054	285	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 285-2	BO054	285	2	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--285-3	BO054	285	3	chiede~	chiede~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+285-3	BO054	285	3	chiede~	chiedendo	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 285-4	BO054	285	4	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--285-5	BO054	285	5	de~	de~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=543.782	_	_	_	_
-+285-5	BO054	285	5	de~	x	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=543.782	_	_	_	_
- 286-0	BO056	286	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=543.783	_	_	_	_
- 286-1	BO056	286	1	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 286-2	BO056	286	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2255,12 +2255,12 @@
+@@ -2255,7 +2255,7 @@
  288-13	BO054	288	13	è	è	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
  288-14	BO054	288	14	che	che	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
  288-15	BO054	288	15	si	si	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
@@ -318,18 +254,12 @@
  288-17	BO054	288	17	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(91)
  288-18	BO054	288	18	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(91)
  288-19	BO054	288	19	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(91)
- 288-20	BO054	288	20	dicessi	dicessi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(91)
--288-21	BO054	288	21	nien~]	nien~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=551.515	_	_	_	0-5(91)
-+288-21	BO054	288	21	nien~]	nien	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=551.515	_	_	_	0-5(91)
- 289-0	BO056	289	0	[ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=548.966	_	_	_	0-2(90)
- 289-1	BO056	289	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(90)
- 289-2	BO056	289	2	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=549.757	_	_	_	0-2(90)
 @@ -2483,9 +2483,9 @@
  321-1	BO054	321	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  321-2	BO054	321	2	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  321-3	BO054	321	3	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -321-4	BO054	321	4	son'	son'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+321-4	BO054	321	4	son'	sono	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++321-4	BO054	321	4	son	son	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  321-5	BO054	321	5	loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -321-6	BO054	321	6	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +321-6	BO054	321	6	li	li	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -341,19 +271,10 @@
  326-5	BO054	326	5	dipende	dipende	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  326-6	BO054	326	6	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -326-7	BO054	326	7	stiam'	stiam'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+326-7	BO054	326	7	stiam'	stiamo	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++326-7	BO054	326	7	stiam	stiam	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  326-8	BO054	326	8	parlando	parlando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  326-9	BO054	326	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  326-10	BO054	326	10	cinese	cinese	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2716,7 +2716,7 @@
- 352-12	BO056	352	12	[che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	0-3(111)
- 352-13	BO056	352	13	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	0-2(111)
- 352-14	BO056	352	14	appiccicano	appiccicano	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-11(0)	_	0-11(111)
--352-15	BO056	352	15	assolu~]	assolu~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Slow=0-7(0)	_	0-7(111)
-+352-15	BO056	352	15	assolu~]	x	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Slow=0-7(0)	_	0-7(111)
- 352-16	BO056	352	16	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
- 352-17	BO056	352	17	va	va	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
- 352-18	BO056	352	18	là	là	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
 @@ -2828,7 +2828,7 @@
  362-3	BO054	362	3	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  362-4	BO054	362	4	[adesso	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(113)
@@ -377,25 +298,16 @@
  379-0	BO056	379	0	gli	gli	_	_	_	_	_	linguistic	_	_	_	Begin=744.157	_	_	_	_
  379-1	BO056	379	1	altri	altri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -379-2	BO056	379	2	eran'	eran'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+379-2	BO056	379	2	eran'	erano	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++379-2	BO056	379	2	eran	eran	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  379-3	BO056	379	3	tutti	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  379-4	BO056	379	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  379-5	BO056	379	5	singola	singola	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3382,7 +3382,7 @@
- 414-0	BO054	414	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=832.555	_	_	_	0-2(122)
- 414-1	BO054	414	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(122)
- 414-2	BO054	414	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(122)
--414-3	BO054	414	3	capi~	capi~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-5(122)
-+414-3	BO054	414	3	capi~	capito	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-5(122)
- 414-4	BO054	414	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(122)
- 414-5	BO054	414	5	minimo	minimo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(122)
- 414-6	BO054	414	6	indispensabile]	indispensabile	_	_	_	_	_	linguistic	_	_	_	End=834.754	_	_	_	0-14(122)
 @@ -4529,7 +4529,7 @@
  534-11	BO054	534	11	persone::]	persone	_	_	_	_	_	linguistic	_	_	_	End=1112.29	6x2	_	_	0-7(156)
  535-0	BO054	535	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=1112.802	_	_	_	_
  535-1	BO054	535	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -535-2	BO054	535	2	devon'	devon'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+535-2	BO054	535	2	devon'	devono	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++535-2	BO054	535	2	devon	devon	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  535-3	BO054	535	3	giudicarlo	giudicarlo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  535-4	BO054	535	4	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  535-5	BO054	535	5	for[za]	forza	_	_	_	_	_	linguistic	_	_	_	End=1114.372	_	_	_	3-5(157)
@@ -404,7 +316,7 @@
  539-2	BO056	539	2	abbiamo	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  539-3	BO056	539	3	vissuto	vissuto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -539-4	BO056	539	4	abbiam'	abbiam'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+539-4	BO056	539	4	abbiam'	abbiamo	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++539-4	BO056	539	4	abbiam	abbiam	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  539-5	BO056	539	5	avuto	avuto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  539-6	BO056	539	6	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  539-7	BO056	539	7	culo	culo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -413,7 +325,7 @@
  544-7	BO054	544	7	no]	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(160)
  544-8	BO054	544	8	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 -544-9	BO054	544	9	abbiam'	abbiam'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+544-9	BO054	544	9	abbiam'	abbiamo	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++544-9	BO054	544	9	abbiam	abbiam	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  544-10	BO054	544	10	trovata	trovata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  544-11	BO054	544	11	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  544-12	BO054	544	12	culo:	culo	_	_	_	_	_	linguistic	_	_	_	End=1130.334	3x1	_	_	_
@@ -422,19 +334,16 @@
  550-4	BO056	550	4	nonni	nonni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  550-5	BO056	550	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -550-6	BO056	550	6	[eran'	eran'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	0-5(162)
-+550-6	BO056	550	6	[eran'	erano	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	0-5(162)
++550-6	BO056	550	6	[eran	eran	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(162)
  550-7	BO056	550	7	tipo	tipo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-4(162)
  550-8	BO056	550	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(162)
  550-9	BO056	550	9	avvocato]	avvocato	_	_	_	_	_	linguistic	_	_	_	End=1144.197	_	_	_	0-8(162)
-@@ -4692,9 +4692,9 @@
- 557-3	BO056	557	3	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 557-4	BO056	557	4	altro	altro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -4694,7 +4694,7 @@
  557-5	BO056	557	5	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--557-6	BO056	557	6	ha~	ha~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+557-6	BO056	557	6	ha~	ha	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
+ 557-6	BO056	557	6	ha~	ha~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
  557-7	BO056	557	7	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 -557-8	BO056	557	8	han'	han'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+557-8	BO056	557	8	han'	hanno	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++557-8	BO056	557	8	han	han	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  557-9	BO056	557	9	chiamata	chiamata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  557-10	BO056	557	10	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  557-11	BO056	557	11	roma	roma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -452,7 +361,7 @@
  563-4	BO056	563	4	dimo]strato	dimostrato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(165)
  563-5	BO056	563	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -563-6	BO056	563	6	son'	son'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+563-6	BO056	563	6	son'	sono	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++563-6	BO056	563	6	son	son	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  563-7	BO056	563	7	corrette	corrette	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  563-8	BO056	563	8	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  563-9	BO056	563	9	realtà	realtà	_	_	_	_	_	linguistic	_	_	_	End=1170.587	_	_	_	_
@@ -461,7 +370,7 @@
  566-5	BO056	566	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  566-6	BO056	566	6	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -566-7	BO056	566	7	son'	son'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+566-7	BO056	566	7	son'	sono	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++566-7	BO056	566	7	son	son	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  566-8	BO056	566	8	br[utte]	brutte	_	_	_	_	_	linguistic	_	_	_	End=1173.683	_	_	_	2-6(167)
  567-0	BO054	567	0	[wow]	wow	_	_	_	_	_	linguistic	_	_	_	Begin=1172.088|End=1172.547	_	_	_	0-3(168)
  568-0	BO054	568	0	[beh	beh	_	_	_	_	_	linguistic	_	_	_	Begin=1173.211	_	_	_	0-3(167)
@@ -477,7 +386,7 @@
  569-4	BO056	569	4	dice	dice	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  569-5	BO056	569	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -569-6	BO056	569	6	son'	son'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+569-6	BO056	569	6	son'	sono	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++569-6	BO056	569	6	son	son	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  569-7	BO056	569	7	brutte	brutte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  569-8	BO056	569	8	semplicemente	semplicemente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  569-9	BO056	569	9	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -486,7 +395,7 @@
  582-7	BO056	582	7	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  582-8	BO056	582	8	loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -582-9	BO056	582	9	han'	han'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+582-9	BO056	582	9	han'	hanno	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
++582-9	BO056	582	9	han	han	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  582-10	BO056	582	10	cercato	cercato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  582-11	BO056	582	11	case	case	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  582-12	BO056	582	12	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -495,7 +404,7 @@
  584-2	BO056	584	2	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(175)
  584-3	BO056	584	3	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(175)
 -584-4	BO056	584	4	son'	son'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	0-4(175)
-+584-4	BO056	584	4	son'	sono	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	0-4(175)
++584-4	BO056	584	4	son	son	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(175)
  584-5	BO056	584	5	trasferito]	trasferito	_	_	_	_	_	linguistic	_	_	_	End=1209.481	_	_	_	0-10(175)
  585-0	BO054	585	0	[xxxxx	xxxxx	_	_	_	_	_	unknown	_	_	Syllables=5	Begin=1207.58	_	_	_	0-5(175)
  585-1	BO054	585	1	casa]	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(175)
