@@ -173,11 +173,11 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 20-0,BO139,20,((ride)),((ride)),NVB,NVB,_,_,_,_
 21-0,BO148,21,eh,eh,eh,INTJ,_,_,_,_
 21-1,BO148,21,today,today,today,ADV,_,_,_,_
-21-2,BO148,21,there',there',there,ADV,_,_,_,SpaceAfter=No
-21-3,BO148,21,s,s,s,VERB,_,_,_,_
+21-2,BO148,21,there,there,there,ADV,_,_,_,SpaceAfter=No
+21-3,BO148,21,'s,'s,is,VERB,_,_,_,_
 21-4,BO148,21,a,a,a,DET,_,_,_,_
-21-5,BO148,21,new,new,new,ADJ,_,_,_,_
-21-6,BO148,21,shit,shit,shit,NOUN,_,_,_,_
+21-5,BO148,21,new,new,new,ADJ,_,Language=eng,_,_
+21-6,BO148,21,shit,shit,shit,NOUN,_,Language=eng,_,_
 22-0,BO139,22,mh,mh,mh,INTJ,_,_,_,_
 22-1,BO139,22,mh,mh,mh,INTJ,_,_,_,_
 23-0,BO148,23,((ride)),((ride)),NVB,NVB,_,_,_,_
@@ -224,7 +224,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 28-1,BO139,28,mh,mh,mh,INTJ,_,_,_,_
 29-0,BO139,29,e,e,e,CCONJ,_,_,_,_
 29-1,BO139,29,quindi,quindi,quindi,ADV,_,_,_,_
-29-2,BO139,29,nient~,nient~,niente,PROPN,_,_,_,_
+29-2,BO139,29,nient~,nient~,niente,PRON,_,_,_,_
 29-3,BO139,29,>cioè,cioè,cioè,CCONJ,_,_,_,_
 29-4,BO139,29,lui,lui,lui,PRON,_,_,_,_
 29-5,BO139,29,mi,mi,mi,PRON,_,_,_,_
@@ -642,7 +642,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 84-2,BO148,84,la:,la,il,DET,_,_,_,_
 84-3,BO148,84,la,la,il,DET,_,_,_,_
 84-4,BO148,84,mia,mia,mio,ADJ,_,_,_,_
-84-5,BO148,84,amica,amica,amica,NOUN,_,_,_,_
+84-5,BO148,84,amica,amica,amico,NOUN,_,_,_,_
 84-6,BO148,84,la,la,il,DET,_,_,_,_
 84-7,BO148,84,la,la,il,DET,_,_,_,_
 84-8,BO148,84,frenci,frenci,Frenci,PROPN,_,_,_,_
@@ -1541,7 +1541,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 205-11,BO148,205,venuta,venuta,venire,VERB,_,_,_,_
 205-12,BO148,205,qua,qua,qua,ADV,_,_,_,_
 205-13,BO148,205,a,a,a,ADP,_,_,_,_
-205-14,BO148,205,bologna,bologna,Bologna,NOUN,_,_,_,_
+205-14,BO148,205,bologna,bologna,Bologna,PROPN,_,_,_,_
 205-15,BO148,205,a,a,a,ADP,_,_,_,_
 205-16,BO148,205,[studiare],studiare,studiare,VERB,_,_,_,_
 206-0,BO139,206,[ah],ah,ah,INTJ,_,_,_,_
@@ -2443,7 +2443,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 335-4,BO148,335,un,un,uno,DET,_,_,_,_
 335-5,BO148,335,anno,anno,anno,NOUN,_,_,_,_
 335-6,BO148,335,così?,così,così,ADV,_,_,_,_
-335-7,BO148,335,poverina,poverina,poverina,ADJ,_,_,_,_
+335-7,BO148,335,poverina,poverina,poverino,ADJ,_,_,_,_
 335-8,BO148,335,>cioè<,cioè,cioè,CCONJ,_,_,_,_
 335-9,BO148,335,stava,stava,stare,VERB,_,_,_,_
 336-0,BO139,336,((ride)),((ride)),NVB,NVB,_,_,_,_

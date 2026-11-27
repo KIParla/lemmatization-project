@@ -1,14 +1,14 @@
 token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_feats,space_after
 0-0,BO056,0,io,io,io,PRON,_,_,_,_
 0-1,BO056,0,da,da,da,ADP,_,_,_,_
-0-2,BO056,0,@nomeluogo,@nomeluogo,@nomeluogo,PROPN,_,_,_,_
+0-2,BO056,0,@nomeluogo,@nomeluogo,PLACE_NAME,PROPN,_,_,_,_
 0-3,BO056,0,un,un,uno,DET,_,_,_,_
 0-4,BO056,0,anno,anno,anno,NOUN,_,_,_,_
 0-5,BO056,0,s:ono,sono,essere,AUX,_,_,_,_
 0-6,BO056,0,venuto,venuto,venire,VERB,_,_,_,_
 1-0,BO056,1,anche,anche,anche,ADV,_,_,_,_
 1-1,BO056,1,se,se,se,SCONJ,_,_,_,_
-1-2,BO056,1,@nomeluogo,@nomeluogo,@nomeluogo,PROPN,_,_,_,_
+1-2,BO056,1,@nomeluogo,@nomeluogo,PLACE_NAME,PROPN,_,_,_,_
 1-3,BO056,1,è,è,essere,AUX,_,_,_,_
 1-4,BO056,1,un,un,uno,DET,_,_,_,_
 1-5,BO056,1,quartiere,quartiere,quartiere,NOUN,_,_,_,_
@@ -65,7 +65,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 4-1,BO056,4,perdevo,perdevo,perdere,VERB,_,_,_,_
 4-2,BO056,4,i,i,il,DET,_,_,_,_
 4-3,BO056,4,miei,miei,mio,ADJ,_,_,_,_
-4-4,BO056,4,amici,amici,amici,NOUN,_,_,_,_
+4-4,BO056,4,amici,amici,amico,NOUN,_,_,_,_
 4-5,BO056,4,quindi,quindi,quindi,ADV,_,_,_,_
 4-6,BO056,4,>in,in,in,ADP,_,_,_,_
 4-7,BO056,4,generale<,generale,generale,NOUN,_,_,_,_
@@ -529,7 +529,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 44-3,BO056,44,ci,ci,ci,PRON,_,_,_,_
 44-4,BO056,44,abitava,abitava,abitare,VERB,_,_,_,_
 44-5,BO056,44,mia,mia,mio,ADJ,_,_,_,_
-44-6,BO056,44,cugina,cugina,cugino,NOUN,_,_,_,_
+44-6,BO056,44,cugina,cugina,cugina,NOUN,_,_,_,_
 45-0,BO056,45,mia,mia,mio,ADJ,_,_,_,_
 45-1,BO056,45,cugi~,cugi~,x,X,_,_,_,_
 45-2,BO056,45,le,le,il,DET,_,_,_,_
@@ -537,7 +537,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 45-4,BO056,45,cugine,cugine,cugino,NOUN,_,_,_,_
 45-5,BO056,45,dico,dico,dire,VERB,_,_,_,_
 45-6,BO056,45,mia,mia,mio,ADJ,_,_,_,_
-45-7,BO056,45,cugina,cugina,cugino,NOUN,_,_,_,_
+45-7,BO056,45,cugina,cugina,cugina,NOUN,_,_,_,_
 45-8,BO056,45,perché,perché,perché,ADV,_,_,_,_
 45-9,BO056,45,in,in,in,ADP,_,_,_,_
 45-10,BO056,45,realtà,realtà,realtà,NOUN,_,_,_,_
@@ -755,7 +755,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 65-8,BO056,65,quando,quando,quando,SCONJ,_,_,_,_
 65-9,BO056,65,ci,ci,ci,PRON,_,_,_,_
 65-10,BO056,65,giocavo,giocavo,giocare,VERB,_,_,_,_
-65-11,BO056,65,quelle,quelle,quelle,DET,_,_,_,_
+65-11,BO056,65,quelle,quelle,quello,DET,_,_,_,_
 65-12,BO056,65,robe,robe,roba,NOUN,_,_,_,_
 65-13,BO056,65,lì,lì,lì,ADV,_,_,_,_
 66-0,BO056,66,e::::,e,e,CCONJ,_,_,_,_
@@ -1033,7 +1033,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 105-1,BO054,105,mi,mi,mi,PRON,_,_,_,_
 105-2,BO054,105,ricordo,ricordo,ricordare,VERB,_,_,_,_
 105-3,BO054,105,più,più,più,ADV,_,_,_,_
-105-4,BO054,105,cos',cos',cos',PRON,_,_,_,SpaceAfter=No
+105-4,BO054,105,cos',cos',cosa,PRON,_,_,_,SpaceAfter=No
 105-5,BO054,105,è°,è,essere,AUX,_,_,_,_
 106-0,BO054,106,[ah,ah,ah,INTJ,_,_,_,_
 106-1,BO054,106,no,no,no,ADV,_,_,_,_
@@ -1441,7 +1441,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 163-10,BO054,163,>cioè<,cioè,cioè,CCONJ,_,_,_,_
 163-11,BO054,163,le,le,il,DET,_,_,_,_
 163-12,BO054,163,altre,altre,altro,ADJ,_,_,_,_
-163-13,BO054,163,volte,volte,volte,NOUN,_,_,_,_
+163-13,BO054,163,volte,volte,volta,NOUN,_,_,_,_
 163-14,BO054,163,magari,magari,magari,ADJ,_,_,_,_
 163-15,BO054,163,dormivo,dormivo,dormire,VERB,_,_,_,_
 163-16,BO054,163,via,via,via,ADV,_,_,_,_
@@ -1513,7 +1513,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 171-1,BO054,171,(.),(.),PAUSE,NVB,_,_,_,_
 171-2,BO054,171,luce,luce,luce,NOUN,_,_,_,_
 171-3,BO054,171,si,si,si,PRON,_,_,_,_
-171-4,BO054,171,spegne,spegne,spegna,NOUN,_,_,_,_
+171-4,BO054,171,spegne,spegne,spegnere,VERB,_,_,_,_
 171-5,BO054,171,"sempre,",sempre,sempre,ADV,_,_,_,_
 172-0,BO056,172,°mh,mh,mh,INTJ,_,_,_,_
 172-1,BO056,172,mh°,mh,mh,INTJ,_,_,_,_
@@ -1861,7 +1861,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 217-5,BO054,217,rossi,rossi,Rossi,PROPN,_,_,_,_
 217-6,BO054,217,>cioè<,cioè,cioè,CCONJ,_,_,_,_
 217-7,BO054,217,la,la,il,DET,_,_,_,_
-217-8,BO054,217,proprietaria,proprietaria,proprietaria,NOUN,_,_,_,_
+217-8,BO054,217,proprietaria,proprietaria,proprietario,NOUN,_,_,_,_
 217-9,BO054,217,ha,ha,avere,AUX,_,_,_,_
 217-10,BO054,217,chiesto,chiesto,chiedere,VERB,_,_,_,_
 217-11,BO054,217,di::,di,di,ADP,_,_,_,_
@@ -1999,7 +1999,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 239-2,BO054,239,magari,magari,magari,ADV,_,_,_,_
 239-3,BO054,239,magari,magari,magari,ADV,_,_,_,_
 239-4,BO054,239,a,a,a,ADP,_,_,_,_
-239-5,BO054,239,volte,volte,volte,NOUN,_,_,_,_
+239-5,BO054,239,volte,volte,volta,NOUN,_,_,_,_
 239-6,BO054,239,se,se,si,PRON,_,_,_,_
 239-7,BO054,239,la,la,la,PRON,_,_,_,_
 239-8,BO054,239,portavano,portavano,portare,VERB,_,_,_,_
@@ -2309,7 +2309,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 281-2,BO054,281,di,di,di,ADP,_,_,_,_
 281-3,BO054,281,non,non,non,ADV,_,_,_,_
 281-4,BO054,281,far,far,fare,VERB,_,_,_,_
-281-5,BO054,281,casino,casino,caso,NOUN,_,_,_,_
+281-5,BO054,281,casino,casino,casino,NOUN,_,_,_,_
 281-6,BO054,281,di,di,di,ADP,_,_,_,_
 281-7,BO054,281,notte,notte,notte,NOUN,_,_,_,_
 281-8,BO054,281,non,non,non,ADV,_,_,_,_
@@ -2407,7 +2407,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 294-2,BO056,294,una:,una,uno,DET,_,_,_,_
 294-3,BO056,294,che,che,che,PRON,_,_,_,_
 294-4,BO056,294,torna,torna,tornare,VERB,_,_,_,_
-294-5,BO056,294,fa,fa,fare,ADV,_,_,_,_
+294-5,BO056,294,fa,fa,fare,VERB,_,_,_,_
 294-6,BO056,294,casino],casino,casino,NOUN,_,_,_,_
 294-7,BO056,294,tu,tu,tu,PRON,_,_,_,_
 294-8,BO056,294,glielo,glielo,gli+lo,PRON+PRON,_,_,_,_
@@ -2620,7 +2620,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 321-4,BO054,321,son,son,essere,AUX,_,_,_,_
 321-5,BO054,321,loro,loro,loro,PRON,_,_,_,_
 321-6,BO054,321,li,li,li,PRON,_,_,_,_
-321-7,BO054,321,ascolto,ascolto,ascoltare,NOUN,_,_,_,_
+321-7,BO054,321,ascolto,ascolto,ascolto,NOUN,_,_,_,_
 321-8,BO054,321,o,o,o,CCONJ,_,_,_,_
 321-9,BO054,321,nel~,nel~,x,X,_,_,_,_
 321-10,BO054,321,[nelle,nelle,in+il,ADP+DET,_,_,_,_
@@ -2653,7 +2653,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 325-8a,_,_,_,a,a,ADP,_,_,_,_
 325-8b,_,_,_,le,il,DET,_,_,_,_
 325-9,BO056,325,[sue,sue,suo,ADJ,_,_,_,_
-325-10,BO056,325,coinquiline],coinquiline,coinquilina,NOUN,_,_,_,_
+325-10,BO056,325,coinquiline],coinquiline,coinquilino,NOUN,_,_,_,_
 326-0,BO054,326,[no,no,no,ADV,_,_,_,_
 326-1,BO054,326,io,io,io,PRON,_,_,_,_
 326-2,BO054,326,di~],di~,x,X,_,_,_,_
@@ -2661,7 +2661,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 326-4,BO054,326,io,io,io,PRON,_,_,_,_
 326-5,BO054,326,dipende,dipende,dipendere,VERB,_,_,_,_
 326-6,BO054,326,se,se,se,SCONJ,_,_,_,_
-326-7,BO054,326,stiam,stiam,essere,AUX,_,_,_,_
+326-7,BO054,326,stiam,stiam,stare,AUX,_,_,_,_
 326-8,BO054,326,parlando,parlando,parlare,VERB,_,_,_,_
 326-9,BO054,326,di,di,di,ADP,_,_,_,_
 326-10,BO054,326,cinese,cinese,cinese,NOUN,_,_,_,_
@@ -2867,9 +2867,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 352-3,BO056,352,ho,ho,avere,AUX,_,_,_,_
 352-4,BO056,352,mai,mai,mai,ADV,_,_,_,_
 352-5,BO056,352,visti,visti,vedere,VERB,_,_,_,_
-352-6,BO056,352,abbracciar~,abbracciar~,abbracciare+si,VERB+PRON,_,_,_,_
-352-6a,_,_,_,abbracciar,abbracciare,VERB,_,_,_,_
-352-6b,_,_,_,si,si,PRON,_,_,_,_
+352-6,BO056,352,abbracciar~,abbracciar~,abbracciare,VERB,_,_,_,_
 352-7,BO056,352,>cioè<,cioè,cioè,CCONJ,_,_,_,_
 352-8,BO056,352,non,non,non,ADV,_,_,_,_
 352-9,BO056,352,sono,sono,essere,AUX,_,_,_,_
@@ -2927,7 +2925,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 357-1,BO056,357,il,il,il,DET,_,_,_,_
 357-2,BO056,357,sonno,sonno,sonno,NOUN,_,_,_,_
 357-3,BO056,357,super,super,super,ADJ,_,_,_,_
-357-4,BO056,357,pesante,pesante,pesare,ADJ,_,_,_,_
+357-4,BO056,357,pesante,pesante,pesante,ADJ,_,_,_,_
 357-5,BO056,357,>cioè<,cioè,cioè,CCONJ,_,_,_,_
 358-0,BO056,358,non,non,non,ADV,_,_,_,_
 358-1,BO056,358,ci,ci,ci,PRON,_,_,_,_
@@ -3196,7 +3194,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 374-18b,_,_,_,l',il,DET,_,_,_,_
 374-19,BO056,374,inizio,inizio,inizio,NOUN,_,_,_,_
 374-20,BO056,374,studiava]mo,studiavamo,studiare,VERB,_,_,_,_
-374-21,BO056,374,tutti,tutti,tutti,PRON,_,_,_,_
+374-21,BO056,374,tutti,tutti,tutto,PRON,_,_,_,_
 375-0,BO054,375,°[ah,ah,ah,INTJ,_,_,_,_
 375-1,BO054,375,okay]°,okay,ok,INTJ,_,_,_,_
 376-0,BO056,376,allora,allora,allora,ADV,_,_,_,_
@@ -3482,7 +3480,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 405-3,BO056,405,fa,fa,fare,VERB,_,_,_,_
 405-4,BO056,405,un,un,uno,DET,_,_,_,_
 405-5,BO056,405,gran,gran,grande,ADJ,_,_,_,_
-405-6,BO056,405,casino,casino,caso,NOUN,_,_,_,_
+405-6,BO056,405,casino,casino,casino,NOUN,_,_,_,_
 405-7,BO056,405,perché,perché,perché,SCONJ,_,_,_,_
 405-8,BO056,405,lui,lui,lui,PRON,_,_,_,_
 405-9,BO056,405,>cioè<,cioè,cioè,CCONJ,_,_,_,_
@@ -3953,7 +3951,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 446-0,BO054,446,sì,sì,sì,ADV,_,_,_,_
 447-0,BO056,447,ogni,ogni,ogni,DET,_,_,_,_
 447-1,BO056,447,martedì,martedì,martedì,NOUN,_,_,_,_
-447-2,BO056,447,(hai,hai,hai,ADV,_,_,_,_
+447-2,BO056,447,(hai,hai,avere,VERB,_,_,_,_
 447-3,BO056,447,presente),presente,presente,ADJ,_,_,_,_
 447-4,BO056,447,xx,xx,x,X,_,_,_,_
 447-5,BO056,447,i,i,il,DET,_,_,_,_
@@ -4075,7 +4073,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 458-8,BO056,458,l[etto],letto,letto,NOUN,_,_,_,_
 459-0,BO054,459,°[assur]do:::°,assurdo,assurdo,ADJ,_,_,_,_
 460-0,BO056,460,a,a,a,ADP,_,_,_,_
-460-1,BO056,460,volte,volte,volte,NOUN,_,_,_,_
+460-1,BO056,460,volte,volte,volta,NOUN,_,_,_,_
 460-2,BO056,460,[va,va,andare,VERB,_,_,_,_
 460-3,BO056,460,a,a,a,ADP,_,_,_,_
 460-4,BO056,460,letto],letto,letto,NOUN,_,_,_,_
@@ -4394,7 +4392,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 496-12,BO054,496,mara,mara,Mara,PROPN,_,_,_,_
 496-13,BO054,496,che,che,che,SCONJ,_,_,_,_
 496-14,BO054,496,mia,mia,mio,ADJ,_,_,_,_
-496-15,BO054,496,amica,amica,amica,NOUN,_,_,_,_
+496-15,BO054,496,amica,amica,amico,NOUN,_,_,_,_
 496-16,BO054,496,quindi,quindi,quindi,ADV,_,_,_,_
 496-17,BO054,496,>potevo,potevo,potere,AUX,_,_,_,_
 496-18,BO054,496,ent[rare<,entrare,entrare,VERB,_,_,_,_
@@ -5168,7 +5166,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 580-0,BO056,580,io,io,io,PRON,_,_,_,_
 580-1,BO056,580,a,a,a,ADP,_,_,_,_
 580-2,BO056,580,loro,loro,loro,PRON,_,_,_,_
-580-3,BO056,580,tutti,tutti,tutti,PRON,_,_,_,_
+580-3,BO056,580,tutti,tutti,tutto,PRON,_,_,_,_
 580-4,BO056,580,li,li,li,PRON,_,_,_,_
 580-5,BO056,580,ho,ho,avere,AUX,_,_,_,_
 580-6,BO056,580,trovati,trovati,trovare,VERB,_,_,_,_
@@ -5977,7 +5975,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 665-9,BO056,665,daniel,daniel,Daniel,PROPN,_,_,_,_
 665-10,BO056,665,non,non,non,ADV,_,_,_,_
 665-11,BO056,665,è,è,essere,AUX,_,_,_,_
-665-12,BO056,665,successo,successo,successo,VERB,_,_,_,_
+665-12,BO056,665,successo,successo,succedere,VERB,_,_,_,_
 665-13,BO056,665,ne~,ne~,x,X,_,_,_,_
 665-14,BO056,665,niente,niente,niente,PRON,_,_,_,_
 666-0,BO056,666,e,e,e,CCONJ,_,_,_,_

@@ -79,7 +79,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 18-0,TO052,18,no,no,no,ADV,_,_,_,_
 18-1,TO052,18,però,però,però,ADV,_,_,_,_
 18-2,TO052,18,prenderesela,prenderesela,prendere+si+la,VERB+PRON+PRON,_,_,_,_
-18-2a,_,_,_,prender,prendere,VERB,_,_,_,_
+18-2a,_,_,_,prendere,prendere,VERB,_,_,_,_
 18-2b,_,_,_,se,si,PRON,_,_,_,_
 18-2c,_,_,_,la,la,PRON,_,_,_,_
 18-3,TO052,18,con,con,con,ADP,_,_,_,_
@@ -229,7 +229,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 47-1,TO050,47,tu,tu,tu,PRON,_,_,_,_
 47-2,TO050,47,l',l',lo,PRON,_,_,Truncated=Yes,SpaceAfter=No
 47-3,TO050,47,hai,hai,avere,AUX,_,_,_,_
-47-4,TO050,47,vist(o),visto,visto,VERB,_,_,_,_
+47-4,TO050,47,vist(o),visto,vedere,VERB,_,_,_,_
 47-5,TO050,47,marina,marina,Marina,PROPN,_,_,_,_
 47-6,TO050,47,abramovic?,abramovic,Abramovic,PROPN,_,_,Intonation=rising,_
 48-0,TO050,48,imitata:,imitata,imitare,VERB,_,_,_,_
@@ -472,7 +472,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 112-1,TO048,112,è,è,essere,AUX,_,_,_,_
 112-2,TO048,112,successo?,successo,succedere,VERB,_,_,Intonation=rising,_
 113-0,TO048,113,((ride)),((ride)),NVB,NVB,_,_,_,_
-114-0,TO048,114,fa,fa,fare,ADV,_,_,_,_
+114-0,TO048,114,fa,fa,fare,VERB,_,_,_,_
 114-1,TO048,114,freddissimo.,freddissimo,freddo,ADJ,_,_,Intonation=falling,_
 115-0,TO050,115,performance.,performance,performance,NOUN,_,_,Intonation=falling,_
 116-0,TO050,116,performance.,performance,performance,NOUN,_,_,Intonation=falling,_
@@ -526,7 +526,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 123-6,TO052,123,anche,anche,anche,ADV,_,_,_,_
 123-7,TO052,123,una,una,uno,DET,_,_,_,_
 123-8,TO052,123,mia,mia,mio,ADJ,_,_,_,_
-123-9,TO052,123,fidanzata,fidanzata,fidanzato,NOUN,_,_,_,_
+123-9,TO052,123,fidanzata,fidanzata,fidanzata,NOUN,_,_,_,_
 123-10,TO052,123,del,del,di+il,ADP+DET,_,_,_,_
 123-10a,_,_,_,di,di,ADP,_,_,_,_
 123-10b,_,_,_,il,il,DET,_,_,_,_
@@ -605,7 +605,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 136-6,TO052,136,io,io,io,PRON,_,_,_,_
 136-7,TO052,136,ho,ho,avere,VERB,_,_,_,_
 136-8,TO052,136,[già,già,già,ADV,_,_,_,_
-136-9,TO052,136,parlato].,parlato,parlare,ADJ,_,_,Intonation=falling,_
+136-9,TO052,136,parlato].,parlato,parlato,ADJ,_,_,Intonation=falling,_
 137-0,TO048,137,[no,no,no,ADV,_,_,_,_
 137-1,TO048,137,dai,dai,dare,VERB,_,_,_,_
 137-2,TO048,137,il,il,il,DET,_,_,_,_
@@ -908,7 +908,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 172-2,TO052,172,li,li,li,PRON,_,_,_,_
 172-3,TO052,172,avrebbero,avrebbero,avere,AUX,_,_,_,_
 172-4,TO052,172,rimborsati.,rimborsati,rimborsare,VERB,_,_,Intonation=falling,_
-173-0,TO048,173,sti,sti,sto,ADJ,_,_,_,_
+173-0,TO048,173,sti,sti,questo,ADJ,_,_,_,_
 173-1,TO048,173,cazzi.,cazzi,cazzo,NOUN,_,_,Intonation=falling,_
 174-0,TO052,174,e,e,e,CCONJ,_,_,_,_
 174-1,TO052,174,ci,ci,ci,PRON,_,_,_,_
@@ -1127,7 +1127,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 195-1b,_,_,_,l',il,DET,_,_,_,_
 195-2,TO052,195,altro,altro,altro,ADJ,_,_,_,_
 195-3,TO052,195,lato,lato,lato,NOUN,_,_,_,_
-195-4,TO052,195,wojtyla.,wojtyla,Wojtyla,PROPN,_,_,Intonation=falling,_
+195-4,TO052,195,wojtyla.,wojtyla,Wojtyła,PROPN,_,_,Intonation=falling,_
 196-0,TO048,196,"a::h,",ah,ah,INTJ,_,_,Intonation=weakly_rising,_
 197-0,TO052,197,perché,perché,perché,SCONJ,_,_,_,_
 197-1,TO052,197,è,è,essere,AUX,_,_,_,_
@@ -1440,7 +1440,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 228-2,TO048,228,a,a,a,ADP,_,_,_,_
 228-3,TO048,228,te,te,te,PRON,_,_,_,_
 228-4,TO048,228,dammi,dammi,dare+mi,VERB+PRON,_,_,_,_
-228-4a,_,_,_,dam,dare,VERB,_,_,_,_
+228-4a,_,_,_,da,dare,VERB,_,_,_,_
 228-4b,_,_,_,mi,mi,PRON,_,_,_,_
 228-5,TO048,228,del,del,di+il,ADP+DET,_,_,_,_
 228-5a,_,_,_,di,di,ADP,_,_,_,_
@@ -1595,7 +1595,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 256-10,TO052,256,fa,fa,fare,VERB,_,_,_,_
 256-11,TO052,256,(.),(.),PAUSE,NVB,_,_,_,_
 256-12,TO052,256,beppe,beppe,Beppe,PROPN,_,_,_,_
-256-13,TO052,256,vieni,vieni,andare,VERB,_,_,_,_
+256-13,TO052,256,vieni,vieni,venire,VERB,_,_,_,_
 256-14,TO052,256,qua.,qua,qua,ADV,_,_,Intonation=falling,_
 257-0,TO052,257,ci,ci,ci,PRON,_,_,_,_
 257-1,TO052,257,"vado,",vado,andare,VERB,_,_,Intonation=weakly_rising,_
@@ -1642,7 +1642,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 260-0,TO048,260,[xx,xx,x,X,_,_,_,_
 260-1,TO048,260,(.),(.),PAUSE,NVB,_,_,_,_
 260-2,TO048,260,xx].,xx,x,X,_,_,Intonation=falling,_
-261-0,TO048,261,[sh:::::::].,sh,sh,X,_,_,Intonation=falling,_
+261-0,TO048,261,[sh:::::::].,sh,sh,INTJ,_,_,Intonation=falling,_
 262-0,TO052,262,°cosa?°,cosa,cosa,PRON,_,_,Intonation=rising|Volume=low,_
 263-0,TO050,263,°non,non,non,ADV,_,_,Volume=low,_
 263-1,TO050,263,urlate,urlate,urlare,VERB,_,_,Volume=low,_
@@ -1765,7 +1765,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 281-6,TO052,281,"comunque,",comunque,comunque,ADV,_,_,Intonation=weakly_rising,_
 282-0,TO050,282,ma,ma,ma,CCONJ,_,_,_,_
 282-1,TO050,282,tutti,tutti,tutto,PRON,_,_,_,_
-282-2,TO050,282,italian[i::]?,italiani,italiani,ADJ,_,_,Intonation=rising,_
+282-2,TO050,282,italian[i::]?,italiani,italiano,ADJ,_,_,Intonation=rising,_
 283-0,TO052,283,[tu,tu,tu,PRON,_,_,_,_
 283-1,TO052,283,(.),(.),PAUSE,NVB,_,_,_,_
 283-2,TO052,283,sì],sì,sì,ADV,_,_,_,_
@@ -2071,7 +2071,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 339-4,TO052,339,no,no,no,ADV,_,_,_,_
 339-5,TO052,339,no<.,no,no,ADV,_,_,Intonation=falling,_
 340-0,TO048,340,fallo,fallo,fare+lo,VERB+PRON,_,_,_,_
-340-0a,_,_,_,fal,fare,VERB,_,_,_,_
+340-0a,_,_,_,fa,fare,VERB,_,_,_,_
 340-0b,_,_,_,lo,lo,PRON,_,_,_,_
 340-1,TO048,340,tu.,tu,tu,PRON,_,_,Intonation=falling,_
 341-0,TO050,341,°ma,ma,ma,CCONJ,_,_,Volume=low,_
@@ -2161,7 +2161,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 357-0,TO050,357,vabbè,vabbè,vabbè,INTJ,_,_,_,_
 357-1,TO050,357,(.),(.),PAUSE,NVB,_,_,_,_
 357-2,TO050,357,fallo,fallo,fare+lo,VERB+PRON,_,_,_,_
-357-2a,_,_,_,fal,fare,VERB,_,_,_,_
+357-2a,_,_,_,fa,fare,VERB,_,_,_,_
 357-2b,_,_,_,lo,lo,PRON,_,_,_,_
 357-3,TO050,357,però,però,però,ADV,_,_,_,_
 357-4,TO050,357,più,più,più,ADV,_,_,_,_
@@ -2417,7 +2417,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 402-4,TO052,402,so,so,sapere,VERB,_,_,_,_
 402-5,TO052,402,perché,perché,perché,SCONJ,_,_,_,_
 402-6,TO052,402,ero,ero,essere,AUX,_,_,_,_
-402-7,TO052,402,convinto,convinto,convinto,VERB,_,_,_,_
+402-7,TO052,402,convinto,convinto,convincere,VERB,_,_,_,_
 402-8,TO052,402,che,che,che,SCONJ,_,_,_,_
 402-9,TO052,402,l',l',il,DET,_,_,Truncated=Yes,SpaceAfter=No
 402-10,TO052,402,avevo,avevo,avere,AUX,_,_,_,_
@@ -3498,7 +3498,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 532-9,TO052,532,persone,persone,persona,NOUN,_,_,_,_
 532-10,TO052,532,(.),(.),PAUSE,NVB,_,_,_,_
 532-11,TO052,532,a,a,a,ADP,_,_,_,_
-532-12,TO052,532,volte,volte,volte,NOUN,_,_,_,_
+532-12,TO052,532,volte,volte,volta,NOUN,_,_,_,_
 532-13,TO052,532,non,non,non,ADV,_,_,_,_
 532-14,TO052,532,capivano,capivano,capire,VERB,_,_,_,_
 532-15,TO052,532,>quello,quello,quello,PRON,_,_,_,_
@@ -3872,7 +3872,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 577-5,TO052,577,ho,ho,avere,AUX,_,_,_,_
 577-6,TO052,577,"pensato,",pensato,pensare,VERB,_,_,Intonation=weakly_rising,_
 578-0,TO052,578,cioè,cioè,cioè,CCONJ,_,_,_,_
-578-1,TO052,578,qual,qual,quale,PRON,_,_,_,_
+578-1,TO052,578,qual,qual,qual,PRON,_,_,_,_
 578-2,TO052,578,è,è,essere,AUX,_,_,_,_
 578-3,TO052,578,il,il,il,DET,_,_,_,_
 578-4,TO052,578,contrario,contrario,contrario,NOUN,_,_,_,_
@@ -4314,7 +4314,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 624-2,TO048,624,faccio,faccio,fare,VERB,_,_,_,_
 624-3,TO048,624,[male],male,male,ADV,_,_,_,_
 624-4,TO048,624,dimm[elo,dimmelo,dire+mi+lo,VERB+PRON+PRON,_,_,_,_
-624-4a,_,_,_,dim,dire,VERB,_,_,_,_
+624-4a,_,_,_,di,dire,VERB,_,_,_,_
 624-4b,_,_,_,me,mi,PRON,_,_,_,_
 624-4c,_,_,_,lo,lo,PRON,_,_,_,_
 624-5,TO048,624,che,che,che,SCONJ,_,_,_,_
@@ -5296,7 +5296,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 772-3,TO048,772,ti,ti,ti,PRON,_,_,_,_
 772-4,TO048,772,xx.,xx,x,X,_,_,Intonation=falling,_
 773-0,TO052,773,a,a,a,ADP,_,_,_,_
-773-1,TO052,773,"volte,",volte,volte,NOUN,_,_,Intonation=weakly_rising,_
+773-1,TO052,773,"volte,",volte,volta,NOUN,_,_,Intonation=weakly_rising,_
 774-0,TO048,774,complimenti,complimenti,complimento,NOUN,_,_,_,_
 774-1,TO048,774,a,a,a,ADP,_,_,_,_
 774-2,TO048,774,palate,palate,palata,NOUN,_,_,_,_
@@ -5317,13 +5317,13 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 778-3,TO052,778,riconsiderato,riconsiderato,riconsiderare,VERB,_,_,_,_
 778-4,TO052,778,"diciamo,",diciamo,dire,VERB,_,_,Intonation=weakly_rising,_
 779-0,TO050,779,a,a,a,ADP,_,_,_,_
-779-1,TO050,779,volte,volte,volte,NOUN,_,_,_,_
+779-1,TO050,779,volte,volte,volta,NOUN,_,_,_,_
 779-2,TO050,779,la,la,il,DET,_,_,_,_
 779-3,TO050,779,vi~,vi~,x,X,_,_,Interrupted=Yes,_
 779-4,TO050,779,la,la,il,DET,_,_,_,_
 779-5,TO050,779,mia,mia,mio,ADJ,_,_,_,_
 779-6,TO050,779,[a,a,a,ADP,_,_,_,_
-779-7,TO050,779,volte,volte,volte,NOUN,_,_,_,_
+779-7,TO050,779,volte,volte,volta,NOUN,_,_,_,_
 779-8,TO050,779,la,la,il,DET,_,_,_,_
 779-9,TO050,779,vita,vita,vita,NOUN,_,_,_,_
 779-10,TO050,779,mi],mi,mi,PRON,_,_,_,_
@@ -5334,7 +5334,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 779-15,TO050,779,((ride)),((ride)),NVB,NVB,_,_,_,_
 779-16,TO050,779,"per,",per,per,ADP,_,_,Intonation=weakly_rising,_
 780-0,TO052,780,[(a,a,a,ADP,_,_,_,_
-780-1,TO052,780,volte,volte,volte,NOUN,_,_,_,_
+780-1,TO052,780,volte,volte,volta,NOUN,_,_,_,_
 780-2,TO052,780,"penso,)]",penso,pensare,VERB,_,_,Intonation=weakly_rising,_
 781-0,TO048,781,per,per,per,ADP,_,_,_,_
 781-1,TO048,781,farti,farti,fare+ti,VERB+PRON,_,_,_,_
@@ -5411,7 +5411,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 793-1,TO048,793,capito,capito,capire,VERB,_,_,_,_
 793-2,TO048,793,ma,ma,ma,CCONJ,_,_,_,_
 793-3,TO048,793,fatti,fatti,fare+ti,VERB+PRON,_,_,_,_
-793-3a,_,_,_,fat,fare,VERB,_,_,_,_
+793-3a,_,_,_,fa,fare,VERB,_,_,_,_
 793-3b,_,_,_,ti,ti,PRON,_,_,_,_
 793-4,TO048,793,i,i,il,DET,_,_,_,_
 793-5,TO048,793,cazzi,cazzi,cazzo,NOUN,_,_,_,_
@@ -6138,7 +6138,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 936-9,TO048,936,[dico,dico,dire,VERB,_,_,_,_
 936-10,TO048,936,da,da,da,ADP,_,_,_,_
 936-11,TO048,936,vent',vent',venti,NUM,_,_,_,SpaceAfter=No
-936-15,TO,936,anni,anni,anno,NOUN,_,_,_,_
+936-15,TO048,936,anni,anni,anno,NOUN,_,_,_,_
 936-12,TO048,936,sì].,sì,sì,ADV,_,_,Intonation=falling,_
 937-0,TO050,937,[la,la,il,DET,_,_,_,_
 937-1,TO050,937,sindrome,sindrome,sindrome,NOUN,_,_,_,_
@@ -6325,7 +6325,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 961-0,TO048,961,[il,il,il,DET,_,_,_,_
 961-1,TO048,961,xxcci].,xxcci,xxccio,X,_,_,Intonation=falling,_
 962-0,TO050,962,[ci]oè,cioè,cioè,CCONJ,_,_,_,_
-962-1,TO050,962,qual,qual,quale,PRON,_,_,_,_
+962-1,TO050,962,qual,qual,qual,PRON,_,_,_,_
 962-2,TO050,962,era?,era,essere,AUX,_,_,Intonation=rising,_
 963-0,TO052,963,che,che,che,SCONJ,_,_,_,_
 963-1,TO052,963,sono,sono,essere,AUX,_,_,_,_
@@ -6389,7 +6389,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 970-4a,_,_,_,di,di,ADP,_,_,_,_
 970-4b,_,_,_,il,il,DET,_,_,_,_
 970-5,TO048,970,barbiere,barbiere,barbiere,NOUN,_,_,_,_
-970-6,TO048,970,cos',cos',cos',PRON,_,_,Truncated=Yes,SpaceAfter=No
+970-6,TO048,970,cos',cos',cosa,PRON,_,_,Truncated=Yes,SpaceAfter=No
 970-7,TO048,970,è?,è,essere,AUX,_,_,Intonation=rising,_
 971-0,TO052,971,"[e:::h],",eh,eh,INTJ,_,_,Intonation=weakly_rising,_
 972-0,TO050,972,[lav]inia,lavinia,Lavinia,PROPN,_,_,_,_
@@ -6410,7 +6410,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 975-4,TO052,975,devo,devo,dovere,AUX,_,_,_,_
 975-5,TO052,975,preparare].,preparare,preparare,VERB,_,_,Intonation=falling,_
 976-0,TO050,976,[xx,xx,x,X,_,_,_,_
-976-1,TO050,976,cos',cos',cos',PRON,_,_,Truncated=Yes,SpaceAfter=No
+976-1,TO050,976,cos',cos',cosa,PRON,_,_,Truncated=Yes,SpaceAfter=No
 976-2,TO050,976,è]?,è,essere,AUX,_,_,Intonation=rising,_
 977-0,TO052,977,x[xx],xxx,x,X,_,_,_,_
 978-0,TO048,978,[secondo],secondo,secondo,ADP,_,_,_,_
@@ -6530,7 +6530,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 999-8,TO052,999,la,la,la,PRON,_,_,_,_
 999-9,TO052,999,fa,fa,fare,VERB,_,_,_,_
 999-10,TO052,999,da,da,da,ADP,_,_,_,_
-999-11,TO052,999,sè.,sè,sè,PRON,_,_,Intonation=falling,_
+999-11,TO052,999,sé.,sé,sé,PRON,_,_,Intonation=falling,_
 1000-0,TO052,1000,il,il,il,DET,_,_,_,_
 1000-1,TO052,1000,barbiere,barbiere,barbiere,NOUN,_,_,_,_
 1000-2,TO052,1000,se,se,si,PRON,_,_,_,_
@@ -6555,7 +6555,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1003-11,TO052,1003,la,la,il,DET,_,_,_,_
 1003-12,TO052,1003,barba,barba,barba,NOUN,_,_,_,_
 1003-13,TO052,1003,da,da,da,ADP,_,_,_,_
-1003-14,TO052,1003,sè.,sè,sè,PRON,_,_,Intonation=falling,_
+1003-14,TO052,1003,sé.,sé,sé,PRON,_,_,Intonation=falling,_
 1004-0,TO052,1004,il,il,il,DET,_,_,_,_
 1004-1,TO052,1004,barbiere,barbiere,barbiere,NOUN,_,_,_,_
 1004-2,TO052,1004,a,a,a,ADP,_,_,_,_
@@ -6619,7 +6619,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1013-3,TO050,1013,la,la,la,PRON,_,_,_,_
 1013-4,TO050,1013,fa,fa,fare,VERB,_,_,_,_
 1013-5,TO050,1013,da,da,da,ADP,_,_,_,_
-1013-6,TO050,1013,sè,sè,sè,PRON,_,_,_,_
+1013-6,TO050,1013,sé,sé,sé,PRON,_,_,_,_
 1013-7,TO050,1013,prima,prima,prima,ADV,_,_,_,_
 1013-8,TO050,1013,che,che,che,SCONJ,_,_,_,_
 1013-9,TO050,1013,lui,lui,lui,PRON,_,_,_,_
@@ -6648,7 +6648,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1015-10,TO050,1015,la,la,la,PRON,_,_,_,_
 1015-11,TO050,1015,fa,fa,fare,VERB,_,_,_,_
 1015-12,TO050,1015,da,da,da,ADP,_,_,_,_
-1015-13,TO050,1015,sè,sè,sè,PRON,_,_,_,_
+1015-13,TO050,1015,sé,sé,sé,PRON,_,_,_,_
 1015-14,TO050,1015,quin]di,quindi,quindi,ADV,_,_,_,_
 1015-15,TO050,1015,(.),(.),PAUSE,NVB,_,_,_,_
 1015-16,TO050,1015,se,se,se,SCONJ,_,_,_,_
@@ -6657,7 +6657,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1015-19,TO050,1015,la,la,la,PRON,_,_,_,_
 1015-20,TO050,1015,fa,fa,fare,VERB,_,_,_,_
 1015-21,TO050,1015,da,da,da,ADP,_,_,_,_
-1015-22,TO050,1015,sè,sè,sè,PRON,_,_,_,_
+1015-22,TO050,1015,sé,sé,sé,PRON,_,_,_,_
 1015-23,TO050,1015,lui,lui,lui,PRON,_,_,_,_
 1015-24,TO050,1015,fa,fa,fare,VERB,_,_,_,_
 1015-25,TO050,1015,la,la,il,DET,_,_,_,_
@@ -6703,7 +6703,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1018-12,TO050,1018,la,la,la,PRON,_,_,_,_
 1018-13,TO050,1018,fa,fa,fare,VERB,_,_,_,_
 1018-14,TO050,1018,da,da,da,ADP,_,_,_,_
-1018-15,TO050,1018,sè].,sè,sè,PRON,_,_,Intonation=falling,_
+1018-15,TO050,1018,sé].,sé,sé,PRON,_,_,Intonation=falling,_
 1019-0,TO048,1019,[(infatti,infatti,infatti,ADV,_,_,_,_
 1019-1,TO048,1019,"è,)]",è,essere,AUX,_,_,Intonation=weakly_rising,_
 1020-0,TO052,1020,[no,no,no,ADV,_,_,_,_
@@ -6718,7 +6718,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1020-9,TO052,1020,la,la,la,PRON,_,_,_,_
 1020-10,TO052,1020,fa,fa,fare,VERB,_,_,_,_
 1020-11,TO052,1020,da,da,da,ADP,_,_,_,_
-1020-12,TO052,1020,sè].,sè,sè,PRON,_,_,Intonation=falling,_
+1020-12,TO052,1020,sé].,sé,sé,PRON,_,_,Intonation=falling,_
 1021-0,TO050,1021,però,però,però,ADV,_,_,_,_
 1021-1,TO050,1021,secondo,secondo,secondo,ADP,_,_,_,_
 1021-2,TO050,1021,me,me,me,PRON,_,_,_,_
@@ -6767,7 +6767,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1026-5,TO052,1026,veramen[te]?,veramente,veramente,ADV,_,_,Intonation=rising,_
 1027-0,TO048,1027,[ma],ma,ma,CCONJ,_,_,_,_
 1027-1,TO048,1027,scusa,scusa,scusare,VERB,_,_,_,_
-1027-2,TO048,1027,qual,qual,quale,PRON,_,_,_,_
+1027-2,TO048,1027,qual,qual,qual,PRON,_,_,_,_
 1027-3,TO048,1027,è,è,essere,AUX,_,_,_,_
 1027-4,TO048,1027,"i:l,",il,il,DET,_,_,Intonation=weakly_rising,_
 1028-0,TO048,1028,[ma,ma,ma,CCONJ,_,_,_,_
@@ -6780,7 +6780,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1029-1,TO052,1029,paradosso].,paradosso,paradosso,NOUN,_,_,Intonation=falling,_
 1030-0,TO048,1030,se,se,se,SCONJ,_,_,_,_
 1030-1,TO048,1030,[no,no,no,ADV,_,_,_,_
-1030-2,TO048,1030,qual,qual,quale,PRON,_,_,_,_
+1030-2,TO048,1030,qual,qual,qual,PRON,_,_,_,_
 1030-3,TO048,1030,è,è,essere,AUX,_,_,_,_
 1030-4,TO048,1030,xx,xx,x,X,_,_,_,_
 1030-5,TO048,1030,la],la,il,DET,_,_,_,_
@@ -6800,7 +6800,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1034-3,TO050,1034,la,la,la,PRON,_,_,_,_
 1034-4,TO050,1034,fa,fa,fare,VERB,_,_,_,_
 1034-5,TO050,1034,da,da,da,ADP,_,_,_,_
-1034-6,TO050,1034,sè.,sè,sè,PRON,_,_,Intonation=falling,_
+1034-6,TO050,1034,sé.,sé,sé,PRON,_,_,Intonation=falling,_
 1035-0,TO052,1035,sì.,sì,sì,ADV,_,_,Intonation=falling,_
 1036-0,TO050,1036,quando,quando,quando,SCONJ,_,_,_,_
 1036-1,TO050,1036,la,la,il,DET,_,_,_,_
@@ -6809,7 +6809,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1036-4,TO050,1036,la,la,la,PRON,_,_,_,_
 1036-5,TO050,1036,fa,fa,fare,VERB,_,_,_,_
 1036-6,TO050,1036,da,da,da,ADP,_,_,_,_
-1036-7,TO050,1036,sè?,sè,sè,PRON,_,_,Intonation=rising,_
+1036-7,TO050,1036,sé?,sé,sé,PRON,_,_,Intonation=rising,_
 1037-0,TO050,1037,cioè,cioè,cioè,CCONJ,_,_,_,_
 1037-1,TO050,1037,lui,lui,lui,PRON,_,_,_,_
 1037-2,TO050,1037,la,la,la,PRON,_,_,_,_
@@ -6831,7 +6831,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1038-14,TO050,1038,da,da,da,ADP,_,_,_,_
 1038-15,TO050,1038,"te,",te,te,PRON,_,_,Intonation=weakly_rising,_
 1038-16,TO050,1038,da,da,da,ADP,_,_,_,_
-1038-17,TO050,1038,sè,sè,sè,PRON,_,_,_,_
+1038-17,TO050,1038,sé,sé,sé,PRON,_,_,_,_
 1038-18,TO050,1038,come,come,come,ADV,_,_,_,_
 1038-19,TO050,1038,si,si,si,PRON,_,_,_,_
 1038-20,TO050,1038,dice.,dice,dire,VERB,_,_,Intonation=falling,_
@@ -7072,7 +7072,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1078-5a,_,_,_,di,di,ADP,_,_,_,_
 1078-5b,_,_,_,la,il,DET,_,_,_,_
 1078-6,TO052,1078,logica,logica,logica,NOUN,_,_,_,_
-1078-7,TO052,1078,"matematica,",matematica,matematica,ADJ,_,_,Intonation=weakly_rising,_
+1078-7,TO052,1078,"matematica,",matematica,matematico,ADJ,_,_,Intonation=weakly_rising,_
 1079-0,TO048,1079,((ride)),((ride)),NVB,NVB,_,_,_,_
 1080-0,TO050,1080,>sai,sai,sapere,VERB,_,_,_,_
 1080-1,TO050,1080,che,che,che,SCONJ,_,_,_,_
@@ -7524,7 +7524,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1175-2,TO048,1175,scri[t~],scrit~,x,X,_,_,Interrupted=Yes,_
 1176-0,TO052,1176,[c]azzo,cazzo,cazzo,NOUN,_,_,_,_
 1176-1,TO052,1176,falla,falla,fare+la,VERB+PRON,_,_,_,_
-1176-1a,_,_,_,fal,fare,VERB,_,_,_,_
+1176-1a,_,_,_,fa,fare,VERB,_,_,_,_
 1176-1b,_,_,_,la,la,PRON,_,_,_,_
 1176-2,TO052,1176,parlare.,parlare,parlare,VERB,_,_,Intonation=falling,_
 1177-0,TO048,1177,((ride)),((ride)),NVB,NVB,_,_,_,_
@@ -8854,7 +8854,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1401-8b,_,_,_,il,il,DET,_,_,_,_
 1401-9,TO052,1401,microfono.)°,microfono,microfono,NOUN,_,_,Intonation=falling|Volume=low,_
 1402-0,TO048,1402,che,che,che,SCONJ,_,_,_,_
-1402-1,TO048,1402,cos',cos',cos',PRON,_,_,Truncated=Yes,SpaceAfter=No
+1402-1,TO048,1402,cos',cos',cosa,PRON,_,_,Truncated=Yes,SpaceAfter=No
 1402-2,TO048,1402,è?,è,essere,AUX,_,_,Intonation=rising,_
 1403-0,TO048,1403,xx.,xx,x,X,_,_,Intonation=falling,_
 1404-0,TO052,1404,no,no,no,ADV,_,_,_,_
@@ -9617,7 +9617,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1493-18,TO052,1493,belli].,belli,bello,ADJ,_,_,Intonation=falling,_
 1494-0,TO048,1494,[sì].,sì,sì,ADV,_,_,Intonation=falling,_
 1495-0,TO048,1495,[sono,sono,essere,AUX,_,_,_,_
-1495-1,TO048,1495,bellissimi,bellissimi,belle,ADJ,_,_,_,_
+1495-1,TO048,1495,bellissimi,bellissimi,bello,ADJ,_,_,_,_
 1495-2,TO048,1495,so]no,sono,essere,AUX,_,_,_,_
 1495-3,TO048,1495,i,i,il,DET,_,_,_,_
 1495-4,TO048,1495,più,più,più,ADV,_,_,_,_
@@ -9929,7 +9929,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1530-6,TO052,1530,collana,collana,collana,NOUN,_,_,_,_
 1530-7,TO052,1530,di,di,di,ADP,_,_,_,_
 1530-8,TO052,1530,filosofia,filosofia,filosofia,NOUN,_,_,_,_
-1530-9,TO052,1530,°(cos',cos',cos',PRON,_,_,Truncated=Yes|Volume=low,SpaceAfter=No
+1530-9,TO052,1530,°(cos',cos',cosa,PRON,_,_,Truncated=Yes|Volume=low,SpaceAfter=No
 1530-10,TO052,1530,ha,ha,avere,AUX,_,_,Volume=low,_
 1530-11,TO052,1530,fatto)°?,fatto,fare,VERB,_,_,Intonation=rising|Volume=low,_
 1531-0,TO048,1531,>la,la,il,DET,_,_,_,_
@@ -10399,7 +10399,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1588-12,TO050,1588,"diciamo,",diciamo,dire,VERB,_,_,Intonation=weakly_rising,_
 1589-0,TO048,1589,[si,si,si,PRON,_,_,_,_
 1589-1,TO048,1589,era,era,essere,AUX,_,_,_,_
-1589-2,TO048,1589,persa,persa,persa,VERB,_,_,_,_
+1589-2,TO048,1589,persa,persa,perdere,VERB,_,_,_,_
 1589-3,TO048,1589,per,per,per,ADP,_,_,_,_
 1589-4,TO048,1589,stra~],stra~,x,X,_,_,Interrupted=Yes,_
 1590-0,TO052,1590,xxxxxx,xxxxxx,x,X,_,_,_,_
@@ -11007,7 +11007,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1664-17,TO048,1664,così,così,così,ADV,_,_,_,_
 1664-18,TO048,1664,[banali,banali,banale,ADJ,_,_,_,_
 1664-19,TO048,1664,a,a,a,ADP,_,_,_,_
-1664-20,TO048,1664,volte,volte,volte,NOUN,_,_,_,_
+1664-20,TO048,1664,volte,volte,volta,NOUN,_,_,_,_
 1664-21,TO048,1664,p]otrebbe,potrebbe,potere,AUX,_,_,_,_
 1664-22,TO048,1664,essere,essere,essere,AUX,_,_,_,_
 1664-23,TO048,1664,banalmente,banalmente,banalmente,ADV,_,_,_,_
@@ -11964,7 +11964,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1833-5,TO052,1833,è.,è,essere,AUX,_,_,Intonation=falling,_
 1834-0,TO048,1834,no.,no,no,ADV,_,_,Intonation=falling,_
 1835-0,TO052,1835,dammi,dammi,dare+mi,VERB+PRON,_,_,_,_
-1835-0a,_,_,_,dam,dare,VERB,_,_,_,_
+1835-0a,_,_,_,da,dare,VERB,_,_,_,_
 1835-0b,_,_,_,mi,mi,PRON,_,_,_,_
 1835-1,TO052,1835,il,il,il,DET,_,_,_,_
 1835-2,TO052,1835,[telefono].,telefono,telefono,NOUN,_,_,Intonation=falling,_
@@ -12166,10 +12166,10 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1866-3,TO050,1866,volte,volte,volta,NOUN,_,_,_,_
 1866-4,TO050,1866,xx,xx,x,X,_,_,_,_
 1866-5,TO050,1866,a,a,a,ADP,_,_,_,_
-1866-6,TO050,1866,volte,volte,volte,NOUN,_,_,_,_
+1866-6,TO050,1866,volte,volte,volta,NOUN,_,_,_,_
 1866-7,TO050,1866,ta[ntissimo,tantissimo,tanto,ADJ,_,_,_,_
 1866-8,TO050,1866,a,a,a,ADP,_,_,_,_
-1866-9,TO050,1866,volte,volte,volte,NOUN,_,_,_,_
+1866-9,TO050,1866,volte,volte,volta,NOUN,_,_,_,_
 1866-10,TO050,1866,no]?,no,no,ADV,_,_,Intonation=rising,_
 1867-0,TO048,1867,[ah,ah,ah,INTJ,_,_,_,_
 1867-1,TO048,1867,quello,quello,quello,PRON,_,_,_,_
@@ -12651,7 +12651,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1933-19,TO048,1933,diffiicile,diffiicile,diffiicle,ADJ,_,_,_,_
 1933-20,TO048,1933,capire.,capire,capire,VERB,_,_,Intonation=falling,_
 1934-0,TO048,1934,questa,questa,questo,DET,_,_,_,_
-1934-1,TO048,1934,cosa,cosa,coso,NOUN,_,_,_,_
+1934-1,TO048,1934,cosa,cosa,cosa,NOUN,_,_,_,_
 1934-2,TO048,1934,perché,perché,perché,SCONJ,_,_,_,_
 1934-3,TO048,1934,bom,bom,bom,INTJ,_,_,_,_
 1934-4,TO048,1934,"però,",però,però,ADV,_,_,Intonation=weakly_rising,_
@@ -12991,7 +12991,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1987-9,TO052,1987,a,a,a,ADP,_,_,_,_
 1987-10,TO052,1987,vedere,vedere,vedere,VERB,_,_,_,_
 1987-11,TO052,1987,a,a,a,ADP,_,_,_,_
-1987-12,TO052,1987,volte,volte,volte,NOUN,_,_,_,_
+1987-12,TO052,1987,volte,volte,volta,NOUN,_,_,_,_
 1987-13,TO052,1987,eh,eh,eh,INTJ,_,_,_,_
 1987-14,TO052,1987,il,il,il,DET,_,_,_,_
 1987-15,TO052,1987,profilo,profilo,profilo,NOUN,_,_,_,_

@@ -104,7 +104,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 6-22,BO093,6,a,a,a,ADP,_,_,_,_
 6-23,BO093,6,parlare,parlare,parlare,VERB,_,_,_,_
 7-0,BO093,7,delle,delle,di+il,ADP+DET,_,_,_,_
-7-0a,_,_,_,de,di,ADP,_,_,_,_
+7-0a,_,_,_,di,di,ADP,_,_,_,_
 7-0b,_,_,_,le,il,DET,_,_,_,_
 7-1,BO093,7,dei,dei,di+il,ADP+DET,_,_,_,_
 7-1a,_,_,_,di,di,ADP,_,_,_,_
@@ -362,7 +362,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 22-6a,_,_,_,di,di,ADP,_,_,_,_
 22-6b,_,_,_,l',il,DET,_,_,_,_
 22-7,BO093,22,ics,ics,ics,NOUN,_,_,_,_
-22-28,_,_,fasi,fasi,fase,NOUN,_,_,_,_
+22-28,BO093,22,fasi,fasi,fase,NOUN,_,_,_,_
 22-8,BO093,22,dell',dell',di+il,ADP+DET,_,_,_,SpaceAfter=No
 22-8a,_,_,_,di,di,ADP,_,_,_,_
 22-8b,_,_,_,l',il,DET,_,_,_,_
@@ -628,7 +628,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 41-14,BO093,41,molti,molti,molto,ADJ,_,_,_,_
 41-15,BO093,41,sforzi,sforzi,sforzo,NOUN,_,_,_,_
 42-0,BO093,42,eh,eh,eh,INTJ,_,_,_,_
-42-11,_,_,per,per,per,ADP,_,_,_,_
+42-11,BO093,42,per,per,per,ADP,_,_,_,_
 42-1,BO093,42,studiare,studiare,studiare,VERB,_,_,_,_
 42-2,BO093,42,comprendere,comprendere,comprendere,VERB,_,_,_,_
 42-3,BO093,42,avere,avere,avere,VERB,_,_,_,_
@@ -645,7 +645,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 43-1,BO093,43,quindi,quindi,quindi,ADV,_,_,_,_
 43-2,BO093,43,ovviamente,ovviamente,ovviamente,ADV,_,_,_,_
 43-3,BO093,43,eh,eh,eh,INTJ,_,_,_,_
-43-14,_,_,possono,possono,potere,AUX,_,_,_,_
+43-14,BO093,43,possono,possono,potere,AUX,_,_,_,_
 43-4,BO093,43,essere,essere,essere,AUX,_,_,_,_
 43-5,BO093,43,un,un,uno,DET,_,_,_,_
 43-6,BO093,43,ambito,ambito,ambito,NOUN,_,_,_,_
@@ -888,7 +888,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 55-17,BO093,55,demenze,demenze,demenza,NOUN,_,_,_,_
 55-18,BO093,55,"frontotemporali,",frontotemporali,frontotemporale,ADJ,_,_,_,_
 56-0,BO093,56,eh,eh,eh,INTJ,_,_,_,_
-56-9,_,_,rientrano,rientrano,rientrare,VERB,_,_,_,_
+56-9,BO093,56,rientrano,rientrano,rientrare,VERB,_,_,_,_
 56-1,BO093,56,anche,anche,anche,ADV,_,_,_,_
 56-2,BO093,56,le,le,il,DET,_,_,_,_
 56-3,BO093,56,demenze,demenze,demenza,NOUN,_,_,_,_
@@ -916,7 +916,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 58-4,BO093,58,la,la,il,DET,_,_,_,_
 58-5,BO093,58,corea,corea,corea,NOUN,_,_,_,_
 58-6,BO093,58,di,di,di,ADP,_,_,_,_
-58-7,BO093,58,huntington,huntington,Huntington,NOUN,_,_,_,_
+58-7,BO093,58,huntington,huntington,Huntington,PROPN,_,_,_,_
 58-8,BO093,58,e,e,e,CCONJ,_,_,_,_
 58-9,BO093,58,la,la,il,DET,_,_,_,_
 58-10,BO093,58,le,le,il,DET,_,_,_,_
@@ -962,7 +962,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 62-6,BO093,62,xxxte,xxxte,xxxta,NOUN,_,_,_,_
 63-0,BO093,63,allora,allora,allora,ADV,_,_,_,_
 64-0,BO093,64,eh,eh,eh,INTJ,_,_,_,_
-64-1,_,_,"ovviamente,",ovviamente,ovviamente,ADV,_,_,_,_
+64-1,BO093,64,"ovviamente,",ovviamente,ovviamente,ADV,_,_,_,_
 65-0,BO093,65,quando,quando,quando,SCONJ,_,_,_,_
 65-1,BO093,65,si,si,si,PRON,_,_,_,_
 65-2,BO093,65,considerano,considerano,considerare,VERB,_,_,_,_
@@ -1056,7 +1056,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 69-2,BO093,69,nel,nel,in+il,ADP+DET,_,_,_,_
 69-2a,_,_,_,in,in,ADP,_,_,_,_
 69-2b,_,_,_,il,il,DET,_,_,_,_
-69-3,BO093,69,parkinson,parkinson,parkinson,NOUN,_,_,_,_
+69-3,BO093,69,parkinson,parkinson,Parkinson,PROPN,_,_,_,_
 69-4,BO093,69,associamo,associamo,associare,VERB,_,_,_,_
 69-5,BO093,69,la,la,il,DET,_,_,_,_
 69-6,BO093,69,malattia,malattia,malattia,NOUN,_,_,_,_
@@ -1138,7 +1138,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 78-1,BO093,78,il,il,il,DET,_,_,_,_
 78-2,BO093,78,morbo,morbo,morbo,NOUN,_,_,_,_
 78-3,BO093,78,di,di,di,ADP,_,_,_,_
-78-4,BO093,78,parkinson,parkinson,Parkinson,NOUN,_,_,_,_
+78-4,BO093,78,parkinson,parkinson,Parkinson,PROPN,_,_,_,_
 78-5,BO093,78,in,in,in,ADP,_,_,_,_
 78-6,BO093,78,una,una,uno,DET,_,_,_,_
 78-7,BO093,78,grande,grande,grande,ADJ,_,_,_,_
@@ -1152,7 +1152,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 78-15,BO093,78,"demenza,",demenza,demenza,NOUN,_,_,_,_
 79-0,BO093,79,a::,a,a,ADP,_,_,_,_
 79-1,BO093,79,da,da,da,ADP,_,_,_,_
-79-2,BO093,79,parkinson.,parkinson,parkinson,NOUN,_,_,_,_
+79-2,BO093,79,parkinson.,parkinson,Parkinson,PROPN,_,_,_,_
 80-0,BO093,80,e,e,e,CCONJ,_,_,_,_
 80-1,BO093,80,per,per,per,ADP,_,_,_,_
 80-2,BO093,80,non,non,non,ADV,_,_,_,_
@@ -1677,9 +1677,9 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 126-8,BO093,126,"genetica,",genetica,genetico,ADJ,_,_,_,_
 127-0,BO093,127,però,però,però,ADV,_,_,_,_
 127-1,BO093,127,eh,eh,eh,INTJ,_,_,_,_
-127-7,_,_,ovviamente,ovviamente,ovviamente,ADV,_,_,_,_
+127-7,BO093,127,ovviamente,ovviamente,ovviamente,ADV,_,_,_,_
 127-2,BO093,127,ci,ci,ci,PRON,_,_,_,_
-127-8,_,_,può,può,potere,AUX,_,_,_,_
+127-8,BO093,127,può,può,potere,AUX,_,_,_,_
 127-3,BO093,127,essere,essere,essere,AUX,_,_,_,_
 127-4,BO093,127,una,una,uno,DET,_,_,_,_
 127-5,BO093,127,predisposizione,predisposizione,predisposizione,NOUN,_,_,_,_
@@ -1753,7 +1753,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 133-2,BO093,133,il,il,il,DET,_,_,_,_
 133-3,BO093,133,morbo,morbo,morbo,NOUN,_,_,_,_
 133-4,BO093,133,di,di,di,ADP,_,_,_,_
-133-5,BO093,133,huntington,huntington,Huntington,NOUN,_,_,_,_
+133-5,BO093,133,huntington,huntington,Huntington,PROPN,_,_,_,_
 133-6,BO093,133,che,che,che,PRON,_,_,_,_
 133-7,BO093,133,invece,invece,invece,ADV,_,_,_,_
 133-8,BO093,133,e,e,e,CCONJ,_,_,_,_
@@ -1786,7 +1786,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 135-4,BO093,135,massima,massima,massima,NOUN,_,_,_,_
 135-5,BO093,135,la,la,il,DET,_,_,_,_
 135-6,BO093,135,causa,causa,causa,NOUN,_,_,_,_
-135-20,_,_,genetica,genetica,genetico,ADJ,_,_,_,_
+135-20,BO093,135,genetica,genetica,genetico,ADJ,_,_,_,_
 135-7,BO093,135,rappresenta,rappresenta,rappresentare,VERB,_,_,_,_
 135-8,BO093,135,una,una,uno,DET,_,_,_,_
 135-9,BO093,135,percentuale,percentuale,percentuale,NOUN,_,_,_,_
@@ -1983,7 +1983,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 148-5,BO093,148,pathway,pathway,pathway,NOUN,_,_,_,_
 148-6,BO093,148,di,di,di,ADP,_,_,_,_
 148-7,BO093,148,degradazione,degradazione,degradazione,NOUN,_,_,_,_
-148-10,_,_,di,di,di,ADP,_,_,_,_
+148-10,BO093,148,di,di,di,ADP,_,_,_,_
 148-8,BO093,148,queste,queste,questo,DET,_,_,_,_
 148-9,BO093,148,proteine.,proteine,proteina,NOUN,_,_,_,_
 149-0,BO093,149,quindi,quindi,quindi,ADV,_,_,_,_
@@ -2033,11 +2033,11 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 153-3,BO093,153,se,se,se,SCONJ,_,_,_,_
 153-4,BO093,153,dobbiamo,dobbiamo,dovere,AUX,_,_,_,_
 153-5,BO093,153,stabilire,stabilire,stabilire,VERB,_,_,_,_
-153-6,BO093,153,qual,qual,quale,PRON,_,_,_,_
+153-6,BO093,153,qual,qual,qual,PRON,_,_,_,_
 153-7,BO093,153,è,è,essere,AUX,_,_,_,_
 153-8,BO093,153,l',l',il,DET,_,_,_,SpaceAfter=No
 153-9,BO093,153,uovo,uovo,uovo,NOUN,_,_,_,_
-153-10,BO093,153,qual,qual,quale,PRON,_,_,_,_
+153-10,BO093,153,qual,qual,qual,PRON,_,_,_,_
 153-11,BO093,153,è,è,essere,AUX,_,_,_,_
 153-12,BO093,153,la,la,il,DET,_,_,_,_
 153-13,BO093,153,"gallina,",gallina,gallina,NOUN,_,_,_,_
@@ -2059,7 +2059,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 157-2,BO093,157,di,di,di,ADP,_,_,_,_
 157-3,BO093,157,un,un,uno,DET,_,_,_,_
 157-4,BO093,157,aggregato,aggregato,aggregato,NOUN,_,_,_,_
-157-5,_,_,determini,determini,determinare,VERB,_,_,_,_
+157-5,BO093,157,determini,determini,determinare,VERB,_,_,_,_
 158-0,BO093,158,la,la,il,DET,_,_,_,_
 159-0,BO093,159,e::h,eh,eh,INTJ,_,_,_,_
 159-1,BO093,159,l',l',il,DET,_,_,_,SpaceAfter=No
@@ -2435,7 +2435,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 199-10,BO093,199,aggregati,aggregati,aggregato,NOUN,_,_,_,_
 199-11,BO093,199,proteici.,proteici,proteico,ADJ,_,_,_,_
 200-0,BO093,200,e::hm,ehm,ehm,INTJ,_,_,_,_
-201-0,BO093,201,qual,qual,quale,PRON,_,_,_,_
+201-0,BO093,201,qual,qual,qual,PRON,_,_,_,_
 201-1,BO093,201,è,è,essere,AUX,_,_,_,_
 201-2,BO093,201,la,la,il,DET,_,_,_,_
 201-3,BO093,201,differenza,differenza,differenza,NOUN,_,_,_,_
@@ -2484,7 +2484,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 207-4,BO093,207,neurofibrillari,neurofibrillari,neurofibrillare,ADJ,_,_,_,_
 207-5,BO093,207,di,di,di,ADP,_,_,_,_
 207-6,BO093,207,proteina,proteina,proteina,NOUN,_,_,_,_
-207-7,BO093,207,tau,tau,tau,X,_,_,_,_
+207-7,BO093,207,tau,tau,tau,NOUN,_,_,_,_
 207-8,BO093,207,"iperfosforilata,",iperfosforilata,iperfosforilata,ADJ,_,_,_,_
 208-0,BO093,208,che,che,che,PRON,_,_,_,_
 208-1,BO093,208,sono,sono,essere,AUX,_,_,_,_
@@ -2580,7 +2580,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 216-24,BO093,216,alfasinucleina.,alfasinucleina,alfasinucleina,NOUN,_,_,_,_
 217-0,BO093,217,principalmente,principalmente,principalmente,ADV,_,_,_,_
 217-1,BO093,217,il,il,il,DET,_,_,_,_
-217-2,BO093,217,"parkinson,",parkinson,parkinson,NOUN,_,_,_,_
+217-2,BO093,217,"parkinson,",parkinson,Parkinson,PROPN,_,_,_,_
 218-0,BO093,218,ma,ma,ma,CCONJ,_,_,_,_
 218-1,BO093,218,anche,anche,anche,ADV,_,_,_,_
 218-2,BO093,218,e::h,eh,eh,INTJ,_,_,_,_
@@ -2620,7 +2620,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 222-5,BO093,222,poliglutammina,poliglutammina,poliglutammina,NOUN,_,_,_,_
 222-6,BO093,222,come,come,come,ADP,_,_,_,_
 222-7,BO093,222,l',l',il,DET,_,_,_,SpaceAfter=No
-222-8,BO093,222,huntington,huntington,huntington,NOUN,_,_,_,_
+222-8,BO093,222,huntington,huntington,Huntington,PROPN,_,_,_,_
 222-9,BO093,222,abbiamo,abbiamo,avere,VERB,_,_,_,_
 222-10,BO093,222,degli,degli,di+il,ADP+DET,_,_,_,_
 222-10a,_,_,_,di,di,ADP,_,_,_,_
@@ -2973,12 +2973,12 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 254-6,BO093,254,conformazione,conformazione,conformazione,NOUN,_,_,_,_
 254-7,BO093,254,a,a,a,ADP,_,_,_,_
 254-8,BO093,254,foglietto,foglietto,foglietto,NOUN,_,_,_,_
-254-9,BO093,254,"beta,",beta,beta,X,_,_,_,_
+254-9,BO093,254,"beta,",beta,beta,NOUN,_,_,_,_
 255-0,BO093,255,questa,questa,questo,DET,_,_,_,_
 255-1,BO093,255,conformazione,conformazione,conformazione,NOUN,_,_,_,_
 255-2,BO093,255,a,a,a,ADP,_,_,_,_
 255-3,BO093,255,foglietto,foglietto,foglietto,NOUN,_,_,_,_
-255-4,BO093,255,"beta,",beta,beta,X,_,_,_,_
+255-4,BO093,255,"beta,",beta,beta,NOUN,_,_,_,_
 256-0,BO093,256,tende,tende,tendere,VERB,_,_,_,_
 256-1,BO093,256,a,a,a,ADP,_,_,_,_
 256-2,BO093,256,dare,dare,dare,VERB,_,_,_,_
@@ -2995,7 +2995,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 258-1,BO093,258,quindi,quindi,quindi,ADV,_,_,_,_
 258-2,BO093,258,si,si,si,PRON,_,_,_,_
 258-3,BO093,258,eh,eh,eh,INTJ,_,_,_,_
-258-11,_,_,legano,legano,legare,VERB,_,_,_,_
+258-11,BO093,258,legano,legano,legare,VERB,_,_,_,_
 258-4,BO093,258,fra,fra,fra,ADP,_,_,_,_
 258-5,BO093,258,di,di,di,ADP,_,_,_,_
 258-6,BO093,258,loro,loro,loro,PRON,_,_,_,_
@@ -3010,7 +3010,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 260-0,BO093,260,e::hm,ehm,ehm,INTJ,_,_,_,_
 260-1,BO093,260,il,il,il,DET,_,_,_,_
 260-2,BO093,260,foglietto,foglietto,foglietto,NOUN,_,_,_,_
-260-3,BO093,260,beta,beta,beta,X,_,_,_,_
+260-3,BO093,260,beta,beta,beta,NOUN,_,_,_,_
 260-4,BO093,260,non,non,non,ADV,_,_,_,_
 260-5,BO093,260,piace,piace,piacere,VERB,_,_,_,_
 260-6,BO093,260,tanto,tanto,tanto,ADV,_,_,_,_
@@ -3051,7 +3051,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 262-8,BO093,262,conformazione,conformazione,conformazione,NOUN,_,_,_,_
 262-9,BO093,262,a,a,a,ADP,_,_,_,_
 262-10,BO093,262,foglietto,foglietto,foglietto,NOUN,_,_,_,_
-262-11,BO093,262,beta,beta,beta,X,_,_,_,_
+262-11,BO093,262,beta,beta,beta,NOUN,_,_,_,_
 262-12,BO093,262,tendono,tendono,tendere,VERB,_,_,_,_
 262-13,BO093,262,"a,",a,a,ADP,_,_,_,_
 263-0,BO093,263,come,come,come,SCONJ,_,_,_,_
@@ -3626,7 +3626,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 316-9,BO093,316,folding,folding,folding,NOUN,_,_,_,_
 316-10,BO093,316,a:,a,a,ADP,_,_,_,_
 316-11,BO093,316,foglietto,foglietto,foglietto,NOUN,_,_,_,_
-316-12,BO093,316,"beta,",beta,beta,X,_,_,_,_
+316-12,BO093,316,"beta,",beta,beta,NOUN,_,_,_,_
 317-0,BO093,317,in,in,in,ADP,_,_,_,_
 317-1,BO093,317,proteine,proteine,proteina,NOUN,_,_,_,_
 317-2,BO093,317,che,che,che,PRON,_,_,_,_
@@ -3661,7 +3661,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 321-3b,_,_,_,l',il,DET,_,_,_,_
 321-4,BO093,321,altra.,altra,altro,PRON,_,_,_,_
 322-0,BO093,322,ma,ma,ma,CCONJ,_,_,_,_
-322-1,BO093,322,qual,qual,quale,PRON,_,_,_,_
+322-1,BO093,322,qual,qual,qual,PRON,_,_,_,_
 322-2,BO093,322,è,è,essere,AUX,_,_,_,_
 322-3,BO093,322,il,il,il,DET,_,_,_,_
 322-4,BO093,322,problema?,problema,problema,NOUN,_,_,_,_
@@ -3694,7 +3694,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 325-8,BO093,325,folding,folding,folding,NOUN,_,_,_,_
 325-9,BO093,325,a,a,a,ADP,_,_,_,_
 325-10,BO093,325,foglietto,foglietto,foglietto,NOUN,_,_,_,_
-325-11,BO093,325,beta,beta,beta,X,_,_,_,_
+325-11,BO093,325,beta,beta,beta,NOUN,_,_,_,_
 325-12,BO093,325,poi,poi,poi,ADV,_,_,_,_
 325-13,BO093,325,tendono,tendono,tendere,VERB,_,_,_,_
 325-14,BO093,325,ad,ad,a,ADP,_,_,_,_
@@ -3717,7 +3717,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 326-7,BO093,326,patogeni,patogeni,patogeno,NOUN,_,_,_,_
 326-8,BO093,326,di,di,di,ADP,_,_,_,_
 326-9,BO093,326,natura,natura,natura,NOUN,_,_,_,_
-326-10,BO093,326,proteica.,proteica,proteica,ADJ,_,_,_,_
+326-10,BO093,326,proteica.,proteica,proteico,ADJ,_,_,_,_
 327-0,BO093,327,e::h,eh,eh,INTJ,_,_,_,_
 327-1,BO093,327,sono,sono,essere,AUX,_,_,_,_
 327-2,BO093,327,stati,stati,essere,AUX,_,_,_,_
@@ -3783,7 +3783,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 331-3,BO093,331,totalmente,totalmente,totalmente,ADV,_,_,_,_
 331-4,BO093,331,a,a,a,ADP,_,_,_,_
 331-5,BO093,331,foglietto,foglietto,foglietto,NOUN,_,_,_,_
-331-6,BO093,331,beta.,beta,beta,X,_,_,_,_
+331-6,BO093,331,beta.,beta,beta,NOUN,_,_,_,_
 332-0,BO093,332,ora,ora,ora,ADV,_,_,_,_
 332-1,BO093,332,eh,eh,eh,INTJ,_,_,_,_
 332-2,BO093,332,in,in,in,ADP,_,_,_,_
@@ -3804,7 +3804,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 332-17,BO093,332,alfasinucleina,alfasinucleina,alfasinucleina,NOUN,_,_,_,_
 332-18,BO093,332,per,per,per,ADP,_,_,_,_
 332-19,BO093,332,il,il,il,DET,_,_,_,_
-332-20,BO093,332,"parkinson,",parkinson,parkinson,NOUN,_,_,_,_
+332-20,BO093,332,"parkinson,",parkinson,Parkinson,PROPN,_,_,_,_
 332-21,BO093,332,il,il,il,DET,_,_,_,_
 332-22,BO093,332,tidipi,tidipi,TDP,NOUN,NormForm=tdp,_,_,_
 332-25,BO093,332,quarantatré,quarantatré,quarantatré,NUM,_,_,_,_
@@ -3823,7 +3823,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 333-2,BO093,333,struttura,struttura,struttura,NOUN,_,_,_,_
 333-3,BO093,333,a,a,a,ADP,_,_,_,_
 333-4,BO093,333,foglietto,foglietto,foglietto,NOUN,_,_,_,_
-333-5,BO093,333,beta,beta,beta,X,_,_,_,_
+333-5,BO093,333,beta,beta,beta,NOUN,_,_,_,_
 333-6,BO093,333,tendono,tendono,tendere,VERB,_,_,_,_
 333-7,BO093,333,a,a,a,ADP,_,_,_,_
 333-8,BO093,333,diventare,diventare,diventare,VERB,_,_,_,_
@@ -3924,7 +3924,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 338-8,BO093,338,alfasinucleina,alfasinucleina,alfasinucleina,NOUN,_,_,_,_
 338-9,BO093,338,la,la,il,DET,_,_,_,_
 338-10,BO093,338,proteina,proteina,proteina,NOUN,_,_,_,_
-338-11,BO093,338,tau,tau,tau,X,_,_,_,_
+338-11,BO093,338,tau,tau,tau,NOUN,_,_,_,_
 338-12,BO093,338,e,e,e,CCONJ,_,_,_,_
 338-13,BO093,338,più,più,più,ADV,_,_,_,_
 338-14,BO093,338,recentemente,recentemente,recentemente,ADV,_,_,_,_
@@ -4288,7 +4288,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 370-5,BO093,370,stiamo,stiamo,stare,AUX,_,_,_,_
 370-6,BO093,370,parlando,parlando,parlare,VERB,_,_,_,_
 370-7,BO093,370,di,di,di,ADP,_,_,_,_
-370-8,BO093,370,tutti,tutti,tutti,DET,_,_,_,_
+370-8,BO093,370,tutti,tutti,tutto,DET,_,_,_,_
 370-9,BO093,370,meccanismi,meccanismi,meccanismo,NOUN,_,_,_,_
 370-10,BO093,370,come,come,come,SCONJ,_,_,_,_
 370-11,BO093,370,dire,dire,dire,VERB,_,_,_,_
@@ -4757,7 +4757,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 404-11,BO093,404,quanto,quanto,quanto,PRON,_,_,_,_
 404-12,BO093,404,riguarda,riguarda,riguardare,VERB,_,_,_,_
 404-13,BO093,404,il,il,il,DET,_,_,_,_
-404-14,BO093,404,parkinson,parkinson,parkinson,NOUN,_,_,_,_
+404-14,BO093,404,parkinson,parkinson,Parkinson,PROPN,_,_,_,_
 404-15,BO093,404,gli,gli,il,DET,_,_,_,_
 404-16,BO093,404,inibitori,inibitori,inibitore,NOUN,_,_,_,_
 404-17,BO093,404,ad,ad,a,ADP,_,_,_,_
@@ -4775,14 +4775,14 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 404-25,BO093,404,"mitocondriale,",mitocondriale,mitocondriale,ADJ,_,_,_,_
 405-0,BO093,405,provocano,provocano,provocare,VERB,_,_,_,_
 405-1,BO093,405,il,il,il,DET,_,_,_,_
-405-2,BO093,405,parkinson,parkinson,parkinson,NOUN,_,_,_,_
+405-2,BO093,405,parkinson,parkinson,Parkinson,PROPN,_,_,_,_
 405-3,BO093,405,familiare,familiare,familiare,ADJ,_,_,_,_
 405-4,BO093,405,e,e,e,CCONJ,_,_,_,_
 405-5,BO093,405,questo,questo,questo,PRON,_,_,_,_
 405-6,BO093,405,del,del,di+il,ADP+DET,_,_,_,_
 405-6a,_,_,_,di,di,ADP,_,_,_,_
 405-6b,_,_,_,il,il,DET,_,_,_,_
-405-7,BO093,405,parkinson,parkinson,parkinson,NOUN,_,_,_,_
+405-7,BO093,405,parkinson,parkinson,Parkinson,PROPN,_,_,_,_
 405-8,BO093,405,scusa~,scusa~,x,X,_,_,_,_
 405-9,BO093,405,"sporadico,",sporadico,sporadico,ADJ,_,_,_,_
 406-0,BO093,406,eh,eh,eh,INTJ,_,_,_,_
@@ -4838,8 +4838,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 409-7,BO093,409,un',un',uno,DET,_,_,_,SpaceAfter=No
 409-8,BO093,409,incidenza,incidenza,incidenza,NOUN,_,_,_,_
 409-9,BO093,409,elevatissima,elevatissima,elevato,ADJ,_,_,_,_
-409-11,_,_,di,di,di,ADP,_,_,_,_
-409-10,BO093,409,"parkinson,",parkinson,parkinson,NOUN,_,_,_,_
+409-11,BO093,409,di,di,di,ADP,_,_,_,_
+409-10,BO093,409,"parkinson,",parkinson,Parkinson,PROPN,_,_,_,_
 410-0,BO093,410,ed,ed,e,CCONJ,_,_,_,_
 410-1,BO093,410,è,è,essere,AUX,_,_,_,_
 410-2,BO093,410,stata,stata,essere,AUX,_,_,_,_
@@ -4886,7 +4886,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 411-11,BO093,411,modelli,modelli,modello,NOUN,_,_,_,_
 411-12,BO093,411,farmacologici,farmacologici,farmacologico,ADJ,_,_,_,_
 411-13,BO093,411,di,di,di,ADP,_,_,_,_
-411-14,BO093,411,parkinson.,parkinson,parkinson,NOUN,_,_,_,_
+411-14,BO093,411,parkinson.,parkinson,Parkinson,PROPN,_,_,_,_
 412-0,BO093,412,proprio,proprio,proprio,ADV,_,_,_,_
 412-1,BO093,412,perché,perché,perché,SCONJ,_,_,_,_
 412-2,BO093,412,c',c',ci,PRON,_,_,_,SpaceAfter=No
@@ -4906,7 +4906,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 413-8,BO093,413,nel,nel,in+il,ADP+DET,_,_,_,_
 413-8a,_,_,_,in,in,ADP,_,_,_,_
 413-8b,_,_,_,il,il,DET,_,_,_,_
-413-9,BO093,413,"parkinson,",parkinson,parkinson,NOUN,_,_,_,_
+413-9,BO093,413,"parkinson,",parkinson,Parkinson,PROPN,_,_,_,_
 414-0,BO093,414,nelle,nelle,in+il,ADP+DET,_,_,_,_
 414-0a,_,_,_,in,in,ADP,_,_,_,_
 414-0b,_,_,_,le,il,DET,_,_,_,_
@@ -4916,7 +4916,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 414-4,BO093,414,forme,forme,forma,NOUN,_,_,_,_
 414-5,BO093,414,genetiche,genetiche,genetico,ADJ,_,_,_,_
 414-6,BO093,414,di,di,di,ADP,_,_,_,_
-414-7,BO093,414,parkinson,parkinson,parkinson,NOUN,_,_,_,_
+414-7,BO093,414,parkinson,parkinson,Parkinson,PROPN,_,_,_,_
 414-8,BO093,414,molte,molte,molto,PRON,_,_,_,_
 414-9,BO093,414,di,di,di,ADP,_,_,_,_
 414-10,BO093,414,queste,queste,questo,PRON,_,_,_,_
@@ -4942,7 +4942,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 415-6,BO093,415,specialmente,specialmente,specialmente,ADV,_,_,_,_
 415-7,BO093,415,per,per,per,ADP,_,_,_,_
 415-8,BO093,415,il,il,il,DET,_,_,_,_
-415-9,BO093,415,parkinson,parkinson,parkinson,NOUN,_,_,_,_
+415-9,BO093,415,parkinson,parkinson,Parkinson,PROPN,_,_,_,_
 415-10,BO093,415,ma,ma,ma,CCONJ,_,_,_,_
 415-11,BO093,415,anche,anche,anche,ADV,_,_,_,_
 415-12,BO093,415,per,per,per,ADP,_,_,_,_
@@ -5233,7 +5233,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 431-0,BO093,431,che,che,che,PRON,_,_,_,_
 431-1,BO093,431,sono,sono,essere,AUX,_,_,_,_
 431-2,BO093,431,l',l',il,DET,_,_,_,SpaceAfter=No
-431-3,BO093,431,huntington,huntington,huntington,NOUN,_,_,_,_
+431-3,BO093,431,huntington,huntington,Huntington,PROPN,_,_,_,_
 431-4,BO093,431,e,e,e,CCONJ,_,_,_,_
 431-5,BO093,431,le,le,il,DET,_,_,_,_
 431-6,BO093,431,demenze:,demenze,demenza,NOUN,_,_,_,_
@@ -5241,7 +5241,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 432-0a,_,_,_,scusate,scusare,VERB,_,_,_,_
 432-0b,_,_,_,mi,mi,PRON,_,_,_,_
 432-1,BO093,432,l',l',il,DET,_,_,_,SpaceAfter=No
-432-2,BO093,432,huntington,huntington,huntington,NOUN,_,_,_,_
+432-2,BO093,432,huntington,huntington,Huntington,PROPN,_,_,_,_
 432-3,BO093,432,l',l',il,DET,_,_,_,SpaceAfter=No
 432-4,BO093,432,alzheimer,alzheimer,alzheimer,NOUN,_,_,_,_
 432-5,BO093,432,e,e,e,CCONJ,_,_,_,_
@@ -5252,13 +5252,13 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 432-10,BO093,432,aggregati,aggregati,aggregato,NOUN,_,_,_,_
 432-11,BO093,432,di,di,di,ADP,_,_,_,_
 432-12,BO093,432,proteina,proteina,proteina,NOUN,_,_,_,_
-432-13,BO093,432,"tau,",tau,tau,X,_,_,_,_
+432-13,BO093,432,"tau,",tau,tau,NOUN,_,_,_,_
 433-0,BO093,433,e::hm,ehm,ehm,INTJ,_,_,_,_
 434-0,BO093,434,perché,perché,perché,SCONJ,_,_,_,_
 434-1,BO093,434,perché,perché,perché,SCONJ,_,_,_,_
 434-2,BO093,434,la,la,il,DET,_,_,_,_
 434-3,BO093,434,proteina,proteina,proteina,NOUN,_,_,_,_
-434-4,BO093,434,tau,tau,tau,X,_,_,_,_
+434-4,BO093,434,tau,tau,tau,NOUN,_,_,_,_
 434-5,BO093,434,è,è,essere,AUX,_,_,_,_
 434-6,BO093,434,una,una,uno,DET,_,_,_,_
 434-7,BO093,434,proteina,proteina,proteina,NOUN,_,_,_,_
@@ -5274,7 +5274,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 435-2,BO093,435,patologiche,patologiche,patologico,ADJ,_,_,_,_
 435-3,BO093,435,la,la,il,DET,_,_,_,_
 435-4,BO093,435,proteina,proteina,proteina,NOUN,_,_,_,_
-435-5,BO093,435,tau,tau,tau,X,_,_,_,_
+435-5,BO093,435,tau,tau,tau,NOUN,_,_,_,_
 435-6,BO093,435,viene,viene,venire,AUX,_,_,_,_
 435-7,BO093,435,iperfosforilata,iperfosforilata,iperfosforilare,VERB,_,_,_,_
 435-8,BO093,435,e,e,e,CCONJ,_,_,_,_
@@ -5350,12 +5350,12 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 436-17,BO093,436,fatti,fatti,fare,VERB,_,_,_,_
 436-18,BO093,436,da,da,da,ADP,_,_,_,_
 436-19,BO093,436,proteina,proteina,proteina,NOUN,_,_,_,_
-436-20,BO093,436,tau,tau,tau,X,_,_,_,_
+436-20,BO093,436,tau,tau,tau,NOUN,_,_,_,_
 436-21,BO093,436,iperfosforilata,iperfosforilata,iperfosforilare,VERB,_,_,_,_
 436-22,BO093,436,e,e,e,CCONJ,_,_,_,_
-436-23,BO093,436,alfa,alfa,alfa,X,_,_,_,_
+436-23,BO093,436,alfa,alfa,alfa,NOUN,_,_,_,_
 436-24,BO093,436,e,e,e,CCONJ,_,_,_,_
-436-25,BO093,436,beta,beta,beta,X,_,_,_,_
+436-25,BO093,436,beta,beta,beta,NOUN,_,_,_,_
 436-26,BO093,436,xxxx,xxxx,x,X,_,_,_,_
 436-27,BO093,436,che,che,che,PRON,_,_,_,_
 436-28,BO093,436,rimangono,rimangono,rimanere,VERB,_,_,_,_
@@ -5367,7 +5367,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 437-0,BO093,437,nell',nell',in+il,ADP+DET,_,_,_,SpaceAfter=No
 437-0a,_,_,_,in,in,ADP,_,_,_,_
 437-0b,_,_,_,l',il,DET,_,_,_,_
-437-1,BO093,437,huntington,huntington,huntington,NOUN,_,_,_,_
+437-1,BO093,437,huntington,huntington,Huntington,PROPN,_,_,_,_
 437-2,BO093,437,invece,invece,invece,ADV,_,_,_,_
 437-3,BO093,437,c',c',ci,PRON,_,_,_,SpaceAfter=No
 437-4,BO093,437,è,è,essere,VERB,_,_,_,_
@@ -5520,7 +5520,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 445-3,BO093,445,abbiamo,abbiamo,avere,AUX,_,_,_,_
 445-4,BO093,445,parlato,parlato,parlare,VERB,_,_,_,_
 445-5,BO093,445,eh,eh,eh,INTJ,_,_,_,_
-445-24,_,_,di,di,di,ADP,_,_,_,_
+445-24,BO093,445,di,di,di,ADP,_,_,_,_
 445-6,BO093,445,questi,questi,questo,DET,_,_,_,_
 445-7,BO093,445,tipi,tipi,tipo,NOUN,_,_,_,_
 445-8,BO093,445,cellulari,cellulari,cellulare,ADJ,_,_,_,_
@@ -5782,7 +5782,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 458-30,BO093,458,a,a,a,ADP,_,_,_,_
 458-31,BO093,458,livello,livello,livello,NOUN,_,_,_,_
 458-32,BO093,458,di,di,di,ADP,_,_,_,_
-458-34,_,_,tessuto,tessuto,tessuto,NOUN,_,_,_,_
+458-34,BO093,458,tessuto,tessuto,tessuto,NOUN,_,_,_,_
 458-33,BO093,458,"nervoso,",nervoso,nervoso,ADJ,_,_,_,_
 459-0,BO093,459,queste,queste,questo,DET,_,_,_,_
 459-1,BO093,459,cellule,cellule,cellula,NOUN,_,_,_,_
@@ -6653,7 +6653,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 504-12,BO093,504,nell',nell',in+il,ADP+DET,_,_,_,SpaceAfter=No
 504-12a,_,_,_,in,in,ADP,_,_,_,_
 504-12b,_,_,_,l',il,DET,_,_,_,_
-504-13,BO093,504,huntington.,huntington,huntington,NOUN,_,_,_,_
+504-13,BO093,504,huntington.,huntington,Huntington,PROPN,_,_,_,_
 505-0,BO093,505,ma,ma,ma,CCONJ,_,_,_,_
 505-1,BO093,505,può,può,potere,AUX,_,_,_,_
 505-2,BO093,505,essere,essere,essere,AUX,_,_,_,_
@@ -6963,7 +6963,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 524-5,BO093,524,neurologo,neurologo,neurologo,NOUN,_,_,_,_
 524-6,BO093,524,era,era,essere,AUX,_,_,_,_
 524-7,BO093,524,convinto,convinto,convinto,ADJ,_,_,_,_
-524-20,_,_,che,che,che,SCONJ,_,_,_,_
+524-20,BO093,524,che,che,che,SCONJ,_,_,_,_
 524-8,BO093,524,ci,ci,ci,PRON,_,_,_,_
 524-9,BO093,524,fossero,fossero,essere,VERB,_,_,_,_
 524-10,BO093,524,delle,delle,di+il,ADP+DET,_,_,_,_
@@ -7147,7 +7147,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 531-17,BO093,531,neurofibrillari,neurofibrillari,neurofibrillare,ADJ,_,_,_,_
 531-18,BO093,531,contenenti,contenenti,contenere,VERB,_,_,_,_
 531-19,BO093,531,proteina,proteina,proteina,NOUN,_,_,_,_
-531-20,BO093,531,tau,tau,tau,X,_,_,_,_
+531-20,BO093,531,tau,tau,tau,NOUN,_,_,_,_
 531-21,BO093,531,xxxxxxx.,xxxxxxx,x,X,_,_,_,_
 532-0,BO093,532,quindi,quindi,quindi,ADV,_,_,_,_
 532-1,BO093,532,vide,vide,vedere,VERB,_,_,_,_
@@ -7410,7 +7410,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 544-34a,_,_,_,su,su,ADP,_,_,_,_
 544-34b,_,_,_,l',il,DET,_,_,_,_
 544-35,BO093,544,azheimer,azheimer,azheimer,NOUN,_,_,_,_
-544-36,BO093,544,"parkinson,",parkinson,parkinson,NOUN,_,_,_,_
+544-36,BO093,544,"parkinson,",parkinson,Parkinson,PROPN,_,_,_,_
 545-0,BO093,545,quindi,quindi,quindi,ADV,_,_,_,_
 545-1,BO093,545,c',c',ci,PRON,_,_,_,SpaceAfter=No
 545-2,BO093,545,è,è,essere,VERB,_,_,_,_
