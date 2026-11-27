@@ -321,7 +321,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 34-10,BO105,34,essere,essere,essere,AUX,_,_,_,_
 34-11,BO105,34,fattoriali,fattoriali,fattoriale,ADJ,_,_,_,_
 34-12,BO105,34,o,o,o,CCONJ,_,_,_,_
-34-13,BO105,34,integrati.,integrati,integrare,ADJ,_,_,Intonation=falling,_
+34-13,BO105,34,integrati.,integrati,integrato,ADJ,_,_,Intonation=falling,_
 35-0,BO105,35,e:hm,ehm,ehm,INTJ,_,_,_,_
 35-1,BO105,35,questo,questo,questo,PRON,_,_,_,_
 35-2,BO105,35,dipende,dipende,dipendere,VERB,_,_,_,_
@@ -337,7 +337,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 35-12,BO105,35,integrali,integrali,integrale,ADJ,_,_,_,_
 35-13,BO105,35,e,e,e,CCONJ,_,_,_,_
 35-14,BO105,35,c~,c~,x,X,_,_,Interrupted=Yes,_
-35-15,BO105,35,integrati,integrati,integrare,ADJ,_,_,_,_
+35-15,BO105,35,integrati,integrati,integrato,ADJ,_,_,_,_
 35-16,BO105,35,cercano,cercano,cercare,VERB,_,_,_,_
 35-17,BO105,35,di,di,di,ADP,_,_,_,_
 35-18,BO105,35,(.),(.),PAUSE,NVB,_,_,_,_
@@ -743,7 +743,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 73-3,BO105,73,sarebbe,sarebbe,essere,VERB,_,_,_,_
 73-4,BO105,73,"ottimale,",ottimale,ottimale,ADJ,_,_,Intonation=weakly_rising,_
 73-5,BO105,73,e:h,eh,eh,INTJ,_,_,_,_
-73-6,BO105,73,far,far,fare,AUX,_,_,_,_
+73-6,BO105,73,far,far,fare,VERB,_,_,_,_
 73-7,BO105,73,valutare,valutare,valutare,VERB,_,_,_,_
 73-8,BO105,73,(.),(.),PAUSE,NVB,_,_,_,_
 73-9,BO105,73,i,i,il,DET,_,_,_,_
@@ -778,7 +778,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 76-4,BO105,76,po',po',poco,ADV,_,_,_,_
 76-5,BO105,76,più,più,più,ADV,_,_,_,_
 76-6,BO105,76,(.),(.),PAUSE,NVB,_,_,_,_
-76-7,BO105,76,oggettivate.,oggettivate,oggettivare,ADJ,_,_,Intonation=falling,_
+76-7,BO105,76,oggettivate.,oggettivate,oggettivato,ADJ,_,_,Intonation=falling,_
 77-0,BO105,77,e::hm,ehm,ehm,INTJ,_,_,_,_
 78-0,BO105,78,inoltre,inoltre,inoltre,ADV,_,_,_,_
 78-1,BO105,78,"porcelli,",porcelli,Porcelli,PROPN,_,_,Intonation=weakly_rising,_
@@ -2116,7 +2116,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 235-5,BO104,235,in,in,in,ADP,_,_,_,_
 235-6,BO104,235,modo,modo,modo,NOUN,_,_,_,_
 235-7,BO104,235,p~,p~,x,X,_,_,Interrupted=Yes,_
-235-8,BO104,235,"approfondito,",approfondito,approfondire,ADJ,_,_,Intonation=weakly_rising,_
+235-8,BO104,235,"approfondito,",approfondito,approfondito,ADJ,_,_,Intonation=weakly_rising,_
 235-9,BO104,235,di,di,di,ADP,_,_,_,_
 235-10,BO104,235,questi:,questi,questo,DET,_,_,_,_
 235-11,BO104,235,[fattori,fattori,fattore,NOUN,_,_,_,_
@@ -2415,7 +2415,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 262-0,BO105,262,e,e,e,CCONJ,_,_,_,_
 262-1,BO105,262,questo,questo,questo,PRON,_,_,_,_
 262-2,BO105,262,sicuramente,sicuramente,sicuramente,ADV,_,_,_,_
-262-3,BO105,262,farà,farà,fare,AUX,_,_,_,_
+262-3,BO105,262,farà,farà,fare,VERB,_,_,_,_
 262-4,BO105,262,crescere,crescere,crescere,VERB,_,_,_,_
 262-5,BO105,262,l',l',il,DET,_,_,Truncated=Yes,SpaceAfter=No
 262-6,BO105,262,interesse,interesse,interesse,NOUN,_,_,_,_
@@ -2756,7 +2756,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 304-1,BO105,304,"ansia,",ansia,ansia,NOUN,_,_,Intonation=weakly_rising,_
 304-2,BO105,304,non,non,non,ADV,_,_,_,_
 304-3,BO105,304,troppo,troppo,troppo,ADV,_,_,_,_
-304-4,BO105,304,"accentuata,",accentuata,accentuare,ADJ,_,_,Intonation=weakly_rising,_
+304-4,BO105,304,"accentuata,",accentuata,accentuato,ADJ,_,_,Intonation=weakly_rising,_
 304-5,BO105,304,porta,porta,portare,VERB,_,_,_,_
 304-6,BO105,304,lo,lo,il,DET,_,_,_,_
 304-7,BO105,304,studente,studente,studente,NOUN,_,_,_,_
@@ -2916,7 +2916,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 320-9,BO105,320,apprendimenti,apprendimenti,apprendimento,NOUN,_,_,_,_
 320-10,BO105,320,non,non,non,ADV,_,_,_,_
 320-11,BO105,320,sono,sono,essere,AUX,_,_,_,_
-320-12,BO105,320,divise:,divise,dividere,ADJ,_,_,ProsodicLink=Yes,_
+320-12,BO105,320,divise:,divise,diviso,ADJ,_,_,ProsodicLink=Yes,_
 320-13,BO105,320,in,in,in,ADP,_,_,_,_
 320-14,BO105,320,(.),(.),PAUSE,NVB,_,_,_,_
 320-15,BO105,320,compartimenti,compartimenti,compartimento,NOUN,_,_,_,_
@@ -3307,7 +3307,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 366-0,BO104,366,una,una,uno,DET,_,_,_,_
 366-1,BO104,366,tecnologia,tecnologia,tecnologia,NOUN,_,_,_,_
 366-2,BO104,366,più,più,più,ADV,_,_,_,_
-366-3,BO104,366,legata,legata,legare,ADJ,_,_,_,_
+366-3,BO104,366,legata,legata,legato,ADJ,_,_,_,_
 366-4,BO104,366,all',all',a+il,ADP+DET,_,_,Truncated=Yes,SpaceAfter=No
 366-4a,_,_,_,a,a,ADP,_,_,_,_
 366-4b,_,_,_,l',il,DET,_,_,_,_
@@ -3503,7 +3503,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 383-6,BO105,383,i~,i~,x,X,_,_,Interrupted=Yes,_
 383-7,BO105,383,eh,eh,eh,INTJ,_,_,_,_
 383-8,BO105,383,"individuale,",individuale,individuale,ADJ,_,_,Intonation=weakly_rising,_
-384-0,BO104,384,individualiz[zato].,individualizzato,individualizzare,ADJ,_,_,Intonation=falling,_
+384-0,BO104,384,individualiz[zato].,individualizzato,individualizzato,ADJ,_,_,Intonation=falling,_
 384-1,BO104,384,esatto.,esatto,esatto,ADJ,_,_,Intonation=falling,_
 385-0,BO105,385,[sì,sì,sì,ADV,_,_,_,_
 385-1,BO105,385,sì,sì,sì,ADV,_,_,_,_

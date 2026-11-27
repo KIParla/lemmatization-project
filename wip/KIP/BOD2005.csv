@@ -22,7 +22,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 3-1,BO021,3,ho,ho,avere,AUX,_,_,_,_
 3-2,BO021,3,usato,usato,usare,VERB,_,_,_,_
 3-3,BO021,3,a,a,a,ADP,_,_,_,_
-3-4,BO021,3,casetta,casetta,casa,NOUN,_,_,_,_
+3-4,BO021,3,casetta,casetta,casetta,NOUN,_,_,_,_
 3-5,BO021,3,mia:,mia,mio,ADJ,_,_,_,_
 3-6,BO021,3,l',l',lo,PRON,_,_,_,SpaceAfter=No
 3-7,BO021,3,ho,ho,avere,AUX,_,_,_,_
@@ -1454,7 +1454,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 184-6,BO073,184,hanno,hanno,avere,AUX,_,_,_,_
 184-7,BO073,184,deciso,deciso,decidere,VERB,_,_,_,_
 184-8,BO073,184,vabbe,vabbe,vabbè,INTJ,_,_,_,_
-184-9,BO073,184,facciamo,facciamo,fare,AUX,_,_,_,_
+184-9,BO073,184,facciamo,facciamo,fare,VERB,_,_,_,_
 184-10,BO073,184,vive',vive',vivere,VERB,_,_,Truncated=Yes,_
 184-11,BO073,184,a,a,a,ADP,_,_,_,_
 184-12,BO073,184,papà,papà,papà,NOUN,_,_,_,_
@@ -1685,10 +1685,10 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 219-7,BO021,219,un,un,uno,DET,_,_,_,_
 219-8,BO021,219,po',po',poco,ADV,_,_,_,_
 219-9,BO021,219,di,di,di,ADP,_,_,_,_
-219-10,BO021,219,brodino,brodino,brodo,NOUN,_,_,_,_
+219-10,BO021,219,brodino,brodino,brodino,NOUN,_,_,_,_
 219-11,BO021,219,con,con,con,ADP,_,_,_,_
 219-12,BO021,219,la,la,il,DET,_,_,_,_
-219-13,BO021,219,[pastina],pastina,pasta,NOUN,_,_,_,_
+219-13,BO021,219,[pastina],pastina,pastina,NOUN,_,_,_,_
 220-0,BO073,220,[esa~,esa~,esatto,ADV,_,_,_,_
 220-1,BO073,220,es]atto,esatto,esatto,ADJ,_,_,_,_
 221-0,BO073,221,e,e,e,CCONJ,_,_,_,_
@@ -2586,8 +2586,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 332-5,BO073,332,ben,ben,bene,ADV,_,_,_,_
 332-6,BO073,332,"disposto::,",disposto,disposto,ADJ,_,_,_,_
 333-0,BO073,333,a,a,a,ADP,_,_,_,_
-333-1,BO073,333,farmi,farmi,fare+mi,AUX+PRON,_,_,_,_
-333-1a,_,_,_,far,fare,AUX,_,_,_,_
+333-1,BO073,333,farmi,farmi,fare+mi,VERB+PRON,_,_,_,_
+333-1a,_,_,_,far,fare,VERB,_,_,_,_
 333-1b,_,_,_,mi,mi,PRON,_,_,_,_
 333-2,BO073,333,sentire,sentire,sentire,VERB,_,_,_,_
 333-3,BO073,333,a,a,a,ADP,_,_,_,_
@@ -2596,7 +2596,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 333-6,BO073,333,(.),(.),PAUSE,NVB,_,_,_,_
 333-7,BO073,333,cioè,cioè,cioè,CCONJ,_,_,_,_
 333-8,BO073,333,mi,mi,mi,PRON,_,_,_,_
-333-9,BO073,333,fai,fai,fare,AUX,_,_,_,_
+333-9,BO073,333,fai,fai,fare,VERB,_,_,_,_
 333-10,BO073,333,sentì,sentì,sentire,VERB,_,_,_,_
 333-11,BO073,333,sempre,sempre,sempre,ADV,_,_,_,_
 333-12,BO073,333,un,un,uno,DET,_,_,_,_
@@ -3542,7 +3542,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 456-20,BO073,456,ci,ci,ci,PRON,_,_,_,_
 456-21,BO073,456,stiamo,stiamo,stare,AUX,_,_,_,_
 456-22,BO073,456,facendo,facendo,fare,VERB,_,_,_,_
-456-23,BO073,456,piedino,piedino,piede,NOUN,_,_,_,_
+456-23,BO073,456,piedino,piedino,piedino,NOUN,_,_,_,_
 457-0,BO072,457,[talmente,talmente,talmente,ADV,_,_,_,_
 457-1,BO072,457,poco,poco,poco,ADV,_,_,_,_
 457-2,BO072,457,che,che,che,SCONJ,_,_,_,_
@@ -4163,7 +4163,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 539-1,BO021,539,fa?,fa,fare,VERB,_,_,_,_
 540-0,BO021,540,c(io)è,cioè,cioè,CCONJ,_,_,_,_
 540-2,BO021,540,ti,ti,ti,PRON,_,_,_,_
-540-3,BO021,540,fai,fai,fare,AUX,_,_,_,_
+540-3,BO021,540,fai,fai,fare,VERB,_,_,_,_
 540-4,BO021,540,camminare,camminare,camminare,VERB,_,_,_,_
 540-5,BO021,540,in,in,in,ADP,_,_,_,_
 540-6,BO021,540,faccia,faccia,faccia,NOUN,_,_,_,_
@@ -4264,7 +4264,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 556-3b,_,_,_,i,il,DET,_,_,_,_
 556-4,BO073,556,setacci,setacci,setaccio,NOUN,_,_,_,_
 556-5,BO073,556,dove,dove,dove,ADV,_,_,_,_
-556-6,BO073,556,fai,fai,fare,AUX,_,_,_,_
+556-6,BO073,556,fai,fai,fare,VERB,_,_,_,_
 556-7,BO073,556,camminare,camminare,camminare,VERB,_,_,_,_
 556-8,BO073,556,le,le,il,DET,_,_,_,_
 556-9,BO073,556,"lumache,",lumache,lumaca,NOUN,_,_,_,_
@@ -4566,7 +4566,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 593-4,BO073,593,di,di,di,ADP,_,_,_,_
 593-5,BO073,593,rosa,rosa,rosa,NOUN,_,_,_,_
 593-6,BO073,593,che,che,che,PRON,_,_,_,_
-593-7,BO073,593,fa,fa,fare,AUX,_,_,_,_
+593-7,BO073,593,fa,fa,fare,VERB,_,_,_,_
 593-8,BO073,593,cacare,cacare,cagare,VERB,_,_,_,_
 593-9,BO073,593,pro~,pro~,x,X,_,_,_,_
 593-10,BO073,593,mamma,mamma,mamma,NOUN,_,_,_,_
@@ -4741,13 +4741,13 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 613-7,BO073,613,il,il,il,DET,_,_,_,_
 613-8,BO073,613,caso,caso,caso,NOUN,_,_,_,_
 614-0,BO073,614,devo,devo,dovere,AUX,_,_,_,_
-614-1,BO073,614,fare,fare,fare,AUX,_,_,_,_
+614-1,BO073,614,fare,fare,fare,VERB,_,_,_,_
 614-2,BO073,614,firmare,firmare,firmare,VERB,_,_,_,_
 614-3,BO073,614,la,la,il,DET,_,_,_,_
 614-4,BO073,614,liberatoria,liberatoria,liberatoria,NOUN,_,_,_,_
 614-5,BO073,614,pure,pure,pure,ADV,_,_,_,_
 614-6,BO073,614,a,a,a,ADP,_,_,_,_
-614-7,BO073,614,sorellina,sorellina,sorella,NOUN,_,_,_,_
+614-7,BO073,614,sorellina,sorellina,sorellina,NOUN,_,_,_,_
 615-0,BO073,615,e::h,eh,eh,INTJ,_,_,_,_
 615-1,BO073,615,m::h,mh,mh,INTJ,_,_,_,_
 616-0,BO073,616,da,da,da,ADP,_,_,_,_
@@ -4907,7 +4907,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 637-0,BO073,637,però::,però,però,ADV,_,_,_,_
 638-0,BO021,638,ma,ma,ma,CCONJ,_,_,_,_
 638-1,BO021,638,è,è,essere,AUX,_,_,_,_
-638-2,BO021,638,piccoletto,piccoletto,piccolo,ADJ,_,_,_,_
+638-2,BO021,638,piccoletto,piccoletto,piccoletto,ADJ,_,_,_,_
 638-3,BO021,638,c(io)è,cioè,cioè,CCONJ,_,_,_,_
 638-5,BO021,638,ce,ce,ci,PRON,_,_,_,_
 638-6,BO021,638,l',l',lo,PRON,_,_,_,SpaceAfter=No
@@ -4955,7 +4955,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 644-3,BO073,644,che,che,che,SCONJ,_,_,_,_
 644-4,BO073,644,altro,altro,altro,PRON,_,_,_,_
 644-5,BO073,644,sta,sta,stare,AUX,_,_,_,_
-644-6,BO073,644,facendo,facendo,fare,AUX,_,_,_,_
+644-6,BO073,644,facendo,facendo,fare,VERB,_,_,_,_
 644-7,BO073,644,dispera',dispera',disperare,VERB,_,_,Truncated=Yes,_
 644-8,BO073,644,mia,mia,mio,ADJ,_,_,_,_
 644-9,BO073,644,madre::,madre,madre,NOUN,_,_,_,_
@@ -5558,7 +5558,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 724-3,BO073,724,basta,basta,bastare,VERB,_,_,_,_
 724-4,BO073,724,non,non,non,ADV,_,_,_,_
 724-5,BO073,724,lo,lo,lo,PRON,_,_,_,_
-724-6,BO073,724,facciamo,facciamo,fare,AUX,_,_,_,_
+724-6,BO073,724,facciamo,facciamo,fare,VERB,_,_,_,_
 724-7,BO073,724,parlare,parlare,parlare,VERB,_,_,_,_
 725-0,BO073,725,fa,fa,fare,VERB,_,_,_,_
 725-1,BO073,725,schifo,schifo,schifo,NOUN,_,_,_,_
@@ -5720,7 +5720,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 738-0,BO072,738,ho,ho,avere,AUX,_,_,_,_
 738-1,BO072,738,capito:,capito,capire,VERB,_,_,_,_
 738-2,BO072,738,un,un,uno,DET,_,_,_,_
-738-3,BO072,738,pochettino,pochettino,poco,ADV,_,_,_,_
+738-3,BO072,738,pochettino,pochettino,pochettino,ADV,_,_,_,_
 738-4,BO072,738,il,il,il,DET,_,_,_,_
 738-5,BO072,738,discorso,discorso,discorso,NOUN,_,_,_,_
 738-6,BO072,738,del,del,di+il,ADP+DET,_,_,_,_
@@ -5729,7 +5729,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 738-7,BO072,738,"pil,",pil,pil,NOUN,_,_,_,_
 738-8,BO072,738,[xxxxx],xxxxx,x,X,_,_,_,_
 739-0,BO073,739,[no:,no,no,ADV,_,_,_,_
-739-1,BO073,739,sorellina,sorellina,sorella,NOUN,_,_,_,_
+739-1,BO073,739,sorellina,sorellina,sorellina,NOUN,_,_,_,_
 739-2,BO073,739,sta,sta,stare,AUX,_,_,_,_
 739-3,BO073,739,"sbroccando],",sbroccando,sbroccare,VERB,_,_,_,_
 740-0,BO021,740,"o::h,",oh,oh,INTJ,_,_,_,_
@@ -5759,10 +5759,10 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 748-1,BO021,748,ma,ma,ma,CCONJ,_,_,_,_
 748-2,BO021,748,è,è,essere,AUX,_,_,_,_
 748-3,BO021,748,un,un,uno,DET,_,_,_,_
-748-4,BO021,748,"[vomi:]tino,",vomitino,vomito,NOUN,_,_,_,_
+748-4,BO021,748,"[vomi:]tino,",vomitino,vomitino,NOUN,_,_,_,_
 749-0,BO072,749,[madonna],madonna,Madonna,PROPN,_,_,_,_
 750-0,BO073,750,un,un,uno,DET,_,_,_,_
-750-1,BO073,750,"[vomitino,",vomitino,vomito,NOUN,_,_,_,_
+750-1,BO073,750,"[vomitino,",vomitino,vomitino,NOUN,_,_,_,_
 750-2,BO073,750,è,è,essere,AUX,_,_,_,_
 750-3,BO073,750,un,un,uno,DET,_,_,_,_
 750-4,BO073,750,rigurgito],rigurgito,rigurgito,NOUN,_,_,_,_
