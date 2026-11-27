@@ -4,7 +4,7 @@
 - parole interrotte (es~) > se lemmatizzate, va bene, altrimenti lemma(INT|NFW) + upos(X)
 - xxx > lemma(x) + upos(UNK)
 - forme composte > lemma(a+il, di+il, andare+lo) + upos (ADP+DET oppure VERB+PRON....)
-- Lang=?? > per le lingue, ISO CODE 2 lettere, per il dialetto "dia". + focus con Massimo
+- code_variation > per le lingue Language=codice ISO 639-3 a 3 lettere (eng, spa, fra...); per il dialetto lemma _ e Dialect=Yes|ItalianLemma=... + focus con Massimo
 
 
 

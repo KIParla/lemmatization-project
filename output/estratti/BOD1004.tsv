@@ -35,7 +35,7 @@ il	il	DET
 corso	corso	NOUN
 da	da	ADP
 sei	sei	NUM
-cfu	cfu	NOUN
+cfu	CFU	NOUN
 a	a	ADP
 giovedì	giovedì	NOUN
 e	e	CCONJ
@@ -44,7 +44,7 @@ dalle	da+il	ADP+DET
 da	da	ADP
 le	il	DET
 nov~	nove	NUM
-no	no	INTJ
+no	no	ADV
 non	non	ADV
 è	essere	AUX
 vero	vero	ADJ
@@ -935,7 +935,7 @@ come	come	SCONJ
 vi	vi	PRON
 ho	avere	AUX
 detto	dire	VERB
-tra~	tra	ADP
+tra	tra	ADP
 parleremo	parlare	VERB
 poco	poco	ADV
 di	di	ADP
@@ -1495,7 +1495,7 @@ patologie	patologia	NOUN
 una	uno	PRON
 per	per	ADP
 una	uno	PRON
-in	ino	ADP
+in	in	ADP
 questa	questo	PRON
 e	e	CCONJ
 nelle	in+il	ADP+DET
@@ -2163,7 +2163,7 @@ cioè	cioè	ADV
 dei	di+il	ADP+DET
 di	di	ADP
 i	il	DET
-f~	f~	X
+f~	x	X
 delle	di+il	ADP+DET
 di	di	ADP
 le	il	DET
@@ -2403,7 +2403,7 @@ un	uno	DET
 diciamo	dire	VERB
 eh	eh	INTJ
 un	uno	DET
-es~	es~	X
+es~	x	X
 una	uno	DET
 un	uno	DET
 qualcosa	qualcosa	PRON
@@ -3534,7 +3534,7 @@ aggregati	aggregato	NOUN
 diciamo	dire	VERB
 eh	eh	INTJ
 che	che	SCONJ
-a~	a~	X
+a~	x	X
 includono	includere	VERB
 queste	questo	DET
 proteine	proteina	NOUN
@@ -4385,7 +4385,7 @@ questa	questo	DET
 necrosi	necrosi	NOUN
 programmata	programmato	ADJ
 xxxxx	x	X
-sì	sì	INTJ
+sì	sì	ADV
 quella	quello	PRON
 lì	lì	ADV
 esiste	esistere	VERB
@@ -4394,8 +4394,8 @@ in	in	ADP
 una	uno	DET
 condizione	condizione	NOUN
 patologica	patologico	ADJ
-no	no	INTJ
-no	no	INTJ
+no	no	ADV
+no	no	ADV
 è	essere	AUX
 anche	anche	ADV
 fisiologica	fisiologico	ADJ
@@ -4534,7 +4534,7 @@ bastare	bastare	VERB
 l'	il	DET
 apoptosi	apoptosi	NOUN
 evidentemente	evidentemente	ADV
-no	no	INTJ
+no	no	ADV
 diciamo	dire	VERB
 sono	essere	AUX
 dei	di+il	ADP+DET
@@ -4782,7 +4782,7 @@ del	di+il	ADP+DET
 di	di	ADP
 il	il	DET
 parkinson	parkinson	NOUN
-scusa~	scusa~	X
+scusa~	x	X
 sporadico	sporadico	ADJ
 eh	eh	INTJ
 ad	a	ADP
@@ -4926,7 +4926,7 @@ mutazioni	mutazione	NOUN
 di	di	ADP
 geni	gene	NOUN
 che	che	PRON
-cau~	cau~	X
+cau~	x	X
 che	che	PRON
 codificano	codificare	VERB
 per	per	ADP
@@ -5432,7 +5432,7 @@ evidente	evidente	ADJ
 e	e	CCONJ
 rilevante	rilevante	ADJ
 ehm	ehm	INTJ
-ap~	ap~	X
+ap~	x	X
 mh	mh	INTJ
 dicevamo	dire	VERB
 che	che	SCONJ
@@ -5484,7 +5484,7 @@ cellulare	cellulare	ADJ
 allora	allora	ADV
 qualcuno	qualcuno	PRON
 (.)	PAUSE	NVB
-no	no	INTJ
+no	no	ADV
 ehm	ehm	INTJ
 l'	il	DET
 ultimo	ultimo	ADJ
@@ -5895,7 +5895,7 @@ di	di	ADP
 il	il	DET
 proteasoma	proteasoma	NOUN
 l'	il	DET
-at~	at~	X
+at~	x	X
 l'	il	DET
 alterazione	alterazione	NOUN
 della	di+il	ADP+DET
@@ -5996,7 +5996,7 @@ incidenza	incidenza	NOUN
 aumenta	aumentare	VERB
 con	con	ADP
 la	il	DET
-me~	me~	X
+me~	x	X
 con	con	ADP
 l'	il	DET
 aumentare	aumentare	NOUN
@@ -6295,7 +6295,7 @@ tutto	tutto	PRON
 deve	dovere	AUX
 essere	essere	AUX
 utleriormente	utleriormente	ADV
-dimostrato	dimostrato	VERB
+dimostrato	dimostrare	VERB
 e	e	CCONJ
 questo	questo	PRON
 era	essere	AUX
@@ -6380,9 +6380,7 @@ che	che	PRON
 legano	legare	VERB
 il	il	DET
 di	di	X
-erre	erre	X
-enne	enna	X
-a	a	X
+erreennea	RNA	NOUN
 tra	tra	ADP
 cui	cui	PRON
 eh	eh	INTJ
@@ -6646,7 +6644,7 @@ ad	a	ADP
 espressioni	espressione	NOUN
 trascrizionali	trascrizionale	ADJ
 come	come	SCONJ
-sa~	sa~	X
+sa~	x	X
 vedremo	vedere	VERB
 è	essere	AUX
 molto	molto	ADV
@@ -7467,7 +7465,7 @@ inferiore	inferiore	ADJ
 all'	a+il	ADP+DET
 a	a	ADP
 l'	il	DET
-un	uno	NUM
+un	uno	DET
 per	per	ADP
 cento	cento	NUM
 nei	in+il	ADP+DET
