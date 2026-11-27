@@ -42,12 +42,12 @@ Le sezioni 1–10 riguardano singole righe (ogni riga compare una volta). Nelle 
 | 1.4 | Verbi con infinito sbagliato | 8 | 0  |
 | 1.5 | Casi segnati «controllare» | 16 | 15 |
 | 1.6 | Nomi, aggettivi e altre parole con lemma o UPOS sbagliato | 34 | 28 |
-| 2.1 | Essere, avere, dovere | 7 | 7 |
+| 2.1 | Essere, avere, dovere | 7 | 0  |
 | 2.2 | Tutti gli altri | 34 | 34 |
 | 3.1 | Participi e aggettivi verbali | 20 | 20 |
 | 3.2 | Forme verbali: serve solo l’infinito | 10 | 10 |
-| 3.3 | Nomi propri | 4 | 4 |
-| 3.4 | Nomi di lettere | 3 | 3 |
+| 3.3 | Nomi propri | 4 | 0  |
+| 3.4 | Nomi di lettere | 3 | 0  |
 | 3.5 | Parole inglesi o straniere | 3 | 3 |
 | 3.6 | Probabili aggettivi | 12 | 12 |
 | 3.7 | Probabili nomi | 11 | 11 |
@@ -249,17 +249,17 @@ Suggerimento: seguire la colonna «Motivo o proposta».
 
 Da scegliere `VERB` o `AUX`.
 
-**Correzione di gruppo:**
+**Correzione di gruppo:** secondo le singole celle — **applicata a `wip/`**
 
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| TOA3006 364-4 | 1 | `avevi` | `avere` | NOUN | avere / VERB |  | ah ma me l' [[avevi]] anche già detto solo che mi |
-| KPC001 247-8 | 1 | `devi` | `deve` | ADJ | dovere / VERB o AUX |  | è meglio perché se arrivi prestissimo poi [[devi]] aspetta le una |
-| TOA3006 75-0 | 1 | `devi` | `devo` | NOUN | dovere / VERB o AUX |  | [[devi]] per forz~ forza prendere |
-| BOA3004 716-6 | 1 | `eri` | `ero` | ADJ | essere / AUX o VERB |  | e l' anno scorso tu dov' [[eri]] |
-| BOD2005 459-1 | 1 | `eri` | `essere` | NOUN | essere / VERB |  | ah [[eri]] tu non l' avevo visto |
-| KPN014 122-4 | 1 | `hai` | `avere` | NOUN | avere / VERB |  | ve ma (.) l' [[hai]] |
-| KPN014 126-0 | 1 | `saran` | `essere` | NOUN | essere / VERB |  | [[saran]] rimasti contenti |
+| Occorrenze (conversazione token_id) | N   | Forma   | Lemma    | UPOS | Motivo o proposta   | Correzione  | Contesto (primo caso)                                             |
+| ----------------------------------- | --- | ------- | -------- | ---- | ------------------- | ----------- | ----------------------------------------------------------------- |
+| TOA3006 364-4                       | 1   | `avevi` | `avere`  | NOUN | avere / VERB        | avere / AUX | ah ma me l' [[avevi]] anche già detto solo che mi                 |
+| KPC001 247-8                        | 1   | `devi`  | `deve`   | ADJ  | dovere / VERB o AUX | dovere / AUX | è meglio perché se arrivi prestissimo poi [[devi]] aspetta le una |
+| TOA3006 75-0                        | 1   | `devi`  | `devo`   | NOUN | dovere / VERB o AUX | dovere / AUX            | [[devi]] per forz~ forza prendere                                 |
+| BOA3004 716-6                       | 1   | `eri`   | `ero`    | ADJ  | essere / AUX o VERB | essere/VERB            | e l' anno scorso tu dov' [[eri]]                                  |
+| BOD2005 459-1                       | 1   | `eri`   | `essere` | NOUN | essere / VERB       | essere/VERB             | ah [[eri]] tu non l' avevo visto                                  |
+| KPN014 122-4                        | 1   | `hai`   | `avere`  | NOUN | avere / VERB        | avere/VERB             | ve ma (.) l' [[hai]]                                              |
+| KPN014 126-0                        | 1   | `saran` | `essere` | NOUN | essere / VERB       |   essere/AUX          | [[saran]] rimasti contenti                                        |
 
 ### 2.2 Tutti gli altri (34 righe)
 
@@ -356,26 +356,26 @@ Suggerimento: infinito indicato / `VERB`; controlla i casi in cui la parola è u
 
 Suggerimento: `PROPN`.
 
-**Correzione di gruppo:**
+**Correzione di gruppo:** PROPN — **applicata a `wip/`**
 
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOA3016 60-1 | 1 | `ale` | `Ale` | VERB | controllare lemma e UPOS |  | cioè [[ale]] è da mo che mi raccontava che |
-| BOD2005 366-17 | 1 | `ballarò` | `Ballarò` | VERB | controllare lemma e UPOS |  | attrazione difatti sono tantissimi i turisti nel [[ballarò]] |
-| TOD1008 254-1 | 1 | `beatrice` | `Beatrice` | VERB | controllare lemma e UPOS |  | quando [[beatrice]] lo incontra alla fine del purgatorio |
-| BOA3004 1160-0 | 1 | `stefania` | `Stefania` | VERB | controllare lemma e UPOS |  | [[stefania]] |
+| Occorrenze (conversazione token_id) | N   | Forma      | Lemma      | UPOS | Motivo o proposta        | Correzione | Contesto (primo caso)                                        |
+| ----------------------------------- | --- | ---------- | ---------- | ---- | ------------------------ | ---------- | ------------------------------------------------------------ |
+| BOA3016 60-1                        | 1   | `ale`      | `Ale`      | VERB | controllare lemma e UPOS |            | cioè [[ale]] è da mo che mi raccontava che                   |
+| BOD2005 366-17                      | 1   | `ballarò`  | `Ballarò`  | VERB | controllare lemma e UPOS |            | attrazione difatti sono tantissimi i turisti nel [[ballarò]] |
+| TOD1008 254-1                       | 1   | `beatrice` | `Beatrice` | VERB | controllare lemma e UPOS |            | quando [[beatrice]] lo incontra alla fine del purgatorio     |
+| BOA3004 1160-0                      | 1   | `stefania` | `Stefania` | VERB | controllare lemma e UPOS |            | [[stefania]]                                                 |
 
 ### 3.4 Nomi di lettere (3 righe)
 
 Suggerimento: `NOUN`.
 
-**Correzione di gruppo:**
+**Correzione di gruppo:** NOUN — **applicata a `wip/`**
 
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOD1005 836-7 | 1 | `bi` | `bi` | VERB | controllare lemma e UPOS |  | esiste un ics tale che a implica [[bi]] |
-| BOD1003 268-1 | 1 | `effe` | `effe` | VERB | controllare lemma e UPOS |  | non [[effe]] |
-| BOD1005 357-0 | 1 | `zeta` | `zeta` | VERB | controllare lemma e UPOS |  | [[zeta]] bi |
+| Occorrenze (conversazione token_id) | N   | Forma  | Lemma  | UPOS | Motivo o proposta        | Correzione | Contesto (primo caso)                   |
+| ----------------------------------- | --- | ------ | ------ | ---- | ------------------------ | ---------- | --------------------------------------- |
+| BOD1005 836-7                       | 1   | `bi`   | `bi`   | VERB | controllare lemma e UPOS |            | esiste un ics tale che a implica [[bi]] |
+| BOD1003 268-1                       | 1   | `effe` | `effe` | VERB | controllare lemma e UPOS |            | non [[effe]]                            |
+| BOD1005 357-0                       | 1   | `zeta` | `zeta` | VERB | controllare lemma e UPOS |            | [[zeta]] bi                             |
 
 ### 3.5 Parole inglesi o straniere (3 righe)
 
