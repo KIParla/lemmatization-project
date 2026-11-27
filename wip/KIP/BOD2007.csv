@@ -49,7 +49,7 @@
 11-3,BO052,11,(.),(.),PAUSE,NVB,_,_,_,_
 11-4,BO052,11,abito,abito,abitare,VERB,_,_,_,_
 11-5,BO052,11,a,a,a,ADP,_,_,_,_
-11-6,BO052,11,"@nomepaese,","@nomepaese,",x,X,_,_,_,_
+11-6,BO052,11,"@nomepaese,",@nomepaese,TOWN_NAME,PROPN,_,_,_,_
 12-0,BO049,12,okay,okay,ok,INTJ,_,_,_,_
 13-0,BO052,13,in,in,in,ADP,_,_,_,_
 13-1,BO052,13,una:::,una,uno,PRON,_,_,_,_
@@ -946,7 +946,7 @@
 138-0,BO052,138,e::hm,ehm,ehm,INTJ,_,_,_,_
 138-1,BO052,138,diciamo,diciamo,dire,VERB,_,_,_,_
 138-2,BO052,138,che,che,che,SCONJ,_,_,_,_
-138-3,BO052,138,@nomepaese,@nomepaese,x,X,_,_,_,_
+138-3,BO052,138,@nomepaese,@nomepaese,TOWN_NAME,PROPN,_,_,_,_
 138-4,BO052,138,è,è,essere,AUX,_,_,_,_
 138-5,BO052,138,una,una,uno,DET,_,_,_,_
 138-6,BO052,138,città,città,città,NOUN,_,_,_,_
@@ -1002,7 +1002,7 @@
 142-3,BO049,142,ti,ti,ti,PRON,_,_,_,_
 142-4,BO049,142,muovi,muovi,muovere,VERB,_,_,_,_
 142-5,BO049,142,per,per,per,ADP,_,_,_,_
-142-6,BO049,142,@nomepaese?,@nomepaese?,x,X,_,_,_,_
+142-6,BO049,142,@nomepaese?,@nomepaese,TOWN_NAME,PROPN,_,_,_,_
 143-0,BO052,143,[e::h],eh,eh,INTJ,_,_,_,_
 144-0,BO049,144,che,che,che,SCONJ,_,_,_,_
 144-1,BO049,144,mezzi,mezzi,mezzo,NOUN,_,_,_,_
@@ -1079,7 +1079,7 @@
 155-15b,_,_,_,la,il,DET,_,_,_,_
 155-16,BO052,155,città,città,città,NOUN,_,_,_,_
 155-17,BO052,155,perché,perché,perché,SCONJ,_,_,_,_
-155-18,BO052,155,@nomeluogo,@nomeluogo,x,X,_,_,_,_
+155-18,BO052,155,@nomeluogo,@nomeluogo,PLACE_NAME,PROPN,_,_,_,_
 155-19,BO052,155,è,è,essere,AUX,_,_,_,_
 155-20,BO052,155,dalla,dalla,da+il,ADP+DET,_,_,_,_
 155-20a,_,_,_,da,da,ADP,_,_,_,_
@@ -1767,7 +1767,7 @@
 237-15,BO052,237,cosa,cosa,cosa,NOUN,_,_,_,_
 237-16,BO052,237,rispetto,rispetto,rispetto,NOUN,_,_,_,_
 237-17,BO052,237,a,a,a,ADP,_,_,_,_
-237-18,BO052,237,@nomepaese,@nomepaese,x,X,_,_,_,_
+237-18,BO052,237,@nomepaese,@nomepaese,TOWN_NAME,PROPN,_,_,_,_
 237-19,BO052,237,che,che,che,PRON,_,_,_,_
 237-20,BO052,237,è,è,essere,AUX,_,_,_,_
 237-21,BO052,237,che,che,che,SCONJ,_,_,_,_
@@ -2146,7 +2146,7 @@
 274-13,BO052,274,sempre,sempre,sempre,ADV,_,_,_,_
 274-14,BO052,274,qui,qui,qui,ADV,_,_,_,_
 274-15,BO052,274,a,a,a,ADP,_,_,_,_
-274-16,BO052,274,"@nomepaese,","@nomepaese,",x,X,_,_,_,_
+274-16,BO052,274,"@nomepaese,",@nomepaese,TOWN_NAME,PROPN,_,_,_,_
 274-17,BO052,274,(.),(.),PAUSE,NVB,_,_,_,_
 274-18,BO052,274,[],x,x,X,_,_,_,_
 274-19,BO052,274,però,però,però,ADV,_,_,_,_
@@ -2551,7 +2551,7 @@
 327-2,BO049,327,piacerebbe,piacerebbe,piacere,VERB,_,_,_,_
 327-3,BO049,327,rimanere,rimanere,rimanere,VERB,_,_,_,_
 327-4,BO049,327,a,a,a,ADP,_,_,_,_
-327-5,BO049,327,@nomepaese,@nomepaese,x,X,_,_,_,_
+327-5,BO049,327,@nomepaese,@nomepaese,TOWN_NAME,PROPN,_,_,_,_
 327-6,BO049,327,nonostante::,nonostante,nonostante,SCONJ,_,_,_,_
 327-7,BO049,327,sia,sia,essere,AUX,_,_,_,_
 327-8,BO049,327,una,una,uno,DET,_,_,_,_
@@ -2560,7 +2560,7 @@
 328-0,BO052,328,ma,ma,ma,CCONJ,_,_,_,_
 328-1,BO052,328,sì,sì,sì,ADV,_,_,_,_
 328-2,BO052,328,(.),(.),PAUSE,NVB,_,_,_,_
-328-3,BO052,328,@nomepaese,@nomepaese,x,X,_,_,_,_
+328-3,BO052,328,@nomepaese,@nomepaese,TOWN_NAME,PROPN,_,_,_,_
 328-4,BO052,328,si,si,si,PRON,_,_,_,_
 328-5,BO052,328,>vive<,vive,vivere,VERB,_,_,_,_
 328-6,BO052,328,bene,bene,bene,ADV,_,_,_,_
@@ -2796,7 +2796,7 @@
 348-11,BO052,348,andare,andare,andare,VERB,_,_,_,_
 349-0,BO052,349,però,però,però,ADV,_,_,_,_
 349-1,BO052,349,cioè,cioè,cioè,CCONJ,_,_,_,_
-349-2,BO052,349,@nomeluogo,@nomeluogo,x,X,_,_,_,_
+349-2,BO052,349,@nomeluogo,@nomeluogo,PLACE_NAME,PROPN,_,_,_,_
 349-3,BO052,349,alla,alla,a+il,ADP+DET,_,_,_,_
 349-3a,_,_,_,a,a,ADP,_,_,_,_
 349-3b,_,_,_,la,il,DET,_,_,_,_
@@ -3087,7 +3087,7 @@
 380-9,BO049,380,anche,anche,anche,ADV,_,_,_,_
 380-10,BO049,380,[loro,loro,loro,PRON,_,_,_,_
 380-11,BO049,380,a,a,a,ADP,_,_,_,_
-380-12,BO049,380,"@nomepaese]?,","@nomepaese?,",NOME_PAESE,PROPN,_,_,_,_
+380-12,BO049,380,"@nomepaese]?,",@nomepaese,TOWN_NAME,PROPN,_,_,_,_
 381-0,BO052,381,[sì,sì,sì,ADV,_,_,_,_
 381-1,BO052,381,si,si,si,PRON,_,_,_,_
 381-2,BO052,381,no:],no,no,ADV,_,_,_,_
@@ -3095,7 +3095,7 @@
 381-4,BO052,381,anche,anche,anche,ADV,_,_,_,_
 381-5,BO052,381,loro,loro,loro,PRON,_,_,_,_
 381-6,BO052,381,a,a,a,ADP,_,_,_,_
-381-7,BO052,381,"[@nomepaese],","@nomepaese,",NOME_PAESE,PROPN,_,_,_,_
+381-7,BO052,381,"[@nomepaese],",@nomepaese,TOWN_NAME,PROPN,_,_,_,_
 382-0,BO049,382,[tutti],tutti,tutto,PRON,_,_,_,_
 382-1,BO049,382,a,a,a,ADP,_,_,_,_
 382-2,BO049,382,@nomepaese,@nomepaese,TOWN_NAME,PROPN,_,_,_,_
@@ -3117,7 +3117,7 @@
 384-12,BO052,384,@nomeluogo,@nomeluogo,PLACE_NAME,PROPN,_,_,_,_
 385-0,BO049,385,[tutti,tutti,tutto,PRON,_,_,_,_
 385-1,BO049,385,a,a,a,ADP,_,_,_,_
-385-2,BO049,385,@nomeluogo],@nomeluogo,x,X,_,_,_,_
+385-2,BO049,385,@nomeluogo],@nomeluogo,PLACE_NAME,PROPN,_,_,_,_
 386-0,BO049,386,[ah,ah,ah,INTJ,_,_,_,_
 386-1,BO049,386,okay],okay,ok,INTJ,_,_,_,_
 387-0,BO052,387,e::h,eh,eh,INTJ,_,_,_,_

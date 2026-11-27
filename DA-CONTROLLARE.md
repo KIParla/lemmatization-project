@@ -21,14 +21,13 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 |---|---|---|
 | 1 | Lemmi con probabile refuso o parola inesistente | 61 righe |
 | 3 | VERB con un lemma che non è un infinito | 63 righe |
-| 4 | UPOS probabilmente sbagliato | 77 righe |
+| 4 | UPOS probabilmente sbagliato | 71 righe |
 | 5 | Punteggiatura rimasta in form o lemma | 13 righe |
 | 6 | Forma completata rispetto allo span | 43 righe |
 | 7 | Forma e span diversi per altre ragioni | 113 righe |
-| 8 | Segnaposto | 49 righe |
 | 9 | PROPN con lemma minuscolo | 5 righe |
-| 10 | Righe X da decidere | 113 righe |
-| 11 | Stessa forma e UPOS, lemmi diversi | 49 coppie |
+| 10 | Righe X da decidere | 112 righe |
+| 11 | Stessa forma e UPOS, lemmi diversi | 48 coppie |
 | 12 | Lemmi maiuscoli non PROPN | 17 coppie lemma+UPOS |
 | 14 | Fuori da `wip/` (moduli) | |
 
@@ -45,7 +44,6 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 3.6 | Probabili aggettivi | 12 | 12 |
 | 3.7 | Probabili nomi | 11 | 11 |
 | 3.8 | Altro | 7 | 7 |
-| 4.1 | → INTJ | 6 | 6 |
 | 4.2 | → DET (o PRON) | 8 | 8 |
 | 4.3 | → VERB o AUX | 18 | 18 |
 | 4.4 | → NOUN | 16 | 16 |
@@ -62,19 +60,16 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 7.3 | Forme ridotte o regionali, con span tra parentesi | 11 | 11 |
 | 7.4 | Grafie molto simili: probabile refuso nello span | 55 | 55 |
 | 7.5 | Parole diverse, troncate o molto brevi | 33 | 33 |
-| 8.1 | Luoghi | 14 | 14 |
-| 8.2 | Paesi | 33 | 33 |
-| 8.3 | Persone | 2 | 2 |
 | 9.1 | Parti di nomi propri | 5 | 5 |
 | 10.1 | Già conformi per la lingua (`Language=`) | 10 | 10 |
 | 10.2 | Parole o pezzi mascherati con «xx» | 5 | 5 |
 | 10.3 | Lettere singole | 25 | 25 |
 | 10.4 | Nomi propri, parole straniere e termini tecnici | 21 | 21 |
 | 10.5 | Parola intera ripetuta o ripresa | 13 | 13 |
-| 10.6 | Parole italiane intere | 13 | 13 |
+| 10.6 | Parole italiane intere | 12 | 12 |
 | 10.7 | Frammenti e monosillabi | 26 | 26 |
 | 11.1 | Ambiguità probabilmente legittime | 15 | 15 |
-| 11.2 | Infinito contro forma flessa | 12 | 12 |
+| 11.2 | Infinito contro forma flessa | 11 | 11 |
 | 11.3 | Grafie, accenti e nomi propri | 14 | 14 |
 | 11.4 | Altro | 8 | 8 |
 | 12.3 | L2 | 2 | 2 |
@@ -284,18 +279,6 @@ Da guardare uno per uno.
 | KPN014 306-6 | 1 | `tanto` | `tanto` | VERB | controllare lemma e UPOS |  | io in più con lui è [[tanto]] che non lo vedo non c' è |
 
 ## 4. UPOS probabilmente sbagliato
-
-### 4.1 → INTJ (6 righe)
-
-Suggerimento: `INTJ`.
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOD2009 215-3; TOA3008 181-2 | 2 | `beh` | `beh` | ADJ | INTJ |  | l' avete compra~ [[beh]] ci sta anche noi abbiamo fatto così |
-| KPC004 161-7; TOA3006 101-10 | 2 | `boh` | `boh` | ADJ | INTJ |  | beh ci sta come film d' amore [[boh]] (.) non vedo niente di di x |
-| TOA3006 187-7, 293-2 | 2 | `boh` | `boh` | ADV | INTJ |  | e poi sono anche cose che dici [[boh]] cioè io pago settemila ottomila euro per |
 
 ### 4.2 → DET (o PRON) (8 righe)
 
@@ -643,45 +626,6 @@ Selezione automatica per somiglianza. Suggerimento: `OK`, dopo una scorsa (posso
 | PBB004 722-0 | 1 | `vabbè` | `vabbè` | INTJ | span: beh |  | eh [[vabbè]] ma i privati non sono lì per |
 | TOD1005bis 906-5 | 1 | `è` | `essere` | AUX | span: e, |  | la storia della lingua araba [[è]] |
 
-## 8. Segnaposto
-
-Comprende le forme `@nome…` e `[TOWN_NAME]` / `[PLACE_NAME]` / `[PERSON_NAME]`.
-
-### 8.1 Luoghi (14 righe)
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOA3004 1188-0 | 1 | `@nome_luogo` | `[PLACENAME]` | X | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | [[@nome_luogo]] |
-| BOD2007 155-18, 349-2, 385-2 | 3 | `@nomeluogo` | `x` | X | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | essendo dall' altra parte della città perché [[@nomeluogo]] è dalla parte opposta |
-| BOD2009 58-2 | 1 | `@nomeluogo` | `@nomeluogo` | NOUN | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | sono di [[@nomeluogo]] come tutta la mia famiglia |
-| TOA3010 369-0, 370-0, 372-0 | 3 | `@nomeluogo` | `@nomeluogo` | X | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | [[@nomeluogo]] |
-| BOA3017 572-5, 573-1; BOD2018 112-7, 134-5, 134-8, 154-6 | 6 | `[PLACE_NAME]` | `@nomeluogo` | PROPN | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | che sarebbe la tedesca di [[[PLACE_NAME]]] |
-
-### 8.2 Paesi (33 righe)
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOA3001 907-4 | 1 | `@nomepaese` | `@nomepaese` | ADJ | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | abbiamo infamato (.) mezza [[@nomepaese]] e mezza bologna ((ride)) |
-| BOA3015 176-4 | 1 | `@nomepaese` | `@nomepaese` | NOUN | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | nel senso (.) a [[@nomepaese]] o in ticino perché (.) non mi |
-| BOD2007 138-3, 237-18, 327-5, 328-3 | 4 | `@nomepaese` | `x` | X | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | ehm diciamo che [[@nomepaese]] è una città (.) eh insomma (.) |
-| BOD2007 11-6, 274-16 | 2 | `@nomepaese,` | `x` | X | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | okay (.) allora (.) abito a [[@nomepaese,]] |
-| BOD2007 381-7 | 1 | `@nomepaese,` | `NOME_PAESE` | PROPN | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | sì si no sono anche loro a [[@nomepaese,]] |
-| BOD2007 142-6 | 1 | `@nomepaese?` | `x` | X | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | e tu come come ti muovi per [[@nomepaese?]] |
-| BOD2007 380-12 | 1 | `@nomepaese?,` | `NOME_PAESE` | PROPN | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | trovare ogni tanto sono anche loro a [[@nomepaese?,]] |
-| BOD2018 20-3, 25-4, 68-8, 98-2, 261-9, 261-15, 281-24, 284-7, 287-8, 289-17, 292-6, 293-7, 293-10, 297-1, 314-7, 322-15, 349-15, 355-11, 357-9, 361-4, 365-23, 372-2 | 22 | `[TOWN_NAME]` | `@nomepaese` | PROPN | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | io abito a [[[TOWN_NAME]]] e a piedi una decina di minuti |
-
-### 8.3 Persone (2 righe)
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOA3017 579-1, 585-11 | 2 | `[PERSON_NAME]` | `@nomepersona` | PROPN | segnaposto: lemma PLACE_NAME (luoghi), TOWN_NAME (paesi) o quello che scegli per le persone |  | davvero [[[PERSON_NAME]]] si chiama |
-
 ## 9. PROPN con lemma minuscolo
 
 Sembrano parti di nomi propri.
@@ -790,13 +734,12 @@ Selezione automatica: la stessa parola compare subito prima o dopo.
 | TOD1005bis 834-3 | 1 | `una` | `una` | X | X con lemma diverso da x |  | quindi non è [[una]] una definizione di parentela linguistica è semplicemente |
 | TOD1005bis 435-2 | 1 | `viene` | `viene` | X | X con lemma diverso da x |  | a qualcuno [[viene]] viene un' altra idea |
 
-### 10.6 Parole italiane intere (13 righe)
+### 10.6 Parole italiane intere (12 righe)
 
 **Correzione di gruppo:**
 
 | Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
 |---|---|---|---|---|---|---|---|
-| TOA3006 113-20 | 1 | `boh` | `boh` | X | X con lemma diverso da x |  | su l~ la mia (.) no quindi [[boh]] mi fa piacere che mia madre mio |
 | BOD1005 1008-7 | 1 | `capite` | `capite` | X | X con lemma diverso da x |  | quale da quale quantificatore volete cominciare qui [[capite]] questi non sono quantificatori uno dentro l' |
 | BOA3018 683-5 | 1 | `comunque` | `comunque` | X | X con lemma diverso da x |  | da oggi ti chiamo socs [[comunque]] |
 | TOD1005bis 158-1 | 1 | `dice` | `dire` | X | X con lemma diverso da x |  | [[dice]] xx |
@@ -865,7 +808,7 @@ Lemmi diversi che possono essere entrambi giusti. Suggerimento: `OK`, controllan
 | `paghi` | NOUN | `paga` 1, `pago` 1 | BOA3021 1480-3: mi sa però [[paghi]] di meno anche tipo se lo |  |
 | `puntine` | NOUN | `puntina` 1, `puntino` 1 | BOD1001 1270-11: abissinia e l' appizzò con le [[puntine]] da disegno supra la porta della |  |
 
-### 11.2 Infinito contro forma flessa (12 coppie)
+### 11.2 Infinito contro forma flessa (11 coppie)
 
 Si sovrappongono alla sezione 3.
 
@@ -882,7 +825,6 @@ Si sovrappongono alla sezione 3.
 | `mostro` | VERB | `mostrare` 1, `mostro` 1 | BOA1025 74-11: trovo (.) esempi va bene lo [[mostro]] ma penso che in quello |  |
 | `muta` | VERB | `mere` 1, `mutare` 1 | BOD1005 858-2: ma si [[muta]] nel suo xx mentre la conseguente |  |
 | `poveretto` | VERB | `povereggere` 1, `poverettere` 1 | TOA3006 221-2: che io [[poveretto]] lui mi sta sempre a sentire |  |
-| `quindicimila` | NUM | `quindicimila` 1, `quindicimilare` 1 | BOD2018 365-12: realtà di @abitantipaese ce ne sono [[quindicimila]] e non ce ne son più |  |
 | `ragazzi` | VERB | `ragazzare` 1, `ragazzo` 1 | BOD1011 1390-4: è questa la differenza [[ragazzi]] |  |
 | `scalinata` | NOUN | `scalinare` 1, `scalinata` 1 | BOA3001 1006-9: lo lancia (.) s~ giù dalla [[scalinata]] |  |
 

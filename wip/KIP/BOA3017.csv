@@ -2406,9 +2406,9 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 572-2,BO145,572,la,la,il,DET,_,_,_,_
 572-3,BO145,572,tedesca,tedesca,tedesco,NOUN,_,_,_,_
 572-4,BO145,572,di,di,di,ADP,_,_,_,_
-572-5,BO145,572,[PLACE_NAME],[PLACE_NAME],@nomeluogo,PROPN,_,_,_,_
+572-5,BO145,572,[PLACE_NAME],[PLACE_NAME],PLACE_NAME,PROPN,_,_,_,_
 573-0,BO147,573,tedesca,tedesca,tedesco,ADJ,_,_,_,_
-573-1,BO147,573,@nomeluogo,[PLACE_NAME],@nomeluogo,PROPN,_,_,_,_
+573-1,BO147,573,@nomeluogo,[PLACE_NAME],PLACE_NAME,PROPN,_,_,_,_
 573-2,BO147,573,((ride)),((ride)),NVB,NVB,_,_,_,_
 574-0,BO139,574,anna?,anna,Anna,PROPN,_,_,_,_
 575-0,BO145,575,anna,anna,Anna,PROPN,_,_,_,_
@@ -2419,7 +2419,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 577-1,BO145,577,x[x,xx,x,X,_,_,_,_
 578-0,BO147,578,[xx],xx,x,X,_,_,_,_
 579-0,BO139,579,davvero,davvero,davvero,ADV,_,_,_,_
-579-1,BO139,579,@nomepersona,[PERSON_NAME],@nomepersona,PROPN,_,_,_,_
+579-1,BO139,579,@nomepersona,[PERSON_NAME],PERSON_NAME,PROPN,_,_,_,_
 579-2,BO139,579,si,si,si,PRON,_,_,_,_
 579-3,BO139,579,chiama?,chiama,chiamare,VERB,_,_,_,_
 580-0,BO147,580,sì,sì,sì,ADV,_,_,_,_
@@ -2464,7 +2464,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 585-8,BO147,585,che,che,che,PRON,_,_,_,_
 585-9,BO147,585,si,si,si,PRON,_,_,_,_
 585-10,BO147,585,chiama,chiama,chiamare,VERB,_,_,_,_
-585-11,BO147,585,[PERSON_NAME],[PERSON_NAME],@nomepersona,PROPN,_,_,_,_
+585-11,BO147,585,[PERSON_NAME],[PERSON_NAME],PERSON_NAME,PROPN,_,_,_,_
 585-12,BO147,585,[x],x,x,X,_,_,_,_
 586-0,BO145,586,[xx]x,xxx,x,X,_,_,_,_
 587-0,BO147,587,xxxxxx,xxxxxx,x,X,_,_,_,_
