@@ -77,13 +77,16 @@ def pulisci(c):
 # MODIFICA (7): prima era codice eseguito direttamente a livello di modulo
 def estrai(nome_file_csv, file_output=None, file_anomalie=None, dir_output=DIR_OUTPUT,
            delimitatore=DELIMITATORE, codifica=CODIFICA,
-           salta_intestazione=SALTA_INTESTAZIONE, n_col=None):
+           salta_intestazione=SALTA_INTESTAZIONE, n_col=None, escludi_stranieri=False):
     """Legge il csv, scrive form-lemma-upos in file_output e le anomalie in file_anomalie.
 
     Restituisce (righe, saltate, sospette):
       righe    lista di tuple (form, lemma, upos) scritte nell'output
       saltate  quante righe hanno un numero di campi sbagliato
       sospette quante righe sono finite nelle anomalie (e non nell'output)
+
+    escludi_stranieri=True: salta le righe (e i composti con almeno una parte) che in
+    jefferson_feats hanno Lang=..., Dialect=Yes o Foreign=Yes (parole straniere o dialettali).
     """
     # MODIFICA (2): nomi di output ricavati dal nome del file di input
     dir_output = Path(dir_output)
@@ -115,6 +118,7 @@ def estrai(nome_file_csv, file_output=None, file_anomalie=None, dir_output=DIR_O
         # posizioni delle colonne: dall'intestazione se c'è, altrimenti quelle di default
         I_TOKEN, I_FORM, I_LEMMA, I_UPOS = 0, 6, 7, 8
         I_SPAN = None
+        I_FEATS = None
         if salta_intestazione:
             intest = [c.strip() for c in next(lettore, [])]
             if intest and n_col_arg is None:
@@ -127,6 +131,7 @@ def estrai(nome_file_csv, file_output=None, file_anomalie=None, dir_output=DIR_O
                                  f"lemma o upos: {intest}")
 
             I_SPAN = intest.index("span") if "span" in intest else None
+            I_FEATS = intest.index("jefferson_feats") if "jefferson_feats" in intest else None
 
         # tengo tutte le righe in memoria per guardare quelle successive: le parti di un
         # composto (7-5a, 7-5b) stanno nelle righe DOPO la riga del composto (7-5), e
@@ -134,7 +139,26 @@ def estrai(nome_file_csv, file_output=None, file_anomalie=None, dir_output=DIR_O
         # (MODIFICA (3): lista di coppie (numero di riga, campi) invece delle righe di testo)
         linee = [(lettore.line_num, [c.strip() for c in r]) for r in lettore if r]
 
+        # righe straniere/dialettali (solo se escludi_stranieri): una riga composto e'
+        # esclusa anche se lo e' una sua parte (le parti sono le righe con token_id + lettere)
+        stranieri = set()
+        if escludi_stranieri and I_FEATS is not None:
+            for i, (_, c) in enumerate(linee):
+                if len(c) > I_FEATS and re.search(r"(^|\|)(Lang=|Dialect=Yes|Foreign=Yes)", c[I_FEATS]):
+                    stranieri.add(i)
+                    for j in range(i - 1, -1, -1):   # risale al composto padre
+                        pc = linee[j][1]
+                        if len(pc) > I_TOKEN and re.fullmatch(
+                                re.escape(pc[I_TOKEN]) + r"[a-z]+", c[I_TOKEN]):
+                            stranieri.add(j)
+                            break
+                        if len(pc) > I_TOKEN and not re.fullmatch(
+                                re.escape(pc[I_TOKEN].rstrip("abcdefghijklmnopqrstuvwxyz")) + r"[a-z]+", c[I_TOKEN]):
+                            break
+
         for idx, (n_riga, campi) in enumerate(linee):
+            if idx in stranieri:
+                continue
             riga_testo = delimitatore.join(campi)
 
             if len(campi) != n_col:

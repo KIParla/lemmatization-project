@@ -12,6 +12,8 @@ Each conversation moves through four states (see `docs/modules/ROOT/pages/pipeli
 3. **Patch ready** — `patches/<module>/<code>.vert.tsv.patch` + `.vert.tsv.recap.md` exist, not yet applied to the module's `dev`.
 4. **Integrated** — transcription corrections applied and `lemma`/`upos` (with the `syntactic` rows) present in the module's `tsv/` on `dev`, `eaf` and linear files regenerated.
 
+A conversation applied on `dev` that still has items to check by hand, or whose `eaf`/linear files could not be regenerated, stays listed under *To review by hand* until it is fixed.
+
 ## Cross-cutting checks
 
 ### Truncated words to check manually
@@ -20,15 +22,66 @@ Each conversation moves through four states (see `docs/modules/ROOT/pages/pipeli
 
 ## Summary
 
-| Module | Total conversations | Integrated | Patch ready | In progress | Not started |
-|---|---|---|---|---|---|
-| KIP | 121 | 22 | 27 | 0 | 72 |
-| KIPasti | 63 | 0 | 5 | 0 | 58 |
-| ParlaBO | 85 | 0 | 2 | 0 | 83 |
-| ParlaTO | 67 | 0 | 2 | 0 | 65 |
-| **Total** | **336** | **22** | **36** | **0** | **278** |
+Aggiornato il 2026-11-17: tutte le patch sono applicate sul `dev` dei moduli (commit locali, non ancora pushati; in KIPasti, ParlaBO e ParlaTO `dev` è stato portato prima a `main`).
 
-## Integrated
+| Module | Total conversations | Applied on `dev` | of which to review by hand | In progress | Not started |
+|---|---|---|---|---|---|
+| KIP | 121 | 50 | 18 | 0 | 71 |
+| KIPasti | 63 | 5 | 2 | 0 | 58 |
+| ParlaBO | 85 | 2 | 2 | 0 | 83 |
+| ParlaTO | 67 | 2 | 0 | 0 | 65 |
+| **Total** | **336** | **59** | **22** | **0** | **277** |
+
+Senza nulla da rivedere (37): BOA1001, BOA1002, BOA1003, BOA1004, BOA1005, BOA1006, BOA1007, BOA1008, BOA1009, BOA1010, BOA1011, BOA1012, BOA1014, BOA1015, BOA1017, BOA1025, BOA3001, BOA3004, BOA3010, BOA3011, BOA3012, BOA3013, BOA3015, BOA3016, BOA3017, BOC1008, BOC1009, BOD1001, BOD1003, BOD1005, TOA3006, TOD1005, KPC001, KPC003, KPC008, PTA002, PTB005.
+
+Patch di aggiornamento rigenerate dopo la revisione, **da applicare su `dev`** (il TSV su `dev` è quello di prima della revisione): [BOA1011](patches/KIP/BOA1011.vert.tsv.recap.md), [BOA3017](patches/KIP/BOA3017.vert.tsv.recap.md).
+
+## To review by hand
+
+Patch già applicate su `dev` che richiedono un intervento manuale nel TSV. *To check* = voci `[ ]` del recap con `da verificare` (overlaps/prolongations dei token eliminati da riassegnare a mano, forme non derivabili dallo span); le voci `[ ]` di solo lemma/upos nelle conversazioni già integrate sono informative e non contano. Il `.review.csv` è la copia del CSV con le colonne `merge`/`note`; il TSV è quello su `dev` da correggere. Dopo ogni correzione: rilanciare `sync.py` (vedi `docs/modules/ROOT/pages/pipeline.adoc`, passo 5).
+
+### 1. eaf e lineari non rigenerati (13)
+
+`sync.py --from-vert` si ferma con *unit senza `Begin=/End=` in `align`*: il TSV su `dev` è già patchato, ma `eaf/` e `linear-*` sono ancora quelli vecchi. Va corretto il TSV, poi rilanciato `sync.py` e committato.
+
+| Conversation | Module | To check | Conflicts | Blocco | Files |
+|---|---|---|---|---|---|
+| BOA3021 | KIP | 22 | 0 | speaker diversi nella stessa unità | [recap](patches/KIP/BOA3021.vert.tsv.recap.md) · [review](patches/KIP/BOA3021.review.csv) · [tsv](../moduli/KIP/tsv/BOA3021.vert.tsv) |
+| BOC1001 | KIP | 1 | 0 | speaker diversi nella stessa unità | [recap](patches/KIP/BOC1001.vert.tsv.recap.md) · [review](patches/KIP/BOC1001.review.csv) · [tsv](../moduli/KIP/tsv/BOC1001.vert.tsv) |
+| BOD2007 | KIP | 24 | 0 | speaker diversi nella stessa unità | [recap](patches/KIP/BOD2007.vert.tsv.recap.md) · [review](patches/KIP/BOD2007.review.csv) · [tsv](../moduli/KIP/tsv/BOD2007.vert.tsv) |
+| TOA1006 | KIP | 72 | 0 | speaker diversi nella stessa unità | [recap](patches/KIP/TOA1006.vert.tsv.recap.md) · [review](patches/KIP/TOA1006.review.csv) · [tsv](../moduli/KIP/tsv/TOA1006.vert.tsv) |
+| TOA3008 | KIP | 2 | 0 | speaker diversi nella stessa unità | [recap](patches/KIP/TOA3008.vert.tsv.recap.md) · [review](patches/KIP/TOA3008.review.csv) · [tsv](../moduli/KIP/tsv/TOA3008.vert.tsv) |
+| TOC1006 | KIP | 1 | 0 | speaker diversi nella stessa unità | [recap](patches/KIP/TOC1006.vert.tsv.recap.md) · [review](patches/KIP/TOC1006.review.csv) · [tsv](../moduli/KIP/tsv/TOC1006.vert.tsv) |
+| TOD1005bis | KIP | 36 | 0 | speaker diversi nella stessa unità | [recap](patches/KIP/TOD1005bis.vert.tsv.recap.md) · [review](patches/KIP/TOD1005bis.review.csv) · [tsv](../moduli/KIP/tsv/TOD1005bis.vert.tsv) |
+| BOA3018 | KIP | 2 | 0 | speaker diversi nella stessa unità (147, 198, 685) | [recap](patches/KIP/BOA3018.vert.tsv.recap.md) · [review](patches/KIP/BOA3018.review.csv) · [tsv](../moduli/KIP/tsv/BOA3018.vert.tsv) |
+| BOD1004 | KIP | 2 | 0 | token aggiunti senza `tu_id` né tempi | [recap](patches/KIP/BOD1004.vert.tsv.recap.md) · [review](patches/KIP/BOD1004.review.csv) · [tsv](../moduli/KIP/tsv/BOD1004.vert.tsv) |
+| BOD2005 | KIP | 3 | 0 | token aggiunti senza `tu_id` né tempi | [recap](patches/KIP/BOD2005.vert.tsv.recap.md) · [review](patches/KIP/BOD2005.review.csv) · [tsv](../moduli/KIP/tsv/BOD2005.vert.tsv) |
+| TOA3010 | KIP | 1 | 0 | token aggiunti senza `tu_id` né tempi | [recap](patches/KIP/TOA3010.vert.tsv.recap.md) · [review](patches/KIP/TOA3010.review.csv) · [tsv](../moduli/KIP/tsv/TOA3010.vert.tsv) |
+| TOD1002 | KIP | 3 | 0 | token aggiunti senza `tu_id` né tempi | [recap](patches/KIP/TOD1002.vert.tsv.recap.md) · [review](patches/KIP/TOD1002.review.csv) · [tsv](../moduli/KIP/tsv/TOD1002.vert.tsv) |
+| TOD1008 | KIP | 1 | 0 | token aggiunti senza `tu_id` né tempi | [recap](patches/KIP/TOD1008.vert.tsv.recap.md) · [review](patches/KIP/TOD1008.review.csv) · [tsv](../moduli/KIP/tsv/TOD1008.vert.tsv) |
+
+### 2. Molte voci da verificare (6)
+
+| Conversation | Module | To check | Conflicts | Files |
+|---|---|---|---|---|
+| BOD2018 | KIP | 37 | 0 | [recap](patches/KIP/BOD2018.vert.tsv.recap.md) · [review](patches/KIP/BOD2018.review.csv) · [tsv](../moduli/KIP/tsv/BOD2018.vert.tsv) |
+| TOD1016 | KIP | 33 | 0 | [recap](patches/KIP/TOD1016.vert.tsv.recap.md) · [review](patches/KIP/TOD1016.review.csv) · [tsv](../moduli/KIP/tsv/TOD1016.vert.tsv) |
+| PBB004 | ParlaBO | 20 | 0 | [recap](patches/ParlaBO/PBB004.vert.tsv.recap.md) · [review](patches/ParlaBO/PBB004.review.csv) · [tsv](../moduli/ParlaBO/tsv/PBB004.vert.tsv) |
+| BOD2009 | KIP | 6 | 0 | [recap](patches/KIP/BOD2009.vert.tsv.recap.md) · [review](patches/KIP/BOD2009.review.csv) · [tsv](../moduli/KIP/tsv/BOD2009.vert.tsv) |
+| PBC007 | ParlaBO | 6 | 0 | [recap](patches/ParlaBO/PBC007.vert.tsv.recap.md) · [review](patches/ParlaBO/PBC007.review.csv) · [tsv](../moduli/ParlaBO/tsv/PBC007.vert.tsv) |
+| KPC004 | KIPasti | 3 | 0 | [recap](patches/KIPasti/KPC004.vert.tsv.recap.md) · [review](patches/KIPasti/KPC004.review.csv) · [tsv](../moduli/KIPasti/tsv/KPC004.vert.tsv) |
+
+### 3. Poche voci da verificare (3)
+
+| Conversation | Module | To check | Conflicts | Files |
+|---|---|---|---|---|
+| BOC1005 | KIP | 1 | 0 | [recap](patches/KIP/BOC1005.vert.tsv.recap.md) · [review](patches/KIP/BOC1005.review.csv) · [tsv](../moduli/KIP/tsv/BOC1005.vert.tsv) |
+| BOD1011 | KIP | 1 | 0 | [recap](patches/KIP/BOD1011.vert.tsv.recap.md) · [review](patches/KIP/BOD1011.review.csv) · [tsv](../moduli/KIP/tsv/BOD1011.vert.tsv) |
+| KPN014 | KIPasti | 1 | 0 | [recap](patches/KIPasti/KPN014.vert.tsv.recap.md) · [review](patches/KIPasti/KPN014.review.csv) · [tsv](../moduli/KIPasti/tsv/KPN014.vert.tsv) |
+
+## Integrated (earlier rounds)
+
+
 
 Applied on KIP `dev` (commits of `moduli/KIP`; "—" = nothing to do for that step):
 
@@ -63,72 +116,15 @@ BOA1015: `23-2` (a pause that was between `venti` and `cinque`, now merged into 
 
 BOA1009: the overlaps of `17-1` (group 6, whose other member `18-0` is gone) and of the deleted `156-4`, `157-0`, `157-1` still have to be assigned by hand in the tsv.
 
-### Integrated, with an update patch to apply on `dev`
-
-These conversations are already on KIP `dev` (transcription, lemma and upos), but `wip/` has been corrected afterwards (incomprehensible words normalised to lemma `x`, upos `X`; pauses; `Truncated`/`SpaceAfter`), so `make_patch.py` produced a new single patch for each. The recap says what changes.
-
-| Conversation | Patch | What changes |
-|---|---|---|
-| BOA1001 | `patches/KIP/BOA1001.vert.tsv.patch` | `721-2` `xxx`: upos `NOUN` → `X` |
-| BOA3001 | `patches/KIP/BOA3001.vert.tsv.patch` | 3 words `x~` → `x` (lemma `x`, upos `X`, no `Interrupted=Yes`); pause `[(.)]` form → `(.)` |
-| BOA3010 | `patches/KIP/BOA3010.vert.tsv.patch` | `1154-7` `c'`: `Truncated=Yes` → `SpaceAfter=No` |
-| BOA3011 | `patches/KIP/BOA3011.vert.tsv.patch` | `179-0` `xxxxx`: lemma `xxx` → `x` |
-
-BOA1017 has the same kind of update (`244-1` `xx`: `SYM` → `X`) but no patch yet: its `patches/KIP/BOA1017.review.csv` has edits not yet carried into `wip/`; regenerate after running `make_patch.py` on it.
-
-## Patch ready (apply next)
-
-Items still to check by hand in each recap (`da verificare`) and timestamp conflicts. Patches with 0 items can be applied straight away.
-Where there are two patches, apply `<code>.vert.tsv.patch` (transcription) first and then `<code>.vert.tsv.pos.patch` (lemma, upos, syntactic rows), see `docs/modules/ROOT/pages/patching.adoc`.
-
-| Conversation | Module | To check | Conflicts | Patches |
-|---|---|---|---|---|
-| BOA3016 | KIP | 0 | 0 | patch + pos.patch |
-| BOC1008 | KIP | 0 | 0 | patch + pos.patch |
-| BOD1001 | KIP | 0 | 0 | patch + pos.patch |
-| BOD1005 | KIP | 0 | 0 | patch + pos.patch |
-| KPC001 | KIPasti | 0 | 0 | patch + pos.patch |
-| KPC008 | KIPasti | 0 | 0 | patch + pos.patch |
-| PTA002 | ParlaTO | 0 | 0 | patch + pos.patch |
-| PTB005 | ParlaTO | 0 | 0 | patch + pos.patch |
-| BOC1001 | KIP | 1 | 0 | patch + pos.patch |
-| BOC1005 | KIP | 1 | 0 | patch + pos.patch |
-| BOD1011 | KIP | 1 | 0 | patch + pos.patch |
-| KPC003 | KIPasti | 1 | 0 | patch + pos.patch |
-| KPN014 | KIPasti | 1 | 0 | patch + pos.patch |
-| TOA3010 | KIP | 1 | 0 | patch + pos.patch |
-| TOC1006 | KIP | 1 | 0 | patch + pos.patch |
-| TOD1005 | KIP | 1 | 0 | patch + pos.patch |
-| BOA1011 | KIP | 2 | 0 | patch + pos.patch |
-| BOA3018 | KIP | 2 | 0 | patch + pos.patch |
-| BOD1003 | KIP | 2 | 0 | patch + pos.patch |
-| BOD1004 | KIP | 2 | 0 | patch + pos.patch |
-| TOA3008 | KIP | 2 | 0 | patch + pos.patch |
-| TOD1008 | KIP | 3 | 0 | patch + pos.patch |
-| BOD2005 | KIP | 4 | 0 | patch + pos.patch |
-| KPC004 | KIPasti | 5 | 0 | patch + pos.patch |
-| TOD1002 | KIP | 5 | 1 | patch + pos.patch |
-| BOC1009 | KIP | 6 | 0 | patch + pos.patch |
-| PBC007 | ParlaBO | 22 | 0 | patch + pos.patch |
-| BOA3021 | KIP | 23 | 0 | patch + pos.patch |
-| BOD2007 | KIP | 31 | 0 | patch + pos.patch |
-| TOD1016 | KIP | 33 | 0 | patch + pos.patch |
-| BOD2018 | KIP | 38 | 0 | patch + pos.patch |
-| PBB004 | ParlaBO | 46 | 7 | patch + pos.patch |
-| BOD2009 | KIP | 53 | 0 | patch + pos.patch |
-| BOA3017 | KIP | 72 | 12 | patch + pos.patch |
-| TOA1006 | KIP | 105 | 0 | patch + pos.patch |
-| TOD1005bis | KIP | 109 | 4 | patch + pos.patch |
-
 ## In progress (finish these next)
 
-Nothing pending — every `wip/` CSV has a patch or is already integrated.
+Nothing pending — every `wip/` CSV has a patch applied on `dev`.
 
 ## Not started
 
-### KIP (72)
+### KIP (71)
 
-BOA1013, BOA1016, BOA1018, BOA3002, BOA3003, BOA3006, BOA3007, BOA3019, BOA3020, BOC1002, BOC1003, BOC1004, BOC1006, BOC1007, BOD1006, BOD1007, BOD1009, BOD1010, BOD2001, BOD2003, BOD2006, BOD2008, BOD2010, BOD2011, BOD2013, BOD2014, BOD2015, BOD2016, BOD2017, BOD2019, TOA1001, TOA1002, TOA1003, TOA1004, TOA1005, TOA3001, TOA3002, TOA3003, TOA3004, TOA3005, TOA3006, TOA3007, TOA3009, TOA3011, TOA3012, TOA3013, TOA3014, TOC1001, TOC1002, TOC1003, TOC1004, TOC1005, TOC1007, TOD1014, TOD1015, TOD1017, TOD2001, TOD2002, TOD2003, TOD2004, TOD2005, TOD2006, TOD2007, TOD2008, TOD2009, TOD2010, TOD2011, TOD2012, TOD2013, TOD2014, TOD2015, TOD2016
+BOA1013, BOA1016, BOA1018, BOA3002, BOA3003, BOA3006, BOA3007, BOA3019, BOA3020, BOC1002, BOC1003, BOC1004, BOC1006, BOC1007, BOD1006, BOD1007, BOD1009, BOD1010, BOD2001, BOD2003, BOD2006, BOD2008, BOD2010, BOD2011, BOD2013, BOD2014, BOD2015, BOD2016, BOD2017, BOD2019, TOA1001, TOA1002, TOA1003, TOA1004, TOA1005, TOA3001, TOA3002, TOA3003, TOA3004, TOA3005, TOA3007, TOA3009, TOA3011, TOA3012, TOA3013, TOA3014, TOC1001, TOC1002, TOC1003, TOC1004, TOC1005, TOC1007, TOD1014, TOD1015, TOD1017, TOD2001, TOD2002, TOD2003, TOD2004, TOD2005, TOD2006, TOD2007, TOD2008, TOD2009, TOD2010, TOD2011, TOD2012, TOD2013, TOD2014, TOD2015, TOD2016
 
 ### KIPasti (58)
 
