@@ -332,7 +332,7 @@ Con questa soluzione si può tenere MaChAmp e non serve l'espansore di Stanza. I
 
 - [ ] Non usare il TSV su `dev` di queste quattro conversazioni come riferimento (speaker, tempi, allineamento per lo splitter) finché non è corretto.
 - [ ] Raggruppare le righe per `tu_id`, non per righe consecutive: in 90 casi le righe di una stessa unità riprendono dopo quelle di un'altra.
-- [ ] Non riconoscere le sottorighe solo dal suffisso `a`/`b`: in BOD1011 e BOD2007 ci sono 18 righe di questo tipo senza riga principale (es. `744-0a` `per`, `744-0b` `cui`), da tenere come token (vedi `report-incoerenze/`).
+- [ ] Non riconoscere le sottorighe solo dal suffisso `a`/`b`: controllare che esista la riga principale. Le 18 righe di questo tipo senza riga principale in BOD1011 e BOD2007 sono state sistemate in `wip/`; il controllo serve a intercettarne di nuove.
 
 ## Fase 3: split
 

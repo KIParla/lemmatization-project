@@ -1,6 +1,6 @@
 # Correzioni da fare
 
-Unico file di lavoro, generato il 2026-11-27 dai dati attuali di `wip/`. Sono **segnalazioni, non errori accertati**; il controllo non è completo e le unità con `code_variation` sono in gran parte escluse. Il file non si aggiorna da solo.
+Unico file di lavoro, generato il 2026-11-27 dai dati di `wip/` e aggiornato dopo la sistemazione delle righe a/b. Sono **segnalazioni, non errori accertati**; il controllo non è completo e le unità con `code_variation` sono in gran parte escluse. Il file non si aggiorna da solo.
 
 ## Come compilare «Correzione»
 
@@ -18,18 +18,17 @@ Le sezioni 1–10 riguardano singole righe (ogni riga compare una volta). Nelle 
 | 1 | Lemmi con probabile refuso o parola inesistente | 104 righe |
 | 2 | Verbi coniugati annotati come nomi o aggettivi | 41 righe |
 | 3 | VERB con un lemma che non è un infinito | 70 righe |
-| 4 | UPOS probabilmente sbagliato | 79 righe |
+| 4 | UPOS probabilmente sbagliato | 77 righe |
 | 5 | Punteggiatura rimasta in form o lemma | 13 righe |
 | 6 | Forma completata rispetto allo span | 43 righe |
-| 7 | Forma e span diversi per altre ragioni | 115 righe |
+| 7 | Forma e span diversi per altre ragioni | 113 righe |
 | 8 | Segnaposto | 49 righe |
 | 9 | PROPN con lemma minuscolo | 5 righe |
 | 10 | Righe X da decidere | 113 righe |
 | 11 | Stessa forma e UPOS, lemmi diversi | 69 coppie |
 | 12 | Lemmi maiuscoli non PROPN | 64 coppie lemma+UPOS |
-| 13 | Righe a/b senza riga principale | 18 righe da confermare |
-| 14 | Convenzioni e decisioni aperte | |
-| 15 | Fuori da `wip/` (moduli) | |
+| 13 | Convenzioni e decisioni aperte | |
+| 14 | Fuori da `wip/` (moduli) | |
 
 ## 1. Lemmi con probabile refuso o parola inesistente
 
@@ -290,8 +289,6 @@ Spesso participi: va scelto l’infinito, oppure l’UPOS è ADJ o NOUN.
 | BOA3017 | 1060-0 | `cos'` | `cosa` | ADV | PRON | [[cos']] è che ha detto scusa | |
 | BOA3017 | 1148-1 | `cos'` | `cosa` | ADV | PRON | che [[cos']] è salato | |
 | BOC1005 | 134-4 | `cosa` | `cosa` | DET | PRON o DET interrogativo: controllare | questa oggettività da che [[cosa]] può essere invece (.) rinforzata | |
-| BOD1011 | 948-25a | `d'` | `di` | NOUN | ADP | quello è il punto di vista etico [[d']] accordo | |
-| BOD1011 | 1562-8a | `d'` | `di` | PRON | ADP | fanno l' emme gi effe tutti sono [[d']] accordo con l' emme gi effe io | |
 | BOD2009 | 474-4 | `e` | `e` | NOUN | CCONJ, salvo il nome della lettera | eh non niente dai [[e]] lui | |
 | TOD1005bis | 52-3 | `e` | `e` | NOUN | CCONJ, salvo il nome della lettera | non posso scrivere [[e]] | |
 | BOA3017 | 1056-2 | `era` | `essere` | INTJ | AUX o VERB | no (.) [[era]] | |
@@ -445,7 +442,6 @@ Molti sono refusi della trascrizione corretti in `form` (`OK`). Controlla quelli
 | PBB004 | 678-2 | `cinquant'` | `cinquanta` | NOUN | span: cinquantanni | dopo i [[cinquant']] anni non è più possibile farlo | |
 | PBB004 | 741-6 | `cinquant'` | `cinquanta` | NUM | span: cinquantanni | no no basta (.) dopo i [[cinquant']] anni bisogna stare a casa | |
 | KPN014 | 376-5 | `circa` | `circa` | NOUN | span: circia | con ottanta fino a uno [[circa]] | |
-| BOD2007 | 142-2b | `come` | `come` | ADV | span: ~come | e tu come [[come]] ti muovi per @nomepaese? | |
 | TOD1016 | 780-5 | `completare` | `completare` | VERB | span: ocompletare | che mi danno modo di [[completare]] la melodia | |
 | BOA3017 | 766-6 | `co~` | `x` | X | span: (c[osa) | celiaci eh ma oh eh oh [[co~]] fai | |
 | BOA3017 | 798-3 | `c~` | `x` | X | span: ci)] | ah direi che [[c~]] ce stamo pure a trattene' troppo secondo | |
@@ -507,7 +503,6 @@ Molti sono refusi della trascrizione corretti in `form` (`OK`). Controlla quelli
 | TOD1005bis | 945-8 | `safaitico` | `safaitico` | NOUN | span: <safaritico>, | è una lingua che hanno chiamato safa~ [[safaitico]] | |
 | TOD1016 | 901-13 | `scivolamento` | `scivolamento` | NOUN | span: scivolamente | ma vi voglio solo far sentire quello [[scivolamento]] sono pochi secondi | |
 | TOD1016 | 426-4 | `scriverà` | `scrivere` | VERB | span: scirverà | e un' altra ne [[scriverà]] dopo | |
-| BOD2007 | 325-8b | `se` | `se` | SCONJ | span: ~se | chiaro che insomma (.) se devo stare [[se]] devo partire il freddo in inverno magari | |
 | TOD1005bis | 333-2 | `seicentodieci` | `seicentodieci` | NUM | span: seicento, | prima sura [[seicentodieci]] | |
 | TOD1005bis | 1110-2 | `sembra` | `sembrare` | VERB | span: semra | che abbiamo [[sembra]] che parlassero una lingua | |
 | TOD1016 | 656-10 | `sempre` | `sempre` | ADV | span: smepre | naturalmente voce di basso quindi c' è [[sempre]] quella | |
@@ -872,32 +867,7 @@ Molte sono ambiguità legittime (`OK`). Il contesto mostra un esempio del lemma 
 | `TDP` | PRON | 1 | BOD1004 | |
 | `Thibaut` | NOUN | 1 | TOC1006 | |
 
-## 13. Righe a/b senza riga principale
-
-Sembrano token divisi in due, da conservare.
-
-| Conversazione | token_id | Forma | Lemma | UPOS | Correzione |
-|---|---|---|---|---|---|
-| BOD1011 | 744-0a | `per` | `per` | ADP | |
-| BOD1011 | 744-0b | `cui` | `cui` | PRON | |
-| BOD1011 | 845-10a | `per` | `per` | ADP | |
-| BOD1011 | 845-10b | `cui` | `cui` | PRON | |
-| BOD1011 | 948-25a | `d'` | `di` | NOUN | |
-| BOD1011 | 948-25b | `accordo` | `accordo` | NOUN | |
-| BOD1011 | 1500-9a | `cosa` | `cosa` | NOUN | |
-| BOD1011 | 1500-9b | `allora` | `allora` | ADV | |
-| BOD1011 | 1562-8a | `d'` | `di` | PRON | |
-| BOD1011 | 1562-8b | `accordo` | `accordo` | NOUN | |
-| BOD2007 | 142-2a | `come` | `come` | ADV | |
-| BOD2007 | 142-2b | `come` | `come` | ADV | |
-| BOD2007 | 265-5a | `deve~` | `dovere` | AUX | |
-| BOD2007 | 265-5b | `deve` | `dovere` | AUX | |
-| BOD2007 | 299-3a | `la` | `il` | DET | |
-| BOD2007 | 299-3b | `la` | `il` | DET | |
-| BOD2007 | 325-8a | `stare` | `stare` | VERB | |
-| BOD2007 | 325-8b | `se` | `se` | SCONJ | |
-
-## 14. Convenzioni e decisioni aperte
+## 13. Convenzioni e decisioni aperte
 
 ### Annotazione
 
@@ -916,7 +886,7 @@ Sembrano token divisi in due, da conservare.
 
 Per ora non serve controllare le 1488 righe con lemma o UPOS vuoto e le 20 forme con sottorighe diverse dalla riga principale: sono dialetto in unità con `code_variation`. Vanno riprese se il dialetto entra nell'addestramento.
 
-## 15. Fuori da `wip/` (moduli)
+## 14. Fuori da `wip/` (moduli)
 
 - [ ] **KIP, `dev`: non fare push prima della correzione.** I TSV di quattro conversazioni hanno testi scritti su unità sbagliate. `wip/` è già allineato alla numerazione originale.
   Per ciascuna: ripristinare il TSV alla versione precedente al commit indicato, rigenerare le patch dal CSV attuale con `make_patch.py`, applicarle (poi la `.pos.patch`) e lanciare `sync.py`. Prima salvare le modifiche non committate del modulo.
