@@ -20,7 +20,6 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | # | Sezione | Quantità |
 |---|---|---|
 | 1 | Lemmi con probabile refuso o parola inesistente | 61 righe |
-| 2 | Verbi coniugati annotati come nomi o aggettivi | 34 righe |
 | 3 | VERB con un lemma che non è un infinito | 63 righe |
 | 4 | UPOS probabilmente sbagliato | 77 righe |
 | 5 | Punteggiatura rimasta in form o lemma | 13 righe |
@@ -29,8 +28,8 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 8 | Segnaposto | 49 righe |
 | 9 | PROPN con lemma minuscolo | 5 righe |
 | 10 | Righe X da decidere | 113 righe |
-| 11 | Stessa forma e UPOS, lemmi diversi | 52 coppie |
-| 12 | Lemmi maiuscoli non PROPN | 43 coppie lemma+UPOS |
+| 11 | Stessa forma e UPOS, lemmi diversi | 49 coppie |
+| 12 | Lemmi maiuscoli non PROPN | 17 coppie lemma+UPOS |
 | 14 | Fuori da `wip/` (moduli) | |
 
 ### Gruppi
@@ -40,7 +39,6 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 1.3 | Refuso presente anche nella forma | 18 | 18 |
 | 1.5 | Casi segnati «controllare» | 15 | 15 |
 | 1.6 | Nomi, aggettivi e altre parole con lemma o UPOS sbagliato | 28 | 28 |
-| 2.2 | Tutti gli altri | 34 | 34 |
 | 3.1 | Participi e aggettivi verbali | 20 | 20 |
 | 3.2 | Forme verbali: serve solo l’infinito | 10 | 10 |
 | 3.5 | Parole inglesi o straniere | 3 | 3 |
@@ -76,10 +74,9 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 10.6 | Parole italiane intere | 13 | 13 |
 | 10.7 | Frammenti e monosillabi | 26 | 26 |
 | 11.1 | Ambiguità probabilmente legittime | 15 | 15 |
-| 11.2 | Infinito contro forma flessa | 15 | 15 |
+| 11.2 | Infinito contro forma flessa | 12 | 12 |
 | 11.3 | Grafie, accenti e nomi propri | 14 | 14 |
 | 11.4 | Altro | 8 | 8 |
-| 12.2 | Sigle | 26 | 26 |
 | 12.3 | L2 | 2 | 2 |
 | 12.4 | Titoli di opere e parole straniere | 15 | 15 |
 
@@ -171,51 +168,6 @@ Suggerimento: seguire la colonna «Motivo o proposta».
 | TOA3008 1470-3, 1474-0 | 2 | `sui` | `suus` | ADJ | sui (latino: sui generis?) |  | va bene molto [[sui]] generis |
 | BOD1005 593-7 | 1 | `vuoto` | `vuore` | VERB | vuoto / ADJ |  | supponiamo che l' insieme delta uno sia [[vuoto]] a noi ci interessa l' aspetto concettuale |
 | TOA3010 322-6 | 1 | `wifi` | `wifo` | NOUN | wifi |  | ho difficoltà ogni volta agganciarmi al [[wifi]] del dell' uni |
-
-## 2. Verbi coniugati annotati come nomi o aggettivi
-
-### 2.2 Tutti gli altri (34 righe)
-
-Suggerimento: `proposta` per tutto il gruppo (infinito / `VERB`).
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| TOD1016 340-4 | 1 | `andar` | `andare` | NOUN | andare / VERB |  | ma specialmente con l' [[andar]] del tempo |
-| KPC003 578-1 | 1 | `butto` | `buttare` | NOUN | buttare / VERB |  | mi [[butto]] |
-| TOA3006 99-0 | 1 | `capisci` | `capisce` | NOUN | capire / VERB |  | [[capisci]] non eh no |
-| BOD2009 589-6 | 1 | `capivi` | `capivo` | NOUN | capire / VERB |  | già quando ci eravamo presentati lo [[capivi]] che il classico cagacazzo cioè nel senso |
-| PTA002 12-2 | 1 | `conosci` | `conosce` | NOUN | conoscere / VERB |  | che lingue [[conosci]] |
-| BOA3001 666-1 | 1 | `dissi` | `disso` | NOUN | dire / VERB |  | glielo [[dissi]] guarda |
-| KPC003 166-2 | 1 | `dormo` | `dormire` | NOUN | dormire / VERB |  | così non [[dormo]] |
-| BOD1005 1022-3 | 1 | `esiste` | `esista` | NOUN | esistere / VERB |  | dall' ultimo dall' [[esiste]] zeta che è conseguente dell' implicazione benissimo |
-| TOA3010 5-6 | 1 | `fatta` | `fare` | NOUN | fare / VERB |  | no che ne esiste proprio una [[fatta]] così |
-| BOD1005 830-5 | 1 | `guardate` | `guardare` | NOUN | guardare / VERB |  | ecco io sto semplicemente dicendo [[guardate]] che c' è un utilizzo significativo di |
-| BOA1010 333-0 | 1 | `immagino` | `immaginare` | NOUN | immaginare / VERB |  | [[immagino]] sì (.) sì sì |
-| TOD1005 122-17 | 1 | `inizierei` | `iniziereo` | NOUN | iniziare / VERB |  | della lezione però alle due e dieci [[inizierei]] |
-| TOA1006 39-1 | 1 | `inserisco` | `inserire` | NOUN | inserire / VERB |  | la [[inserisco]] un~ una piccola parte proprio una (.) |
-| BOA3017 1165-11 | 1 | `interrompo` | `interrompere` | NOUN | interrompere / VERB |  | si sta per scaricare il telefono quindi [[interrompo]] qua |
-| TOA3006 162-7 | 1 | `mandi` | `mando` | NOUN | mandare / VERB |  | che tu (.) vai (.) cioè gli [[mandi]] la sceneggiatura o il cortometraggio |
-| KPC003 95-1 | 1 | `mangi` | `mangiare` | NOUN | mangiare / VERB |  | la [[mangi]] lì per pran~ |
-| KPC003 226-15 | 1 | `mangi` | `mangio` | NOUN | mangiare / VERB |  | mangi troppo svieni se non man~ se [[mangi]] poco svieni (.) ma ammazzati scusa eh |
-| PBC007 892-13 | 1 | `occupata` | `occupare` | NOUN | occupare / VERB |  | occupata prima dai tedeschi e poi dopo [[occupata]] |
-| BOA3001 520-3 | 1 | `odieresti` | `odieresto` | NOUN | odiare / VERB |  | saresti cioè la [[odieresti]] lei o così (.) sì |
-| TOA3006 150-12 | 1 | `pensa` | `penso` | ADJ | pensare / VERB |  | cuore lei proprio cioè lei dice cose [[pensa]] che bello se io te e lucio |
-| BOA3021 1890-2 | 1 | `pensi` | `penso` | ADJ | pensare / VERB |  | tanto dove [[pensi]] che eh dove pensate che and~ che |
-| TOA3006 323-36 | 1 | `piantati` | `piantare` | NOUN | piantare / VERB |  | non farlo bisogno vuol dire stare fermi [[piantati]] a terra |
-| BOD1011 80-0 | 1 | `presumo` | `presumere` | NOUN | presumere / VERB |  | [[presumo]] che si possa alzare il volume da |
-| BOA3001 1683-6 | 1 | `rimani` | `rimano` | ADJ | rimanere / VERB |  | quella del signore degli anelli cioè [[rimani]] io io ogni volta sono così davanti |
-| BOA3001 1703-12 | 1 | `rimani` | `rimano` | NOUN | rimanere / VERB |  | cedric ti prego non andare a twilight [[rimani]] con noi |
-| TOD1005 499-2 | 1 | `rispondete` | `rispondeto` | ADJ | rispondere / VERB |  | classe (.) [[rispondete]] |
-| BOA3012 137-2 | 1 | `riuscissi` | `riuscire` | NOUN | riuscire / VERB |  | ma guarda [[riuscissi]] a dormire un po' di più io |
-| BOA3001 336-17 | 1 | `rompi` | `rompo` | NOUN | rompere / VERB |  | (.) dici scocci da noi vuol dire [[rompi]] (.) sì |
-| TOD1002 1779-0 | 1 | `scusi` | `scusare` | NOUN | scusare / VERB |  | [[scusi]] professore |
-| TOA3008 62-1 | 1 | `somiglia` | `somiglio` | NOUN | somigliare / VERB |  | le [[somiglia]] tantissimo hai visto come fa |
-| BOA1001 620-12 | 1 | `trova` | `trovo` | NOUN | trovare / VERB |  | riflessione è stata già fatta e la [[trova]] |
-| BOC1001 95-1 | 1 | `troviamo` | `trovare` | NOUN | trovare / VERB |  | vi [[troviamo]] all' interno (.) eh numerose miniature cioè |
-| PBC007 1246-3 | 1 | `visiti` | `visito` | NOUN | visitare / VERB |  | che tu lo [[visiti]] andando a praga |
-| TOD1005 148-2 | 1 | `volete` | `volere` | NOUN | volere / VERB |  | se le [[volete]] |
 
 ## 3. VERB con un lemma che non è un infinito
 
@@ -913,9 +865,9 @@ Lemmi diversi che possono essere entrambi giusti. Suggerimento: `OK`, controllan
 | `paghi` | NOUN | `paga` 1, `pago` 1 | BOA3021 1480-3: mi sa però [[paghi]] di meno anche tipo se lo |  |
 | `puntine` | NOUN | `puntina` 1, `puntino` 1 | BOD1001 1270-11: abissinia e l' appizzò con le [[puntine]] da disegno supra la porta della |  |
 
-### 11.2 Infinito contro forma flessa (15 coppie)
+### 11.2 Infinito contro forma flessa (12 coppie)
 
-Si sovrappongono alle sezioni 2 e 3.
+Si sovrappongono alla sezione 3.
 
 **Correzione di gruppo:**
 
@@ -923,13 +875,10 @@ Si sovrappongono alle sezioni 2 e 3.
 |---|---|---|---|---|
 | `so` | AUX | `essere` 4, `sapere` 2 | BOA3004 1282-2: io lo [[so]] fare molto meglio |  |
 | `basato` | VERB | `basare` 2, `basato` 1 | BOA1025 31-0: [[basato]] sull' età genere (.) e |  |
-| `guardate` | NOUN | `guardata` 2, `guardare` 1 | BOD1005 830-5: ecco io sto semplicemente dicendo [[guardate]] che c' è un utilizzo significativo |  |
-| `immagino` | NOUN | `immagino` 2, `immaginare` 1 | BOA1010 333-0: [[immagino]] sì (.) sì sì |  |
 | `spinto` | VERB | `spingere` 2, `spinto` 1 | BOA3021 1022-28: tocca come a dire mi ha [[spinto]] lui x tipo |  |
 | `stampato` | VERB | `stampare` 2, `stampato` 1 | TOD1002 1765-5: è più vecchio del testo [[stampato]] in bastoncini |  |
 | `abiti` | VERB | `abitare` 1, `abito` 1 | BOD2018 66-19: resti più nella zona dove dove [[abiti]] |  |
 | `attraversato` | VERB | `attraversare` 1, `attraversato` 1 | PBC007 1013-4: dopo sono arrivati hanno [[attraversato]] il fiume il ponte era stato |  |
-| `mangi` | NOUN | `mangiare` 1, `mangio` 1 | KPC003 226-15: troppo svieni se non man~ se [[mangi]] poco svieni (.) ma ammazzati scusa |  |
 | `mostro` | VERB | `mostrare` 1, `mostro` 1 | BOA1025 74-11: trovo (.) esempi va bene lo [[mostro]] ma penso che in quello |  |
 | `muta` | VERB | `mere` 1, `mutare` 1 | BOD1005 858-2: ma si [[muta]] nel suo xx mentre la conseguente |  |
 | `poveretto` | VERB | `povereggere` 1, `poverettere` 1 | TOA3006 221-2: che io [[poveretto]] lui mi sta sempre a sentire |  |
@@ -976,41 +925,6 @@ Da uniformare a una sola grafia.
 | `pe` | NOUN | `pa` 1, `pe` 1 | BOA3001 725-6: no comunque io glielo chiedo tanto [[pe]] sta' tranquilla |  |
 
 ## 12. Lemmi maiuscoli non PROPN
-
-### 12.2 Sigle (26 coppie)
-
-Una sola decisione di convenzione (`NOUN` maiuscolo o altro).
-
-**Correzione di gruppo:**
-
-| Lemma | UPOS | Righe | Conversazioni | Correzione |
-|---|---|---|---|---|
-| `PDF` | NOUN | 7 | BOA3004, BOD1001 |  |
-| `LS` | NOUN | 6 | BOA1001 |  |
-| `DVD` | NOUN | 4 | BOD1001 |  |
-| `MGF` | NOUN | 4 | BOD1011 |  |
-| `CFU` | NOUN | 2 | BOD1004, BOD1011 |  |
-| `LOL` | INTJ | 2 | BOA3010, BOD2009 |  |
-| `ONG` | NOUN | 2 | BOD1011 |  |
-| `ROS` | NOUN | 2 | BOD1004 |  |
-| `RSA` | NOUN | 2 | PBB004 |  |
-| `USB` | NOUN | 2 | BOD1001 |  |
-| `A1` | NOUN | 1 | BOA1005 |  |
-| `AMS` | NOUN | 1 | BOD1001 |  |
-| `B1` | NOUN | 1 | BOA1005 |  |
-| `B2` | NOUN | 1 | BOA1005 |  |
-| `C1` | NOUN | 1 | BOA1005 |  |
-| `CNR` | NOUN | 1 | BOA1009 |  |
-| `DNA` | NOUN | 1 | BOD1004 |  |
-| `IVA` | NOUN | 1 | BOA3004 |  |
-| `LIM` | NOUN | 1 | BOD1011 |  |
-| `PC` | NOUN | 1 | BOA3021 |  |
-| `RNA` | NOUN | 1 | BOD1004 |  |
-| `S.O.S.` | NOUN | 1 | BOA3017 |  |
-| `SD` | NOUN | 1 | BOA3013 |  |
-| `SMS` | NOUN | 1 | TOD1002 |  |
-| `SOS` | NOUN | 1 | BOA3021 |  |
-| `SVO` | NOUN | 1 | BOC1008 |  |
 
 ### 12.3 L2 (2 coppie)
 
