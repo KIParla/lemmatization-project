@@ -20,14 +20,14 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | # | Sezione | Quantità |
 |---|---|---|
 | 1 | Lemmi con probabile refuso o parola inesistente | 61 righe |
-| 3 | VERB con un lemma che non è un infinito | 63 righe |
-| 4 | UPOS probabilmente sbagliato | 71 righe |
+| 3 | VERB con un lemma che non è un infinito | 53 righe |
+| 4 | UPOS probabilmente sbagliato | 69 righe |
 | 5 | Punteggiatura rimasta in form o lemma | 13 righe |
 | 6 | Forma completata rispetto allo span | 43 righe |
 | 7 | Forma e span diversi per altre ragioni | 104 righe |
 | 9 | PROPN con lemma minuscolo | 5 righe |
 | 10 | Righe X da decidere | 112 righe |
-| 11 | Stessa forma e UPOS, lemmi diversi | 48 coppie |
+| 11 | Stessa forma e UPOS, lemmi diversi | 46 coppie |
 | 12 | Lemmi maiuscoli non PROPN | 17 coppie lemma+UPOS |
 | 14 | Fuori da `wip/` (moduli) | |
 
@@ -39,7 +39,6 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 1.5 | Casi segnati «controllare» | 15 | 15 |
 | 1.6 | Nomi, aggettivi e altre parole con lemma o UPOS sbagliato | 28 | 28 |
 | 3.1 | Participi e aggettivi verbali | 20 | 20 |
-| 3.2 | Forme verbali: serve solo l’infinito | 10 | 10 |
 | 3.5 | Parole inglesi o straniere | 3 | 3 |
 | 3.6 | Probabili aggettivi | 12 | 12 |
 | 3.7 | Probabili nomi | 11 | 11 |
@@ -48,7 +47,6 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 4.3 | → VERB o AUX | 18 | 18 |
 | 4.4 | → NOUN | 16 | 16 |
 | 4.5 | → ADV, ADJ o PRON | 13 | 13 |
-| 4.6 | → PROPN | 2 | 2 |
 | 4.7 | Casi con condizioni o alternative | 14 | 14 |
 | 5.1 | Punteggiatura da togliere | 13 | 13 |
 | 6.1 | Forme di «essere» | 15 | 15 |
@@ -68,7 +66,7 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 10.6 | Parole italiane intere | 12 | 12 |
 | 10.7 | Frammenti e monosillabi | 26 | 26 |
 | 11.1 | Ambiguità probabilmente legittime | 15 | 15 |
-| 11.2 | Infinito contro forma flessa | 11 | 11 |
+| 11.2 | Infinito contro forma flessa | 9 | 9 |
 | 11.3 | Grafie, accenti e nomi propri | 14 | 14 |
 | 11.4 | Altro | 8 | 8 |
 | 12.3 | L2 | 2 | 2 |
@@ -191,25 +189,6 @@ Hanno una proposta di infinito. Per ciascuno: infinito / `VERB`, oppure `ADJ` co
 | BOA3021 1022-28 | 1 | `spinto` | `spinto` | VERB | spingere |  | lo tocca come a dire mi ha [[spinto]] lui x tipo |
 | TOD1002 1765-5 | 1 | `stampato` | `stampato` | VERB | stampare |  | è più vecchio del testo [[stampato]] in bastoncini |
 | BOD1001 323-4 | 1 | `stato` | `stato` | VERB | essere, stare |  | di certo c' era [[stato]] errori ((legge)) |
-
-### 3.2 Forme verbali: serve solo l’infinito (10 righe)
-
-Suggerimento: infinito indicato / `VERB`; controlla i casi in cui la parola è un nome (`progetti`, `subito`, `posto`).
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOD2018 66-19 | 1 | `abiti` | `abito` | VERB | abitare |  | o resti più nella zona dove dove [[abiti]] |
-| BOA1006 197-0 | 1 | `cancello` | `cancello` | VERB | cancellare |  | [[cancello]] licia xxx e metto il suo nome |
-| BOA1006 114-5 | 1 | `documento` | `documento` | VERB | documentare |  | quindi sì pos~ mh mi [[documento]] e |
-| TOD1002 1609-0 | 1 | `espliciti` | `esplicito` | VERB | esplicitare |  | [[espliciti]] |
-| BOA1025 74-11 | 1 | `mostro` | `mostro` | VERB | mostrare |  | se trovo (.) esempi va bene lo [[mostro]] ma penso che in quello |
-| TOD1005bis 144-1 | 1 | `posto` | `posto` | VERB | porre, postare |  | allora [[posto]] che un sacco di dialetti non hanno |
-| BOA1006 128-5 | 1 | `progetti` | `progetto` | VERB | progettare |  | della se ci sono stati [[progetti]] presso le scuole a partire da questa |
-| TOD1005bis 325-1a | 1 | `raccontar` | `raccontar` | VERB | raccontare |  | per [[raccontarvela]] |
-| BOD2018 176-3a | 1 | `ritagliar` | `ritagliar` | VERB | ritagliare |  | e se volevo [[ritagliarmi]] anche dei momenti miei non facevo difficoltà |
-| TOD1016 530-10 | 1 | `subito` | `subito` | VERB | subire |  | saputo che la sua bella era aveva [[subito]] un affronto sarebbe partito per lavare |
 
 ### 3.5 Parole inglesi o straniere (3 righe)
 
@@ -354,16 +333,6 @@ Suggerimento: `NOUN`.
 | BOD1011 679-3 | 1 | `più` | `più` | ADP | ADV |  | chi può produrre [[più]] informazioni più più dati |
 | BOD1003 938-0 | 1 | `primo` | `primo` | ADP | ADJ o ADV |  | [[primo]] perché non muore nessuno (.) secondo perché |
 | BOA3004 1719-2 | 1 | `tu` | `tu` | ADP | PRON |  | è vero [[tu]] il kebab spesso lo lasci |
-
-### 4.6 → PROPN (2 righe)
-
-Suggerimento: `PROPN`.
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| TOD1008 456-1, 1039-0 | 2 | `petrarca` | `Petrarca` | ADV | PROPN |  | eh [[petrarca]] aveva ricevuto la laurea |
 
 ### 4.7 Casi con condizioni o alternative (14 righe)
 
@@ -792,7 +761,7 @@ Lemmi diversi che possono essere entrambi giusti. Suggerimento: `OK`, controllan
 | `paghi` | NOUN | `paga` 1, `pago` 1 | BOA3021 1480-3: mi sa però [[paghi]] di meno anche tipo se lo |  |
 | `puntine` | NOUN | `puntina` 1, `puntino` 1 | BOD1001 1270-11: abissinia e l' appizzò con le [[puntine]] da disegno supra la porta della |  |
 
-### 11.2 Infinito contro forma flessa (11 coppie)
+### 11.2 Infinito contro forma flessa (9 coppie)
 
 Si sovrappongono alla sezione 3.
 
@@ -804,9 +773,7 @@ Si sovrappongono alla sezione 3.
 | `basato` | VERB | `basare` 2, `basato` 1 | BOA1025 31-0: [[basato]] sull' età genere (.) e |  |
 | `spinto` | VERB | `spingere` 2, `spinto` 1 | BOA3021 1022-28: tocca come a dire mi ha [[spinto]] lui x tipo |  |
 | `stampato` | VERB | `stampare` 2, `stampato` 1 | TOD1002 1765-5: è più vecchio del testo [[stampato]] in bastoncini |  |
-| `abiti` | VERB | `abitare` 1, `abito` 1 | BOD2018 66-19: resti più nella zona dove dove [[abiti]] |  |
 | `attraversato` | VERB | `attraversare` 1, `attraversato` 1 | PBC007 1013-4: dopo sono arrivati hanno [[attraversato]] il fiume il ponte era stato |  |
-| `mostro` | VERB | `mostrare` 1, `mostro` 1 | BOA1025 74-11: trovo (.) esempi va bene lo [[mostro]] ma penso che in quello |  |
 | `muta` | VERB | `mere` 1, `mutare` 1 | BOD1005 858-2: ma si [[muta]] nel suo xx mentre la conseguente |  |
 | `poveretto` | VERB | `povereggere` 1, `poverettere` 1 | TOA3006 221-2: che io [[poveretto]] lui mi sta sempre a sentire |  |
 | `ragazzi` | VERB | `ragazzare` 1, `ragazzo` 1 | BOD1011 1390-4: è questa la differenza [[ragazzi]] |  |
