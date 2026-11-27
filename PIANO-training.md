@@ -18,9 +18,9 @@ Stato rilevato il 2026-11-27.
 
 ## Decisioni da confermare
 
-- [ ] Tutti i 59 file sono gold, cioè lemmi e UPOS corretti a mano?
-- [ ] Vanno bene le assegnazioni degli split S-A e S-D della fase 3, e i blocchi continui in S-E?
-- [ ] Nella fase 2, «non annotiamo le unità con code variation» vuol dire escluderle da train, dev e test? (vedi le conseguenze nella fase 2)
+- [x] I 59 file sono gold (confermato).
+- [x] Split della fase 3: vanno bene per ora.
+- [x] Le unità con `code_variation` si escludono tutte (non solo il dialetto) da train, dev e test.
 - [ ] Quale macchina remota si userà, e i dati KIParla possono esservi trasferiti?
 - [ ] L'obiettivo principale è pre-annotare il corpus o pubblicare un modello valutato? Nel secondo caso servono più cura per il test e per la documentazione.
 

@@ -15,7 +15,7 @@ Le sezioni 1–10 riguardano singole righe (ogni riga compare una volta). Nelle 
 
 | # | Sezione | Quantità |
 |---|---|---|
-| 1 | Lemmi con probabile refuso o parola inesistente | 104 righe |
+| 1 | Lemmi con probabile refuso o parola inesistente | 103 righe |
 | 2 | Verbi coniugati annotati come nomi o aggettivi | 41 righe |
 | 3 | VERB con un lemma che non è un infinito | 70 righe |
 | 4 | UPOS probabilmente sbagliato | 77 righe |
@@ -25,7 +25,7 @@ Le sezioni 1–10 riguardano singole righe (ogni riga compare una volta). Nelle 
 | 8 | Segnaposto | 49 righe |
 | 9 | PROPN con lemma minuscolo | 5 righe |
 | 10 | Righe X da decidere | 113 righe |
-| 11 | Stessa forma e UPOS, lemmi diversi | 69 coppie |
+| 11 | Stessa forma e UPOS, lemmi diversi | 56 coppie |
 | 12 | Lemmi maiuscoli non PROPN | 64 coppie lemma+UPOS |
 | 13 | Convenzioni e decisioni aperte | |
 | 14 | Fuori da `wip/` (moduli) | |
@@ -96,7 +96,6 @@ Le sezioni 1–10 riguardano singole righe (ogni riga compare una volta). Nelle 
 | BOA3001 | 1480-10 | `piaccia` | `piacciare` | VERB | piacere | probabile che una bellissima a me non [[piaccia]] e che una che non piace a | |
 | BOD2018 | 248-6 | `piaccia` | `piacciare` | VERB | piacere | cioè nel senso per quanto mi [[piaccia]] la tranquillità e la serenità non mi | |
 | BOA3001 | 792-19a | `pir` | `pire` | VERB | controllare | non so di animali fantastici sembravamo due [[pirla]] | |
-| BOD2018 | 291-3 | `pochissimi` | `pochissimare` | ADJ | pochissimo | perché non ma [[pochissimi]] perché non | |
 | BOD2009 | 462-4 | `potevi` | `poteve` | ADJ | potere / AUX o VERB | ingegneria informatica infatti cioè [[potevi]] scegliertene una (.) no | |
 | PBC007 | 875-12 | `poveretto` | `povereggere` | VERB | poveretto / NOUN o ADJ | e mi ricordo anche mio padre che [[poveretto]] alla sera | |
 | TOA3006 | 221-2 | `poveretto` | `poverettere` | VERB | poveretto / NOUN o ADJ | che io [[poveretto]] lui mi sta sempre a sentire che | |
@@ -739,29 +738,23 @@ Molte sono ambiguità legittime (`OK`). Il contesto mostra un esempio del lemma 
 | `mezza` | NOUN | `mezza` 2, `mezzo` 2 | BOA1010 553-14: è qui fino alle cinque e [[mezza]] se voi andate giù | |
 | `mo` | NOUN | `mo` 3, `modo` 1 | KPC004 286-0: [[mo]] t' ho detto mo deve de~ | |
 | `basato` | VERB | `basare` 2, `basato` 1 | BOA1025 31-0: [[basato]] sull' età genere (.) e | |
-| `bellina` | ADJ | `bellino` 2, `bello` 1 | KPC003 415-8: poi ti sei messo la camicia [[bellina]] per mangiare | |
 | `botta` | NOUN | `botta` 2, `botto` 1 | TOD1016 1464-2: unisce vari [[botta]] e risposta nella musicalità del verso | |
 | `calorio` | PROPN | `Caloriu` 2, `Calorio` 1 | BOD1001 309-7: per san calogero il mio san [[calorio]] eh il santo protettore della mia | |
 | `celeste` | ADJ | `celeste` 2, `celesto` 1 | TOD1016 1481-10: canta non si pasce di cibo [[celeste]] chi si pasce di cibo mortale | |
-| `costante` | ADJ | `costante` 2, `costare` 1 | TOA3010 472-2: boh rumore [[costante]] | |
 | `della` | DET | `del` 2, `della` 1 | BOD2007 460-26: e poi c' è c' è [[della]] gente che insomma | |
 | `dintorni` | NOUN | `dintorno` 2, `dintorni` 1 | PBB004 491-3: quando arrivi nei [[dintorni]] di bologna san luca è la | |
-| `elevato` | ADJ | `elevato` 2, `elevare` 1 | BOD1011 530-9: (.) costoso denota uno status economico [[elevato]] | |
 | `fin` | ADP | `fino` 2, `fin` 1 | BOD2018 37-8: diciamo che io ho sempre vissuto [[fin]] da piccola con loro perché fan | |
 | `francesca` | PROPN | `Francesco` 2, `Francesca` 1 | KPC001 165-5: o che chiedo anche a [[francesca]] | |
 | `guardate` | NOUN | `guardata` 2, `guardare` 1 | BOD1005 830-5: ecco io sto semplicemente dicendo [[guardate]] che c' è un utilizzo significativo | |
 | `immagino` | NOUN | `immagino` 2, `immaginare` 1 | BOA1010 333-0: [[immagino]] sì (.) sì sì | |
-| `innamorata` | ADJ | `innamorato` 2, `innamorare` 1 | TOA3010 154-2: cioè sei [[innamorata]] (.) di teo | |
 | `massima` | NOUN | `massima` 2, `massimo` 1 | KPC003 240-1: la [[massima]] a novanta la minima a sessantadue | |
 | `monti` | NOUN | `monti` 2, `monte` 1 | BOA3015 199-3: in mezzo ai [[monti]] o no | |
 | `mura` | NOUN | `mura` 2, `muro` 1 | PBB004 597-4: eh c' eran le [[mura]] attorno | |
 | `nietzsche` | PROPN | `Nietzsche` 2, `Nietzesche` 1 | TOD1002 1107-2: il vecchio [[nietzsche]] vedete che ce~ cominciamo a citare | |
 | `noodles` | NOUN | `noodle` 2, `noodles` 1 | BOA3004 1111-8: sputato dentro al prossimo piatto di [[noodles]] senza verdure | |
-| `paesino` | NOUN | `paesino` 2, `paese` 1 | BOD2018 294-4: forse xx più nel [[paesino]] nostro ma sempre solite cose | |
 | `russell` | PROPN | `Russel` 2, `Russell` 1 | TOA3008 958-16: affrontato l' ha risolto logicamente bertrand [[russell]] | |
 | `sai` | NOUN | `saio` 2, `sai` 1 | PBC007 780-2: siccome mh [[sai]] nelle nostre case non è che | |
 | `sole` | ADJ | `solo` 2, `sole` 1 | BOA3021 1212-7: magari son due cose che da [[sole]] non voglion dir niente (.) no | |
-| `sperduto` | ADJ | `sperduto` 2, `sperdere` 1 | TOD1005bis 132-10: comincio andare a prendere qualche dialetto [[sperduto]] delle campagne e delle montagne | |
 | `spinto` | VERB | `spingere` 2, `spinto` 1 | BOA3021 1022-28: tocca come a dire mi ha [[spinto]] lui x tipo | |
 | `stampato` | VERB | `stampare` 2, `stampato` 1 | TOD1002 1765-5: è più vecchio del testo [[stampato]] in bastoncini | |
 | `ste` | PROPN | `Ste` 2, `Stefano` 1 | BOA3004 3-14: di due minuti con me e [[ste]] | |
@@ -769,34 +762,35 @@ Molte sono ambiguità legittime (`OK`). Il contesto mostra un esempio del lemma 
 | `vie` | NOUN | `via` 2, `vie` 1 | BOD2018 135-2: cioè le [[vie]] storiche sono | |
 | `abiti` | VERB | `abitare` 1, `abito` 1 | BOD2018 66-19: resti più nella zona dove dove [[abiti]] | |
 | `ahh` | INTJ | `ah` 1, `ahh` 1 | BOA3001 320-0: [[ahh]] ((ride)) | |
-| `altissima` | ADJ | `altissimo` 1, `alto` 1 | BOA3018 798-11: chiudere questa conversazione su questa nota [[altissima]] | |
 | `attraversato` | VERB | `attraversare` 1, `attraversato` 1 | PBC007 1013-4: dopo sono arrivati hanno [[attraversato]] il fiume il ponte era stato | |
 | `attrici` | ADJ | `attore` 1, `attrico` 1 | BOA3001 1314-1: allora [[attrici]] (.) fammi pensà eh | |
-| `bellino` | ADJ | `bellino` 1, `bello` 1 | BOA3004 44-7: lo vedi che è tutto impacchettato [[bellino]] carino con su scritto augustus e | |
-| `concentro` | ADJ | `concentrare` 1, `concentro` 1 | BOA3021 1378-5: cioè io non non mi [[concentro]] tanto a leggere le | |
-| `crescente` | ADJ | `crescente` 1, `crescere` 1 | BOD1004 285-7: c' è un numero elevato e [[crescente]] di neuroni espo~ esposti a questa | |
 | `eddie` | NOUN | `eddia` 1, `eddie` 1 | BOA3001 1286-13: è innamorata di questo qui di [[eddie]] (.) sì | |
 | `esperta` | NOUN | `esperta` 1, `esperto` 1 | BOA3013 20-10: perché non è che sia questa [[esperta]] | |
 | `esseoesse` | NOUN | `S.O.S.` 1, `SOS` 1 | BOA3021 612-6: mi sembrava di essere diventato l' [[esseoesse]] dislessici | |
 | `et` | CCONJ | `e` 1, `et` 1 | BOA1005 111-1: e [[et]] al (.) e questo lo trova | |
 | `interessa` | NOUN | `intere` 1, `interessa` 1 | BOD2009 622-12: tenere è proprio perché non gli [[interessa]] di ridartelo cioè nel senso | |
 | `lancia` | NOUN | `lancia` 1, `lancio` 1 | BOA3001 1041-6: eh mh mh e la mia [[lancia]] perché ha tipo legola~ no e | |
-| `legata` | ADJ | `legare` 1, `legato` 1 | BOD1004 523-17: psichiatriche dovevano avere essenzialmente un origine [[legata]] a diciamo allo stato psicologico | |
 | `mangi` | NOUN | `mangiare` 1, `mangio` 1 | KPC003 226-15: troppo svieni se non man~ se [[mangi]] poco svieni (.) ma ammazzati scusa | |
 | `menu` | NOUN | `menu` 1, `menù` 1 | BOA3010 471-2: chiediamo il [[menu]] | |
 | `mostro` | VERB | `mostrare` 1, `mostro` 1 | BOA1025 74-11: trovo (.) esempi va bene lo [[mostro]] ma penso che in quello | |
 | `muta` | VERB | `mere` 1, `mutare` 1 | BOD1005 858-2: ma si [[muta]] nel suo xx mentre la conseguente | |
 | `paghi` | NOUN | `paga` 1, `pago` 1 | BOA3021 1480-3: mi sa però [[paghi]] di meno anche tipo se lo | |
 | `pe` | NOUN | `pa` 1, `pe` 1 | BOA3001 725-6: no comunque io glielo chiedo tanto [[pe]] sta' tranquilla | |
-| `piazzetta` | NOUN | `piazza` 1, `piazzetta` 1 | KPC004 721-8: cose (.) non sta in una [[piazzetta]] | |
 | `poveretto` | VERB | `povereggere` 1, `poverettere` 1 | TOA3006 221-2: che io [[poveretto]] lui mi sta sempre a sentire | |
 | `presento` | VERB | `presentare` 1, `presentire` 1 | PBC007 1071-1: ti [[presento]] neri no non mi ricordo il | |
 | `proteazoma` | NOUN | `proteasoma` 1, `proteazoma` 1 | BOD1004 260-15: di protezione delle proteine quindi al [[proteazoma]] soprattutto ma anche al lisosoma | |
 | `puntine` | NOUN | `puntina` 1, `puntino` 1 | BOD1001 1270-11: abissinia e l' appizzò con le [[puntine]] da disegno supra la porta della | |
 | `quindicimila` | NUM | `quindicimila` 1, `quindicimilare` 1 | BOD2018 365-12: realtà di @abitantipaese ce ne sono [[quindicimila]] e non ce ne son più | |
 | `ragazzi` | VERB | `ragazzare` 1, `ragazzo` 1 | BOD1011 1390-4: è questa la differenza [[ragazzi]] | |
-| `riservato` | ADJ | `riservare` 1, `riservato` 1 | KPN014 481-2: è molto [[riservato]] | |
 | `scalinata` | NOUN | `scalinare` 1, `scalinata` 1 | BOA3001 1006-9: lo lancia (.) s~ giù dalla [[scalinata]] | |
+
+
+
+
+
+
+
+
 
 ## 12. Lemmi maiuscoli non PROPN
 
@@ -871,24 +865,26 @@ Molte sono ambiguità legittime (`OK`). Il contesto mostra un esempio del lemma 
 
 ### Annotazione
 
-- [ ] `fare` causativo: `VERB` o `AUX`? Ora 2940 `VERB` e 51 `AUX`.
-- [ ] `bisognare`: ora 58 `VERB` e 6 `AUX`.
-- [ ] Participi usati come aggettivi: lemma participio o infinito? Circa 185 `ADJ` hanno un lemma che finisce come un infinito (conteggio automatico).
-- [ ] Superlativi: il lemma conserva `-issimo` o torna alla base?
-- [ ] Diminutivi: conservarli sempre nel lemma? Nelle ultime note sì (`pezzettino`, `gattino`), altrove no (`disegnino` → `disegno`).
-- [ ] Titoli (*Sister Act*, *Grey's Anatomy*): restano `X` o ogni parola riceve il suo UPOS?
+- [x] `fare` causativo: `VERB` o `AUX`? Ora 2940 `VERB` e 51 `AUX`. > VERB — **applicato a `wip/` e linee guida**
+- [x] `bisognare`: ora 58 `VERB` e 6 `AUX`. > VERB — **applicato a `wip/` e linee guida**
+- [x] Participi usati come aggettivi: lemma participio o infinito? Circa 185 `ADJ` hanno un lemma che finisce come un infinito (conteggio automatico). > ADJ > lemma: participio — **applicato a `wip/` e linee guida**
+- [x] Superlativi: il lemma conserva `-issimo` o torna alla base? > torna alla base — **applicato; resta `fortissimo`, nome musicale in TOD1016**
+- [x] Diminutivi: conservarli sempre nel lemma? Nelle ultime note sì (`pezzettino`, `gattino`), altrove no (`disegnino` → `disegno`). > il diminutivo resta nel lemma — **applicato; l’accrescitivo `macchinone` non è stato toccato**
+- [x] Titoli (*Sister Act*, *Grey's Anatomy*): restano `X` o ogni parola riceve il suo UPOS? > PROPN — **applicato a *Sister Act* e *Grey’s Anatomy***
+
+Le decisioni applicate sono nella FAQ delle linee guida (`docs/modules/ROOT/pages/faq.adoc`).
 
 ### Progetto
 
-- [ ] Code variation: escludere dall'addestramento tutte le unità, o solo quelle con dialetto?
-- [ ] I 59 file sono gold?
-- [ ] Split (S-A–S-E nel piano), macchina remota e trasferimento dei dati, chi lancia gli esperimenti e chi controlla gli errori.
+- [x] Code variation: escludere dall'addestramento tutte le unità, o solo quelle con dialetto? > tutte — **deciso: si escludono tutte le unità**
+- [x] I 59 file sono gold? > sì — **confermato**
+- [x] Split (S-A–S-E nel piano), macchina remota e trasferimento dei dati, chi lancia gli esperimenti e chi controlla gli errori. > è ok per ora — **va bene per ora**
 
-Per ora non serve controllare le 1488 righe con lemma o UPOS vuoto e le 20 forme con sottorighe diverse dalla riga principale: sono dialetto in unità con `code_variation`. Vanno riprese se il dialetto entra nell'addestramento.
+Le righe con lemma o UPOS vuoto e le sottorighe incoerenti nelle unità con `code_variation` sono ora escluse dal controllo (`src/report_incoerenze.py`).
 
 ## 14. Fuori da `wip/` (moduli)
 
-- [ ] **KIP, `dev`: non fare push prima della correzione.** I TSV di quattro conversazioni hanno testi scritti su unità sbagliate. `wip/` è già allineato alla numerazione originale.
+- [ ] **KIP, `dev`: non fare push prima della correzione.** I TSV di quattro conversazioni hanno testi scritti su unità sbagliate. `wip/` è già allineato alla numerazione originale. > fallo — **non ancora fatto:** l’esecuzione sul modulo è stata bloccata dal controllo dei permessi. La procedura è provata su un clone ed è in `src/correggi_modulo_kip.sh`.
   Per ciascuna: ripristinare il TSV alla versione precedente al commit indicato, rigenerare le patch dal CSV attuale con `make_patch.py`, applicarle (poi la `.pos.patch`) e lanciare `sync.py`. Prima salvare le modifiche non committate del modulo.
 
   | Conversazione | Commit della patch errata |
@@ -898,6 +894,6 @@ Per ora non serve controllare le 1488 righe con lemma o UPOS vuoto e le 20 forme
   | TOA1006 | `eca9fc0` |
   | TOC1006 | `3bbff0e` |
 
-- [ ] TSV di BOC1001 (`55-9`) e TOA3008 (`936-15`): due speaker nella stessa unità.
-- [ ] Riportare nei moduli le correzioni di trascrizione fatte dopo le patch (per esempio `booleani` in BOD1005).
-- [ ] In `../tools` ci sono modifiche non committate: controllo delle unità (`unit_check.py`) e numerazione deterministica.
+- [ ] TSV di BOC1001 (`55-9`) e TOA3008 (`936-15`): due speaker nella stessa unità. > sistema — **non ancora fatto:** incluso nello stesso script.
+- [ ] Riportare nei moduli le correzioni di trascrizione fatte dopo le patch (per esempio `booleani` in BOD1005). > dopo
+- [x] In `../tools` ci sono modifiche non committate: controllo delle unità (`unit_check.py`) e numerazione deterministica. > committa — **commit `0ee18f5` sul branch `controllo-unita` (senza push)**

@@ -73,9 +73,17 @@ def context(rows, i, width=6):
 def format_checks(rows):
     """Ritorna [(controllo, indice, dettaglio)]."""
     found = []
+    # unità con code_variation: escluse dall'addestramento, quindi non si segnalano
+    # i campi vuoti né le sottorighe incoerenti (dialetto)
+    excluded = {(r["file"], r["tu_id"]) for r in rows
+                if not r["sub"] and not empty(r.get("code_variation"))}
+    parent_unit = None
     for i, r in enumerate(rows):
         u, l, f = r["upos"], r["lemma"], r["form"]
-        if empty(u) or empty(l):
+        if not r["sub"]:
+            parent_unit = (r["file"], r["tu_id"])
+        skip = parent_unit in excluded
+        if not skip and (empty(u) or empty(l)):
             found.append(("lemma o UPOS vuoto", i, ""))
         if not empty(u) and any(p not in VALID for p in u.split("+")):
             found.append(("UPOS non valido", i, u))
@@ -106,7 +114,7 @@ def format_checks(rows):
                 else:
                     sl = "+".join(s["lemma"] for s in subs)
                     su = "+".join(s["upos"] for s in subs)
-                    if (sl, su) != (l, u):
+                    if (sl, su) != (l, u) and not skip:
                         found.append(("sottorighe diverse dalla riga principale", i,
                                       f"principale {l} / {u}; sottorighe {sl} / {su}"))
             elif subs:
