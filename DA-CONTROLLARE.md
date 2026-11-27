@@ -13,13 +13,15 @@ Ogni sezione è divisa in gruppi. Quello che scrivi in **«Correzione di gruppo�
 
 Le sezioni 1–10 riguardano singole righe (ogni riga compare una volta). Nelle sezioni 11 e 12 la correzione vale per **tutte** le occorrenze della coppia; una riga può quindi comparire anche in una sezione precedente.
 
+I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazione di sezioni e gruppi non è cambiata, quindi può avere dei salti.
+
 ## Indice
 
 | # | Sezione | Quantità |
 |---|---|---|
-| 1 | Lemmi con probabile refuso o parola inesistente | 103 righe |
-| 2 | Verbi coniugati annotati come nomi o aggettivi | 41 righe |
-| 3 | VERB con un lemma che non è un infinito | 70 righe |
+| 1 | Lemmi con probabile refuso o parola inesistente | 61 righe |
+| 2 | Verbi coniugati annotati come nomi o aggettivi | 34 righe |
+| 3 | VERB con un lemma che non è un infinito | 63 righe |
 | 4 | UPOS probabilmente sbagliato | 77 righe |
 | 5 | Punteggiatura rimasta in form o lemma | 13 righe |
 | 6 | Forma completata rispetto allo span | 43 righe |
@@ -27,27 +29,20 @@ Le sezioni 1–10 riguardano singole righe (ogni riga compare una volta). Nelle 
 | 8 | Segnaposto | 49 righe |
 | 9 | PROPN con lemma minuscolo | 5 righe |
 | 10 | Righe X da decidere | 113 righe |
-| 11 | Stessa forma e UPOS, lemmi diversi | 56 coppie |
-| 12 | Lemmi maiuscoli non PROPN | 64 coppie lemma+UPOS |
-| 13 | Convenzioni e decisioni aperte | |
+| 11 | Stessa forma e UPOS, lemmi diversi | 52 coppie |
+| 12 | Lemmi maiuscoli non PROPN | 43 coppie lemma+UPOS |
 | 14 | Fuori da `wip/` (moduli) | |
 
 ### Gruppi
 
 | Gruppo | Contenuto | Quantità | Senza correzione |
 |---|---|---|---|
-| 1.1 | Nomi propri | 18 | 0  |
-| 1.2 | Numerali | 8 | 0  |
-| 1.3 | Refuso presente anche nella forma | 19 | 18 |
-| 1.4 | Verbi con infinito sbagliato | 8 | 0  |
-| 1.5 | Casi segnati «controllare» | 16 | 15 |
-| 1.6 | Nomi, aggettivi e altre parole con lemma o UPOS sbagliato | 34 | 28 |
-| 2.1 | Essere, avere, dovere | 7 | 0  |
+| 1.3 | Refuso presente anche nella forma | 18 | 18 |
+| 1.5 | Casi segnati «controllare» | 15 | 15 |
+| 1.6 | Nomi, aggettivi e altre parole con lemma o UPOS sbagliato | 28 | 28 |
 | 2.2 | Tutti gli altri | 34 | 34 |
 | 3.1 | Participi e aggettivi verbali | 20 | 20 |
 | 3.2 | Forme verbali: serve solo l’infinito | 10 | 10 |
-| 3.3 | Nomi propri | 4 | 0  |
-| 3.4 | Nomi di lettere | 3 | 0  |
 | 3.5 | Parole inglesi o straniere | 3 | 3 |
 | 3.6 | Probabili aggettivi | 12 | 12 |
 | 3.7 | Probabili nomi | 11 | 11 |
@@ -81,11 +76,10 @@ Le sezioni 1–10 riguardano singole righe (ogni riga compare una volta). Nelle 
 | 10.6 | Parole italiane intere | 13 | 13 |
 | 10.7 | Frammenti e monosillabi | 26 | 26 |
 | 11.1 | Ambiguità probabilmente legittime | 15 | 15 |
-| 11.2 | Infinito contro forma flessa | 17 | 17 |
+| 11.2 | Infinito contro forma flessa | 15 | 15 |
 | 11.3 | Grafie, accenti e nomi propri | 14 | 14 |
-| 11.4 | Altro | 10 | 10 |
-| 12.1 | Nomi propri → PROPN | 19 | 0 |
-| 12.2 | Sigle | 28 | 26 |
+| 11.4 | Altro | 8 | 8 |
+| 12.2 | Sigle | 26 | 26 |
 | 12.3 | L2 | 2 | 2 |
 | 12.4 | Titoli di opere e parole straniere | 15 | 15 |
 
@@ -93,48 +87,7 @@ Le sezioni 1–10 riguardano singole righe (ogni riga compare una volta). Nelle 
 
 «controllare»: il lemma non è plausibile ma non so quale sia quello giusto. Se è indicata anche la forma, controlla la trascrizione.
 
-### 1.1 Nomi propri (18 righe)
-
-Suggerimento: lemma con la maiuscola / `PROPN`.
-
-**Correzione di gruppo:** proposta — **applicata a `wip/`**
-
-| Occorrenze (conversazione token_id) | N   | Forma        | Lemma            | UPOS | Motivo o proposta  | Correzione | Contesto (primo caso)                                                         |
-| ----------------------------------- | --- | ------------ | ---------------- | ---- | ------------------ | ---------- | ----------------------------------------------------------------------------- |
-| BOA3001 1275-8                      | 1   | `eddie`      | `eddia`          | NOUN | Eddie / PROPN      |            | a me per dire piace molto anche [[eddie]] redmayne                            |
-| BOA3001 910-5                       | 1   | `firenze`    | `firenza`        | NOUN | Firenze / PROPN    |            | e anche un po' di [[firenze]]                                                 |
-| BOA3001 1417-5                      | 1   | `jumanji`    | `jumanjo`        | NOUN | Jumanji / PROPN    |            | anche quello che ha fatto [[jumanji]]                                         |
-| BOA3001 1473-9, 1491-3              | 2   | `megan`      | `meganto`        | ADJ  | Megan / PROPN      |            | attrici al mio ragazzo gli piace (.) [[megan]] fox                            |
-| BOA3001 1275-9                      | 1   | `redmayne`   | `redmayno`       | ADJ  | Redmayne / PROPN   |            | me per dire piace molto anche eddie [[redmayne]]                              |
-| TOA3006 155-24                      | 1   | `rossi`      | `ruotere`        | VERB | Rossi / PROPN      |            | sbagliato io gli ho detto ma eh [[rossi]] mi infatti lui t~ io ti ho          |
-| TOA3006 339-13                      | 1   | `stefania`   | `stefanio`       | NOUN | Stefania / PROPN   |            | (.) che ti ho fatto parlare con [[stefania]] e sono stracontenta              |
-| PBC007 1255-5                       | 1   | `teresa`     | `tereso`         | ADJ  | Teresa / PROPN     |            | teresa d' austria l' imperatrice [[teresa]] d' austria                        |
-| PBC007 1203-1                       | 1   | `treblinka`  | `treblinko`      | ADJ  | Treblinka / PROPN  |            | ma [[treblinka]] è un mucchio di sassi                                        |
-| BOA3010 364-1                       | 1   | `veronica`   | `veronico`       | ADJ  | Veronica / PROPN   |            | e [[veronica]] tipo è preoccupata perché sono razzisti                        |
-| BOA3001 1394-0                      | 1   | `whoopi`     | `whoopo`         | NOUN | Whoopi / PROPN     |            | [[whoopi]] goldberg (.) anche a me                                            |
-| TOA3006 278-22                      | 1   | `america`    | `americo`        | ADJ  | America / PROPN    | proposta   | quest' anno per suicide squad però in [[america]] sono andati certo nel senso |
-| TOA3006 333-4                       | 1   | `andrea`     | `andreo`         | ADJ  | Andrea / PROPN     | proposta   | è già qualcosa invece [[andrea]] l' ha vissuto come un eh però                |
-| BOA3001 1145-6                      | 1   | `bellatrix`  | `bellatridecimo` | ADJ  | Bellatrix / PROPN  | proposta   | la mamma di charlie (.) è [[bellatrix]] ((ride))                              |
-| BOA3001 1458-0                      | 1   | `berlusconi` | `berluscone`     | NOUN | Berlusconi / PROPN | proposta   | [[berlusconi]] (.) mafia                                                      |
-| BOA3001 1108-11                     | 1   | `caraibi`    | `caraibo`        | NOUN | Caraibi / PROPN    | proposta   | (.) anche in ehm (.) pirati dei [[caraibi]]                                   |
-| BOA3001 1145-3                      | 1   | `charlie`    | `charlia`        | NOUN | Charlie / PROPN    | proposta   | la mamma di [[charlie]] (.) è bellatrix ((ride))                              |
-
-### 1.2 Numerali (8 righe)
-
-Suggerimento: lemma uguale al numero / `NUM`.
-
-**Correzione di gruppo:** lemma = numero / NUM; in `trantasei` anche forma → `trentasei` — **applicata a `wip/`**
-
-| Occorrenze (conversazione token_id) | N   | Forma         | Lemma         | UPOS | Motivo o proposta               | Correzione     | Contesto (primo caso)                                                                    |
-| ----------------------------------- | --- | ------------- | ------------- | ---- | ------------------------------- | -------------- | ---------------------------------------------------------------------------------------- |
-| PBC007 846-8                        | 1   | `quattordici` | `quattordice` | NOUN | quattordici                     |                | tredici quattor~ noi eravamo ancora bambine tredici [[quattordici]] eravamo bambine però |
-| BOA3001 386-5                       | 1   | `trantasei`   | `trantaseo`   | ADJ  | trentasei (anche forma)         |                | grandissimo lui ne aveva tipo [[trantasei]]                                              |
-| TOA3006 96-12                       | 1   | `trenta`      | `trento`      | NOUN | trenta / NUM (controllare UPOS) |                | comunque lei lei aveva una quantità di [[trenta]] e lode che era a~ allucinante dici     |
-| TOA3006 89-33                       | 1   | `venti`       | `vente`       | ADJ  | venti / NUM                     |                | ventotto boh cioè eh me~ dammi almeno [[venti]] da~ e che dai e dai cioè                 |
-| TOA3006 70-14, 102-34               | 2   | `ventisette`  | `ventisetta`  | NOUN | ventisette                      |                | ventisette ed è già come prendere trenta [[ventisette]]                                  |
-| BOA3001 825-6; TOA3006 253-17       | 2   | `centodieci`  | `centodiece`  | NOUN | centodieci                      | centodieci/NUM | sì (.) si è laureata con [[centodieci]] e lode                                           |
-
-### 1.3 Refuso presente anche nella forma (19 righe)
+### 1.3 Refuso presente anche nella forma (18 righe)
 
 Vanno decisi lemma e, se serve, forma (controlla la trascrizione).
 
@@ -160,25 +113,8 @@ Vanno decisi lemma e, se serve, forma (controlla la trascrizione).
 | TOD1005 765-0 | 1 | `ricodiamoci` | `ricodiamoci` | VERB | ricordare+ci (forma composta) |  | [[ricodiamoci]] questa |
 | BOA3021 1570-17 | 1 | `scarpre` | `scarpra` | NOUN | scarpa (anche forma) |  | ((ride)) mi mettevo su strisciando con le [[scarpre]] |
 | TOD1005 1443-8 | 1 | `uffiiali` | `uffiiale` | ADJ | ufficiale (anche forma) |  | ha l' arabo fra le sue lingue [[uffiiali]] dove |
-| BOA3021 1700-15 | 1 | `baccchette` | `baccchetta` | NOUN | bacchetta (anche forma) | bacchetta | le abbiamo trovate lì c' erano due [[baccchette]] così no |
 
-### 1.4 Verbi con infinito sbagliato (8 righe)
-
-Suggerimento: lemma all’infinito corretto / `VERB`.
-
-**Correzione di gruppo:** infinito corretto / VERB (celle compilate: AUX) — **applicata a `wip/`**
-
-| Occorrenze (conversazione token_id) | N   | Forma         | Lemma           | UPOS | Motivo o proposta   | Correzione | Contesto (primo caso)                                                       |
-| ----------------------------------- | --- | ------------- | --------------- | ---- | ------------------- | ---------- | --------------------------------------------------------------------------- |
-| BOA1008 66-1                        | 1   | `comunicherò` | `comunicherare` | VERB | comunicare          |            | quindi [[comunicherò]]                                                      |
-| BOC1001 147-3                       | 1   | `crebbero`    | `creare`        | VERB | crescere            |            | biblioteche che presto [[crebbero]] siamo in età moderna siamo in epoca     |
-| BOD2009 623-2                       | 1   | `interessa`   | `intere`        | NOUN | interessare / VERB  |            | non gli [[interessa]] non ha educazione nei rapporti con le                 |
-| BOA3001 1480-10; BOD2018 248-6      | 2   | `piaccia`     | `piacciare`     | VERB | piacere             |            | probabile che una bellissima a me non [[piaccia]] e che una che non piace a |
-| BOD2009 462-4                       | 1   | `potevi`      | `poteve`        | ADJ  | potere / AUX o VERB | potere/AUX           | ingegneria informatica infatti cioè [[potevi]] scegliertene una (.) no      |
-| PBC007 1071-1                       | 1   | `presento`    | `presentire`    | VERB | presentare          |            | ti [[presento]] neri no non mi ricordo il nome                              |
-| BOD2018 287-12                      | 1   | `vorrò`       | `vorere`        | VERB | volere              |   volere/AUX         | mia vita a [TOWN_NAME] e non lo [[vorrò]] mai fare perché                   |
-
-### 1.5 Casi segnati «controllare» (16 righe)
+### 1.5 Casi segnati «controllare» (15 righe)
 
 Qui non c’è una proposta: vanno guardati uno per uno.
 
@@ -199,9 +135,8 @@ Qui non c’è una proposta: vanno guardati uno per uno.
 | BOA3010 523-1, 523-6 | 2 | `re` | `are` | VERB | controllare |  | you' [[re]] both smart cioè you' re both smart |
 | PBC007 717-2 | 1 | `recortai` | `recorte` | VERB | controllare |  | della guerra [[recortai]] raccontai dei bombardamenti |
 | TOA3006 86-13 | 1 | `totto` | `turre` | VERB | controllare |  | perché io avevo preso (.) ven~ (.) [[totto]] di una parte ventotto (.) e diciotto |
-| TOD1005 567-3 | 1 | `certe` | `crire` | VERB | controllare | certo/ADJ | perché ci son [[certe]] parole simili all' italiano |
 
-### 1.6 Nomi, aggettivi e altre parole con lemma o UPOS sbagliato (34 righe)
+### 1.6 Nomi, aggettivi e altre parole con lemma o UPOS sbagliato (28 righe)
 
 Suggerimento: seguire la colonna «Motivo o proposta».
 
@@ -236,30 +171,8 @@ Suggerimento: seguire la colonna «Motivo o proposta».
 | TOA3008 1470-3, 1474-0 | 2 | `sui` | `suus` | ADJ | sui (latino: sui generis?) |  | va bene molto [[sui]] generis |
 | BOD1005 593-7 | 1 | `vuoto` | `vuore` | VERB | vuoto / ADJ |  | supponiamo che l' insieme delta uno sia [[vuoto]] a noi ci interessa l' aspetto concettuale |
 | TOA3010 322-6 | 1 | `wifi` | `wifo` | NOUN | wifi |  | ho difficoltà ogni volta agganciarmi al [[wifi]] del dell' uni |
-| BOA3010 571-12 | 1 | `affetto` | `affigente` | VERB | affetto / ADJ | proposta | test per verificare se sei~ se sei [[affetto]] da questa malattia o no |
-| BOA3004 1475-15 | 1 | `attrattissime` | `attratte` | ADJ | attratto | proposta | una merda però le masse (.) sono [[attrattissime]] da queste cose qui |
-| BOA3001 1314-1 | 1 | `attrici` | `attrico` | ADJ | attore | attrice/NOUN | allora [[attrici]] (.) fammi pensà eh |
-| BOA3001 655-1 | 1 | `baci` | `baco` | ADJ | bacio | bacio/NOUN | cuori [[baci]] |
-| BOA3001 1499-2 | 1 | `begli` | `beglio` | NOUN | bello | bello/ADJ | ha dei [[begli]] occhi ma |
-| BOA3017 756-8 | 1 | `calze` | `calzo` | NOUN | calza | OK | tutti vola tutti per aria con le [[calze]] tutte colorate |
 
 ## 2. Verbi coniugati annotati come nomi o aggettivi
-
-### 2.1 Essere, avere, dovere (7 righe)
-
-Da scegliere `VERB` o `AUX`.
-
-**Correzione di gruppo:** secondo le singole celle — **applicata a `wip/`**
-
-| Occorrenze (conversazione token_id) | N   | Forma   | Lemma    | UPOS | Motivo o proposta   | Correzione  | Contesto (primo caso)                                             |
-| ----------------------------------- | --- | ------- | -------- | ---- | ------------------- | ----------- | ----------------------------------------------------------------- |
-| TOA3006 364-4                       | 1   | `avevi` | `avere`  | NOUN | avere / VERB        | avere / AUX | ah ma me l' [[avevi]] anche già detto solo che mi                 |
-| KPC001 247-8                        | 1   | `devi`  | `deve`   | ADJ  | dovere / VERB o AUX | dovere / AUX | è meglio perché se arrivi prestissimo poi [[devi]] aspetta le una |
-| TOA3006 75-0                        | 1   | `devi`  | `devo`   | NOUN | dovere / VERB o AUX | dovere / AUX            | [[devi]] per forz~ forza prendere                                 |
-| BOA3004 716-6                       | 1   | `eri`   | `ero`    | ADJ  | essere / AUX o VERB | essere/VERB            | e l' anno scorso tu dov' [[eri]]                                  |
-| BOD2005 459-1                       | 1   | `eri`   | `essere` | NOUN | essere / VERB       | essere/VERB             | ah [[eri]] tu non l' avevo visto                                  |
-| KPN014 122-4                        | 1   | `hai`   | `avere`  | NOUN | avere / VERB        | avere/VERB             | ve ma (.) l' [[hai]]                                              |
-| KPN014 126-0                        | 1   | `saran` | `essere` | NOUN | essere / VERB       |   essere/AUX          | [[saran]] rimasti contenti                                        |
 
 ### 2.2 Tutti gli altri (34 righe)
 
@@ -351,31 +264,6 @@ Suggerimento: infinito indicato / `VERB`; controlla i casi in cui la parola è u
 | TOD1005bis 325-1a | 1 | `raccontar` | `raccontar` | VERB | raccontare |  | per [[raccontarvela]] |
 | BOD2018 176-3a | 1 | `ritagliar` | `ritagliar` | VERB | ritagliare |  | e se volevo [[ritagliarmi]] anche dei momenti miei non facevo difficoltà |
 | TOD1016 530-10 | 1 | `subito` | `subito` | VERB | subire |  | saputo che la sua bella era aveva [[subito]] un affronto sarebbe partito per lavare |
-
-### 3.3 Nomi propri (4 righe)
-
-Suggerimento: `PROPN`.
-
-**Correzione di gruppo:** PROPN — **applicata a `wip/`**
-
-| Occorrenze (conversazione token_id) | N   | Forma      | Lemma      | UPOS | Motivo o proposta        | Correzione | Contesto (primo caso)                                        |
-| ----------------------------------- | --- | ---------- | ---------- | ---- | ------------------------ | ---------- | ------------------------------------------------------------ |
-| BOA3016 60-1                        | 1   | `ale`      | `Ale`      | VERB | controllare lemma e UPOS |            | cioè [[ale]] è da mo che mi raccontava che                   |
-| BOD2005 366-17                      | 1   | `ballarò`  | `Ballarò`  | VERB | controllare lemma e UPOS |            | attrazione difatti sono tantissimi i turisti nel [[ballarò]] |
-| TOD1008 254-1                       | 1   | `beatrice` | `Beatrice` | VERB | controllare lemma e UPOS |            | quando [[beatrice]] lo incontra alla fine del purgatorio     |
-| BOA3004 1160-0                      | 1   | `stefania` | `Stefania` | VERB | controllare lemma e UPOS |            | [[stefania]]                                                 |
-
-### 3.4 Nomi di lettere (3 righe)
-
-Suggerimento: `NOUN`.
-
-**Correzione di gruppo:** NOUN — **applicata a `wip/`**
-
-| Occorrenze (conversazione token_id) | N   | Forma  | Lemma  | UPOS | Motivo o proposta        | Correzione | Contesto (primo caso)                   |
-| ----------------------------------- | --- | ------ | ------ | ---- | ------------------------ | ---------- | --------------------------------------- |
-| BOD1005 836-7                       | 1   | `bi`   | `bi`   | VERB | controllare lemma e UPOS |            | esiste un ics tale che a implica [[bi]] |
-| BOD1003 268-1                       | 1   | `effe` | `effe` | VERB | controllare lemma e UPOS |            | non [[effe]]                            |
-| BOD1005 357-0                       | 1   | `zeta` | `zeta` | VERB | controllare lemma e UPOS |            | [[zeta]] bi                             |
 
 ### 3.5 Parole inglesi o straniere (3 righe)
 
@@ -1025,7 +913,7 @@ Lemmi diversi che possono essere entrambi giusti. Suggerimento: `OK`, controllan
 | `paghi` | NOUN | `paga` 1, `pago` 1 | BOA3021 1480-3: mi sa però [[paghi]] di meno anche tipo se lo |  |
 | `puntine` | NOUN | `puntina` 1, `puntino` 1 | BOD1001 1270-11: abissinia e l' appizzò con le [[puntine]] da disegno supra la porta della |  |
 
-### 11.2 Infinito contro forma flessa (17 coppie)
+### 11.2 Infinito contro forma flessa (15 coppie)
 
 Si sovrappongono alle sezioni 2 e 3.
 
@@ -1041,12 +929,10 @@ Si sovrappongono alle sezioni 2 e 3.
 | `stampato` | VERB | `stampare` 2, `stampato` 1 | TOD1002 1765-5: è più vecchio del testo [[stampato]] in bastoncini |  |
 | `abiti` | VERB | `abitare` 1, `abito` 1 | BOD2018 66-19: resti più nella zona dove dove [[abiti]] |  |
 | `attraversato` | VERB | `attraversare` 1, `attraversato` 1 | PBC007 1013-4: dopo sono arrivati hanno [[attraversato]] il fiume il ponte era stato |  |
-| `interessa` | NOUN | `intere` 1, `interessa` 1 | BOD2009 622-12: tenere è proprio perché non gli [[interessa]] di ridartelo cioè nel senso |  |
 | `mangi` | NOUN | `mangiare` 1, `mangio` 1 | KPC003 226-15: troppo svieni se non man~ se [[mangi]] poco svieni (.) ma ammazzati scusa |  |
 | `mostro` | VERB | `mostrare` 1, `mostro` 1 | BOA1025 74-11: trovo (.) esempi va bene lo [[mostro]] ma penso che in quello |  |
 | `muta` | VERB | `mere` 1, `mutare` 1 | BOD1005 858-2: ma si [[muta]] nel suo xx mentre la conseguente |  |
 | `poveretto` | VERB | `povereggere` 1, `poverettere` 1 | TOA3006 221-2: che io [[poveretto]] lui mi sta sempre a sentire |  |
-| `presento` | VERB | `presentare` 1, `presentire` 1 | PBC007 1071-1: ti [[presento]] neri no non mi ricordo il |  |
 | `quindicimila` | NUM | `quindicimila` 1, `quindicimilare` 1 | BOD2018 365-12: realtà di @abitantipaese ce ne sono [[quindicimila]] e non ce ne son più |  |
 | `ragazzi` | VERB | `ragazzare` 1, `ragazzo` 1 | BOD1011 1390-4: è questa la differenza [[ragazzi]] |  |
 | `scalinata` | NOUN | `scalinare` 1, `scalinata` 1 | BOA3001 1006-9: lo lancia (.) s~ giù dalla [[scalinata]] |  |
@@ -1074,7 +960,7 @@ Da uniformare a una sola grafia.
 | `menu` | NOUN | `menu` 1, `menù` 1 | BOA3010 471-2: chiediamo il [[menu]] |  |
 | `proteazoma` | NOUN | `proteasoma` 1, `proteazoma` 1 | BOD1004 260-15: di protezione delle proteine quindi al [[proteazoma]] soprattutto ma anche al lisosoma |  |
 
-### 11.4 Altro (10 coppie)
+### 11.4 Altro (8 coppie)
 
 **Correzione di gruppo:**
 
@@ -1086,42 +972,12 @@ Da uniformare a una sola grafia.
 | `sai` | NOUN | `saio` 2, `sai` 1 | PBC007 780-2: siccome mh [[sai]] nelle nostre case non è che |  |
 | `sole` | ADJ | `solo` 2, `sole` 1 | BOA3021 1212-7: magari son due cose che da [[sole]] non voglion dir niente (.) no |  |
 | `vie` | NOUN | `via` 2, `vie` 1 | BOD2018 135-2: cioè le [[vie]] storiche sono |  |
-| `attrici` | ADJ | `attore` 1, `attrico` 1 | BOA3001 1314-1: allora [[attrici]] (.) fammi pensà eh |  |
-| `eddie` | NOUN | `eddia` 1, `eddie` 1 | BOA3001 1286-13: è innamorata di questo qui di [[eddie]] (.) sì | Eddie / PROPN — applicata a `wip/` |
 | `esperta` | NOUN | `esperta` 1, `esperto` 1 | BOA3013 20-10: perché non è che sia questa [[esperta]] |  |
 | `pe` | NOUN | `pa` 1, `pe` 1 | BOA3001 725-6: no comunque io glielo chiedo tanto [[pe]] sta' tranquilla |  |
 
 ## 12. Lemmi maiuscoli non PROPN
 
-### 12.1 Nomi propri → PROPN (19 coppie)
-
-Suggerimento: `PROPN`.
-
-**Correzione di gruppo:**
-
-| Lemma | UPOS | Righe | Conversazioni | Correzione |
-|---|---|---|---|---|
-| `Africa` | NOUN | 2 | TOD1005 | PROPN |
-| `Dante` | NOUN | 2 | TOD1008 | PROPN |
-| `America` | NOUN | 1 | BOA3021 | PROPN |
-| `Copenaghen` | NOUN | 1 | BOA1010 | PROPN |
-| `Daniel` | NOUN | 1 | BOD2009 | PROPN |
-| `Dante` | ADP | 1 | TOD1008 | PROPN |
-| `Egitto` | NOUN | 1 | TOD1005 | PROPN |
-| `Gesù` | PRON | 1 | BOD1001 | PROPN |
-| `Giovanna` | NOUN | 1 | BOD2005 | PROPN |
-| `Gorgerino` | NOUN | 1 | BOD1001 | PROPN |
-| `Leo` | NOUN | 1 | BOA3004 | PROPN |
-| `Marietta` | NOUN | 1 | BOD1001 | PROPN |
-| `Marocco` | NOUN | 1 | TOD1005 | PROPN |
-| `Matteo` | NOUN | 1 | TOD1005bis | PROPN |
-| `Monza` | NOUN | 1 | TOA3010 | PROPN |
-| `Palermo` | NOUN | 1 | BOD2005 | PROPN |
-| `Roma` | ADJ | 1 | TOA3006 | PROPN |
-| `Sībawayh` | PRON | 1 | TOD1005bis | PROPN |
-| `Thibaut` | NOUN | 1 | TOC1006 | PROPN |
-
-### 12.2 Sigle (28 coppie)
+### 12.2 Sigle (26 coppie)
 
 Una sola decisione di convenzione (`NOUN` maiuscolo o altro).
 
@@ -1155,8 +1011,6 @@ Una sola decisione di convenzione (`NOUN` maiuscolo o altro).
 | `SMS` | NOUN | 1 | TOD1002 |  |
 | `SOS` | NOUN | 1 | BOA3021 |  |
 | `SVO` | NOUN | 1 | BOC1008 |  |
-| `TDP` | NOUN | 5 | BOD1004 | OK |
-| `TDP` | PRON | 1 | BOD1004 | NOUN |
 
 ### 12.3 L2 (2 coppie)
 
@@ -1169,7 +1023,7 @@ Una sola decisione di convenzione (`NOUN` maiuscolo o altro).
 
 ### 12.4 Titoli di opere e parole straniere (15 coppie)
 
-Per i titoli la decisione in sezione 13 è `PROPN`.
+Per i titoli di opere la convenzione decisa è `PROPN`.
 
 **Correzione di gruppo:**
 
@@ -1191,27 +1045,6 @@ Per i titoli la decisione in sezione 13 è `PROPN`.
 | `Souls` | NOUN | 1 | BOA3010 |  |
 | `Spanish` | ADJ | 1 | BOA1010 |  |
 
-## 13. Convenzioni e decisioni aperte
-
-### Annotazione
-
-- [x] `fare` causativo: `VERB` o `AUX`? Ora 2940 `VERB` e 51 `AUX`. > VERB — **applicato a `wip/` e linee guida**
-- [x] `bisognare`: ora 58 `VERB` e 6 `AUX`. > VERB — **applicato a `wip/` e linee guida**
-- [x] Participi usati come aggettivi: lemma participio o infinito? Circa 185 `ADJ` hanno un lemma che finisce come un infinito (conteggio automatico). > ADJ > lemma: participio — **applicato a `wip/` e linee guida**
-- [x] Superlativi: il lemma conserva `-issimo` o torna alla base? > torna alla base — **applicato; resta `fortissimo`, nome musicale in TOD1016**
-- [x] Diminutivi: conservarli sempre nel lemma? Nelle ultime note sì (`pezzettino`, `gattino`), altrove no (`disegnino` → `disegno`). > il diminutivo resta nel lemma — **applicato; l’accrescitivo `macchinone` non è stato toccato**
-- [x] Titoli (*Sister Act*, *Grey's Anatomy*): restano `X` o ogni parola riceve il suo UPOS? > PROPN — **applicato a *Sister Act* e *Grey’s Anatomy***
-
-Le decisioni applicate sono nella FAQ delle linee guida (`docs/modules/ROOT/pages/faq.adoc`).
-
-### Progetto
-
-- [x] Code variation: escludere dall'addestramento tutte le unità, o solo quelle con dialetto? > tutte — **deciso: si escludono tutte le unità**
-- [x] I 59 file sono gold? > sì — **confermato**
-- [x] Split (S-A–S-E nel piano), macchina remota e trasferimento dei dati, chi lancia gli esperimenti e chi controlla gli errori. > è ok per ora — **va bene per ora**
-
-Le righe con lemma o UPOS vuoto e le sottorighe incoerenti nelle unità con `code_variation` sono ora escluse dal controllo (`src/report_incoerenze.py`).
-
 ## 14. Fuori da `wip/` (moduli)
 
 - [ ] **KIP, `dev`: non fare push prima della correzione.** I TSV di quattro conversazioni hanno testi scritti su unità sbagliate. `wip/` è già allineato alla numerazione originale. > fallo — **non ancora fatto:** l’esecuzione sul modulo è stata bloccata dal controllo dei permessi. La procedura è provata su un clone ed è in `src/correggi_modulo_kip.sh`.
@@ -1226,4 +1059,3 @@ Le righe con lemma o UPOS vuoto e le sottorighe incoerenti nelle unità con `cod
 
 - [ ] TSV di BOC1001 (`55-9`) e TOA3008 (`936-15`): due speaker nella stessa unità. > sistema — **non ancora fatto:** incluso nello stesso script.
 - [ ] Riportare nei moduli le correzioni di trascrizione fatte dopo le patch (per esempio `booleani` in BOD1005). > dopo
-- [x] In `../tools` ci sono modifiche non committate: controllo delle unità (`unit_check.py`) e numerazione deterministica. > committa — **commit `0ee18f5` sul branch `controllo-unita` (senza push)**
