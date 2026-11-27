@@ -24,7 +24,7 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 4 | UPOS probabilmente sbagliato | 71 righe |
 | 5 | Punteggiatura rimasta in form o lemma | 13 righe |
 | 6 | Forma completata rispetto allo span | 43 righe |
-| 7 | Forma e span diversi per altre ragioni | 113 righe |
+| 7 | Forma e span diversi per altre ragioni | 104 righe |
 | 9 | PROPN con lemma minuscolo | 5 righe |
 | 10 | Righe X da decidere | 112 righe |
 | 11 | Stessa forma e UPOS, lemmi diversi | 48 coppie |
@@ -56,7 +56,6 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 6.3 | Altri verbi | 7 | 7 |
 | 6.4 | Altre parole | 15 | 15 |
 | 7.1 | Segmenti «x» | 5 | 5 |
-| 7.2 | Differisce solo la notazione o l’accento | 9 | 9 |
 | 7.3 | Forme ridotte o regionali, con span tra parentesi | 11 | 11 |
 | 7.4 | Grafie molto simili: probabile refuso nello span | 55 | 55 |
 | 7.5 | Parole diverse, troncate o molto brevi | 33 | 33 |
@@ -487,21 +486,6 @@ Molti sono refusi della trascrizione corretti in `form` (`OK`). Controlla quelli
 | BOD2009 189-4 | 1 | `x` | `x` | X | span: ca[xx] |  | ho portato via la [[x]] |
 | TOD1016 26-4 | 1 | `x` | `x` | X | span: xxxxare |  | sì mi ha detto [[x]] mh mh mh |
 | TOD1016 27-5 | 1 | `x` | `x` | X | span: xxxxxare |  | sì sì però è vero [[x]] |
-
-### 7.2 Differisce solo la notazione o l’accento (9 righe)
-
-Stesse lettere, a parte segni e accenti. Suggerimento: `OK`.
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOD2007 22-0 | 1 | `sì` | `sì` | ADV | span: [si:: |  | [[sì]] mh diciamo intorno agli ottanta metri quadrati |
-| BOD2018 37-0, 149-0 | 2 | `sì` | `sì` | ADV | span: si. |  | [[sì]] cioè diciamo che io ho sempre vissuto |
-| BOD2018 75-20, 138-18 | 2 | `sì` | `sì` | ADV | span: si |  | la bici o cioè andare a piedi [[sì]] ma durante il giorno è possibile perché |
-| BOD2018 179-0, 229-0 | 2 | `sì` | `sì` | ADV | span: [si]. |  | [[sì]] |
-| BOD2018 274-0 | 1 | `sì` | `sì` | ADV | span: [si] |  | [[sì]] |
-| BOD2018 358-0 | 1 | `sì` | `sì` | ADV | span: [si:] |  | [[sì]] |
 
 ### 7.3 Forme ridotte o regionali, con span tra parentesi (11 righe)
 
