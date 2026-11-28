@@ -351,7 +351,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 41-14a,_,_,_,di,di,ADP,_,_,_,_
 41-14b,_,_,_,l',il,DET,_,_,_,_
 41-15,BO037,41,italiano,italiano,italiano,NOUN,_,_,_,_
-41-16,BO037,41,[elledue,elledue,L2,NOUN,NormForm=L2,_,_,_
+41-16,BO037,41,[elledue],elledue,L2,NOUN,NormForm=L2,_,_,_
 42-0,BO026,42,[le,le,il,DET,_,_,_,_
 42-1,BO026,42,lingue:],lingue,lingua,NOUN,_,_,_,_
 43-0,BO026,43,[mh].,mh,mh,INTJ,_,_,_,_
@@ -954,8 +954,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 114-8,BO026,114,mh,mh,mh,INTJ,_,_,_,_
 114-9,BO026,114,li,li,li,PRON,_,_,_,_
 114-10,BO026,114,"conosc[ono],",conoscono,conoscere,VERB,_,_,_,_
-115-0,BO037,115,mh],mh,mh,INTJ,_,_,_,_
-115-1,BO037,115,mh,mh,mh,INTJ,_,_,_,_
+115-0,BO037,115,[mh,mh,mh,INTJ,_,_,_,_
+115-1,BO037,115,mh],mh,mh,INTJ,_,_,_,_
 116-0,BO037,116,[io,io,io,PRON,_,_,_,_
 116-1,BO037,116,poi],poi,poi,ADV,_,_,_,_
 116-2,BO037,116,avevo,avevo,avere,AUX,_,_,_,_
@@ -1322,7 +1322,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 154-17,BO026,154,vol[terra,volterra,Volterra,PROPN,_,_,_,_
 154-18,BO026,154,e,e,e,CCONJ,_,_,_,_
 154-19,BO026,154,la:],la,il,DET,_,_,_,_
-157-2,BO026,157,cienneerre,cienneerre,CNR,PROPN,NormForm=cnr,_,_,_
+157-2,BO026,157,[cienneerre],cienneerre,CNR,PROPN,NormForm=cnr,_,_,_
 155-0,BO037,155,[sì].,sì,sì,ADV,_,_,_,_
 156-0,BO037,156,[e:,e,e,CCONJ,_,_,_,_
 156-1,BO037,156,volevo,volevo,volere,AUX,_,_,_,_
@@ -1331,8 +1331,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 156-3a,_,_,_,metter,mettere,VERB,_,_,_,_
 156-3b,_,_,_,mi,mi,PRON,_,_,_,_
 156-30,BO037,156,in],in,in,ADP,_,_,_,_
-156-4,BO037,156,co:ntatto,contatto,contatto,NOUN,_,_,_,_
-156-5,BO037,156,sia,sia,sia,CCONJ,_,_,_,_
+156-4,BO037,156,co:n[tatto,contatto,contatto,NOUN,_,_,_,_
+156-5,BO037,156,sia],sia,sia,CCONJ,_,_,_,_
 156-6,BO037,156,con,con,con,ADP,_,_,_,_
 156-7,BO037,156,il,il,il,DET,_,_,_,_
 156-10,BO037,156,cienneerre,cienneerre,CNR,NOUN,NormForm=cnr,_,_,_
@@ -1405,8 +1405,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 164-16,BO037,164,è,è,essere,AUX,_,_,_,_
 164-17,BO037,164,"diffi[cile],",difficile,difficile,ADJ,_,_,_,_
 165-0,BO026,165,[°sì.°],sì,sì,ADV,_,_,_,_
-166-0,BO026,166,mh°],mh,mh,INTJ,_,_,_,_
-166-1,BO026,166,mh,mh,mh,INTJ,_,_,_,_
+166-0,BO026,166,[°mh,mh,mh,INTJ,_,_,_,_
+166-1,BO026,166,mh°],mh,mh,INTJ,_,_,_,_
 167-0,BO037,167,scuole,scuole,scuola,NOUN,_,_,_,_
 167-1,BO037,167,chiuse,chiuse,chiuso,ADJ,_,_,_,_
 167-2,BO037,167,tutto,tutto,tutto,PRON,_,_,_,_
