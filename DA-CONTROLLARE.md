@@ -19,8 +19,8 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 
 | # | Sezione | Quantità |
 |---|---|---|
-| 1 | Lemmi con probabile refuso o parola inesistente | 61 righe |
-| 3 | VERB con un lemma che non è un infinito | 50 righe |
+| 1 | Lemmi con probabile refuso o parola inesistente | 43 righe |
+| 3 | VERB con un lemma che non è un infinito | 38 righe |
 | 4 | UPOS probabilmente sbagliato | 61 righe |
 | 5 | Punteggiatura rimasta in form o lemma | 13 righe |
 | 6 | Forma completata rispetto allo span | 43 righe |
@@ -35,11 +35,9 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 
 | Gruppo | Contenuto | Quantità | Senza correzione |
 |---|---|---|---|
-| 1.3 | Refuso presente anche nella forma | 18 | 18 |
 | 1.5 | Casi segnati «controllare» | 15 | 15 |
 | 1.6 | Nomi, aggettivi e altre parole con lemma o UPOS sbagliato | 28 | 28 |
 | 3.1 | Participi e aggettivi verbali | 20 | 20 |
-| 3.6 | Probabili aggettivi | 12 | 12 |
 | 3.7 | Probabili nomi | 11 | 11 |
 | 3.8 | Altro | 7 | 7 |
 | 4.3 | → VERB o AUX | 18 | 18 |
@@ -73,33 +71,6 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 ## 1. Lemmi con probabile refuso o parola inesistente
 
 «controllare»: il lemma non è plausibile ma non so quale sia quello giusto. Se è indicata anche la forma, controlla la trascrizione.
-
-### 1.3 Refuso presente anche nella forma (18 righe)
-
-Vanno decisi lemma e, se serve, forma (controlla la trascrizione).
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOD2005 314-10 | 1 | `coinqilini` | `coinqilino` | NOUN | coinquilino (anche forma) |  | partire dai commercianti e a finire ai [[coinqilini]] |
-| BOD1005 304-4 | 1 | `compelssa` | `compelsso` | ADJ | complesso |  | la costruzione linguistica più [[compelssa]] |
-| BOA3015 151-2 | 1 | `convita` | `convire` | VERB | convinto (forma: convinta?) |  | comunque son [[convita]] che ness~ c' è nessun lavoro ti |
-| BOA3004 1283-3 | 1 | `convivence` | `$convivence` | NOUN | convivenza |  | come va la [[convivence]] |
-| TOD1008 1483-2 | 1 | `destignati` | `destinato` | ADJ | forma: destinati? |  | i manoscritti [[destignati]] alla pubblicazione |
-| TOA3008 1933-19 | 1 | `diffiicile` | `diffiicle` | ADJ | difficile |  | esce dallo stesso buco anche se è [[diffiicile]] capire |
-| BOA3017 1131-1 | 1 | `erobistiche` | `erobistico` | ADJ | erboristico (anche forma) |  | scienze [[erobistiche]] |
-| BOD2007 597-7 | 1 | `frequenìnti` | `frequenìre` | VERB | frequentare (controllare la forma) |  | e ci sono anche dei locali che [[frequenìnti]] o con cui |
-| TOA3006 82-10 | 1 | `haii` | `haire` | VERB | avere |  | hai i ventitré di musica eh c' [[haii]] quei votini del cazzo di tecniche delle |
-| TOD1005 782-7 | 1 | `liguistica` | `liguistico` | ADJ | linguistico (anche forma) |  | limitato nello spazio cioè u~ una varietà [[liguistica]] circoscritta |
-| BOA1001 746-3 | 1 | `lingusitici` | `lingusitico` | ADJ | linguistico (anche forma) |  | perché sui profili [[lingusitici]] secondo me può trovare delle delle informazioni |
-| BOA1001 531-12 | 1 | `lingustica` | `lingustico` | ADJ | linguistico (anche forma) |  | che (.) sono fondamentalmente di di educazione [[lingustica]] integrata |
-| BOA1001 556-7 | 1 | `materali` | `materale` | NOUN | materiale (anche forma?) |  | ecco lì ci sar~ ci sono diversi [[materali]] nel corso degli anni insomma |
-| BOD1011 1662-1 | 1 | `raggazzi` | `raggazzo` | NOUN | ragazzo (anche forma) |  | bene [[raggazzi]] ci vediamo (.) mercoledì |
-| TOA1006 261-1 | 1 | `rappresentaizoni` | `rappresentaizone` | NOUN | rappresentazione (anche forma) |  | le [[rappresentaizoni]] popolari |
-| TOD1005 765-0 | 1 | `ricodiamoci` | `ricodiamoci` | VERB | ricordare+ci (forma composta) |  | [[ricodiamoci]] questa |
-| BOA3021 1570-17 | 1 | `scarpre` | `scarpra` | NOUN | scarpa (anche forma) |  | ((ride)) mi mettevo su strisciando con le [[scarpre]] |
-| TOD1005 1443-8 | 1 | `uffiiali` | `uffiiale` | ADJ | ufficiale (anche forma) |  | ha l' arabo fra le sue lingue [[uffiiali]] dove |
 
 ### 1.5 Casi segnati «controllare» (15 righe)
 
@@ -187,25 +158,6 @@ Hanno una proposta di infinito. Per ciascuno: infinito / `VERB`, oppure `ADJ` co
 | BOA3021 1022-28 | 1 | `spinto` | `spinto` | VERB | spingere |  | lo tocca come a dire mi ha [[spinto]] lui x tipo |
 | TOD1002 1765-5 | 1 | `stampato` | `stampato` | VERB | stampare |  | è più vecchio del testo [[stampato]] in bastoncini |
 | BOD1001 323-4 | 1 | `stato` | `stato` | VERB | essere, stare |  | di certo c' era [[stato]] errori ((legge)) |
-
-### 3.6 Probabili aggettivi (12 righe)
-
-Suggerimento: `ADJ`, lemma al maschile singolare.
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOA3010 1088-1 | 1 | `bastardi` | `bastardo` | VERB | controllare lemma e UPOS |  | che [[bastardi]] |
-| BOD1004 475-12 | 1 | `distrofica` | `distrofico` | VERB | controllare lemma e UPOS |  | la microglia invecchia e diventa senescente e [[distrofica]] la microglia non sarebbe più in grado |
-| TOA3008 1863-15, 1864-3 | 2 | `fortunato` | `fortunato` | VERB | controllare lemma e UPOS |  | deve cioè ogni giorno eh se sei [[fortunato]] insomma |
-| KPN014 119-2 | 1 | `grosse` | `grosso` | VERB | controllare lemma e UPOS |  | sì sono [[grosse]] tipo così o un po' meno |
-| TOD1002 602-1, 629-3 | 2 | `illimitato` | `illimitato` | VERB | controllare lemma e UPOS |  | quasi [[illimitato]] come il pubblico della televisione |
-| TOD1005bis 980-1 | 1 | `incerta` | `incerto` | VERB | controllare lemma e UPOS |  | è [[incerta]] |
-| BOD1003 223-3 | 1 | `infinite` | `infinito` | VERB | controllare lemma e UPOS |  | immagino che siano [[infinite]] tesserine vediam se la matematica mi aiuta |
-| TOD1008 694-9 | 1 | `letterati` | `letterato` | VERB | controllare lemma e UPOS |  | saprà compiere una lettura ponderata dei testi [[letterati]] eccetera |
-| TOA1006 452-5 | 1 | `ospedaliere` | `ospedaliero` | VERB | controllare lemma e UPOS |  | delle malattie quelle indigene quelle [[ospedaliere]] me lo dice lei e io le |
-| TOD1016 985-7 | 1 | `ottava` | `ottavo` | VERB | controllare lemma e UPOS |  | sulla sesta ma poi ancora settima e [[ottava]] |
 
 ### 3.7 Probabili nomi (11 righe)
 
