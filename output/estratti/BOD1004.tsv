@@ -10,7 +10,7 @@ di	di	ADP
 la	il	DET
 prossima	prossimo	ADJ
 settimana	settimana	NOUN
-quindi	quindi	CCONJ
+quindi	quindi	ADV
 martedì	martedì	NOUN
 prima	prima	ADV
 eh	eh	INTJ
@@ -35,7 +35,7 @@ il	il	DET
 corso	corso	NOUN
 da	da	ADP
 sei	sei	NUM
-cfu	cfu	NOUN
+cfu	CFU	NOUN
 a	a	ADP
 giovedì	giovedì	NOUN
 e	e	CCONJ
@@ -44,7 +44,7 @@ dalle	da+il	ADP+DET
 da	da	ADP
 le	il	DET
 nov~	nove	NUM
-no	no	INTJ
+no	no	ADV
 non	non	ADV
 è	essere	AUX
 vero	vero	ADJ
@@ -103,7 +103,7 @@ iniziamo	iniziare	VERB
 a	a	ADP
 parlare	parlare	VERB
 delle	di+il	ADP+DET
-de	di	ADP
+di	di	ADP
 le	il	DET
 dei	di+il	ADP+DET
 di	di	ADP
@@ -915,7 +915,7 @@ patologia	patologia	NOUN
 la	il	DET
 corea	corea	NOUN
 di	di	ADP
-huntington	Huntington	NOUN
+huntington	Huntington	PROPN
 e	e	CCONJ
 la	il	DET
 le	il	DET
@@ -935,7 +935,7 @@ come	come	SCONJ
 vi	vi	PRON
 ho	avere	AUX
 detto	dire	VERB
-tra~	tra	ADP
+tra	tra	ADP
 parleremo	parlare	VERB
 poco	poco	ADV
 di	di	ADP
@@ -1055,7 +1055,7 @@ contrario	contrario	NOUN
 nel	in+il	ADP+DET
 in	in	ADP
 il	il	DET
-parkinson	parkinson	NOUN
+parkinson	Parkinson	PROPN
 associamo	associare	VERB
 la	il	DET
 malattia	malattia	NOUN
@@ -1137,7 +1137,7 @@ e	e	CCONJ
 il	il	DET
 morbo	morbo	NOUN
 di	di	ADP
-parkinson	Parkinson	NOUN
+parkinson	Parkinson	PROPN
 in	in	ADP
 una	uno	DET
 grande	grande	ADJ
@@ -1151,7 +1151,7 @@ una	uno	DET
 demenza	demenza	NOUN
 a	a	ADP
 da	da	ADP
-parkinson	parkinson	NOUN
+parkinson	Parkinson	PROPN
 e	e	CCONJ
 per	per	ADP
 non	non	ADV
@@ -1495,7 +1495,7 @@ patologie	patologia	NOUN
 una	uno	PRON
 per	per	ADP
 una	uno	PRON
-in	ino	ADP
+in	in	ADP
 questa	questo	PRON
 e	e	CCONJ
 nelle	in+il	ADP+DET
@@ -1573,7 +1573,7 @@ le	il	DET
 cosiddette	cosiddetto	ADJ
 eziologie	eziologia	NOUN
 sporadiche	sporadico	ADJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 ci	ci	PRON
 sono	essere	VERB
 ehe	ehe	INTJ
@@ -1752,7 +1752,7 @@ escludendo	escludere	VERB
 il	il	DET
 morbo	morbo	NOUN
 di	di	ADP
-huntington	Huntington	NOUN
+huntington	Huntington	PROPN
 che	che	PRON
 invece	invece	ADV
 e	e	CCONJ
@@ -2032,11 +2032,11 @@ sempre	sempre	ADV
 se	se	SCONJ
 dobbiamo	dovere	AUX
 stabilire	stabilire	VERB
-qual	quale	PRON
+qual	qual	PRON
 è	essere	AUX
 l'	il	DET
 uovo	uovo	NOUN
-qual	quale	PRON
+qual	qual	PRON
 è	essere	AUX
 la	il	DET
 gallina	gallina	NOUN
@@ -2095,7 +2095,7 @@ vadano	andare	VERB
 in	in	ADP
 parallelo	parallelo	NOUN
 e	e	CCONJ
-s'	s'	PRON
+s'	si	PRON
 influenzino	influenzare	VERB
 a	a	ADP
 vicenda	vicenda	NOUN
@@ -2159,11 +2159,11 @@ di	di	ADP
 i	il	DET
 farmaci	farmaco	NOUN
 antiaggreganti	antiaggregante	ADJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 dei	di+il	ADP+DET
 di	di	ADP
 i	il	DET
-f~	f~	X
+f~	x	X
 delle	di+il	ADP+DET
 di	di	ADP
 le	il	DET
@@ -2403,7 +2403,7 @@ un	uno	DET
 diciamo	dire	VERB
 eh	eh	INTJ
 un	uno	DET
-es~	es~	X
+es~	x	X
 una	uno	DET
 un	uno	DET
 qualcosa	qualcosa	PRON
@@ -2434,7 +2434,7 @@ presentano	presentare	VERB
 aggregati	aggregato	NOUN
 proteici	proteico	ADJ
 ehm	ehm	INTJ
-qual	quale	PRON
+qual	qual	PRON
 è	essere	AUX
 la	il	DET
 differenza	differenza	NOUN
@@ -2483,7 +2483,7 @@ grovigli	groviglio	NOUN
 neurofibrillari	neurofibrillare	ADJ
 di	di	ADP
 proteina	proteina	NOUN
-tau	tau	X
+tau	tau	NOUN
 iperfosforilata	iperfosforilata	ADJ
 che	che	PRON
 sono	essere	AUX
@@ -2579,7 +2579,7 @@ di	di	ADP
 alfasinucleina	alfasinucleina	NOUN
 principalmente	principalmente	ADV
 il	il	DET
-parkinson	parkinson	NOUN
+parkinson	Parkinson	PROPN
 ma	ma	CCONJ
 anche	anche	ADV
 eh	eh	INTJ
@@ -2619,7 +2619,7 @@ da	da	ADP
 poliglutammina	poliglutammina	NOUN
 come	come	ADP
 l'	il	DET
-huntington	huntington	NOUN
+huntington	Huntington	PROPN
 abbiamo	avere	VERB
 degli	di+il	ADP+DET
 di	di	ADP
@@ -2972,12 +2972,12 @@ una	uno	DET
 conformazione	conformazione	NOUN
 a	a	ADP
 foglietto	foglietto	NOUN
-beta	beta	X
+beta	beta	NOUN
 questa	questo	DET
 conformazione	conformazione	NOUN
 a	a	ADP
 foglietto	foglietto	NOUN
-beta	beta	X
+beta	beta	NOUN
 tende	tendere	VERB
 a	a	ADP
 dare	dare	VERB
@@ -3009,7 +3009,7 @@ altra	altro	PRON
 ehm	ehm	INTJ
 il	il	DET
 foglietto	foglietto	NOUN
-beta	beta	X
+beta	beta	NOUN
 non	non	ADV
 piace	piacere	VERB
 tanto	tanto	ADV
@@ -3027,7 +3027,7 @@ quindi	quindi	ADV
 al	a+il	ADP+DET
 a	a	ADP
 il	il	DET
-proteazoma	proteazoma	NOUN
+proteasoma	proteasoma	NOUN
 soprattutto	soprattutto	ADV
 ma	ma	CCONJ
 anche	anche	ADV
@@ -3050,7 +3050,7 @@ questa	questo	DET
 conformazione	conformazione	NOUN
 a	a	ADP
 foglietto	foglietto	NOUN
-beta	beta	X
+beta	beta	NOUN
 tendono	tendere	VERB
 a	a	ADP
 come	come	SCONJ
@@ -3129,7 +3129,7 @@ funzionamento	funzionamento	NOUN
 del	di+il	ADP+DET
 di	di	ADP
 il	il	DET
-proteazoma	proteasoma	NOUN
+proteasoma	proteasoma	NOUN
 si	si	PRON
 accumulano	accumulare	VERB
 specialmente	specialmente	ADV
@@ -3280,7 +3280,7 @@ un	uno	DET
 numero	numero	NOUN
 elevato	elevato	ADJ
 e	e	CCONJ
-crescente	crescere	ADJ
+crescente	crescente	ADJ
 di	di	ADP
 neuroni	neurone	NOUN
 espo~	esposto	ADJ
@@ -3534,7 +3534,7 @@ aggregati	aggregato	NOUN
 diciamo	dire	VERB
 eh	eh	INTJ
 che	che	SCONJ
-a~	a~	X
+a~	x	X
 includono	includere	VERB
 queste	questo	DET
 proteine	proteina	NOUN
@@ -3625,13 +3625,13 @@ quindi	quindi	ADV
 folding	folding	NOUN
 a	a	ADP
 foglietto	foglietto	NOUN
-beta	beta	X
+beta	beta	NOUN
 in	in	ADP
 proteine	proteina	NOUN
 che	che	PRON
 normalmente	normalmente	ADV
 non	non	ADV
-ce	ce	PRON
+ce	ci	PRON
 l'	lo	PRON
 hanno	avere	VERB
 ehm	ehm	INTJ
@@ -3650,7 +3650,7 @@ ho	avere	AUX
 detto	dire	VERB
 essere	essere	AUX
 appiccicose	appiccicoso	ADJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 attaccarsi	attaccare+si	VERB+PRON
 attaccar	attaccare	VERB
 si	si	PRON
@@ -3660,7 +3660,7 @@ a	a	ADP
 l'	il	DET
 altra	altro	PRON
 ma	ma	CCONJ
-qual	quale	PRON
+qual	qual	PRON
 è	essere	AUX
 il	il	DET
 problema	problema	NOUN
@@ -3693,7 +3693,7 @@ questo	questo	DET
 folding	folding	NOUN
 a	a	ADP
 foglietto	foglietto	NOUN
-beta	beta	X
+beta	beta	NOUN
 poi	poi	ADV
 tendono	tendere	VERB
 ad	a	ADP
@@ -3716,7 +3716,7 @@ agenti	agente	NOUN
 patogeni	patogeno	NOUN
 di	di	ADP
 natura	natura	NOUN
-proteica	proteica	ADJ
+proteica	proteico	ADJ
 eh	eh	INTJ
 sono	essere	AUX
 stati	essere	AUX
@@ -3782,7 +3782,7 @@ conformazione	conformazione	NOUN
 totalmente	totalmente	ADV
 a	a	ADP
 foglietto	foglietto	NOUN
-beta	beta	X
+beta	beta	NOUN
 ora	ora	ADV
 eh	eh	INTJ
 in	in	ADP
@@ -3803,7 +3803,7 @@ l'	il	DET
 alfasinucleina	alfasinucleina	NOUN
 per	per	ADP
 il	il	DET
-parkinson	parkinson	NOUN
+parkinson	Parkinson	PROPN
 il	il	DET
 tidipi	TDP	NOUN
 quarantatré	quarantatré	NUM
@@ -3822,7 +3822,7 @@ questa	questo	DET
 struttura	struttura	NOUN
 a	a	ADP
 foglietto	foglietto	NOUN
-beta	beta	X
+beta	beta	NOUN
 tendono	tendere	VERB
 a	a	ADP
 diventare	diventare	VERB
@@ -3923,12 +3923,12 @@ l'	il	DET
 alfasinucleina	alfasinucleina	NOUN
 la	il	DET
 proteina	proteina	NOUN
-tau	tau	X
+tau	tau	NOUN
 e	e	CCONJ
 più	più	ADV
 recentemente	recentemente	ADV
 per	per	ADP
-tidipi	TDP	PRON
+tidipi	TDP	NOUN
 quarantatré	quarantatré	NUM
 eh	eh	INTJ
 il	il	DET
@@ -4287,7 +4287,7 @@ noi	noi	PRON
 stiamo	stare	AUX
 parlando	parlare	VERB
 di	di	ADP
-tutti	tutti	DET
+tutti	tutto	DET
 meccanismi	meccanismo	NOUN
 come	come	SCONJ
 dire	dire	VERB
@@ -4301,7 +4301,7 @@ quali	quale	PRON
 sono	essere	AUX
 le	il	DET
 cause	causa	NOUN
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 noi	noi	PRON
 non	non	ADV
 sappiamo	sapere	VERB
@@ -4352,7 +4352,7 @@ indirettamente	indirettamente	ADV
 l'	il	DET
 alterazione	alterazione	NOUN
 mitocondriale	mitocondriale	ADJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 l'	il	DET
 ordine	ordine	NOUN
 la	il	DET
@@ -4385,7 +4385,7 @@ questa	questo	DET
 necrosi	necrosi	NOUN
 programmata	programmato	ADJ
 xxxxx	x	X
-sì	sì	INTJ
+sì	sì	ADV
 quella	quello	PRON
 lì	lì	ADV
 esiste	esistere	VERB
@@ -4394,8 +4394,8 @@ in	in	ADP
 una	uno	DET
 condizione	condizione	NOUN
 patologica	patologico	ADJ
-no	no	INTJ
-no	no	INTJ
+no	no	ADV
+no	no	ADV
 è	essere	AUX
 anche	anche	ADV
 fisiologica	fisiologico	ADJ
@@ -4525,7 +4525,7 @@ a	a	ADP
 me	me	PRON
 ((ride))	NVB	NVB
 perché	perché	SCONJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 ((ride))	NVB	NVB
 per	per	ADP
 me	me	PRON
@@ -4534,7 +4534,7 @@ bastare	bastare	VERB
 l'	il	DET
 apoptosi	apoptosi	NOUN
 evidentemente	evidentemente	ADV
-no	no	INTJ
+no	no	ADV
 diciamo	dire	VERB
 sono	essere	AUX
 dei	di+il	ADP+DET
@@ -4595,7 +4595,7 @@ questi	questo	DET
 tipi	tipo	NOUN
 di	di	ADP
 morte	morte	NOUN
-programmata	programmato	VERB
+programmata	programmare	VERB
 tra	tra	ADP
 cui	cui	PRON
 anche	anche	ADV
@@ -4631,11 +4631,11 @@ o	o	CCONJ
 l'	il	DET
 altro	altro	PRON
 non	non	ADV
-te	te	PRON
+te	ti	PRON
 lo	lo	PRON
 so	sapere	VERB
 dire	dire	VERB
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 non	non	ADV
 allora	allora	ADV
 mitocondri	mitocondrio	NOUN
@@ -4756,7 +4756,7 @@ per	per	ADP
 quanto	quanto	PRON
 riguarda	riguardare	VERB
 il	il	DET
-parkinson	parkinson	NOUN
+parkinson	Parkinson	PROPN
 gli	il	DET
 inibitori	inibitore	NOUN
 ad	a	ADP
@@ -4774,15 +4774,15 @@ respiratoria	respiratorio	ADJ
 mitocondriale	mitocondriale	ADJ
 provocano	provocare	VERB
 il	il	DET
-parkinson	parkinson	NOUN
+parkinson	Parkinson	PROPN
 familiare	familiare	ADJ
 e	e	CCONJ
 questo	questo	PRON
 del	di+il	ADP+DET
 di	di	ADP
 il	il	DET
-parkinson	parkinson	NOUN
-scusa~	scusa~	X
+parkinson	Parkinson	PROPN
+scusa~	x	X
 sporadico	sporadico	ADJ
 eh	eh	INTJ
 ad	a	ADP
@@ -4838,7 +4838,7 @@ un'	uno	DET
 incidenza	incidenza	NOUN
 elevatissima	elevato	ADJ
 di	di	ADP
-parkinson	parkinson	NOUN
+parkinson	Parkinson	PROPN
 ed	e	CCONJ
 è	essere	AUX
 stata	essere	AUX
@@ -4885,7 +4885,7 @@ i	il	DET
 modelli	modello	NOUN
 farmacologici	farmacologico	ADJ
 di	di	ADP
-parkinson	parkinson	NOUN
+parkinson	Parkinson	PROPN
 proprio	proprio	ADV
 perché	perché	SCONJ
 c'	ci	PRON
@@ -4905,7 +4905,7 @@ specialmente	specialmente	ADV
 nel	in+il	ADP+DET
 in	in	ADP
 il	il	DET
-parkinson	parkinson	NOUN
+parkinson	Parkinson	PROPN
 nelle	in+il	ADP+DET
 in	in	ADP
 le	il	DET
@@ -4915,7 +4915,7 @@ consideriamo	considerare	VERB
 forme	forma	NOUN
 genetiche	genetico	ADJ
 di	di	ADP
-parkinson	parkinson	NOUN
+parkinson	Parkinson	PROPN
 molte	molto	PRON
 di	di	ADP
 queste	questo	PRON
@@ -4926,7 +4926,7 @@ mutazioni	mutazione	NOUN
 di	di	ADP
 geni	gene	NOUN
 che	che	PRON
-cau~	cau~	X
+cau~	x	X
 che	che	PRON
 codificano	codificare	VERB
 per	per	ADP
@@ -4941,7 +4941,7 @@ strettissimo	stretto	ADJ
 specialmente	specialmente	ADV
 per	per	ADP
 il	il	DET
-parkinson	parkinson	NOUN
+parkinson	Parkinson	PROPN
 ma	ma	CCONJ
 anche	anche	ADV
 per	per	ADP
@@ -5232,7 +5232,7 @@ tauopatie	tauopatia	NOUN
 che	che	PRON
 sono	essere	AUX
 l'	il	DET
-huntington	huntington	NOUN
+huntington	Huntington	PROPN
 e	e	CCONJ
 le	il	DET
 demenze	demenza	NOUN
@@ -5240,7 +5240,7 @@ scusatemi	scusare+mi	VERB+PRON
 scusate	scusare	VERB
 mi	mi	PRON
 l'	il	DET
-huntington	huntington	NOUN
+huntington	Huntington	PROPN
 l'	il	DET
 alzheimer	alzheimer	NOUN
 e	e	CCONJ
@@ -5251,13 +5251,13 @@ a	a	ADP
 aggregati	aggregato	NOUN
 di	di	ADP
 proteina	proteina	NOUN
-tau	tau	X
+tau	tau	NOUN
 ehm	ehm	INTJ
 perché	perché	SCONJ
 perché	perché	SCONJ
 la	il	DET
 proteina	proteina	NOUN
-tau	tau	X
+tau	tau	NOUN
 è	essere	AUX
 una	uno	DET
 proteina	proteina	NOUN
@@ -5273,7 +5273,7 @@ forme	forma	NOUN
 patologiche	patologico	ADJ
 la	il	DET
 proteina	proteina	NOUN
-tau	tau	X
+tau	tau	NOUN
 viene	venire	AUX
 iperfosforilata	iperfosforilare	VERB
 e	e	CCONJ
@@ -5349,12 +5349,12 @@ grovigli	groviglio	NOUN
 fatti	fare	VERB
 da	da	ADP
 proteina	proteina	NOUN
-tau	tau	X
+tau	tau	NOUN
 iperfosforilata	iperfosforilare	VERB
 e	e	CCONJ
-alfa	alfa	X
+alfa	alfa	NOUN
 e	e	CCONJ
-beta	beta	X
+beta	beta	NOUN
 xxxx	x	X
 che	che	PRON
 rimangono	rimanere	VERB
@@ -5366,7 +5366,7 @@ grovigli	groviglio	NOUN
 nell'	in+il	ADP+DET
 in	in	ADP
 l'	il	DET
-huntington	huntington	NOUN
+huntington	Huntington	PROPN
 invece	invece	ADV
 c'	ci	PRON
 è	essere	VERB
@@ -5432,7 +5432,7 @@ evidente	evidente	ADJ
 e	e	CCONJ
 rilevante	rilevante	ADJ
 ehm	ehm	INTJ
-ap~	ap~	X
+ap~	x	X
 mh	mh	INTJ
 dicevamo	dire	VERB
 che	che	SCONJ
@@ -5484,7 +5484,7 @@ cellulare	cellulare	ADJ
 allora	allora	ADV
 qualcuno	qualcuno	PRON
 (.)	PAUSE	NVB
-no	no	INTJ
+no	no	ADV
 ehm	ehm	INTJ
 l'	il	DET
 ultimo	ultimo	ADJ
@@ -5895,7 +5895,7 @@ di	di	ADP
 il	il	DET
 proteasoma	proteasoma	NOUN
 l'	il	DET
-at~	at~	X
+at~	x	X
 l'	il	DET
 alterazione	alterazione	NOUN
 della	di+il	ADP+DET
@@ -5996,7 +5996,7 @@ incidenza	incidenza	NOUN
 aumenta	aumentare	VERB
 con	con	ADP
 la	il	DET
-me~	me~	X
+me~	x	X
 con	con	ADP
 l'	il	DET
 aumentare	aumentare	NOUN
@@ -6143,7 +6143,7 @@ e	e	CCONJ
 diventa	diventare	VERB
 senescente	senescente	ADJ
 e	e	CCONJ
-distrofica	distrofico	VERB
+distrofica	distrofico	ADJ
 la	il	DET
 microglia	microglia	NOUN
 non	non	ADV
@@ -6295,7 +6295,7 @@ tutto	tutto	PRON
 deve	dovere	AUX
 essere	essere	AUX
 utleriormente	utleriormente	ADV
-dimostrato	dimostrato	VERB
+dimostrato	dimostrare	VERB
 e	e	CCONJ
 questo	questo	PRON
 era	essere	AUX
@@ -6305,7 +6305,7 @@ che	che	PRON
 vi	vi	PRON
 ho	avere	AUX
 già	già	ADV
-mostrato	mostrato	VERB
+mostrato	mostrare	VERB
 proprio	proprio	ADV
 del	di+il	ADP+DET
 di	di	ADP
@@ -6380,9 +6380,7 @@ che	che	PRON
 legano	legare	VERB
 il	il	DET
 di	di	X
-erre	erre	X
-enne	enna	X
-a	a	X
+erreennea	RNA	NOUN
 tra	tra	ADP
 cui	cui	PRON
 eh	eh	INTJ
@@ -6646,7 +6644,7 @@ ad	a	ADP
 espressioni	espressione	NOUN
 trascrizionali	trascrizionale	ADJ
 come	come	SCONJ
-sa~	sa~	X
+sa~	x	X
 vedremo	vedere	VERB
 è	essere	AUX
 molto	molto	ADV
@@ -6654,7 +6652,7 @@ evidente	evidente	ADJ
 nell'	in+il	ADP+DET
 in	in	ADP
 l'	il	DET
-huntington	huntington	NOUN
+huntington	Huntington	PROPN
 ma	ma	CCONJ
 può	potere	AUX
 essere	essere	AUX
@@ -7148,7 +7146,7 @@ grovigli	groviglio	NOUN
 neurofibrillari	neurofibrillare	ADJ
 contenenti	contenere	VERB
 proteina	proteina	NOUN
-tau	tau	X
+tau	tau	NOUN
 xxxxxxx	x	X
 quindi	quindi	ADV
 vide	vedere	VERB
@@ -7411,7 +7409,7 @@ sull'	su+il	ADP+DET
 su	su	ADP
 l'	il	DET
 azheimer	azheimer	NOUN
-parkinson	parkinson	NOUN
+parkinson	Parkinson	PROPN
 quindi	quindi	ADV
 c'	ci	PRON
 è	essere	VERB
@@ -7467,7 +7465,7 @@ inferiore	inferiore	ADJ
 all'	a+il	ADP+DET
 a	a	ADP
 l'	il	DET
-un	uno	NUM
+un	uno	DET
 per	per	ADP
 cento	cento	NUM
 nei	in+il	ADP+DET

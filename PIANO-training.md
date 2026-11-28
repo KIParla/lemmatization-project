@@ -18,9 +18,9 @@ Stato rilevato il 2026-11-27.
 
 ## Decisioni da confermare
 
-- [ ] Tutti i 59 file sono gold, cioè lemmi e UPOS corretti a mano?
-- [ ] Vanno bene le assegnazioni degli split S-A e S-D della fase 3, e i blocchi continui in S-E?
-- [ ] Nella fase 2, «non annotiamo le unità con code variation» vuol dire escluderle da train, dev e test? (vedi le conseguenze nella fase 2)
+- [x] I 59 file sono gold (confermato).
+- [x] Split della fase 3: vanno bene per ora.
+- [x] Le unità con `code_variation` si escludono tutte (non solo il dialetto) da train, dev e test.
 - [ ] Quale macchina remota si userà, e i dati KIParla possono esservi trasferiti?
 - [ ] L'obiettivo principale è pre-annotare il corpus o pubblicare un modello valutato? Nel secondo caso servono più cura per il test e per la documentazione.
 
@@ -36,9 +36,8 @@ Materiale di partenza per le correzioni di Ludovica:
 
 | Lista | Contenuto |
 |---|---|
-| [report-incoerenze/](report-incoerenze/report.md) | lemmi diversi per la stessa forma e UPOS, formato delle etichette, righe `a`/`b` senza riga principale. Il gruppo C contiene anche ambiguità legittime. |
-| [report-sottorighe/](report-sottorighe/report.md) | sottorighe delle forme composte da uniformare |
-| [righe-senza-tu_id.csv](report-incoerenze/righe-senza-tu_id.csv) | le 56 righe senza `tu_id` valido, con l'unità suggerita dal `token_id` (da verificare). È un elenco generato una volta, non dallo script del report. |
+| report-incoerenze/ | lemmi diversi per la stessa forma e UPOS, formato delle etichette, righe `a`/`b` senza riga principale. Il gruppo C contiene anche ambiguità legittime. |
+| [DA-CONTROLLARE.md](DA-CONTROLLARE.md) | elenco aggiornato di ciò che resta da controllare e delle decisioni aperte |
 
 Le correzioni vanno fatte in `wip/`. Gli script riscrivono i file dei report: gli appunti vanno tenuti in una copia. I casi delle unità con `code_variation`, escluse per ora dall'addestramento, hanno priorità più bassa.
 
@@ -229,7 +228,7 @@ Prima di lanciare molti calcoli:
 ## Fase 1: controllo dei dati
 
 - [ ] **Stato dell'annotazione.** Confermare che i file siano corretti a mano: le patch applicate (vedi `TODO.md`) non bastano a stabilirlo. Controllare anche che i `.review.csv` modificati siano allineati a `wip/`.
-- [ ] **Incoerenze.** 432 coppie forma+UPOS hanno più di un lemma (conteggio preliminare). Molte sono ambiguità legittime, altre da rivedere. Il report è in [report-incoerenze/](report-incoerenze/report.md) (`python3 src/report_incoerenze.py`): usa criteri più restrittivi, quindi i conteggi differiscono da quelli qui sotto. Restano da fare le correzioni in `wip/`.
+- [ ] **Incoerenze.** 432 coppie forma+UPOS hanno più di un lemma (conteggio preliminare). Molte sono ambiguità legittime, altre da rivedere. Il report è in report-incoerenze/ (`python3 src/report_incoerenze.py`): usa criteri più restrittivi, quindi i conteggi differiscono da quelli qui sotto. Restano da fare le correzioni in `wip/`.
 
   | Forma | Lemmi trovati (occorrenze) |
   |---|---|
@@ -303,7 +302,7 @@ Con questa soluzione si può tenere MaChAmp e non serve l'espansore di Stanza. I
 
 #### Attività
 
-- [ ] Uniformare le sottorighe in `wip/`. **Convenzione decisa: conservano la grafia** (`farcela` → `far` + `ce` + `la`; raddoppiamento: `fammi` → `fa` + `mi`). I casi da correggere sono in [report-sottorighe/](report-sottorighe/report.md) (`python3 src/report_sottorighe.py`).
+- [x] Sottorighe uniformate in `wip/`. **Convenzione: conservano la grafia** (`farcela` → `far` + `ce` + `la`; raddoppiamento: `fammi` → `fa` + `mi`); `coll'` = `con+l'`. `gielo` = `glie+lo` e `don't` = `do+n't` sono accettati nello script. Prima di aggiornare il modulo, rigenerare le patch dai CSV attuali (vedi `DA-CONTROLLARE.md`).
 - [ ] Compilare e salvare l'elenco delle preposizioni articolate e delle sequenze di clitici, comprese elisioni e troncamenti. Verificare la copertura sulle forme annotate.
 - [ ] **Baseline del detector: un modello a regole di tipo transducer**, che da una forma ortografica produce le divisioni ammesse (`farlo` → `far+lo`, `sulla` → `su+la`), con le stesse regole per clitici, grafia e raddoppiamento.
   - **Lessico:** `../morphology-lexicon/data/it_ud_lexicon.or.tsv` (Morph-it! integrato con i lessici estratti dai treebank UD). Come ospiti verbali si accettano le voci `VERB`/`AUX` che possono avere un clitico dopo il verbo (infinito, gerundio, participio, imperativo), più `fa`, `da`, `di`, `sta`, `va`. `ecco` e i nessi di pronomi stanno in un elenco chiuso.
@@ -325,9 +324,15 @@ Con questa soluzione si può tenere MaChAmp e non serve l'espansore di Stanza. I
 - Il modello non sarà valutato su queste unità. In pre-annotazione vanno riconosciute e lasciate vuote, o marcate. Nelle conversazioni nuove il riconoscimento dipende dalla presenza di `code_variation` nell'input.
 
 - [ ] Aggiungere controlli automatici su conteggi ed etichette ammesse; verificare che nel convertito le righe multiparola abbiano lemma e UPOS `_` e che non compaiano etichette composte.
-- [ ] **56 righe principali hanno `tu_id` non numerico** (`_`), quasi sempre anche senza `speaker` (per esempio BOD1004, BOD2005, BOA3015). Correggerle in `wip/`; fino ad allora, ricavare l'unità dal prefisso del `token_id` (`19-2` → unità 19), controllando che sia corretto: nelle altre righe c'è un solo caso in cui `tu_id` e prefisso non coincidono. I conteggi delle unità riportati sopra trattano queste righe come un'unità a parte in ogni file, quindi sono approssimati.
+- [x] **Righe senza `tu_id` compilate** in `wip/`: 5 con la ricostruzione delle unità e le altre 51 con la regola: `tu_id` dal prefisso del `token_id` (`19-2` → unità 19) e **speaker uguale per tutta l'unità**. Non restano righe principali senza `tu_id` o speaker. La conversione deve comunque controllarlo. Le note su queste righe nella fase 3 (conteggi delle unità approssimati) si risolvono ricalcolando i conteggi.
+- [ ] **Controllare in conversione che ogni unità abbia un solo speaker.** Le 5 unità con due speaker sono state corrette in `wip/` dopo il confronto con TSV ed `.eaf` dei moduli (BOA1001 580, BOA1009 107, BOA3017 397, BOC1001 55, TOA3008 936). Nei TSV di BOC1001 (`55-9`, BO089) e TOA3008 (`936-15`, `TO`) restano due speaker: da correggere nel modulo KIP.
+- [x] **Speaker allineati al modulo** in 127 unità (162 righe), dove il TSV precedente alle patch ha, con lo stesso `tu_id`, lo stesso testo e lo speaker del modulo.
+- [ ] **TSV del modulo KIP da correggere: BOA3018, BOA3021, TOA1006, TOC1006.** `wip/` aveva un ordine diverso tra unità che iniziano nello stesso istante, e le patch hanno applicato il testo per ID. `wip/` è stato allineato alla numerazione originale. La procedura per il modulo, con i commit delle patch errate, è in [DA-CONTROLLARE.md](DA-CONTROLLARE.md). Non fare push di `dev` prima.
+- [x] **Numerazione stabile nei tools** (modifiche non committate in `../tools`): alla prima numerazione le unità con lo stesso inizio si ordinano per fine, speaker e testo, non per ordine dei tier; `make_patch.py` e `wip2tsv.py` si fermano se le unità non corrispondono (`unit_check.py`). Gli ID già assegnati continuano a essere conservati da `reconcile.py`.
+
+- [ ] Non usare il TSV su `dev` di queste quattro conversazioni come riferimento (speaker, tempi, allineamento per lo splitter) finché non è corretto.
 - [ ] Raggruppare le righe per `tu_id`, non per righe consecutive: in 90 casi le righe di una stessa unità riprendono dopo quelle di un'altra.
-- [ ] Non riconoscere le sottorighe solo dal suffisso `a`/`b`: in BOD1011 e BOD2007 ci sono 18 righe di questo tipo senza riga principale (es. `744-0a` `per`, `744-0b` `cui`), da tenere come token (vedi `report-incoerenze/`).
+- [ ] Non riconoscere le sottorighe solo dal suffisso `a`/`b`: controllare che esista la riga principale. Le 18 righe di questo tipo senza riga principale in BOD1011 e BOD2007 sono state sistemate in `wip/`; il controllo serve a intercettarne di nuove.
 
 ## Fase 3: split
 

@@ -94,7 +94,7 @@
 13-9,TO030,13,"anche,",anche,anche,ADV,_,_,Intonation=weakly_rising,_
 13-10,TO030,13,forse,forse,forse,ADV,_,_,_,_
 13-11,TO030,13,anche,anche,anche,ADV,_,_,_,_
-13-12,TO030,13,roma,roma,Roma,ADJ,_,_,_,_
+13-12,TO030,13,roma,roma,Roma,PROPN,_,_,_,_
 13-13,TO030,13,no?,no,no,ADV,_,_,Intonation=rising,_
 13-14,TO030,13,no.,no,no,ADV,_,_,Intonation=falling,_
 13-15,TO030,13,è,è,essere,VERB,_,_,_,_
@@ -274,7 +274,7 @@
 28-22,TO030,28,lor,lor,lor,X,_,_,_,_
 28-23,TO030,28,per,per,per,ADP,_,_,_,_
 29-0,TO030,29,m:h,mh,mh,INTJ,_,_,ProsodicLink=Yes,_
-29-1,TO030,29,boh.,boh,boh,NOUN,_,_,Intonation=falling,_
+29-1,TO030,29,boh.,boh,boh,INTJ,_,_,Intonation=falling,_
 29-2,TO030,29,eh,eh,eh,INTJ,_,_,ProsodicLink=Yes,_
 29-3,TO030,29,m::h,mh,mh,INTJ,_,_,_,_
 29-4,TO030,29,per,per,per,ADP,_,_,_,_
@@ -368,7 +368,7 @@
 41-4,TO030,41,metti,metti,mettere,VERB,_,_,_,_
 41-5,TO030,41,anche,anche,anche,ADV,_,_,_,_
 41-6,TO030,41,il,il,il,DET,_,_,_,_
-41-7,TO030,41,dams.,dams,dams,NOUN,_,_,Intonation=falling,_
+41-7,TO030,41,dams.,dams,DAMS,PROPN,_,_,Intonation=falling,_
 41-8,TO030,41,che,che,che,PRON,_,_,_,_
 41-9,TO030,41,noi,noi,noi,PRON,_,_,_,_
 41-10,TO030,41,abbiam,abbiam,avere,AUX,_,_,_,_
@@ -379,7 +379,7 @@
 41-15,TO030,41,"di,",di,di,ADP,_,_,Intonation=weakly_rising,_
 41-16,TO030,41,cioè,cioè,cioè,CCONJ,_,_,ProsodicLink=Yes,_
 41-17,TO030,41,il],il,il,DET,_,_,_,_
-41-18,TO030,41,dams,dams,dams,NOUN,_,_,_,_
+41-18,TO030,41,dams,dams,DAMS,PROPN,_,_,_,_
 41-19,TO030,41,va,va,andare,VERB,_,_,_,_
 41-20,TO030,41,bene,bene,bene,ADV,_,_,_,_
 41-21,TO030,41,solo,solo,solo,ADV,_,_,_,_
@@ -431,7 +431,7 @@
 49-1,TO030,49,va,va,andare,VERB,_,_,_,_
 49-2,TO030,49,bene,bene,bene,ADV,_,_,_,_
 49-3,TO030,49,il,il,il,DET,_,_,_,_
-49-4,TO030,49,"dams,",dams,dams,NOUN,_,_,Intonation=weakly_rising,_
+49-4,TO030,49,"dams,",dams,DAMS,PROPN,_,_,Intonation=weakly_rising,_
 49-5,TO030,49,e,e,e,CCONJ,_,_,_,_
 49-6,TO030,49,invece,invece,invece,ADV,_,_,_,_
 49-7,TO030,49,per,per,per,ADP,_,_,_,_
@@ -439,14 +439,14 @@
 49-9,TO030,49,vogliono,vogliono,volere,AUX,_,_,_,_
 49-10,TO030,49,filosofia:,filosofia,filosofia,NOUN,_,_,_,_
 49-11,TO030,49,e::,e,e,CCONJ,_,_,_,_
-49-12,TO030,49,lettere.,lettere,lettere,NOUN,_,_,Intonation=falling,_
+49-12,TO030,49,lettere.,lettere,lettera,NOUN,_,_,Intonation=falling,_
 49-13,TO030,49,"che:,",che,che,PRON,_,_,Intonation=weakly_rising,_
 49-14,TO030,49,ci,ci,ci,PRON,_,_,_,_
 49-15,TO030,49,"sta:,",sta,stare,VERB,_,_,Intonation=weakly_rising,_
 49-16,TO030,49,però,però,però,ADV,_,_,_,_
 49-17,TO030,49,a:nche,anche,anche,ADV,_,_,_,_
 49-18,TO030,49,il,il,il,DET,_,_,_,_
-49-19,TO030,49,dams,dams,dams,NOUN,_,_,_,_
+49-19,TO030,49,dams,dams,DAMS,PROPN,_,_,_,_
 49-20,TO030,49,[secondo,secondo,secondo,ADP,_,_,_,_
 49-21,TO030,49,me].,me,me,PRON,_,_,Intonation=falling,_
 50-0,TO054,50,[ci,ci,ci,PRON,_,_,_,_
@@ -542,7 +542,7 @@
 59-7,TO054,59,al,al,a+il,ADP+DET,_,_,_,_
 59-7a,_,_,_,a,a,ADP,_,_,_,_
 59-7b,_,_,_,il,il,DET,_,_,_,_
-59-8,TO054,59,dams],dams,dams,NOUN,_,_,_,_
+59-8,TO054,59,dams],dams,DAMS,PROPN,_,_,_,_
 59-9,TO054,59,((ride)),((ride)),NVB,NVB,_,_,_,_
 60-0,TO030,60,[è,è,essere,AUX,_,_,_,_
 60-1,TO030,60,imposs]ibile,impossibile,impossibile,ADJ,_,_,_,_
@@ -551,7 +551,7 @@
 60-4,TO030,60,al,al,a+il,ADP+DET,_,_,_,_
 60-4a,_,_,_,a,a,ADP,_,_,_,_
 60-4b,_,_,_,il,il,DET,_,_,_,_
-60-5,TO030,60,dams.,dams,dams,NOUN,_,_,Intonation=falling,_
+60-5,TO030,60,dams.,dams,DAMS,PROPN,_,_,Intonation=falling,_
 61-0,TO054,61,politicamen[te,politicamente,politicamente,ADV,_,_,_,_
 61-1,TO054,61,xxx],x,x,X,_,_,_,_
 62-0,TO030,62,[come,come,come,ADV,_,_,_,_
@@ -566,7 +566,7 @@
 64-5,TO030,64,"cioè],",cioè,cioè,CCONJ,_,_,Intonation=weakly_rising,_
 64-6,TO030,64,allora,allora,allora,ADV,_,_,_,_
 64-7,TO030,64,io,io,io,PRON,_,_,_,_
-64-8,TO030,64,"musica,",musica,musicare,VERB,_,_,Intonation=weakly_rising,_
+64-8,TO030,64,"musica,",musica,musica,NOUN,_,_,Intonation=weakly_rising,_
 64-9,TO030,64,e::h,eh,eh,INTJ,_,_,_,_
 64-10,TO030,64,per,per,per,ADP,_,_,_,_
 64-11,TO030,64,prendere:,prendere,prendere,VERB,_,_,ProsodicLink=Yes,_
@@ -639,7 +639,7 @@
 68-0,TO054,68,[esat]to.,esatto,esatto,ADJ,_,_,Intonation=falling,_
 69-0,TO030,69,no,no,no,ADV,_,_,_,_
 69-1,TO030,69,poi,poi,poi,ADV,_,_,_,_
-69-2,TO030,69,"musica,",musica,musica,ADJ,_,_,Intonation=weakly_rising,_
+69-2,TO030,69,"musica,",musica,musica,NOUN,_,_,Intonation=weakly_rising,_
 69-3,TO030,69,cioè,cioè,cioè,CCONJ,_,_,_,_
 69-4,TO030,69,nel,nel,in+il,ADP+DET,_,_,_,_
 69-4a,_,_,_,in,in,ADP,_,_,_,_
@@ -700,7 +700,7 @@
 70-11,TO030,70,come,come,come,ADP,_,_,_,_
 70-12,TO030,70,"prendere,",prendere,prendere,VERB,_,_,Intonation=weakly_rising,_
 70-13,TO030,70,tren[ta.,trenta,trenta,NUM,_,_,Intonation=falling,_
-70-14,TO030,70,ven]tisette.,ventisette,ventisetta,NOUN,_,_,Intonation=falling,_
+70-14,TO030,70,ven]tisette.,ventisette,ventisette,NUM,_,_,Intonation=falling,_
 71-0,TO054,71,[(lo,lo,lo,PRON,_,_,_,_
 71-1,TO054,71,so)],so,sapere,VERB,_,_,_,_
 72-0,TO054,72,[uh].,uh,uh,INTJ,_,_,Intonation=falling,_
@@ -737,7 +737,7 @@
 73-28,TO030,73,avete,avete,avere,AUX,_,_,_,_
 73-29,TO030,73,"fatto,",fatto,fare,VERB,_,_,Intonation=weakly_rising,_
 74-0,TO030,74,"perché,",perché,perché,SCONJ,_,_,Intonation=weakly_rising,_
-75-0,TO054,75,devi,devi,devo,NOUN,_,_,_,_
+75-0,TO054,75,devi,devi,dovere,AUX,_,_,_,_
 75-1,TO054,75,per,per,per,ADP,_,_,_,_
 75-2,TO054,75,forz~,forz~,x,X,_,_,Interrupted=Yes,_
 75-3,TO054,75,[forza,forza,forzare,VERB,_,_,_,_
@@ -829,9 +829,9 @@
 82-7,TO030,82,mu:]sica::,musica,musica,NOUN,_,_,_,_
 82-8,TO030,82,e::::h,eh,eh,INTJ,_,_,_,_
 82-9,TO030,82,c',c',ci,PRON,_,_,Truncated=Yes,SpaceAfter=No
-82-10,TO030,82,haii:,haii,haire,VERB,_,_,_,_
+82-10,TO030,82,haii:,hai,avere,VERB,_,_,_,_
 82-11,TO030,82,quei,quei,quello,DET,_,_,_,_
-82-12,TO030,82,votini,votini,voto,NOUN,_,_,_,_
+82-12,TO030,82,votini,votini,votino,NOUN,_,_,_,_
 82-13,TO030,82,del,del,di+il,ADP+DET,_,_,_,_
 82-13a,_,_,_,di,di,ADP,_,_,_,_
 82-13b,_,_,_,il,il,DET,_,_,_,_
@@ -842,7 +842,7 @@
 82-17a,_,_,_,di,di,ADP,_,_,_,_
 82-17b,_,_,_,le,il,DET,_,_,_,_
 82-18,TO030,82,"scrittu:re,",scritture,scrittura,NOUN,_,_,Intonation=weakly_rising,_
-82-19,TO030,82,quelle,quelle,quelle,DET,_,_,_,_
+82-19,TO030,82,quelle,quelle,quello,DET,_,_,_,_
 82-20,TO030,82,robe,robe,roba,NOUN,_,_,_,_
 82-21,TO030,82,lì,lì,lì,ADV,_,_,_,_
 82-22,TO030,82,che,che,che,SCONJ,_,_,_,_
@@ -932,7 +932,7 @@
 89-24,TO030,89,ho,ho,avere,AUX,_,_,_,_
 89-25,TO030,89,preso,preso,prendere,VERB,_,_,_,_
 89-26,TO030,89,"ventotto,",ventotto,ventotto,NUM,_,_,Intonation=weakly_rising,_
-89-27,TO030,89,bo:h.,boh,boh,NOUN,_,_,Intonation=falling,_
+89-27,TO030,89,bo:h.,boh,boh,INTJ,_,_,Intonation=falling,_
 89-28,TO030,89,cioè,cioè,cioè,CCONJ,_,_,ProsodicLink=Yes,_
 89-29,TO030,89,eh,eh,eh,INTJ,_,_,_,_
 89-30,TO030,89,me~,me~,x,X,_,_,Interrupted=Yes,_
@@ -940,7 +940,7 @@
 89-31a,_,_,_,da,dare,VERB,_,_,_,_
 89-31b,_,_,_,mi,mi,PRON,_,_,_,_
 89-32,TO030,89,almeno,almeno,almeno,ADV,_,_,_,_
-89-33,TO030,89,ve:nti.,venti,vente,ADJ,_,_,Intonation=falling,_
+89-33,TO030,89,ve:nti.,venti,venti,NUM,_,_,Intonation=falling,_
 89-34,TO030,89,da~,da~,x,X,_,_,Interrupted=Yes,_
 89-35,TO030,89,e,e,e,CCONJ,_,_,_,_
 89-36,TO030,89,"che,",che,che,PRON,_,_,Intonation=weakly_rising,_
@@ -1011,7 +1011,7 @@
 96-9,TO030,96,<una,una,uno,DET,_,_,_,_
 96-10,TO030,96,quan]tità>,quantità,quantità,NOUN,_,_,_,_
 96-11,TO030,96,di,di,di,ADP,_,_,_,_
-96-12,TO030,96,trenta,trenta,trento,NOUN,_,_,_,_
+96-12,TO030,96,trenta,trenta,trenta,NUM,_,_,_,_
 96-13,TO030,96,e,e,e,CCONJ,_,_,_,_
 96-14,TO030,96,"lo:de,",lode,lode,NOUN,_,_,Intonation=weakly_rising,_
 96-15,TO030,96,che,che,che,PRON,_,_,ProsodicLink=Yes,_
@@ -1032,7 +1032,7 @@
 98-0,TO054,98,[vedi?,vedi,vedere,VERB,_,_,Intonation=rising,_
 98-1,TO054,98,(.),(.),PAUSE,NVB,_,_,_,_
 98-2,TO054,98,quindi].,quindi,quindi,ADV,_,_,Intonation=falling,_
-99-0,TO030,99,capisci?,capisci,capisce,NOUN,_,_,Intonation=rising,_
+99-0,TO030,99,capisci?,capisci,capire,VERB,_,_,Intonation=rising,_
 99-1,TO030,99,non,non,non,ADV,_,_,ProsodicLink=Yes,_
 99-2,TO030,99,[e::h,eh,eh,INTJ,_,_,_,_
 99-3,TO030,99,no]?,no,no,ADV,_,_,Intonation=rising,_
@@ -1046,14 +1046,14 @@
 101-0,TO030,101,"[io,",io,io,PRON,_,_,Intonation=weakly_rising,_
 101-1,TO030,101,io,io,io,PRON,_,_,_,_
 101-2,TO030,101,di,di,di,ADP,_,_,_,_
-101-3,TO030,101,media,media,medio,NOUN,_,_,_,_
+101-3,TO030,101,media,media,media,NOUN,_,_,_,_
 101-4,TO030,101,"avevo],",avevo,avere,VERB,_,_,Intonation=weakly_rising,_
 101-5,TO030,101,di,di,di,ADP,_,_,_,_
-101-6,TO030,101,media,media,medio,NOUN,_,_,_,_
+101-6,TO030,101,media,media,media,NOUN,_,_,_,_
 101-7,TO030,101,avevo:,avevo,avere,VERB,_,_,_,_
 101-8,TO030,101,"ventisette,",ventisette,ventisette,NUM,_,_,Intonation=weakly_rising,_
 101-9,TO030,101,(.),(.),PAUSE,NVB,_,_,_,_
-101-10,TO030,101,boh,boh,boh,ADJ,_,_,_,_
+101-10,TO030,101,boh,boh,boh,INTJ,_,_,_,_
 101-11,TO030,101,punto,punto,punto,NOUN,_,_,_,_
 101-12,TO030,101,"se::tte,",sette,sette,NUM,_,_,Intonation=weakly_rising,_
 102-0,TO030,102,cioè,cioè,cioè,CCONJ,_,_,_,_
@@ -1095,7 +1095,7 @@
 102-31,TO030,102,lo,lo,lo,PRON,_,_,_,_
 102-32,TO030,102,arrotondi,arrotondi,arrotondare,VERB,_,_,_,_
 102-33,TO030,102,a,a,a,ADP,_,_,_,_
-102-34,TO030,102,"ventisette,",ventisette,ventisetta,NOUN,_,_,Intonation=weakly_rising,_
+102-34,TO030,102,"ventisette,",ventisette,ventisette,NUM,_,_,Intonation=weakly_rising,_
 102-35,TO030,102,(.),(.),PAUSE,NVB,_,_,_,_
 102-36,TO030,102,cioè.,cioè,cioè,CCONJ,_,_,Intonation=falling,_
 103-0,TO054,103,[no,no,no,ADV,_,_,_,_
@@ -1193,7 +1193,7 @@
 109-4,TO030,109,questa,questa,questo,DET,_,_,_,_
 109-5,TO030,109,"cosa,",cosa,cosa,NOUN,_,_,Intonation=weakly_rising,_
 109-6,TO030,109,perc~,perc~,x,X,_,_,Interrupted=Yes,_
-109-7,TO030,109,(>beh,beh,beh,ADV,_,_,ProsodicLink=Yes,_
+109-7,TO030,109,(>beh,beh,beh,INTJ,_,_,ProsodicLink=Yes,_
 109-8,TO030,109,ma<),ma,ma,CCONJ,_,_,_,_
 109-9,TO030,109,poi,poi,poi,ADV,_,_,_,_
 109-10,TO030,109,è,è,essere,AUX,_,_,_,_
@@ -1202,7 +1202,7 @@
 109-13,TO030,109,perché,perché,perché,SCONJ,_,_,_,_
 109-14,TO030,109,hai,hai,avere,AUX,_,_,_,_
 109-15,TO030,109,sentito,sentito,sentire,VERB,_,_,_,_
-109-16,TO030,109,cos',cos',cos',PRON,_,_,Truncated=Yes,SpaceAfter=No
+109-16,TO030,109,cos',cos',cosa,PRON,_,_,Truncated=Yes,SpaceAfter=No
 109-17,TO030,109,hanno,hanno,avere,AUX,_,_,_,_
 109-18,TO030,109,det[to:,detto,dire,VERB,_,_,_,_
 109-19,TO030,109,"alla,",alla,a+il,ADP+DET,_,_,Intonation=weakly_rising,_
@@ -1301,7 +1301,7 @@
 113-17,TO030,113,(.),(.),PAUSE,NVB,_,_,_,_
 113-18,TO030,113,no?,no,no,ADV,_,_,Intonation=rising,_
 113-19,TO030,113,quindi::,quindi,quindi,X,_,_,_,_
-113-20,TO030,113,>boh<],boh,boh,X,_,_,_,_
+113-20,TO030,113,>boh<],boh,boh,INTJ,_,_,_,_
 113-21,TO030,113,mi,mi,mi,PRON,_,_,_,_
 113-22,TO030,113,fa,fa,fare,VERB,_,_,_,_
 113-23,TO030,113,piacere,piacere,piacere,NOUN,_,_,_,_
@@ -1352,7 +1352,7 @@
 117-0,TO054,117,no::,no,no,ADV,_,_,_,_
 117-1,TO054,117,assolutamente.,assolutamente,assolutamente,ADV,_,_,Intonation=falling,_
 117-2,TO054,117,meritata,meritata,meritare,VERB,_,_,_,_
-117-3,TO054,117,tutta.,tutta,tutta,DET,_,_,Intonation=falling,_
+117-3,TO054,117,tutta.,tutta,tutto,DET,_,_,Intonation=falling,_
 118-0,TO030,118,(no,no,no,ADV,_,_,_,_
 118-1,TO030,118,no),no,no,ADV,_,_,_,_
 118-2,TO030,118,[x],x,x,X,_,_,_,_
@@ -1547,7 +1547,7 @@
 133-0,TO030,133,e,e,e,CCONJ,_,_,_,_
 133-1,TO030,133,quindi,quindi,quindi,ADV,_,_,_,_
 133-2,TO030,133,sono,sono,essere,AUX,_,_,_,_
-133-3,TO030,133,queste,queste,quedere,VERB,_,_,_,_
+133-3,TO030,133,queste,queste,questo,PRON,_,_,_,_
 133-4,TO030,133,le,le,il,DET,_,_,_,_
 133-5,TO030,133,cose,cose,cosa,NOUN,_,_,_,_
 133-6,TO030,133,da,da,da,ADP,_,_,_,_
@@ -1600,7 +1600,7 @@
 136-14,TO030,136,entrare,entrare,entrare,VERB,_,_,_,_
 136-15,TO030,136,a,a,a,ADP,_,_,_,_
 136-16,TO030,136,perché,perché,perché,SCONJ,_,_,_,_
-136-17,TO030,136,isa,isa,iso,ADJ,_,_,_,_
+136-17,TO030,136,isa,isa,Isa,PROPN,_,_,_,_
 136-18,TO030,136,ha,ha,avere,VERB,_,_,_,_
 136-19,TO030,136,un,un,uno,DET,_,_,_,_
 136-20,TO030,136,curriculum,curriculum,curriculum,NOUN,_,_,_,_
@@ -1722,7 +1722,7 @@
 141-40,TO030,141,>preso,preso,prendere,VERB,_,_,_,_
 141-41,TO030,141,mia,mia,mio,ADJ,_,_,_,_
 141-42,TO030,141,mamma<,mamma,mamma,NOUN,_,_,_,_
-141-43,TO030,141,isa,isa,iso,ADJ,_,_,_,_
+141-43,TO030,141,isa,isa,Isa,PROPN,_,_,_,_
 141-44,TO030,141,l',l',lo,PRON,_,_,Truncated=Yes,SpaceAfter=No
 141-45,TO030,141,ha,ha,avere,AUX,_,_,_,_
 141-46,TO030,141,fatta,fatta,fare,VERB,_,_,_,_
@@ -1732,7 +1732,7 @@
 143-0,TO054,143,(°fi::[go°)],figo,figo,NOUN,_,_,Volume=low,_
 144-0,TO030,144,[ca]pito?,capito,capire,VERB,_,_,Intonation=rising,_
 144-1,TO030,144,quindi,quindi,quindi,ADV,_,_,_,_
-144-2,TO030,144,son,son,son,NOUN,_,_,_,_
+144-2,TO030,144,son,son,essere,VERB,_,_,_,_
 144-3,TO030,144,tutte,tutte,tutto,DET,_,_,_,_
 144-4,TO030,144,"cose,",cose,cosa,NOUN,_,_,Intonation=weakly_rising,_
 144-5,TO030,144,che:::,che,che,PRON,_,_,_,_
@@ -1787,7 +1787,7 @@
 147-14,TO030,147,contrasti,contrasti,contrasto,NOUN,_,_,_,_
 147-15,TO030,147,su,su,su,ADP,_,_,_,_
 147-16,TO030,147,questa,questa,questo,DET,_,_,_,_
-147-17,TO030,147,"cosa,",cosa,coso,NOUN,_,_,Intonation=weakly_rising,_
+147-17,TO030,147,"cosa,",cosa,cosa,NOUN,_,_,Intonation=weakly_rising,_
 147-18,TO030,147,perché,perché,perché,SCONJ,_,_,_,_
 147-19,TO030,147,lei,lei,lei,PRON,_,_,_,_
 147-20,TO030,147,è,è,essere,AUX,_,_,_,_
@@ -1832,7 +1832,7 @@
 150-9,TO030,150,lei,lei,lei,PRON,_,_,_,_
 150-10,TO030,150,dice,dice,dire,VERB,_,_,_,_
 150-11,TO030,150,"cose,",cose,cosa,NOUN,_,_,Intonation=weakly_rising,_
-150-12,TO030,150,pensa,pensa,penso,ADJ,_,_,_,_
+150-12,TO030,150,pensa,pensa,pensare,VERB,_,_,_,_
 150-13,TO030,150,che,che,che,PRON,_,_,_,_
 150-14,TO030,150,bello,bello,bello,ADJ,_,_,_,_
 150-15,TO030,150,se,se,se,SCONJ,_,_,_,_
@@ -1921,7 +1921,7 @@
 155-21,TO030,155,detto<,detto,dire,VERB,_,_,_,_
 155-22,TO030,155,[ma,ma,ma,CCONJ,_,_,ProsodicLink=Yes,_
 155-23,TO030,155,eh,eh,eh,INTJ,_,_,_,_
-155-24,TO030,155,"rossi],",rossi,ruotere,VERB,_,_,Intonation=weakly_rising,_
+155-24,TO030,155,"rossi],",rossi,Rossi,PROPN,_,_,Intonation=weakly_rising,_
 155-25,TO030,155,mi,mi,mi,PRON,_,_,_,_
 155-26,TO030,155,infatti,infatti,infatti,ADV,_,_,_,_
 155-27,TO030,155,(lui,lui,lui,PRON,_,_,_,_
@@ -1998,7 +1998,7 @@
 162-4,TO030,162,(.),(.),PAUSE,NVB,_,_,_,_
 162-5,TO030,162,cioè,cioè,cioè,CCONJ,_,_,_,_
 162-6,TO030,162,gli,gli,il,DET,_,_,_,_
-162-7,TO030,162,mandi,mandi,mando,NOUN,_,_,_,_
+162-7,TO030,162,mandi,mandi,mandare,VERB,_,_,_,_
 162-8,TO030,162,la,la,il,DET,_,_,_,_
 162-9,TO030,162,sceneggiatura,sceneggiatura,sceneggiatura,NOUN,_,_,_,_
 162-10,TO030,162,o,o,o,CCONJ,_,_,_,_
@@ -2192,7 +2192,7 @@
 176-11,TO030,176,"comunque,",comunque,comunque,ADV,_,_,Intonation=weakly_rising,_
 176-12,TO030,176,sono,sono,essere,AUX,_,_,_,_
 176-13,TO030,176,tipo,tipo,tipo,NOUN,_,_,_,_
-176-14,TO030,176,penso,penso,penso,NOUN,_,_,_,_
+176-14,TO030,176,penso,penso,pensare,VERB,_,_,_,_
 176-15,TO030,176,che,che,che,PRON,_,_,_,_
 176-16,TO030,176,ne,ne,ne,PRON,_,_,_,_
 176-17,TO030,176,"prendano,",prendano,prendere,VERB,_,_,Intonation=weakly_rising,_
@@ -2323,7 +2323,7 @@
 187-4,TO030,187,cose,cose,cosa,NOUN,_,_,_,_
 187-5,TO030,187,che,che,che,PRON,_,_,_,_
 187-6,TO030,187,"dici,",dici,dire,VERB,_,_,Intonation=weakly_rising,_
-187-7,TO030,187,boh.,boh,boh,ADV,_,_,Intonation=falling,_
+187-7,TO030,187,boh.,boh,boh,INTJ,_,_,Intonation=falling,_
 187-8,TO030,187,cioè,cioè,cioè,CCONJ,_,_,_,_
 187-9,TO030,187,io,io,io,PRON,_,_,_,_
 187-10,TO030,187,pago,pago,pagare,VERB,_,_,_,_
@@ -2365,7 +2365,7 @@
 189-1,TO054,189,al,al,a+il,ADP+DET,_,_,_,_
 189-1a,_,_,_,a,a,ADP,_,_,_,_
 189-1b,_,_,_,il,il,DET,_,_,_,_
-189-2,TO054,189,dam]s,dams,dams,NOUN,_,_,_,_
+189-2,TO054,189,dam]s,dams,DAMS,PROPN,_,_,_,_
 189-3,TO054,189,di,di,di,ADP,_,_,_,_
 189-4,TO054,189,bologna?,bologna,Bologna,PROPN,_,_,Intonation=rising,_
 190-0,TO030,190,sì.,sì,sì,ADV,_,_,Intonation=falling,_
@@ -2386,7 +2386,7 @@
 191-14,TO030,191,la,la,il,DET,_,_,_,_
 191-15,TO030,191,magistrale,magistrale,magistrale,NOUN,_,_,_,_
 191-16,TO030,191,di::::,di,di,ADP,_,_,_,_
-191-17,TO030,191,torino,torino,torino,NOUN,_,_,_,_
+191-17,TO030,191,torino,torino,Torino,PROPN,_,_,_,_
 191-18,TO030,191,che,che,che,PRON,_,_,_,_
 191-19,TO030,191,è,è,essere,AUX,_,_,_,_
 191-20,TO030,191,abbastanza,abbastanza,abbastanza,ADV,_,_,_,_
@@ -2520,12 +2520,12 @@
 196-21,TO030,196,la,la,il,DET,_,_,_,_
 196-22,TO030,196,magistrale,magistrale,magistrale,NOUN,_,_,_,_
 196-23,TO030,196,a,a,a,ADP,_,_,_,_
-196-24,TO030,196,torino,torino,torino,NOUN,_,_,_,_
+196-24,TO030,196,torino,torino,Torino,PROPN,_,_,_,_
 196-25,TO030,196,[di:,di,di,ADP,_,_,_,_
 196-26,TO030,196,del],del,di+il,ADP+DET,_,_,_,_
 196-26a,_,_,_,di,di,ADP,_,_,_,_
 196-26b,_,_,_,il,il,DET,_,_,_,_
-196-27,TO030,196,dams.,dams,dams,NOUN,_,_,Intonation=falling,_
+196-27,TO030,196,dams.,dams,DAMS,PROPN,_,_,Intonation=falling,_
 196-28,TO030,196,mi,mi,mi,PRON,_,_,_,_
 196-29,TO030,196,fa,fa,fare,VERB,_,_,_,_
 196-30,TO030,196,l',l',il,DET,_,_,Truncated=Yes,SpaceAfter=No
@@ -2829,7 +2829,7 @@
 220-10,TO030,220,"cioè::,",cioè,cioè,CCONJ,_,_,Intonation=weakly_rising,_
 221-0,TO030,221,che,che,che,SCONJ,_,_,_,_
 221-1,TO030,221,io,io,io,PRON,_,_,_,_
-221-2,TO030,221,poveretto.,poveretto,poverettere,VERB,_,_,Intonation=falling,_
+221-2,TO030,221,poveretto.,poveretto,poveretto,ADJ,_,_,Intonation=falling,_
 221-3,TO030,221,lui,lui,lui,PRON,_,_,_,_
 221-4,TO030,221,mi,mi,mi,PRON,_,_,_,_
 221-5,TO030,221,sta,sta,stare,VERB,_,_,_,_
@@ -2929,7 +2929,7 @@
 224-50,TO030,224,non,non,non,ADV,_,_,_,_
 224-51,TO030,224,ho,ho,avere,AUX,_,_,_,_
 224-52,TO030,224,"guarda:to,",guardato,guardare,VERB,_,_,Intonation=weakly_rising,_
-224-53,TO030,224,"sai,",sai,sai,ADV,_,_,Intonation=weakly_rising,_
+224-53,TO030,224,"sai,",sai,sapere,VERB,_,_,Intonation=weakly_rising,_
 224-54,TO030,224,(faccio),faccio,fare,VERB,_,_,_,_
 224-55,TO030,224,[un,un,uno,DET,_,_,_,_
 224-56,TO030,224,po',po',poco,PRON,_,_,_,_
@@ -2984,7 +2984,7 @@
 228-0,TO030,228,[qualcosa,qualcosa,qualcosa,PRON,_,_,_,_
 228-1,TO030,228,mi,mi,mi,PRON,_,_,_,_
 228-2,TO030,228,inventerò].,inventerò,inventare,VERB,_,_,Intonation=falling,_
-229-0,TO054,229,"concorsi[(ni,)]",concorsini,concorso,NOUN,_,_,Intonation=weakly_rising,_
+229-0,TO054,229,"concorsi[(ni,)]",concorsini,concorsino,NOUN,_,_,Intonation=weakly_rising,_
 230-0,TO030,230,[allo,allo,a+il,ADP+DET,_,_,_,_
 230-0a,_,_,_,a,a,ADP,_,_,_,_
 230-0b,_,_,_,lo,il,DET,_,_,_,_
@@ -3069,7 +3069,7 @@
 237-20,TO054,237,non,non,non,ADV,_,_,_,_
 237-21,TO054,237,che,che,che,SCONJ,_,_,_,_
 237-22,TO054,237,dici,dici,dire,VERB,_,_,_,_
-237-23,TO054,237,boh::,boh,boh,NOUN,_,_,_,_
+237-23,TO054,237,boh::,boh,boh,INTJ,_,_,_,_
 237-24,TO054,237,ora:,ora,ora,ADV,_,_,_,_
 237-25,TO054,237,mo,mo,mo,ADJ,_,_,_,_
 237-26,TO054,237,altri,altri,altro,ADJ,_,_,_,_
@@ -3312,7 +3312,7 @@
 253-14,TO030,253,voglio,voglio,volere,AUX,_,_,_,_
 253-15,TO030,253,uscire,uscire,uscire,VERB,_,_,_,_
 253-16,TO030,253,con,con,con,ADP,_,_,_,_
-253-17,TO030,253,centodieci.,centodieci,centodiece,NOUN,_,_,Intonation=falling,_
+253-17,TO030,253,centodieci.,centodieci,centodieci,NUM,_,_,Intonation=falling,_
 254-0,TO030,254,"cioè,",cioè,cioè,CCONJ,_,_,Intonation=weakly_rising,_
 254-1,TO030,254,(.),(.),PAUSE,NVB,_,_,_,_
 254-2,TO030,254,se,se,se,PRON,_,_,_,_
@@ -3330,7 +3330,7 @@
 254-14,TO030,254,è,è,essere,AUX,_,_,_,_
 254-15,TO030,254,arrivare,arrivare,arrivare,VERB,_,_,_,_
 254-16,TO030,254,a,a,a,ADP,_,_,_,_
-254-17,TO030,254,diciott',diciott',diciotta,NUM,_,_,Truncated=Yes,SpaceAfter=No
+254-17,TO030,254,diciott',diciott',diciotto,NUM,_,_,Truncated=Yes,SpaceAfter=No
 254-18,TO030,254,"anni,",anni,anno,NOUN,_,_,Intonation=weakly_rising,_
 254-19,TO030,254,che,che,che,PRON,_,_,_,_
 254-20,TO030,254,[non,non,non,ADV,_,_,_,_
@@ -3452,7 +3452,7 @@
 265-27,TO054,265,o,o,o,CCONJ,_,_,_,_
 265-28,TO054,265,almeno,almeno,almeno,ADV,_,_,_,_
 265-29,TO054,265,in,in,in,ADP,_,_,_,_
-265-30,TO054,265,"italia,",italia,Italia,NOUN,_,_,Intonation=weakly_rising,_
+265-30,TO054,265,"italia,",italia,Italia,PROPN,_,_,Intonation=weakly_rising,_
 265-31,TO054,265,a,a,a,ADP,_,_,_,_
 265-32,TO054,265,meno,meno,meno,ADV,_,_,_,_
 265-33,TO054,265,che,che,che,SCONJ,_,_,_,_
@@ -3558,17 +3558,17 @@
 273-4,TO054,273,facendo,facendo,fare,VERB,_,_,_,_
 273-5,TO054,273,qua,qua,qua,ADV,_,_,_,_
 273-6,TO054,273,a,a,a,ADP,_,_,_,_
-273-7,TO054,273,"torino,",torino,torino,NOUN,_,_,Intonation=weakly_rising,_
+273-7,TO054,273,"torino,",torino,Torino,PROPN,_,_,Intonation=weakly_rising,_
 273-8,TO054,273,(.),(.),PAUSE,NVB,_,_,_,_
 273-9,TO054,273,un,un,uno,DET,_,_,_,_
 273-10,TO054,273,corso,corso,corso,NOUN,_,_,_,_
 273-11,TO054,273,di::,di,di,ADP,_,_,_,_
 273-12,TO054,273,(.),(.),PAUSE,NVB,_,_,_,_
-273-13,TO054,273,[make,make,make,X,_,_,_,_
-273-14,TO054,273,up,up,up,X,_,_,_,_
-273-15,TO054,273,artist].,artist,artist,X,_,_,Intonation=falling,_
-274-0,TO030,274,[make,make,make,X,_,_,_,_
-274-1,TO030,274,up.,up,up,X,_,_,Intonation=falling,_
+273-13,TO054,273,[make,make,make,X,_,Language=eng,_,_
+273-14,TO054,273,up,up,up,X,_,Language=eng,_,_
+273-15,TO054,273,artist].,artist,artist,X,_,Language=eng,Intonation=falling,_
+274-0,TO030,274,[make,make,make,X,_,Language=eng,_,_
+274-1,TO030,274,up.,up,up,X,_,Language=eng,Intonation=falling,_
 274-2,TO030,274,si,si,si,PRON,_,_,_,_
 274-3,TO030,274,me,me,mi,PRON,_,_,_,_
 274-4,TO030,274,l',l',lo,PRON,_,_,Truncated=Yes,SpaceAfter=No
@@ -3615,7 +3615,7 @@
 277-12,TO054,277,qua?,qua,qua,ADV,_,_,Intonation=rising,_
 277-13,TO054,277,(.),(.),PAUSE,NVB,_,_,_,_
 277-14,TO054,277,in,in,in,ADP,_,_,_,_
-277-15,TO054,277,italia?,italia,Italia,NOUN,_,_,Intonation=rising,_
+277-15,TO054,277,italia?,italia,Italia,PROPN,_,_,Intonation=rising,_
 277-16,TO054,277,(.),(.),PAUSE,NVB,_,_,_,_
 277-17,TO054,277,"perché,",perché,perché,SCONJ,_,_,Intonation=weakly_rising,_
 277-18,TO054,277,quale,quale,quale,DET,_,_,_,_
@@ -3644,14 +3644,14 @@
 278-12,TO030,278,l',l',il,DET,_,_,Truncated=Yes,SpaceAfter=No
 278-13,TO030,278,oscar,oscar,oscar,NOUN,_,_,_,_
 278-14,TO030,278,eh,eh,eh,INTJ,_,_,_,_
-278-15,TO030,278,quest',quest',quest',DET,_,_,Truncated=Yes,SpaceAfter=No
+278-15,TO030,278,quest',quest',questo,DET,_,_,Truncated=Yes,SpaceAfter=No
 278-16,TO030,278,anno,anno,anno,NOUN,_,_,_,_
 278-17,TO030,278,per,per,per,ADP,_,_,_,_
 278-18,TO030,278,suicide,suicide,suicida,NOUN,_,_,_,_
 278-19,TO030,278,"squad,",squad,squad,NOUN,_,_,Intonation=weakly_rising,_
 278-20,TO030,278,[però,però,però,ADV,_,_,_,_
 278-21,TO030,278,in,in,in,ADP,_,_,_,_
-278-22,TO030,278,america,america,americo,ADJ,_,_,_,_
+278-22,TO030,278,america,america,America,PROPN,_,_,_,_
 278-23,TO030,278,sono,sono,essere,AUX,_,_,_,_
 278-24,TO030,278,andati.,andati,andare,VERB,_,_,Intonation=falling,_
 278-25,TO030,278,certo.,certo,certo,ADJ,_,_,Intonation=falling,_
@@ -3727,7 +3727,7 @@
 284-7,TO030,284,penso,penso,pensare,VERB,_,_,_,_
 284-8,TO030,284,che,che,che,SCONJ,_,_,_,_
 284-9,TO030,284,in,in,in,ADP,_,_,_,_
-284-10,TO030,284,italia,italia,Italia,NOUN,_,_,_,_
+284-10,TO030,284,italia,italia,Italia,PROPN,_,_,_,_
 284-11,TO030,284,alla,alla,a+il,ADP+DET,_,_,_,_
 284-11a,_,_,_,a,a,ADP,_,_,_,_
 284-11b,_,_,_,la,il,DET,_,_,_,_
@@ -3752,7 +3752,7 @@
 284-28,TO030,284,be:ne,bene,bene,ADV,_,_,_,_
 284-29,TO030,284,non,non,non,ADV,_,_,_,_
 284-30,TO030,284,ho,ho,avere,VERB,_,_,_,_
-284-31,TO030,284,nessuna,nessuna,nessuna,DET,_,_,_,_
+284-31,TO030,284,nessuna,nessuna,nessuno,DET,_,_,_,_
 284-32,TO030,284,voglia,voglia,voglia,NOUN,_,_,_,_
 284-33,TO030,284,di,di,di,ADP,_,_,_,_
 284-34,TO030,284,andarmene.,andarmene,andare+mi+ne,VERB+PRON+PRON,_,_,Intonation=falling,_
@@ -3818,10 +3818,10 @@
 287-21,TO030,287,rispetto,rispetto,rispetto,ADV,_,_,_,_
 287-22,TO030,287,ad,ad,a,ADP,_,_,_,_
 287-23,TO030,287,altri,altri,altro,ADJ,_,_,_,_
-287-24,TO030,287,posti,posti,posta,NOUN,_,_,_,_
+287-24,TO030,287,posti,posti,posto,NOUN,_,_,_,_
 287-25,TO030,287,perché,perché,perché,SCONJ,_,_,_,_
 287-26,TO030,287,minchia,minchia,minchia,NOUN,_,_,_,_
-287-27,TO030,287,vai,vai,vai,ADV,_,_,_,_
+287-27,TO030,287,vai,vai,andare,VERB,_,_,_,_
 287-28,TO030,287,una,una,uno,DET,_,_,_,_
 287-29,TO030,287,settimana,settimana,settimana,NOUN,_,_,_,_
 287-30,TO030,287,mi,mi,mi,PRON,_,_,_,_
@@ -3866,7 +3866,7 @@
 290-18,TO030,290,panorama,panorama,panorama,NOUN,_,_,_,_
 290-19,TO030,290,televisivo,televisivo,televisivo,ADJ,_,_,_,_
 290-20,TO030,290,in,in,in,ADP,_,_,_,_
-290-21,TO030,290,italia,italia,Italia,NOUN,_,_,_,_
+290-21,TO030,290,italia,italia,Italia,PROPN,_,_,_,_
 290-22,TO030,290,un,un,uno,DET,_,_,_,_
 290-23,TO030,290,po',po',poco,ADV,_,_,_,_
 290-24,TO030,290,si,si,si,PRON,_,_,_,_
@@ -3900,7 +3900,7 @@
 292-7,TO030,292,sky.,sky,sky,CCONJ,_,_,Intonation=falling,_
 293-0,TO030,293,ma,ma,ma,CCONJ,_,_,_,_
 293-1,TO030,293,"io::,",io,io,PRON,_,_,Intonation=weakly_rising,_
-293-2,TO030,293,boh.,boh,boh,ADV,_,_,Intonation=falling,_
+293-2,TO030,293,boh.,boh,boh,INTJ,_,_,Intonation=falling,_
 293-3,TO030,293,capito,capito,capire,VERB,_,_,_,_
 293-4,TO030,293,io,io,io,PRON,_,_,_,_
 293-5,TO030,293,l',l',lo,PRON,_,_,Truncated=Yes,SpaceAfter=No
@@ -3942,7 +3942,7 @@
 293-35,TO030,293,vorrei],vorrei,volere,AUX,_,_,_,_
 293-36,TO030,293,mai,mai,mai,ADV,_,_,_,_
 293-37,TO030,293,dire,dire,dire,VERB,_,_,_,_
-293-38,TO030,293,vado,vado,vado,NOUN,_,_,_,_
+293-38,TO030,293,vado,vado,andare,VERB,_,_,_,_
 293-39,TO030,293,e,e,e,CCONJ,_,_,_,_
 293-40,TO030,293,non,non,non,ADV,_,_,_,_
 293-41,TO030,293,torno,torno,tornare,VERB,_,_,_,_
@@ -4012,7 +4012,7 @@
 300-11,TO030,300,internet,internet,internet,NOUN,_,_,_,_
 300-12,TO030,300,sicuro,sicuro,sicuro,ADJ,_,_,_,_
 300-13,TO030,300,entro,entro,entro,ADP,_,_,_,_
-300-14,TO030,300,guarda.,guarda,guarda,NOUN,_,_,Intonation=falling,_
+300-14,TO030,300,guarda.,guarda,guardare,VERB,_,_,Intonation=falling,_
 301-0,TO054,301,[(due,due,due,NUM,_,_,_,_
 301-1,TO054,301,cosine)],cosine,cosina,NOUN,_,_,_,_
 302-0,TO054,302,e::h,eh,eh,INTJ,_,_,_,_
@@ -4033,7 +4033,7 @@
 302-15,TO054,302,fa,fa,fare,VERB,_,_,_,_
 303-0,TO054,303,che,che,che,SCONJ,_,_,_,_
 303-1,TO054,303,in,in,in,ADP,_,_,_,_
-303-2,TO054,303,"italia,",italia,Italia,NOUN,_,_,Intonation=weakly_rising,_
+303-2,TO054,303,"italia,",italia,Italia,PROPN,_,_,Intonation=weakly_rising,_
 303-3,TO054,303,(.),(.),PAUSE,NVB,_,_,_,_
 303-4,TO054,303,c',c',ci,PRON,_,_,Truncated=Yes,SpaceAfter=No
 303-5,TO054,303,è,è,essere,VERB,_,_,_,_
@@ -4047,7 +4047,7 @@
 305-0,TO054,305,laddove,laddove,laddove,ADV,_,_,_,_
 305-1,TO054,305,in,in,in,ADP,_,_,_,_
 305-2,TO054,305,altri,altri,altro,ADJ,_,_,_,_
-305-3,TO054,305,"posti,",posti,posta,NOUN,_,_,Intonation=weakly_rising,_
+305-3,TO054,305,"posti,",posti,posto,NOUN,_,_,Intonation=weakly_rising,_
 305-4,TO054,305,come,come,come,ADV,_,_,_,_
 305-5,TO054,305,in,in,in,ADP,_,_,_,_
 305-6,TO054,305,"germa::nia,",germania,germania,NOUN,_,_,Intonation=weakly_rising,_
@@ -4145,7 +4145,7 @@
 315-24,TO030,315,c',c',ci,PRON,_,_,Truncated=Yes,SpaceAfter=No
 315-25,TO030,315,era,era,essere,VERB,_,_,_,_
 315-26,TO030,315,stato,stato,stato,NOUN,_,_,_,_
-315-27,TO030,315,malissimo.,malissimo,malo,ADJ,_,_,Intonation=falling,_
+315-27,TO030,315,malissimo.,malissimo,male,ADJ,_,_,Intonation=falling,_
 316-0,TO054,316,[sì].,sì,sì,ADV,_,_,Intonation=falling,_
 317-0,TO054,317,e:h,eh,eh,INTJ,_,_,_,_
 317-1,TO054,317,[ci,ci,ci,PRON,_,_,_,_
@@ -4232,8 +4232,8 @@
 323-32,TO054,323,vuol,vuol,volere,AUX,_,_,_,_
 323-33,TO054,323,dire,dire,dire,VERB,_,_,_,_
 323-34,TO054,323,stare,stare,stare,VERB,_,_,_,_
-323-35,TO054,323,fermi,fermi,fermare,ADJ,_,_,_,_
-323-36,TO054,323,piantati,piantati,piantare,NOUN,_,_,_,_
+323-35,TO054,323,fermi,fermi,fermo,ADJ,_,_,_,_
+323-36,TO054,323,piantati,piantati,piantare,VERB,_,_,_,_
 323-37,TO054,323,a,a,a,ADP,_,_,_,_
 323-38,TO054,323,[terra].,terra,terra,NOUN,_,_,Intonation=falling,_
 324-0,TO030,324,[sì].,sì,sì,ADV,_,_,Intonation=falling,_
@@ -4363,7 +4363,7 @@
 333-1,TO030,333,già,già,già,ADV,_,_,_,_
 333-2,TO030,333,qualcosa.,qualcosa,qualcosa,PRON,_,_,Intonation=falling,_
 333-3,TO030,333,invece,invece,invece,ADV,_,_,_,_
-333-4,TO030,333,andrea,andrea,andreo,ADJ,_,_,_,_
+333-4,TO030,333,andrea,andrea,Andrea,PROPN,_,_,_,_
 333-5,TO030,333,l',l',lo,PRON,_,_,Truncated=Yes,SpaceAfter=No
 333-6,TO030,333,ha,ha,avere,AUX,_,_,_,_
 333-7,TO030,333,vis]suto,vissuto,vivere,VERB,_,_,_,_
@@ -4424,7 +4424,7 @@
 339-10,TO030,339,fat]to,fatto,fare,VERB,_,_,_,_
 339-11,TO030,339,parlare,parlare,parlare,VERB,_,_,_,_
 339-12,TO030,339,[con,con,con,ADP,_,_,_,_
-339-13,TO030,339,stefania,stefania,stefanio,NOUN,_,_,_,_
+339-13,TO030,339,stefania,stefania,Stefania,PROPN,_,_,_,_
 339-14,TO030,339,e::],e,e,CCONJ,_,_,_,_
 339-15,TO030,339,sono,sono,essere,AUX,_,_,_,_
 339-16,TO030,339,stracontenta.,stracontenta,stracontento,ADJ,_,_,Intonation=falling,_
@@ -4493,7 +4493,7 @@
 348-11,TO030,348,[è,è,essere,AUX,_,_,_,_
 348-12,TO030,348,a,a,a,ADP,_,_,_,_
 348-13,TO030,348,a,a,a,ADP,_,_,_,_
-348-14,TO030,348,tori]no,torino,torino,NOUN,_,_,_,_
+348-14,TO030,348,tori]no,torino,Torino,PROPN,_,_,_,_
 348-15,TO030,348,la,la,il,DET,_,_,_,_
 348-16,TO030,348,più,più,più,ADV,_,_,_,_
 348-17,TO030,348,buona,buona,buono,ADJ,_,_,_,_
@@ -4556,7 +4556,7 @@
 353-26,TO054,353,sotto,sotto,sotto,ADP,_,_,_,_
 353-27,TO054,353,il,il,il,DET,_,_,_,_
 353-28,TO054,353,"na:so],",naso,naso,NOUN,_,_,Intonation=weakly_rising,_
-354-0,TO030,354,[presuntuosetti.,presuntuosetti,presuntuosettere,VERB,_,_,Intonation=falling,_
+354-0,TO030,354,[presuntuosetti.,presuntuosetti,presuntuosetto,ADJ,_,_,Intonation=falling,_
 354-1,TO030,354,eh.,eh,eh,INTJ,_,_,Intonation=falling,_
 354-2,TO030,354,eh].,eh,eh,INTJ,_,_,Intonation=falling,_
 355-0,TO054,355,sia,sia,essere,AUX,_,_,_,_
@@ -4625,7 +4625,7 @@
 364-1,TO030,364,ma,ma,ma,CCONJ,_,_,_,_
 364-2,TO030,364,me,me,me,PRON,_,_,_,_
 364-3,TO030,364,l',l',il,DET,_,_,Truncated=Yes,SpaceAfter=No
-364-4,TO030,364,avevi,avevi,avere,NOUN,_,_,_,_
+364-4,TO030,364,avevi,avevi,avere,AUX,_,_,_,_
 364-5,TO030,364,anche,anche,anche,ADV,_,_,_,_
 364-6,TO030,364,già,già,già,ADV,_,_,_,_
 364-7,TO030,364,detto.,detto,dire,VERB,_,_,Intonation=falling,_

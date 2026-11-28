@@ -1,4 +1,4 @@
-"""Genera la tabella finale: per ogni coppia (form, lemma), quante volte è stata annotata con ogni PoS.
+"""Genera la tabella finale (escluse le parole straniere e dialettali: Lang=, Dialect=Yes, Foreign=Yes): per ogni coppia (form, lemma), quante volte è stata annotata con ogni PoS.
 
 Uso:
     python src/generatore_tabella_occorrenze.py                  # tutti i csv in wip/
@@ -58,7 +58,7 @@ else:
 conteggi = defaultdict(Counter)   # (form, lemma) -> Counter({upos: quante volte})
 
 for csv_in in file_csv:
-    righe, _, _ = estrai(csv_in, dir_output=CARTELLA_ESTRATTI)
+    righe, _, _ = estrai(csv_in, dir_output=CARTELLA_ESTRATTI, escludi_stranieri=True)
     for form, lemma, upos in righe:
         conteggi[(form, lemma)][upos] += 1
 

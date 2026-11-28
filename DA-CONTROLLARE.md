@@ -1,0 +1,444 @@
+# Correzioni da fare
+
+Unico file di lavoro, generato il 2026-11-27 dai dati di `wip/` e aggiornato dopo la sistemazione delle righe a/b. Sono **segnalazioni, non errori accertati**; il controllo non è completo e le unità con `code_variation` sono in gran parte escluse. Il file non si aggiorna da solo.
+
+## Come compilare «Correzione»
+
+- `lemma`, oppure `lemma / UPOS` se cambiano entrambi; per cambiare la forma scrivi `forma: …`;
+- `OK` per lasciare invariato;
+- `proposta` per accettare la proposta, quando indica un valore preciso;
+- cella vuota: ancora da guardare. Se correggi a mano in `wip/`, scrivi `a mano`.
+
+Ogni sezione è divisa in gruppi. Quello che scrivi in **«Correzione di gruppo»** vale per tutte le righe del gruppo con la cella vuota; una cella compilata ha la precedenza. Nelle sezioni 1–10 i casi identici sono uniti in una riga (colonna «Occorrenze», conteggio in «N»), con il contesto del primo caso. I «Suggerimento» non sono applicati: valgono solo se li riporti. Le righe già compilate sono in fondo a ogni tabella.
+
+I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazione di sezioni e gruppi non è cambiata, quindi può avere dei salti.
+
+### Gruppi
+
+| Gruppo | Contenuto | Quantità | Senza correzione |
+|---|---|---|---|
+| 1.5 | Casi segnati «controllare» | 8 | 8 |
+| 1.6 | Nomi, aggettivi e altre parole con lemma o UPOS sbagliato | 4 | 4 |
+| 3.8 | Altro | 1 | 1 |
+| 4.7 | Casi con condizioni o alternative | 14 | 14 |
+| 6.1 | Forme di «essere» | 15 | 15 |
+| 6.2 | Dimostrativi | 6 | 6 |
+| 6.3 | Altri verbi | 7 | 7 |
+| 6.4 | Altre parole | 15 | 15 |
+| 7.3 | Forme ridotte o regionali, con span tra parentesi | 11 | 11 |
+| 7.4 | Grafie molto simili: probabile refuso nello span | 55 | 55 |
+| 7.5 | Parole diverse, troncate o molto brevi | 33 | 33 |
+| 10.1 | Già conformi per la lingua (`Language=`) | 10 | 10 |
+| 10.3 | Lettere singole | 25 | 25 |
+| 10.4 | Nomi propri, parole straniere e termini tecnici | 21 | 21 |
+| 10.5 | Parola intera ripetuta o ripresa | 13 | 13 |
+| 10.6 | Parole italiane intere | 12 | 12 |
+| 10.7 | Frammenti e monosillabi | 26 | 26 |
+
+## 1. Lemmi con probabile refuso o parola inesistente
+
+«controllare»: il lemma non è plausibile ma non so quale sia quello giusto. Se è indicata anche la forma, controlla la trascrizione.
+
+### 1.5 Casi segnati «controllare» (8 righe)
+
+Qui non c’è una proposta: vanno guardati uno per uno.
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N   | Forma            | Lemma            | UPOS | Motivo o proposta     | Correzione | Contesto (primo caso)                                                              |
+| ----------------------------------- | --- | ---------------- | ---------------- | ---- | --------------------- | ---------- | ---------------------------------------------------------------------------------- |
+| PBC007 858-4                        | 1   | `apè`            | `apere`          | VERB | controllare           |            | c' erano anche questi [[apè]]                                                      |
+| BOA3001 1419-2                      | 1   | `merto`          | `mrire`          | VERB | controllare           |            | che è [[merto]] l' anno sc~                                                        |
+| KPC004 760-2                        | 1   | `na`             | `nare`           | VERB | controllare           |            | ((canta)) tu [[na]] nare il cielo inglese                                          |
+| BOA3001 1564-10                     | 1   | `pe`             | `po`             | ADJ  | controllare           |            | un è che uno va a giro [[pe]] i paese senza maglia                                 |
+| BOA3001 1643-2                      | 1   | `pe`             | `pa`             | NOUN | controllare           |            | qualcuno muore [[pe]] fo~                                                          |
+| BOD1003 795-10                      | 1   | `quarantadrammi` | `quarantadrammo` | NOUN | controllare divisione |            | a bologna ci son stati più di [[quarantadrammi]] c' è stato il record (.) però     |
+| PBC007 717-2                        | 1   | `recortai`       | `recorte`        | VERB | controllare           |            | della guerra [[recortai]] raccontai dei bombardamenti                              |
+| TOA3006 86-13                       | 1   | `totto`          | `turre`          | VERB | controllare           |            | perché io avevo preso (.) ven~ (.) [[totto]] di una parte ventotto (.) e diciotto  |
+
+### 1.6 Nomi, aggettivi e altre parole con lemma o UPOS sbagliato (4 righe)
+
+Suggerimento: seguire la colonna «Motivo o proposta».
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N   | Forma            | Lemma              | UPOS | Motivo o proposta          | Correzione | Contesto (primo caso)                                                                       |
+| ----------------------------------- | --- | ---------------- | ------------------ | ---- | -------------------------- | ---------- | ------------------------------------------------------------------------------------------- |
+| BOA3001 1589-1                      | 1   | `boni`           | `bone`             | NOUN | buono                      |            | mh [[boni]] ((ride))                                                                        |
+| BOA3001 224-0                       | 1   | `ndo`            | `re`               | VERB | dove / ADV                 |            | [[ndo]] sei (.) via                                                                         |
+| TOA3006 272-15                      | 1   | `regà`           | `rege`             | VERB | ragazzo / NOUN             |            | perché gli i giovani se ne vanno [[regà]] io non voglio andarmene                           |
+| BOA3001 382-5                       | 1   | `sissima`        | `so`               | ADJ  | sì / INTJ                  |            | però io ero innamorata per~ [[sissima]] di lui                                              |
+
+## 3. VERB con un lemma che non è un infinito
+
+Spesso participi: va scelto l’infinito, oppure l’UPOS è ADJ o NOUN.
+
+### 3.8 Altro (1 riga)
+
+Da guardare uno per uno.
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N   | Forma      | Lemma        | UPOS | Motivo o proposta        | Correzione | Contesto (primo caso)                                                     |
+| ----------------------------------- | --- | ---------- | ------------ | ---- | ------------------------ | ---------- | ------------------------------------------------------------------------- |
+| KPN014 524-1                        | 1   | `abba`     | `abbastanza` | VERB | controllare lemma e UPOS |            | eh [[abba]]                                                               |
+
+## 4. UPOS probabilmente sbagliato
+
+### 4.7 Casi con condizioni o alternative (14 righe)
+
+Da guardare uno per uno.
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| BOD1005 288-4 | 1 | `ad` | `ad` | NOUN | ADP |  | ed è l' unico [[ad]] essere re di francia |
+| BOD1005 903-1, 910-1 | 2 | `che` | `che` | NOUN | SCONJ o PRON |  | tale [[che]] |
+| BOC1005 134-4 | 1 | `cosa` | `cosa` | DET | PRON o DET interrogativo: controllare |  | questa oggettività da che [[cosa]] può essere invece (.) rinforzata |
+| BOD2009 474-4; TOD1005bis 52-3 | 2 | `e` | `e` | NOUN | CCONJ, salvo il nome della lettera |  | eh non niente dai [[e]] lui |
+| TOA3008 1401-1 | 1 | `la` | `là` | ADV | forma là? |  | mettiamoci [[la]] perché qua è siamo troppo vicini al |
+| BOA3017 937-17 | 1 | `ne` | `in` | ADP | PRON o in+il: controllare |  | tutto compreso il dildo che c' aveva [[ne]] il ((ride)) |
+| KPC003 180-9, 180-11 | 2 | `ne` | `ne` | CCONJ | CCONJ con lemma né |  | è un capello corto non può essere [[ne]] mio ne tuo (.) perché dovrebbe essere |
+| PBB004 707-3 | 1 | `o` | `o` | INTJ | CCONJ |  | perché son chiusi [[o]] son chiusi i manicomi |
+| BOA1005 75-15 | 1 | `punto` | `puntare` | VERB | NOUN, salvo il verbo puntare |  | è un' enorme biblioteca quindi io lì [[punto]] a raccogliere tantissimo materiale |
+| BOA3021 1533-15 | 1 | `tipo` | `tipo` | SCONJ | NOUN o ADV |  | (.) perché di solito la gente legge [[tipo]] le prime tre quattro lettere x |
+| TOA3006 79-9 | 1 | `tipo` | `tipo` | DET | NOUN o ADV |  | poi mi dà fastidio perché io ho [[tipo]] tipo sei sette trenta di cui tipo |
+
+## 6. Forma completata rispetto allo span
+
+La convenzione è che `form` conserva la forma pronunciata. Alcuni casi possono essere refusi dello span, da lasciare.
+
+### 6.1 Forme di «essere» (15 righe)
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| PBC007 575-6 | 1 | `erano` | `essere` | AUX | forma: eran |  | da da da fasciste sempre vestite [[erano]] tutte figlie di |
+| BOD2007 490-3; BOD2009 5-1, 12-9, 55-4 | 4 | `siamo` | `essere` | AUX | forma: siam |  | la mattina ci [[siamo]] messi subito lì e la spiaggia era |
+| BOD2007 404-13, 422-1, 441-13, 499-1, 526-1, 533-6, 540-0; BOD2009 58-0, 568-3 | 9 | `sono` | `essere` | AUX | forma: son |  | sono l' unico maschio tutte le altre [[sono]] donne però l' unico maschio x ((ride)) |
+| PBC007 9-1 | 1 | `sono` | `essere` | VERB | forma: son |  | benissimo [[sono]] cinquant' anni che abi~ sessant' anni |
+
+### 6.2 Dimostrativi (6 righe)
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| TOD1016 570-3 | 1 | `quest'` | `questo` | DET | forma: ques' |  | ha solo (.) [[quest']] aria qua |
+| TOD1005bis 988-1 | 1 | `questa` | `questo` | PRON | forma: ques |  | di [[questa]] |
+| KPC004 724-28 | 1 | `queste` | `questo` | DET | forma: ste |  | so se hai presente che ci stanno [[queste]] stradine |
+| BOD2007 519-8 | 1 | `questi` | `questo` | PRON | forma: sti |  | mi manc~ dopo se riesco a dare [[questi]] due qua a settembre dopo me ne |
+| KPC004 618-3 | 1 | `questi` | `questo` | DET | forma: sti |  | vediamo se troviamo [[questi]] due libri |
+| KPC004 678-6 | 1 | `questo` | `questo` | DET | forma: sto |  | di solito no però voleva solo [[questo]] costume intero |
+
+### 6.3 Altri verbi (7 righe)
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| BOD2007 400-4, 418-9, 500-13 | 3 | `abbiamo` | `avere` | AUX | forma: abbiam |  | in estate sì infatti [[abbiamo]] fatto l' ultima cena lì (.) per |
+| PBB004 765-5 | 1 | `hai` | `avere` | AUX | forma: ha |  | però tu bologn~ tu gina [[hai]] detto subito sì |
+| TOD1005bis 795-16 | 1 | `parlate` | `parlare` | VERB | forma: parlat |  | delle poche lingue semitiche che vengono ancora [[parlate]] (.) in numeri consistenti comunque |
+| BOD2007 310-10 | 1 | `stanno` | `stare` | AUX | forma: stan |  | comunque è la periferia adesso insomma (.) [[stanno]] nascendo delle case in periferia che son |
+| PBB004 890-8 | 1 | `teleno~` | `teleno~` | VERB | forma: teleno |  | molto queste queste cose qui poi le [[teleno~]] le telenovelas |
+
+### 6.4 Altre parole (15 righe)
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| BOA3017 902-0 | 1 | `a~` | `x` | X | forma: a |  | [[a~]] doppia parentesi testa di cazzo ((ride)) |
+| PBC007 432-2 | 1 | `cosa` | `cosa` | PRON | forma: cos' |  | e quindi [[cosa]] era nell' ottocento questo quartiere cosa è |
+| TOD1016 589-10 | 1 | `dell'` | `di+il` | ADP+DET | forma: dell |  | è questa idea del non avere tempo [[dell']] dell' andar di fretta |
+| BOA3017 668-0 | 1 | `eh` | `eh` | INTJ | forma: e |  | [[eh]] sì |
+| BOA3017 1057-2 | 1 | `la` | `la` | PRON | forma: l |  | una cagata [[la]] deve spara' sempre e comunque xxx |
+| BOD2009 245-7 | 1 | `la` | `la` | PRON | forma: l' |  | e quindi adesso (.) per una settimana [[la]] accendevan di notte |
+| BOA3017 487-1 | 1 | `mhmh` | `mhmh` | INTJ | forma: mh |  | [[mhmh]] |
+| TOD1016 1128-3 | 1 | `poi` | `poi` | ADV | forma: po |  | mo ((canta)) e [[poi]] so~ |
+| TOD1016 467-5 | 1 | `scelta` | `scelta` | NOUN | forma: scelt |  | qualità del verso per la [[scelta]] delle rime delle parole eccetera |
+| BOD2009 30-20 | 1 | `sessanta` | `sessanta` | NUM | forma: sessant' |  | euro per fare la festa dei suoi [[sessanta]] anni |
+| PBC007 683-0 | 1 | `siccome` | `siccome` | ADV | forma: siccom |  | [[siccome]] il mio è un vecchio convento |
+| BOA3017 892-10 | 1 | `ti` | `ti` | NOUN | forma: t |  | mi mi vuoi chiamare troia con la [[ti]] maiuscola non lo posso censurare |
+| BOD2009 200-10 | 1 | `trentuno` | `trentuno` | NUM | forma: trentun' |  | sappia~ ah ciò quello grande c' ha [[trentuno]] anni |
+| TOD1005bis 722-2 | 1 | `una` | `uno` | DET | forma: un |  | ci sono [[una]] serie di parole è una delle radici |
+| PBB004 143-1 | 1 | `vabbè` | `vabbè` | INTJ | forma: va |  | beh [[vabbè]] oh (.) punti di vista io non |
+
+## 7. Forma e span diversi per altre ragioni
+
+Molti sono refusi della trascrizione corretti in `form` (`OK`). Controlla quelli in cui le due parole sono diverse: possono essere errori di allineamento.
+
+### 7.3 Forme ridotte o regionali, con span tra parentesi (11 righe)
+
+Controlla quale delle due grafie va in `form`.
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| BOA3017 798-4 | 1 | `ce` | `ci` | PRON | span: (ci) |  | ah direi che c~ [[ce]] stamo pure a trattene' troppo secondo me |
+| BOA3017 647-10, 759-7 | 2 | `de` | `di` | ADP | span: (di) |  | cosa più bella del mondo l' ovo [[de]] pasqua |
+| BOA3017 773-2 | 1 | `esse` | `essere` | AUX | span: (e]ssere) |  | cioè deve [[esse]] un' intolleranza |
+| BOA3017 774-5 | 1 | `esse` | `essere` | AUX | span: (essere) |  | abbastanz~ cioè la percentuale deve [[esse]] alta |
+| BOA3017 977-7 | 1 | `magni` | `mangiare` | VERB | span: (mang[i::]) |  | tanto ti fa pure schifo perché lo [[magni]] |
+| BOA3017 647-9 | 1 | `ovo` | `uovo` | NOUN | span: (uovo) |  | la cosa più bella del mondo l' [[ovo]] de pasqua |
+| BOA3017 798-5 | 1 | `stamo` | `stare` | VERB | span: (stiamo) |  | ah direi che c~ ce [[stamo]] pure a trattene' troppo secondo me |
+| BOA3017 852-10, 939-10 | 2 | `te` | `te` | PRON | span: (ti) |  | con 'sti capelli pari matto quindi non [[te]] guardo |
+| BOA3017 483-3 | 1 | `tornamo` | `tornare` | VERB | span: (torniamo) |  | la finiremo quando [[tornamo]] xxxxxx |
+
+### 7.4 Grafie molto simili: probabile refuso nello span (55 righe)
+
+Selezione automatica per somiglianza. Suggerimento: `OK`, dopo una scorsa (possono esserci differenze di flessione, per esempio `andati` / `andata`).
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| TOD1016 1293-3 | 1 | `accompagnamento` | `accompagnamento` | NOUN | span: accompagnamente |  | viene espresso dall' [[accompagnamento]] e lui invece canta |
+| TOD1005bis 436-7 | 1 | `albicocche` | `albicocca` | NOUN | span: albibocche |  | sì dillo ta~ al massimo se dici [[albicocche]] dico no albicocche no |
+| TOD1016 757-1 | 1 | `alcun` | `alcuno` | DET | span: alun |  | senza [[alcun]] ordine d~ la danza sia ((legge)) |
+| TOD1016 1324-15 | 1 | `altra` | `altro` | ADJ | span: alra |  | quinto ma non può andare fino dall' [[altra]] parte |
+| TOD1016 571-17 | 1 | `altri` | `altro` | ADJ | span: altir |  | di (.) voi qua vadano e gli [[altri]] vadan là ma |
+| TOD1005bis 1146-11 | 1 | `andati` | `andare` | VERB | span: andata |  | più sassi su cui scrivere e sono [[andati]] al sud |
+| TOD1016 748-15 | 1 | `andati` | `andare` | VERB | span: andarti |  | quella cerca menar e fin qua siamo [[andati]] di seguito ((legge)) |
+| TOD1005bis 831-4 | 1 | `archeologi` | `archeologo` | NOUN | span: archeologici |  | e per comodità gli [[archeologi]] hanno detto vabbé t~ tutto quello che |
+| TOD1016 1000-8 | 1 | `arriviamo` | `arrivare` | VERB | span: arrivaimo |  | sua pace la mia dipende vedete che [[arriviamo]] a dieci |
+| BOA3017 687-1 | 1 | `assai` | `assai` | ADV | span: sai |  | ma [[assai]] stiamo a casa per cena |
+| TOD1005bis 336-3 | 1 | `calendario` | `calendario` | NOUN | span: caledario |  | dopo cristo nel [[calendario]] |
+| KPC003 422-6 | 1 | `chicchi` | `chicco` | NOUN | span: chicci |  | mi si sono staccati tutti i [[chicchi]] (.) dell' uva |
+| TOD1016 1411-10 | 1 | `chiederò` | `chiedere` | VERB | span: chioederò |  | non sono programma d' esame non vi [[chiederò]] mai né il totale cromatico né un' |
+| PBB004 678-2 | 1 | `cinquant'` | `cinquanta` | NOUN | span: cinquantanni |  | dopo i [[cinquant']] anni non è più possibile farlo |
+| PBB004 741-6 | 1 | `cinquant'` | `cinquanta` | NUM | span: cinquantanni |  | no no basta (.) dopo i [[cinquant']] anni bisogna stare a casa |
+| KPN014 376-5 | 1 | `circa` | `circa` | NOUN | span: circia |  | con ottanta fino a uno [[circa]] |
+| TOD1016 780-5 | 1 | `completare` | `completare` | VERB | span: ocompletare |  | che mi danno modo di [[completare]] la melodia |
+| BOD2018 23-13 | 1 | `delle` | `del` | DET | span: dalle |  | io non lo so ma ho visto [[delle]] foto |
+| TOD1016 761-14 | 1 | `devi` | `dovere` | AUX | span: d:vi |  | decina devi aumentar devi aumentar devi aumentar [[devi]] (.) devi aumentar ((legge)) |
+| TOD1016 1380-2 | 1 | `dodici` | `dodici` | NUM | span: didici |  | usa questi [[dodici]] suoni (.) alla pari (.) tutti insieme |
+| TOD1016 1027-5 | 1 | `esempio` | `esempio` | NOUN | span: esemio |  | questa qua è proprio l' [[esempio]] di un' aria |
+| TOD1016 1353-13 | 1 | `fate` | `fare` | VERB | span: fare |  | le scale cromatiche sono quelle dove voi [[fate]] tutti |
+| BOD2007 17-3 | 1 | `grande` | `grande` | ADJ | span: grande::[o:] |  | è una casa [[grande]] |
+| TOD1016 1402-5 | 1 | `imbrogliato` | `imbrogliare` | VERB | span: imbroglaito |  | mh non so se ho [[imbrogliato]] ancora di più le carte o mi |
+| TOD1016 1050-5 | 1 | `instabile` | `instabile` | ADJ | span: istabile |  | quindi di una melodia continuamente [[instabile]] (.) eh |
+| TOD1016 1232-0 | 1 | `intellettuale` | `intellettuale` | ADJ | span: intelletutale |  | [[intellettuale]] |
+| TOD1016 1029-8 | 1 | `invece` | `invece` | ADV | span: inveche |  | subito dunque don ottavio è una voce [[invece]] più chiara |
+| TOD1005bis 1012-2 | 1 | `lingua` | `lingua` | NOUN | span: ingua |  | in questa [[lingua]] safaitica che alcuni dicono non tutti ma |
+| BOA3017 623-13 | 1 | `manco` | `manco` | ADV | span: manzo |  | mangiato intero quello grosso gliel' ho portato [[manco]] un pezzetto me n' ha lasciato |
+| TOD1005bis 233-7 | 1 | `metodo` | `metodo` | NOUN | span: meotodo |  | si applica quello che si chiama il [[metodo]] comparativo |
+| TOD1016 418-7 | 1 | `millesettecentottantasei` | `millesettecentottantasei` | NUM | span: millesettecentottantEsei |  | la prima le nozze di figaro (.) [[millesettecentottantasei]] |
+| TOD1005bis 516-11 | 1 | `napoletano` | `napoletano` | ADJ | span: napolentano |  | su un muro ah matteo è un [[napoletano]] |
+| TOD1005bis 518-8 | 1 | `napoletano` | `napoletano` | ADJ | span: napolentano. |  | dicono ah qua c' era matteo il [[napoletano]] e invece no |
+| TOD1005bis 936-0 | 1 | `negev` | `Negev` | PROPN | span: neghev |  | [[negev]] is~ deserto israeliano e nord dell' arabia |
+| TOD1005bis 662-0 | 1 | `okay` | `ok` | INTJ | span: oaky, |  | [[okay]] |
+| BOA3017 1042-2 | 1 | `parla` | `parlare` | VERB | span: parlan |  | è vero [[parla]] così |
+| BOA3017 652-8 | 1 | `perfetto` | `perfetto` | ADJ | span: perfettp |  | bene siamo pari a p~ a posto [[perfetto]] |
+| TOD1016 1369-5 | 1 | `pianoforte` | `pianoforte` | NOUN | span: panofo::rte |  | quando l' accordatore prova il [[pianoforte]] o voi vi volete scaldare le dita |
+| TOD1016 908-12 | 1 | `psicologia` | `psicologia` | NOUN | span: psicologie |  | a un caso particolare proprio legato alla [[psicologia]] di questo |
+| BOD2018 81-9 | 1 | `quaranta` | `quaranta` | NUM | span: quaranti |  | ne sono pochi e passano tipo ogni [[quaranta]] minuti ogni mezz' ora così quindi in |
+| TOD1005bis 680-1 | 1 | `ricchi` | `ricco` | ADJ | span: ricchì |  | così [[ricchi]] benestanti quando i romani arrivano |
+| TOD1005bis 11-3 | 1 | `richiederebbe` | `richiedere` | VERB | span: richierebbe |  | ovviamente questo non [[richiederebbe]] un lavoro (.) infinito |
+| BOD2009 288-16 | 1 | `risentono` | `risentire` | VERB | span: risentono°[é |  | se ne fregano non è che si [[risentono]] come se non dicessi nien~ |
+| TOD1005bis 945-8 | 1 | `safaitico` | `safaitico` | NOUN | span: <safaritico>, |  | è una lingua che hanno chiamato safa~ [[safaitico]] |
+| TOD1016 901-13 | 1 | `scivolamento` | `scivolamento` | NOUN | span: scivolamente |  | ma vi voglio solo far sentire quello [[scivolamento]] sono pochi secondi |
+| TOD1016 426-4 | 1 | `scriverà` | `scrivere` | VERB | span: scirverà |  | e un' altra ne [[scriverà]] dopo |
+| TOD1005bis 333-2 | 1 | `seicentodieci` | `seicentodieci` | NUM | span: seicento, |  | prima sura [[seicentodieci]] |
+| TOD1005bis 1110-2 | 1 | `sembra` | `sembrare` | VERB | span: semra |  | che abbiamo [[sembra]] che parlassero una lingua |
+| TOD1016 656-10 | 1 | `sempre` | `sempre` | ADV | span: smepre |  | naturalmente voce di basso quindi c' è [[sempre]] quella |
+| TOD1016 1251-3 | 1 | `sempre` | `sempre` | ADV | span: semrpe.° |  | lo lo ripeto [[sempre]] |
+| TOD1016 719-4 | 1 | `simultaneamente` | `simultaneamente` | ADV | span: simultaneamenrte |  | e le fa suonare [[simultaneamente]] proprio come si usava |
+| BOD1005 942-1 | 1 | `sostituire` | `sostituire` | VERB | span: sostituite |  | semplicemente [[sostituire]] |
+| TOD1016 727-2 | 1 | `sovrapposizione` | `sovrapposizione` | NOUN | span: spvrapposizione |  | quella tipica [[sovrapposizione]] anche acustica che mozart |
+| TOD1016 657-9 | 1 | `stravolgevo` | `stravolgere` | VERB | span: stavolgevo |  | connotazione che io adesso vi s~ vi [[stravolgevo]] lie~ lievemente ma comunque rimane identico alla |
+| TOD1005bis 571-15 | 1 | `tempo` | `tempo` | NOUN | span: tempoa |  | stiamo parlando sempre di un sacco di [[tempo]] fa |
+
+### 7.5 Parole diverse, troncate o molto brevi (33 righe)
+
+**Da controllare uno per uno:** possibili errori di allineamento.
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| PBB004 248-0 | 1 | `a` | `a` | INTJ | span: al |  | [[a]] mh |
+| PBB004 285-8 | 1 | `ai` | `a+il` | ADP+DET | span: i |  | vi ricordate che vi è accaduta legata [[ai]] portici |
+| TOA3010 433-1 | 1 | `al` | `aldilà` | ADV | span: aldilà |  | comunque [[al]] dell' esito che avrà questo incontro |
+| TOD1005bis 294-2 | 1 | `amorreo` | `amorreo` | NOUN | span: =amo |  | con l' [[amorreo]] che è un' altra lingua semitica estinta |
+| BOA3017 642-3 | 1 | `ci` | `ci` | PRON | span: ti |  | non è che [[ci]] tengo più di tanto |
+| BOD2018 194-12 | 1 | `de` | `di` | ADP | span: da |  | però era proprio l' esigenza de sta [[de]] sola in dei momenti |
+| TOD1005bis 797-7 | 1 | `discendente` | `discendente` | NOUN | span: discen |  | nel nel suo alfabeto che è un [[discendente]] antico discendente discendente di di di questo |
+| PBB004 848-3 | 1 | `e` | `e` | CCONJ | span: è:]: |  | perché eri piccoli~ [[e]] in famiglia no |
+| PBB004 528-3 | 1 | `eh` | `eh` | INTJ | span: °vabbè°] |  | sì sì sì [[eh]] eh ((borbotta)) |
+| TOD1005bis 364-0 | 1 | `eh` | `eh` | INTJ | span: he |  | [[eh]] queste tre fasi in |
+| BOC1001 36-0 | 1 | `ehm` | `ehm` | INTJ | span: e::hm::e |  | [[ehm]] così po~ poté riprendere la sua attività |
+| TOD1005bis 762-0 | 1 | `glielo` | `gli+lo` | PRON+PRON | span: li |  | [[glielo]] compravano i copti tutti gli compravano st' |
+| PBB004 1086-1 | 1 | `i` | `il` | DET | span: di |  | finiti [[i]] giochi perché lei no in discoteca non |
+| TOD1005bis 227-0 | 1 | `indoeuropeo` | `indoeuropeo` | NOUN | span: <i::ndo |  | [[indoeuropeo]] |
+| TOD1005bis 240-8 | 1 | `indoeuropeo` | `indoeuropeo` | NOUN | span: indo |  | indietro indietro indietro proviamo a ricostruire questo [[indoeuropeo]] quindi la domanda è |
+| BOA3021 296-12 | 1 | `intrasmissione` | `intrasmissione` | NOUN | span: trasmissione |  | gente la gente che chiamava benson in [[intrasmissione]] per dire |
+| BOA3017 620-0 | 1 | `io` | `io` | PRON | span: [perché |  | [[io]] ti ho detto che |
+| TOD1005bis 994-12 | 1 | `iscrizione` | `iscrizione` | NOUN | span: iscri |  | slide di questa però c' è un' [[iscrizione]] che è stata trovata a wadi sirhan |
+| TOD1005bis 829-3 | 1 | `iscrizioni` | `iscrizione` | NOUN | span: iscri |  | alcune di queste [[iscrizioni]] |
+| BOA3017 1077-8 | 1 | `lia` | `Lia` | PROPN | span: (lei) |  | quando lui piglia per il culo a [[lia]] e la fa incazzare è uguale |
+| TOD1005bis 832-7 | 1 | `lo` | `il` | DET | span: le |  | di di quelli che sono oggi sono [[lo]] yemen e l' oman lo chiamiamo nordarabico |
+| PBB004 988-12 | 1 | `mi` | `mi` | PRON | span: ho |  | son scappato via non ho fatto non [[mi]] han visto neanche |
+| TOD1005bis 1141-0 | 1 | `nel` | `in+il` | ADP+DET | span: sel |  | [[nel]] setti~ sesto settimo secolo questi li troviamo |
+| BOC1005 389-16 | 1 | `passare` | `passare` | VERB | span: passi |  | i laboratori linguistici sono tuttora (.) quindi [[passare]] da una dimensione magari di lavoro più |
+| TOD1005bis 985-6 | 1 | `più` | `più` | ADV | span: pù |  | ma ce n' é una molto [[più]] vecchia che è stata trovata |
+| PBC007 432-11 | 1 | `poi` | `poi` | ADV | span: pai |  | nell' ottocento questo quartiere cosa è diventato [[poi]] |
+| BOA3017 691-3, 694-7 | 2 | `proclamazione` | `proclamazione` | NOUN | span: programmazione |  | so che la [[proclamazione]] è alle due fino alle cinque sei |
+| TOD1005bis 722-3 | 1 | `serie` | `serie` | NOUN | span: sarei |  | ci sono una [[serie]] di parole è una delle radici per |
+| TOD1016 877-7 | 1 | `si` | `si` | PRON | span: di |  | e don giovanni è uno che quando [[si]] mette in testa un' idea non molla |
+| BOA3017 620-1 | 1 | `ti` | `ti` | PRON | span: xxx] |  | io [[ti]] ho detto che |
+| PBB004 722-0 | 1 | `vabbè` | `vabbè` | INTJ | span: beh |  | eh [[vabbè]] ma i privati non sono lì per |
+| TOD1005bis 906-5 | 1 | `è` | `essere` | AUX | span: e, |  | la storia della lingua araba [[è]] |
+
+## 9. PROPN con lemma minuscolo
+
+Sembrano parti di nomi propri.
+
+
+## 10. Righe X da decidere
+
+Lettere, frammenti, lapsus, parole di altre lingue non classificate. Le righe che nella colonna «Motivo o proposta» hanno `Language=` sono già conformi per la lingua.
+
+### 10.1 Già conformi per la lingua (`Language=`) (10 righe)
+
+Suggerimento: `OK`.
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| TOD1005bis 500-0 | 1 | `arbâi` | `arbâi` | X | Language=ara |  | [[arbâi]] non si sa bene l~ la traduzione |
+| TOD1005bis 579-1, 584-0 | 2 | `bakr` | `bakr` | X | Language=ara |  | e [[bakr]] |
+| KPC008 114-17 | 1 | `kau` | `kau` | X | Language=que |  | anche un che si traduce anche sumak [[kau]] kausay i~ in quechua |
+| KPC008 114-18 | 1 | `kausay` | `kausay` | X | Language=que |  | un che si traduce anche sumak kau [[kausay]] i~ in quechua |
+| TOD1005bis 578-0, 582-0 | 2 | `nāqat` | `nāqat` | X | Language=ara |  | [[nāqat]] |
+| KPC008 114-16 | 1 | `sumak` | `sumak` | X | Language=que |  | è anche un che si traduce anche [[sumak]] kau kausay i~ in quechua |
+| TOD1005bis 114-3 | 1 | `yurid` | `yurid` | X | Language=ara |  | del verbo 'aarada [[yurid]] |
+| TOD1005bis 995-3 | 1 | `ḥā` | `ḥā` | X | Language=ara |  | credo (.) con [[ḥā]] |
+
+### 10.3 Lettere singole (25 righe)
+
+Comprende lettere pronunciate e possibili inizi di parola.
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| PBC007 112-1 | 1 | `c` | `c` | X | X con lemma diverso da x |  | ec~ [[c]] |
+| BOA3015 284-4 | 1 | `f` | `f` | X | X con lemma diverso da x |  | che tipo suo fratello [[f]] è fa morire |
+| KPC003 124-10 | 1 | `h` | `h` | X | X con lemma diverso da x |  | le luci che fanno tipo a~ e [[h]] asterisco |
+| BOA3018 700-9; BOA3021 590-6; BOC1005 108-0; BOD1003 470-15; PBC007 513-4, 513-5, 621-4 | 7 | `l` | `l` | X | X con lemma diverso da x |  | altra poi esprimere q~ cioè qual a [[l]] è la mia opinione nel senso |
+| BOA1017 40-5, 49-1, 97-0, 164-0, 181-0, 229-0; TOD1005 779-2 | 7 | `m` | `m` | X | X con lemma diverso da x |  | cioè avevo fatto no come [[m]] |
+| BOA3015 244-1; TOA3008 1069-1 | 2 | `n` | `n` | X | X con lemma diverso da x |  | sì [[n]] non cambia niente praticamente sempre la stessa |
+| PBC007 985-4 | 1 | `r` | `r` | X | X con lemma diverso da x |  | che lui è stato [[r]] mh |
+| BOA1017 161-0; TOA3008 1571-3 | 2 | `s` | `s` | X | X con lemma diverso da x |  | [[s]] |
+| KPC008 702-2 | 1 | `u` | `u` | X | X con lemma diverso da x |  | ah ah [[u]] |
+| BOA3017 1084-0 | 1 | `u-` | `u-` | X | X con lemma diverso da x |  | [[u-]] una volta mi ricordo che abbiam d~ |
+| KPC008 688-2 | 1 | `v` | `v` | X | X con lemma diverso da x |  | hai concorrenza [[v]] eh |
+
+### 10.4 Nomi propri, parole straniere e termini tecnici (21 righe)
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| TOD1005bis 29-2 | 1 | `alan` | `alan` | X | X con lemma diverso da x |  | madha turid [[alan]] |
+| TOD1005bis 591-0 | 1 | `cammella` | `cammella` | X | X con lemma diverso da x |  | [[cammella]] |
+| BOA1025 51-3 | 1 | `cox` | `cox` | X | X con lemma diverso da x |  | sì la frequenza [[cox]] xx |
+| BOD1004 460-25, 461-5 | 2 | `emme` | `emme` | X | X con lemma diverso da x |  | che prima c' è una cosiddetta attivazione [[emme]] due |
+| BOD1011 176-4 | 1 | `gamia` | `gamia` | X | X con lemma diverso da x |  | il monoteismo vedete mono~ [[gamia]] mono~ teismo perché il riferimento diventa sempre |
+| TOD1005bis 493-1 | 1 | `gindibu` | `Gindibu` | X | X con lemma diverso da x |  | comunque [[gindibu]] l' arabo |
+| TOD1005bis 1066-0 | 1 | `hamza` | `hamza` | X | X con lemma diverso da x |  | [[hamza]] che però comunque |
+| BOA3010 821-0 | 1 | `hashtag` | `hashtag` | X | X con lemma diverso da x |  | [[hashtag]] peperoni xxx |
+| TOD1005bis 167-0 | 1 | `najd` | `Najd` | X | X con lemma diverso da x |  | [[najd]] sempre in arabia saudita |
+| TOD1005 321-2 | 1 | `slash` | `slash` | X | X con lemma diverso da x |  | marocchino rabat [[slash]] xxx |
+| PBC007 1265-1 | 1 | `stad` | `stad` | X | X con lemma diverso da x |  | terezin [[stad]] si chiama |
+| TOA3010 511-1, 513-4 | 2 | `standard` | `standard` | X | X con lemma diverso da x |  | sub [[standard]] |
+| BOD1011 1427-5; TOA3010 511-0, 513-3 | 3 | `sub` | `sub` | X | X con lemma diverso da x |  | sia nelle culture del eh [[sub]] india |
+| TOD1005bis 342-9 | 1 | `sura` | `sura` | X | X con lemma diverso da x |  | pri~ la rivelazione della prima sura la [[sura]] del gru~ del grumo di sangue al |
+| PBC007 1253-3, 1265-0 | 2 | `terezin` | `terezin` | X | X con lemma diverso da x |  | perché si chiama [[terezin]] |
+| TOD1005bis 29-1 | 1 | `turid` | `turid` | X | X con lemma diverso da x |  | madha [[turid]] alan |
+
+### 10.5 Parola intera ripetuta o ripresa (13 righe)
+
+Selezione automatica: la stessa parola compare subito prima o dopo.
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| PBC007 904-2, 904-3, 904-4 | 3 | `au` | `au` | X | X con lemma diverso da x |  | raus rau [[au]] au au |
+| TOD1005bis 39-3 | 1 | `dice` | `dice` | X | X con lemma diverso da x |  | in cui si [[dice]] si dice sempre la stessa cosa che |
+| TOD1005bis 797-9 | 1 | `discendente` | `discendente` | X | X con lemma diverso da x |  | suo alfabeto che è un discendente antico [[discendente]] discendente di di di questo alfabeto qua |
+| TOD1005bis 314-0, 875-1 | 2 | `la` | `la` | X | X con lemma diverso da x |  | [[la]] la questione da da questo punto di |
+| TOD1005bis 432-13 | 1 | `non` | `non` | X | X con lemma diverso da x |  | poi se abbiamo proprio fortuna ma [[non]] non insomma non le ho citate |
+| BOA3017 7-2 | 1 | `quattro` | `quattro` | X | X con lemma diverso da x |  | ma già [[quattro]] cioè quattro poi sono tanti |
+| TOD1005bis 175-7 | 1 | `questo` | `questo` | X | X con lemma diverso da x |  | eh e poi altrettanto strani in [[questo]] questo dialetto dialetto uzbeko di bukhara invece |
+| TOD1005bis 876-0 | 1 | `si` | `si` | X | X con lemma diverso da x |  | [[si]] si tramandava come una specie era forse |
+| TOD1005bis 834-3 | 1 | `una` | `una` | X | X con lemma diverso da x |  | quindi non è [[una]] una definizione di parentela linguistica è semplicemente |
+| TOD1005bis 435-2 | 1 | `viene` | `viene` | X | X con lemma diverso da x |  | a qualcuno [[viene]] viene un' altra idea |
+
+### 10.6 Parole italiane intere (12 righe)
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| BOD1005 1008-7 | 1 | `capite` | `capite` | X | X con lemma diverso da x |  | quale da quale quantificatore volete cominciare qui [[capite]] questi non sono quantificatori uno dentro l' |
+| BOA3018 683-5 | 1 | `comunque` | `comunque` | X | X con lemma diverso da x |  | da oggi ti chiamo socs [[comunque]] |
+| TOD1005bis 158-1 | 1 | `dice` | `dire` | X | X con lemma diverso da x |  | [[dice]] xx |
+| BOA3001 768-24 | 1 | `dicevam` | `dicevam` | X | X con lemma diverso da x |  | che sembravi (.) tutte le volte che [[dicevam]] qualcosa ci facevi sembrare delle idiote |
+| BOD1005 194-1 | 1 | `esitono` | `esitono` | X | X con lemma diverso da x |  | e [[esitono]] esa~ esistono al massimo due studenti |
+| TOA3006 28-22 | 1 | `lor` | `lor` | X | X con lemma diverso da x |  | unione europea che praticamente ti dice che [[lor]] per |
+| TOA3006 226-26 | 1 | `mandi` | `mandi` | X | X con lemma diverso da x |  | sono dei (.) concorsi di sceneggiatura che [[mandi]] la tua sceneggiatu~ cioè anche quelle minchiatine |
+| TOA3006 113-19 | 1 | `quindi` | `quindi` | X | X con lemma diverso da x |  | proprio su l~ la mia (.) no [[quindi]] boh mi fa piacere che mia madre |
+| BOA3001 599-3 | 1 | `sappiam` | `sappiam` | X | X con lemma diverso da x |  | e lei non [[sappiam]] più niente perché lei non ci dice |
+| BOA3001 549-11 | 1 | `scema` | `scema` | X | X con lemma diverso da x |  | gli amici della sofia (.) perché sembro [[scema]] mh |
+| TOD1005bis 331-2 | 1 | `seicentonovantadue` | `seicentonovantadue` | X | X con lemma diverso da x |  | eh (.) [[seicentonovantadue]] |
+| BOA3021 1928-0 | 1 | `tetizzatori` | `tetizzatore` | X | X con lemma diverso da x |  | [[tetizzatori]] |
+
+### 10.7 Frammenti e monosillabi (26 righe)
+
+**Correzione di gruppo:**
+
+| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
+|---|---|---|---|---|---|---|---|
+| BOA3018 700-8; BOD1001 632-3 | 2 | `a` | `a` | X | X con lemma diverso da x |  | dall' altra poi esprimere q~ cioè qual [[a]] l è la mia opinione nel senso |
+| PBB004 618-4 | 1 | `de` | `de` | X | X con lemma diverso da x |  | più vecchia del eh [[de]] non è la |
+| BOD1004 487-10; TOD1005bis 872-8 | 2 | `di` | `di` | X | X con lemma diverso da x |  | stress contengono delle proteine che legano il [[di]] erreennea |
+| BOC1008 64-1 | 1 | `e` | `e` | X | X con lemma diverso da x |  | oppure [[e]] a~ o~ inoltre una sc~ la scala |
+| KPC008 475-0 | 1 | `ese` | `ese` | X | X con lemma diverso da x |  | [[ese]] |
+| BOA3010 321-3 | 1 | `gi` | `gi` | X | X con lemma diverso da x |  | mettete un ti [[gi]] |
+| KPC008 640-4 | 1 | `igna` | `igno` | X | X con lemma diverso da x |  | uno che si chiama [[igna]] ignacy |
+| BOD1005 515-13 | 1 | `la` | `la` | X | X con lemma diverso da x |  | ecco perché si fa la proof theory [[la]] proof theory è partita con delle ambizioni |
+| BOD1011 920-0 | 1 | `ma` | `ma` | X | X con lemma diverso da x |  | [[ma]] in~ risponde semplicemente all' impulso del momento |
+| BOD2018 28-2; KPC004 719-1; TOD1005 244-2 | 3 | `me` | `me` | X | X con lemma diverso da x |  | abbiamo sì [[me]] un prato c' è un grande prato |
+| TOA3008 1906-0 | 1 | `na` | `na` | X | X con lemma diverso da x |  | [[na]] mh esce sempre da x è solo |
+| KPC008 302-0 | 1 | `nca` | `nca` | X | X con lemma diverso da x |  | [[nca]] |
+| BOD1004 392-22 | 1 | `ositutti` | `ositutto` | X | X con lemma diverso da x |  | e la necrosi classica e in mezzo [[ositutti]] questi tipi di morte programmata |
+| BOA3010 336-8; BOA3021 1078-1 | 2 | `pa` | `pa` | X | X con lemma diverso da x |  | questi che siamo legalmente sposate e io [[pa]] altra incoerenza |
+| PBC007 904-1 | 1 | `rau` | `rau` | X | X con lemma diverso da x |  | raus [[rau]] au au au |
+| BOA3015 338-2 | 1 | `ta` | `ta` | X | X con lemma diverso da x |  | ma non [[ta]] da te quando |
+| BOA3015 365-5, 365-8 | 2 | `tai` | `tai` | X | X con lemma diverso da x |  | no allora la m~ (.) [[tai]] no eh tai cazzo dico ((ride)) aspetta |
+| TOD1005 1358-0 | 1 | `ti` | `ti` | X | X con lemma diverso da x |  | [[ti]] avete scritto la mail |
+| KPC008 696-4 | 1 | `tà` | `tà` | X | X con lemma diverso da x |  | so con la natu~ [[tà]] e con la natura |
+| KPC008 628-8 | 1 | `ve` | `vo` | X | X con lemma diverso da x |  | è carino però è una cosa molto [[ve]] beh secondo me parecchio utopica |
+
+## 14. Fuori da `wip/` (moduli)
+
+- [ ] **KIP, `dev`: non fare push prima della correzione.** I TSV di quattro conversazioni hanno testi scritti su unità sbagliate. `wip/` è già allineato alla numerazione originale. > fallo — **non ancora fatto:** l’esecuzione sul modulo è stata bloccata dal controllo dei permessi. La procedura è provata su un clone ed è in `src/correggi_modulo_kip.sh`.
+  Per ciascuna: ripristinare il TSV alla versione precedente al commit indicato, rigenerare le patch dal CSV attuale con `make_patch.py`, applicarle (poi la `.pos.patch`) e lanciare `sync.py`. Prima salvare le modifiche non committate del modulo.
+
+  | Conversazione | Commit della patch errata |
+  |---|---|
+  | BOA3018 | `c548bbe` |
+  | BOA3021 | `e2be2f0` |
+  | TOA1006 | `eca9fc0` |
+  | TOC1006 | `3bbff0e` |
+
+- [ ] TSV di BOC1001 (`55-9`) e TOA3008 (`936-15`): due speaker nella stessa unità. > sistema — **non ancora fatto:** incluso nello stesso script.
+- [ ] Riportare nei moduli le correzioni di trascrizione fatte dopo le patch (per esempio `booleani` in BOD1005). > dopo

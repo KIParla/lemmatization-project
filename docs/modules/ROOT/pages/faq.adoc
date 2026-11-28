@@ -73,6 +73,8 @@ I possessivi fanno eccezione: vedi la voce sui possessivi.
 [%collapsible]
 ====
 Predicazione nominale: contesto ambiguo, guardiamo il contesto. I participi passati usati predicativamente (es. _è stanco_) sono tipicamente `ADJ`; quelli che formano i tempi composti (es. _ha mangiato_) restano `VERB`.
+
+Quando il participio è `ADJ`, il lemma è il participio al maschile singolare, non l'infinito: `accentuata` → `accentuato`, `divise` → `diviso`, `sfatto` → `sfatto`. Lo stesso per i participi presenti: `costante` → `costante`. Con `VERB` il lemma resta l'infinito.
 ====
 
 
@@ -80,6 +82,36 @@ Predicazione nominale: contesto ambiguo, guardiamo il contesto. I participi pass
 [%collapsible]
 ====
 Se la parola connette due frasi o sintagmi coordinandoli, è `CCONJ` o `SCONJ`. Se è un segnale puramente discorsivo senza funzione connettiva, è `INTJ`. Per i connettivi più frequenti (`cioè`, `quindi`, `però`, `comunque`, `insomma`…) la PoS è fissata nella voce sui connettivi; per gli altri verifica su GREW come sono annotati nei corpora UD italiani.
+====
+
+.`fare` causativo (_ci fanno capire_, _lo fa tostare_)?
+[%collapsible]
+====
+`fare` è sempre `VERB`, mai `AUX`, anche nelle costruzioni causative. Nelle forme con clitico: `farlo` = `fare+lo`, `VERB+PRON`.
+====
+
+.`bisognare` (_bisogna verificare_)?
+[%collapsible]
+====
+`bisognare` è `VERB`, mai `AUX`.
+====
+
+.lemma dei superlativi (_altissima_, _benissimo_, _tantissimo_)?
+[%collapsible]
+====
+Il lemma torna alla base: `altissima` → `alto`, `bravissimissima` → `bravo`, `benissimo` → `bene`, `tantissimo` → `tanto`, `rapidissimamente` → `rapidamente`.
+====
+
+.lemma dei diminutivi (_disegnino_, _casette_, _sorellina_)?
+[%collapsible]
+====
+Il diminutivo resta nel lemma, al singolare: `disegnino` → `disegnino`, `casette` → `casetta`, `tesserine` → `tesserina`, `sorellina` → `sorellina`. Negli aggettivi il lemma è il maschile: `piccolina` → `piccolino`.
+====
+
+.titoli di opere (_Sister Act_, _Grey's Anatomy_)?
+[%collapsible]
+====
+Le parole del titolo hanno PoS `PROPN` e lemma con la maiuscola. Se il titolo è in un'altra lingua, in `code_variation` resta `Language=` (vedi la voce sul code switching).
 ====
 
 .sia sia sia che?

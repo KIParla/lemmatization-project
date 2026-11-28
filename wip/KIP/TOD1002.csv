@@ -212,7 +212,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 39-1,TO004,39,con,con,con,ADP,_,_,_,_
 39-2,TO004,39,una,una,uno,DET,_,_,_,_
 39-3,TO004,39,sua,sua,suo,ADJ,_,_,_,_
-39-4,TO004,39,"amica:,",amica,amica,NOUN,_,_,_,_
+39-4,TO004,39,"amica:,",amica,amico,NOUN,_,_,_,_
 40-0,TO004,40,a,a,a,ADP,_,_,_,_
 40-1,TO004,40,proposito,proposito,proposito,NOUN,_,_,_,_
 40-2,TO004,40,di,di,di,ADP,_,_,_,_
@@ -368,7 +368,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 55-6,TO004,55,in,in,in,ADP,_,_,_,_
 55-7,TO004,55,"aula,",aula,aula,NOUN,_,_,_,_
 56-0,TO004,56,(a),a,a,ADP,_,_,_,_
-56-1,TO004,56,volte,volte,volte,NOUN,_,_,_,_
+56-1,TO004,56,volte,volte,volta,NOUN,_,_,_,_
 56-2,TO004,56,si,si,si,PRON,_,_,_,_
 56-3,TO004,56,alzavano,alzavano,alzare,VERB,_,_,_,_
 56-4,TO004,56,anche,anche,anche,ADV,_,_,_,_
@@ -481,7 +481,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 67-4,TO004,67,e,e,e,CCONJ,_,_,_,_
 67-5,TO004,67,che,che,che,SCONJ,_,_,_,_
 67-6,TO004,67,se,se,se,PRON,_,_,_,_
-67-7,TO004,67,t:utti,tutti,tutti,PRON,_,_,_,_
+67-7,TO004,67,t:utti,tutti,tutto,PRON,_,_,_,_
 67-8,TO004,67,"insie:me,",insieme,insieme,ADV,_,_,_,_
 68-0,TO004,68,scrivono,scrivono,scrivere,VERB,_,_,_,_
 68-1,TO004,68,una,una,uno,DET,_,_,_,_
@@ -504,7 +504,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 69-12,TO004,69,"detto,",detto,dire,VERB,_,_,_,_
 70-0,TO004,70,s(e),se,se,SCONJ,_,_,_,_
 70-1,TO004,70,se,se,se,SCONJ,_,_,_,_
-70-2,TO004,70,tutti,tutti,tutti,PRON,_,_,_,_
+70-2,TO004,70,tutti,tutti,tutto,PRON,_,_,_,_
 70-3,TO004,70,insieme,insieme,insieme,ADV,_,_,_,_
 70-4,TO004,70,fate,fate,fare,VERB,_,_,_,_
 70-5,TO004,70,una,una,uno,DET,_,_,_,_
@@ -559,7 +559,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 84-10,TO004,84,"<sui>,",sui,su+il,ADP+DET,_,_,_,_
 84-10a,_,_,_,su,su,ADP,_,_,_,_
 84-10b,_,_,_,i,il,DET,_,_,_,_
-85-0,TO004,85,<mezzi>,mezzi,mezzi,NOUN,_,_,_,_
+85-0,TO004,85,<mezzi>,mezzi,mezzo,NOUN,_,_,_,_
 85-1,TO004,85,di,di,di,ADP,_,_,_,_
 85-2,TO004,85,(.),(.),PAUSE,NVB,_,_,_,_
 85-3,TO004,85,<comunicazione>.,comunicazione,comunicazione,NOUN,_,_,_,_
@@ -937,7 +937,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 150-0,TO004,150,ci,ci,ci,PRON,_,_,_,_
 150-1,TO004,150,sono,sono,essere,VERB,_,_,_,_
 150-2,TO004,150,(.),(.),PAUSE,NVB,_,_,_,_
-150-3,TO004,150,<mezzi>,mezzi,mezzi,NOUN,_,_,_,_
+150-3,TO004,150,<mezzi>,mezzi,mezzo,NOUN,_,_,_,_
 150-4,TO004,150,di,di,di,ADP,_,_,_,_
 150-5,TO004,150,comunicazione,comunicazione,comunicazione,NOUN,_,_,_,_
 150-6,TO004,150,o,o,o,CCONJ,_,_,_,_
@@ -1029,7 +1029,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 162-0,TO004,162,"ma,",ma,ma,CCONJ,_,_,_,_
 163-0,TO004,163,ci,ci,ci,PRON,_,_,_,_
 163-1,TO004,163,sono,sono,essere,VERB,_,_,_,_
-163-2,TO004,163,mezzi,mezzi,mezzi,NOUN,_,_,_,_
+163-2,TO004,163,mezzi,mezzi,mezzo,NOUN,_,_,_,_
 163-3,TO004,163,di,di,di,ADP,_,_,_,_
 163-4,TO004,163,comunicazione,comunicazione,comunicazione,NOUN,_,_,_,_
 163-5,TO004,163,che,che,che,PRON,_,_,_,_
@@ -1179,7 +1179,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 183-8,TO004,183,non,non,non,ADV,_,_,_,_
 183-9,TO004,183,abbia,abbia,avere,VERB,_,_,_,_
 183-10,TO004,183,una,una,uno,DET,_,_,_,_
-183-11,TO004,183,tecnica,tecnica,tecnica,NOUN,_,_,_,_
+183-11,TO004,183,tecnica,tecnica,tecnico,NOUN,_,_,_,_
 183-12,TO004,183,anche,anche,anche,ADV,_,_,_,_
 183-13,TO004,183,quando,quando,quando,SCONJ,_,_,_,_
 183-14,TO004,183,usa,usa,usare,VERB,_,_,_,_
@@ -1188,7 +1188,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 183-17,TO004,183,parola?,parola,parola,NOUN,_,_,_,_
 184-0,TO004,184,ha,ha,avere,VERB,_,_,_,_
 184-1,TO004,184,una,una,uno,DET,_,_,_,_
-184-2,TO004,184,tecnica.,tecnica,tecnica,NOUN,_,_,_,_
+184-2,TO004,184,tecnica.,tecnica,tecnico,NOUN,_,_,_,_
 185-0,TO004,185,<giocare>,giocare,giocare,VERB,_,_,_,_
 185-1,TO004,185,(.),(.),PAUSE,NVB,_,_,_,_
 185-2,TO004,185,per,per,per,ADP,_,_,_,_
@@ -1341,7 +1341,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 206-3,TO004,206,parola.,parola,parola,NOUN,_,_,_,_
 206-4,TO004,206,si,si,si,PRON,_,_,_,_
 206-5,TO004,206,chiama,chiama,chiamare,VERB,_,_,_,_
-206-6,TO004,206,retorica.,retorica,retorica,NOUN,_,_,_,_
+206-6,TO004,206,retorica.,retorica,retorico,NOUN,_,_,_,_
 207-0,TO004,207,adesso,adesso,adesso,ADV,_,_,_,_
 207-1,TO004,207,la,la,il,DET,_,_,_,_
 207-2,TO004,207,parola,parola,parola,NOUN,_,_,_,_
@@ -1356,7 +1356,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 209-2,TO004,209,della,della,di+il,ADP+DET,_,_,_,_
 209-2a,_,_,_,di,di,ADP,_,_,_,_
 209-2b,_,_,_,la,il,DET,_,_,_,_
-209-3,TO004,209,retorica,retorica,retorica,NOUN,_,_,_,_
+209-3,TO004,209,retorica,retorica,retorico,NOUN,_,_,_,_
 210-0,TO004,210,e,e,e,CCONJ,_,_,_,_
 210-1,TO004,210,nel,nel,in+il,ADP+DET,_,_,_,_
 210-1a,_,_,_,in,in,ADP,_,_,_,_
@@ -1390,12 +1390,12 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 212-0,TO004,212,ma,ma,ma,CCONJ,_,_,_,_
 212-1,TO004,212,la,la,il,DET,_,_,_,_
 212-2,TO004,212,parola,parola,parola,NOUN,_,_,_,_
-212-3,TO004,212,"retorica,",retorica,retorica,NOUN,_,_,_,_
+212-3,TO004,212,"retorica,",retorica,retorico,NOUN,_,_,_,_
 213-0,TO004,213,"indica,",indica,indicare,VERB,_,_,_,_
 213-1,TO004,213,che,che,che,DET,_,_,_,_
 213-2,TO004,213,cosa.,cosa,cosa,NOUN,_,_,_,_
 214-0,TO004,214,la,la,il,DET,_,_,_,_
-215-0,TO004,215,tecnica,tecnica,tecnica,NOUN,_,_,_,_
+215-0,TO004,215,tecnica,tecnica,tecnico,NOUN,_,_,_,_
 215-1,TO004,215,(.),(.),PAUSE,NVB,_,_,_,_
 215-2,TO004,215,e,e,e,CCONJ,_,_,_,_
 215-3,TO004,215,l',l',il,DET,_,_,_,SpaceAfter=No
@@ -1410,7 +1410,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 217-1,TO004,217,antichi,antichi,antico,ADJ,_,_,_,_
 217-2,TO004,217,trattati,trattati,trattato,NOUN,_,_,_,_
 217-3,TO004,217,di,di,di,ADP,_,_,_,_
-217-4,TO004,217,"retorica,",retorica,retorica,NOUN,_,_,_,_
+217-4,TO004,217,"retorica,",retorica,retorico,NOUN,_,_,_,_
 218-0,TO004,218,ripeto,ripeto,ripetere,VERB,_,_,_,_
 219-0,TO004,219,la,la,il,DET,_,_,_,_
 219-1,TO004,219,più,più,più,ADV,_,_,_,_
@@ -1429,7 +1429,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 219-8,TO004,219,antichi,antichi,antico,ADJ,_,_,_,_
 219-9,TO004,219,trattati,trattati,trattato,NOUN,_,_,_,_
 219-10,TO004,219,di,di,di,ADP,_,_,_,_
-219-11,TO004,219,"retorica,",retorica,retorica,NOUN,_,_,_,_
+219-11,TO004,219,"retorica,",retorica,retorico,NOUN,_,_,_,_
 220-0,TO004,220,la,la,il,DET,_,_,_,_
 220-1,TO004,220,prima,prima,primo,ADJ,_,_,_,_
 220-2,TO004,220,cosa,cosa,cosa,NOUN,_,_,_,_
@@ -1446,7 +1446,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 220-11,TO004,220,perché,perché,perché,SCONJ,_,_,_,_
 220-12,TO004,220,è,è,essere,AUX,_,_,_,_
 220-13,TO004,220,una,una,uno,DET,_,_,_,_
-220-14,TO004,220,tecnica,tecnica,tecnica,NOUN,_,_,_,_
+220-14,TO004,220,tecnica,tecnica,tecnico,NOUN,_,_,_,_
 220-15,TO004,220,anche,anche,anche,ADV,_,_,_,_
 220-16,TO004,220,l',l',il,DET,_,_,_,SpaceAfter=No
 220-17,TO004,220,uso,uso,uso,NOUN,_,_,_,_
@@ -1520,7 +1520,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 232-0,TO004,232,c',c',ci,PRON,_,_,_,SpaceAfter=No
 232-1,TO004,232,era,era,essere,VERB,_,_,_,_
 232-2,TO004,232,una,una,uno,DET,_,_,_,_
-232-3,TO004,232,comm:edia,commedia,Commedia,NOUN,_,_,_,_
+232-3,TO004,232,comm:edia,commedia,commedia,NOUN,_,_,_,_
 232-4,TO004,232,di,di,di,ADP,_,_,_,_
 232-5,TO004,232,molière,molière,molière,NOUN,_,_,_,_
 232-6,TO004,232,nel,nel,in+il,ADP+DET,_,_,_,_
@@ -1574,7 +1574,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 236-7,TO004,236,"necessariamente,",necessariamente,necessariamente,ADV,_,_,_,_
 237-0,TO004,237,privo,privo,privo,ADJ,_,_,_,_
 237-1,TO004,237,di,di,di,ADP,_,_,_,_
-237-2,TO004,237,tecnica.,tecnica,tecnica,NOUN,_,_,_,_
+237-2,TO004,237,tecnica.,tecnica,tecnico,NOUN,_,_,_,_
 237-3,TO004,237,anzi,anzi,anzi,ADV,_,_,_,_
 237-4,TO004,237,ripeto,ripeto,ripetere,VERB,_,_,_,_
 238-0,TO004,238,c',c',ci,PRON,_,_,_,SpaceAfter=No
@@ -1731,7 +1731,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 256-0,TO004,256,però,però,però,ADV,_,_,_,_
 256-1,TO004,256,l',l',il,DET,_,_,_,SpaceAfter=No
 256-2,TO004,256,antica,antica,antico,ADJ,_,_,_,_
-256-3,TO004,256,retorica,retorica,retorica,NOUN,_,_,_,_
+256-3,TO004,256,retorica,retorica,retorico,NOUN,_,_,_,_
 256-4,TO004,256,insegnava,insegnava,insegnare,VERB,_,_,_,_
 256-5,TO004,256,a,a,a,ADP,_,_,_,_
 256-6,TO004,256,usare,usare,usare,VERB,_,_,_,_
@@ -1778,7 +1778,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 263-4,TO004,263,capire,capire,capire,VERB,_,_,_,_
 263-5,TO004,263,il,il,il,DET,_,_,_,_
 263-6,TO004,263,"medium,",medium,medium,NOUN,_,_,_,_
-264-0,TO004,264,b:ase,base,base,ADJ,_,_,_,_
+264-0,TO004,264,b:ase,base,base,NOUN,_,_,_,_
 264-1,TO004,264,della,della,di+il,ADP+DET,_,_,_,_
 264-1a,_,_,_,di,di,ADP,_,_,_,_
 264-1b,_,_,_,la,il,DET,_,_,_,_
@@ -2207,7 +2207,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 341-3,TO004,341,(.),(.),PAUSE,NVB,_,_,_,_
 341-4,TO004,341,precisa,precisa,preciso,ADJ,_,_,_,_
 341-5,TO004,341,e,e,e,CCONJ,_,_,_,_
-341-6,TO004,341,specifica,specifica,specifica,ADJ,_,_,_,_
+341-6,TO004,341,specifica,specifica,specifico,ADJ,_,_,_,_
 341-7,TO004,341,forma,forma,forma,NOUN,_,_,_,_
 341-8,TO004,341,di,di,di,ADP,_,_,_,_
 341-9,TO004,341,"lezio~,",lezio~,lezione,NOUN,_,_,_,_
@@ -2396,7 +2396,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 367-9,TO004,367,"ottima,",ottima,ottimo,ADJ,_,_,_,_
 368-0,TO004,368,è,è,essere,AUX,_,_,_,_
 368-1,TO004,368,un',un',uno,DET,_,_,_,SpaceAfter=No
-368-2,TO004,368,ottima,ottima,buono,ADJ,_,_,_,_
+368-2,TO004,368,ottima,ottima,ottimo,ADJ,_,_,_,_
 368-3,TO004,368,situazione,situazione,situazione,NOUN,_,_,_,_
 368-4,TO004,368,per,per,per,ADP,_,_,_,_
 368-5,TO004,368,pensare.,pensare,pensare,VERB,_,_,_,_
@@ -3163,7 +3163,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 497-0,TO004,497,possono,possono,potere,AUX,_,_,_,_
 498-0,TO004,498,<veicolare>,veicolare,veicolare,VERB,_,_,_,_
 498-1,TO004,498,con,con,con,ADP,_,_,_,_
-498-2,TO004,498,sè,sè,sè,PRON,_,_,_,_
+498-2,TO004,498,sé,sé,sé,PRON,_,_,_,_
 498-3,TO004,498,rapporti,rapporti,rapporto,NOUN,_,_,_,_
 498-4,TO004,498,di,di,di,ADP,_,_,_,_
 498-5,TO004,498,potere.,potere,potere,NOUN,_,_,_,_
@@ -3256,7 +3256,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 505-16,TO004,505,e,e,e,CCONJ,_,_,_,_
 505-17,TO004,505,questa,questa,questo,DET,_,_,_,_
 505-18,TO004,505,lezione.,lezione,lezione,NOUN,_,_,_,_
-506-0,TO004,506,qual,qual,quale,PRON,_,_,_,_
+506-0,TO004,506,qual,qual,qual,PRON,_,_,_,_
 506-1,TO004,506,è,è,essere,AUX,_,_,_,_
 506-2,TO004,506,(l)a~,la~,x,X,_,_,_,_
 506-3,TO004,506,qual,qual,qual,PRON,_,_,_,_
@@ -3340,7 +3340,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 519-15,TO004,519,ha,ha,avere,AUX,_,_,_,_
 519-16,TO004,519,scritto,scritto,scrivere,VERB,_,_,_,_
 519-17,TO004,519,una,una,uno,DET,_,_,_,_
-519-18,TO004,519,signora,signora,signore,NOUN,_,_,_,_
+519-18,TO004,519,signora,signora,signora,NOUN,_,_,_,_
 519-19,TO004,519,di,di,di,ADP,_,_,_,_
 519-20,TO004,519,novant',novant',novanta,NUM,_,_,_,SpaceAfter=No
 519-21,TO004,519,anni.,anni,anno,NOUN,_,_,_,_
@@ -3354,7 +3354,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 519-29,TO004,519,ha,ha,avere,AUX,_,_,_,_
 519-30,TO004,519,scritto,scritto,scrivere,VERB,_,_,_,_
 519-31,TO004,519,una,una,uno,DET,_,_,_,_
-519-32,TO004,519,signora,signora,signore,NOUN,_,_,_,_
+519-32,TO004,519,signora,signora,signora,NOUN,_,_,_,_
 519-33,TO004,519,di,di,di,ADP,_,_,_,_
 519-34,TO004,519,<novant',novant',novanta,NUM,_,_,_,SpaceAfter=No
 519-35,TO004,519,a:nni>,anni,anno,NOUN,_,_,_,_
@@ -3563,7 +3563,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 549-7,TO004,549,di,di,di,ADP,_,_,_,_
 549-8,TO004,549,bruno,bruno,Bruno,PROPN,_,_,_,_
 549-9,TO004,549,vespa.,vespa,Vespa,PROPN,_,_,_,_
-550-0,TO004,550,qual,qual,quale,PRON,_,_,_,_
+550-0,TO004,550,qual,qual,qual,PRON,_,_,_,_
 550-1,TO004,550,è,è,essere,AUX,_,_,_,_
 550-2,TO004,550,la,la,il,DET,_,_,_,_
 550-3,TO004,550,"differenza,",differenza,differenza,NOUN,_,_,_,_
@@ -3878,7 +3878,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 595-0,TO004,595,però,però,però,ADV,_,_,_,_
 595-1,TO004,595,uno,uno,uno,PRON,_,_,_,_
 595-2,TO004,595,stadio:,stadio,stadio,NOUN,_,_,_,_
-595-3,_,_,ha,ha,avere,AUX,_,_,_,_
+595-3,TO004,595,ha,ha,avere,AUX,_,_,_,_
 596-0,TO004,596,"<una>,",una,uno,DET,_,_,_,_
 597-0,TO004,597,non,non,non,ADV,_,_,_,_
 597-1,TO004,597,solo,solo,solo,ADV,_,_,_,_
@@ -3905,7 +3905,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 601-7,TO004,601,un,un,uno,DET,_,_,_,_
 601-8,TO004,601,"pubblico,",pubblico,pubblico,NOUN,_,_,_,_
 602-0,TO004,602,quasi,quasi,quasi,ADV,_,_,_,_
-602-1,TO004,602,illimitato,illimitato,illimitato,VERB,_,_,_,_
+602-1,TO004,602,illimitato,illimitato,illimitato,ADJ,_,_,_,_
 602-2,TO004,602,come,come,come,ADP,_,_,_,_
 602-3,TO004,602,il,il,il,DET,_,_,_,_
 602-4,TO004,602,pubblico,pubblico,pubblico,NOUN,_,_,_,_
@@ -4052,7 +4052,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 629-0,TO004,629,un,un,uno,DET,_,_,_,_
 629-1,TO004,629,pubblico,pubblico,pubblico,NOUN,_,_,_,_
 629-2,TO004,629,potenzialmente,potenzialmente,potenzialmente,ADV,_,_,_,_
-629-3,TO004,629,illimitato.,illimitato,illimitato,VERB,_,_,_,_
+629-3,TO004,629,illimitato.,illimitato,illimitato,ADJ,_,_,_,_
 629-4,TO004,629,la,la,il,DET,_,_,_,_
 629-5,TO004,629,"radio,",radio,radio,NOUN,_,_,_,_
 630-0,TO004,630,è,è,essere,AUX,_,_,_,_
@@ -4311,7 +4311,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 680-1,TO004,680,"quale::,",quale,quale,DET,_,_,_,_
 681-0,TO004,681,non,non,non,ADV,_,_,_,_
 681-1,TO004,681,ho,ho,avere,VERB,_,_,_,_
-681-2,TO004,681,nessuna,nessuna,nessuna,DET,_,_,_,_
+681-2,TO004,681,nessuna,nessuna,nessuno,DET,_,_,_,_
 681-3,TO004,681,intenzione,intenzione,intenzione,NOUN,_,_,_,_
 681-4,TO004,681,di,di,di,ADP,_,_,_,_
 681-5,TO004,681,fare,fare,fare,VERB,_,_,_,_
@@ -4337,7 +4337,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 684-7,TO004,684,gramellinismo.,gramellinismo,gramellinismo,NOUN,_,_,_,_
 685-0,TO004,685,non,non,non,ADV,_,_,_,_
 685-1,TO004,685,ho,ho,avere,VERB,_,_,_,_
-685-2,TO004,685,nessuna,nessuna,nessuna,DET,_,_,_,_
+685-2,TO004,685,nessuna,nessuna,nessuno,DET,_,_,_,_
 685-3,TO004,685,intenzione,intenzione,intenzione,NOUN,_,_,_,_
 685-4,TO004,685,di,di,di,ADP,_,_,_,_
 685-5,TO004,685,fare,fare,fare,VERB,_,_,_,_
@@ -4542,7 +4542,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 712-0,TO004,712,non,non,non,ADV,_,_,_,_
 712-1,TO004,712,da,da,da,ADP,_,_,_,_
 712-2,TO004,712,(.),(.),PAUSE,NVB,_,_,_,_
-712-3,TO004,712,<massa>,massa,ma,NOUN,_,_,_,_
+712-3,TO004,712,<massa>,massa,massa,NOUN,_,_,_,_
 712-4,TO004,712,a,a,a,ADP,_,_,_,_
 712-5,TO004,712,"massa,",massa,massa,NOUN,_,_,_,_
 712-6,TO004,712,ma,ma,ma,CCONJ,_,_,_,_
@@ -4638,7 +4638,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 726-2,TO004,726,"facciamo,",facciamo,fare,VERB,_,_,_,_
 727-0,TO004,727,faccia(m),facciam,fare,VERB,_,_,_,_
 727-1,TO004,727,un,un,uno,DET,_,_,_,_
-727-2,TO004,727,<passettino>,passettino,passo,NOUN,_,_,_,_
+727-2,TO004,727,<passettino>,passettino,passettino,NOUN,_,_,_,_
 727-3,TO004,727,in,in,in,ADP,_,_,_,_
 727-4,TO004,727,più,più,più,ADV,_,_,_,_
 728-0,TO004,728,che,che,che,SCONJ,_,_,_,_
@@ -4653,7 +4653,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 730-2,TO004,730,se,se,se,SCONJ,_,_,_,_
 730-3,TO004,730,fa,fa,fare,VERB,_,_,_,_
 730-4,TO004,730,quel,quel,quello,DET,_,_,_,_
-730-5,TO004,730,passettino,passettino,passo,NOUN,_,_,_,_
+730-5,TO004,730,passettino,passettino,passettino,NOUN,_,_,_,_
 730-6,TO004,730,o,o,o,CCONJ,_,_,_,_
 730-7,TO004,730,se,se,se,SCONJ,_,_,_,_
 730-8,TO004,730,lo,lo,lo,PRON,_,_,_,_
@@ -5011,7 +5011,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 788-6,TO004,788,di,di,di,ADP,_,_,_,_
 788-7,TO004,788,comunicazione,comunicazione,comunicazione,NOUN,_,_,_,_
 788-8,TO004,788,meno,meno,meno,ADV,_,_,_,_
-788-9,TO004,788,"studiata,",studiata,studiare,ADJ,_,_,_,_
+788-9,TO004,788,"studiata,",studiata,studiato,ADJ,_,_,_,_
 789-0,TO004,789,della,della,di+il,ADP+DET,_,_,_,_
 789-0a,_,_,_,di,di,ADP,_,_,_,_
 789-0b,_,_,_,la,il,DET,_,_,_,_
@@ -5074,9 +5074,9 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 795-11,TO004,795,"dove,",dove,dove,ADV,_,_,_,_
 796-0,TO004,796,<v',v',vi,ADV,_,_,_,SpaceAfter=No
 796-1,TO004,796,immergete>,immergete,immergere,VERB,_,_,_,_
-796-2,TO004,796,nel~,nel~,in+il,ADP+DET,_,_,_,_
+796-2,TO004,796,nel,nel,in+il,ADP+DET,_,_,_,_
 796-2a,_,_,_,in,in,ADP,_,_,_,_
-796-2b,_,_,_,le,il,DET,_,_,_,_
+796-2b,_,_,_,il,il,DET,_,_,_,_
 796-3,TO004,796,nelle,nelle,in+il,ADP+DET,_,_,_,_
 796-3a,_,_,_,in,in,ADP,_,_,_,_
 796-3b,_,_,_,le,il,DET,_,_,_,_
@@ -5157,7 +5157,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 811-15,TO004,811,parla,parla,parlare,VERB,_,_,_,_
 811-16,TO004,811,di,di,di,ADP,_,_,_,_
 811-17,TO004,811,di,di,di,ADP,_,_,_,_
-811-18,TO004,811,"ro:ck,,","ro:ck,,",rock,NOUN,_,_,_,_
+811-18,TO004,811,"ro:ck,",rock,rock,NOUN,_,_,_,_
 812-0,TO004,812,e,e,e,CCONJ,_,_,_,_
 812-1,TO004,812,così,così,così,ADV,_,_,_,_
 812-2,TO004,812,via::.,via,via,ADV,_,_,_,_
@@ -5486,8 +5486,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 871-4,TO004,871,"gould,",gould,Gould,PROPN,_,_,_,_
 872-0,TO004,872,glenn,glenn,Glenn,PROPN,_,_,_,_
 872-1,TO004,872,"gould,",gould,Gould,PROPN,_,_,_,_
-873-0,TO004,873,capite,capite,capire,NOUN,_,_,_,_
-873-1,TO004,873,che,che,che,VERB,_,_,_,_
+873-0,TO004,873,capite,capite,capire,VERB,_,_,_,_
+873-1,TO004,873,che,che,che,DET,_,_,_,_
 873-2,TO004,873,razza,razza,razza,NOUN,_,_,_,_
 873-3,TO004,873,che,che,che,DET,_,_,_,_
 873-4,TO004,873,razza,razza,razza,NOUN,_,_,_,_
@@ -5661,7 +5661,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 895-1,TO004,895,un,un,uno,DET,_,_,_,_
 895-2,TO004,895,museo,museo,museo,NOUN,_,_,_,_
 895-3,TO004,895,siete,siete,essere,AUX,_,_,_,_
-895-4,TO004,895,tutti,tutti,tutti,PRON,_,_,_,_
+895-4,TO004,895,tutti,tutti,tutto,PRON,_,_,_,_
 895-5,TO004,895,occhi.,occhi,occhio,NOUN,_,_,_,_
 896-0,TO004,896,si,si,si,PRON,_,_,_,_
 896-1,TO004,896,<suppone>,suppone,supporre,VERB,_,_,_,_
@@ -5714,14 +5714,14 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 902-4,TO004,902,<attivi>.,attivi,attivo,ADJ,_,_,_,_
 902-5,TO004,902,non,non,non,ADV,_,_,_,_
 902-6,TO004,902,siete,siete,essere,AUX,_,_,_,_
-902-7,TO004,902,tutti,tutti,tutti,DET,_,_,_,_
+902-7,TO004,902,tutti,tutti,tutto,DET,_,_,_,_
 902-8,TO004,902,occhi,occhi,occhio,NOUN,_,_,_,_
 902-9,TO004,902,ma,ma,ma,CCONJ,_,_,_,_
 902-10,TO004,902,"siete,",siete,essere,AUX,_,_,_,_
 903-0,TO004,903,tutti,tutti,tutto,DET,_,_,_,_
 903-1,TO004,903,occhi,occhi,occhio,NOUN,_,_,_,_
 903-2,TO004,903,e,e,e,CCONJ,_,_,_,_
-903-3,TO004,903,telefonino.,telefonino,telefono,NOUN,_,_,_,_
+903-3,TO004,903,telefonino.,telefonino,telefonino,NOUN,_,_,_,_
 904-0,TO004,904,non,non,non,ADV,_,_,_,_
 904-1,TO004,904,dico,dico,dire,VERB,_,_,_,_
 904-2,TO004,904,che,che,che,SCONJ,_,_,_,_
@@ -5781,7 +5781,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 911-13,TO004,911,con,con,con,ADP,_,_,_,_
 911-14,TO004,911,me.,me,me,PRON,_,_,_,_
 912-0,TO004,912,perché,perché,perché,SCONJ,_,_,_,_
-912-1,TO004,912,tutta,tutta,tutta,DET,_,_,_,_
+912-1,TO004,912,tutta,tutta,tutto,DET,_,_,_,_
 912-2,TO004,912,la,la,il,DET,_,_,_,_
 912-3,TO004,912,situazione,situazione,situazione,NOUN,_,_,_,_
 912-4,TO004,912,della,della,di+il,ADP+DET,_,_,_,_
@@ -5988,7 +5988,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 948-6,TO004,948,anche,anche,anche,ADV,_,_,_,_
 948-7,TO004,948,perché,perché,perché,SCONJ,_,_,_,_
 948-8,TO004,948,a,a,a,ADP,_,_,_,_
-948-9,TO004,948,volte,volte,volte,NOUN,_,_,_,_
+948-9,TO004,948,volte,volte,volta,NOUN,_,_,_,_
 948-10,TO004,948,da,da,da,ADP,_,_,_,_
 948-11,TO004,948,"udire,",udire,udire,VERB,_,_,_,_
 948-12,TO004,948,(.),(.),PAUSE,NVB,_,_,_,_
@@ -6585,7 +6585,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1050-3,TO004,1050,sia,sia,essere,AUX,_,_,_,_
 1050-4,TO004,1050,un,un,uno,DET,_,_,_,_
 1050-5,TO004,1050,cretino,cretino,cretino,NOUN,_,_,_,_
-1050-9,_,_,ma,ma,ma,CCONJ,_,_,_,_
+1050-9,TO004,1050,ma,ma,ma,CCONJ,_,_,_,_
 1050-6,TO004,1050,in,in,in,ADP,_,_,_,_
 1050-7,TO004,1050,ogni,ogni,ogni,DET,_,_,_,_
 1050-8,TO004,1050,"caso,",caso,caso,NOUN,_,_,_,_
@@ -6700,7 +6700,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1073-5,TO004,1073,la,la,il,DET,_,_,_,_
 1073-6,TO004,1073,"<comunicazione>,",comunicazione,comunicazione,NOUN,_,_,_,_
 1074-0,TO004,1074,è,è,essere,AUX,_,_,_,_
-1074-1,TO004,1074,"<carica>,",carica,carica,ADJ,_,_,_,_
+1074-1,TO004,1074,"<carica>,",carica,carico,ADJ,_,_,_,_
 1075-0,TO004,1075,di,di,di,ADP,_,_,_,_
 1076-0,TO004,1076,<elementi,elementi,elemento,NOUN,_,_,_,_
 1076-1,TO004,1076,(.),(.),PAUSE,NVB,_,_,_,_
@@ -6757,7 +6757,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1085-11b,_,_,_,l',il,DET,_,_,_,_
 1085-12,TO004,1085,altro.,altro,altro,PRON,_,_,_,_
 1085-13,TO004,1085,in,in,in,ADP,_,_,_,_
-1085-14,TO004,1085,metropolitana,metropolitana,metropolitana,ADJ,_,_,_,_
+1085-14,TO004,1085,metropolitana,metropolitana,metropolitano,ADJ,_,_,_,_
 1085-15,TO004,1085,"avete,",avete,avere,VERB,_,_,_,_
 1086-0,TO004,1086,"avete:,",avete,avere,VERB,_,_,_,_
 1087-0,TO004,1087,e:::h,eh,eh,INTJ,_,_,_,_
@@ -6868,7 +6868,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1106-8,TO004,1106,riconoscibile.,riconoscibile,riconoscibile,ADJ,_,_,_,_
 1107-0,TO004,1107,il,il,il,DET,_,_,_,_
 1107-1,TO004,1107,vecchio,vecchio,vecchio,NOUN,_,_,_,_
-1107-2,TO004,1107,nietzsche,nietzsche,Nietzesche,PROPN,_,_,_,_
+1107-2,TO004,1107,nietzsche,nietzsche,Nietzsche,PROPN,_,_,_,_
 1107-3,TO004,1107,vedete,vedete,vedere,VERB,_,_,_,_
 1107-4,TO004,1107,che,che,che,SCONJ,_,_,_,_
 1107-5,TO004,1107,ce~,ce~,x,X,_,_,_,_
@@ -6969,7 +6969,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1120-1,TO004,1120,quei,quei,quello,DET,_,_,_,_
 1120-2,TO004,1120,pochissimi,pochissimi,poco,PRON,_,_,_,_
 1120-3,TO004,1120,(.),(.),PAUSE,NVB,_,_,_,_
-1120-4,TO004,1120,tutti,tutti,tutti,PRON,_,_,_,_
+1120-4,TO004,1120,tutti,tutti,tutto,PRON,_,_,_,_
 1120-5,TO004,1120,sappiamo,sappiamo,sapere,VERB,_,_,_,_
 1120-6,TO004,1120,che,che,che,SCONJ,_,_,_,_
 1120-7,TO004,1120,la,la,il,DET,_,_,_,_
@@ -6984,7 +6984,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1121-1,TO004,1121,"non,",non,non,ADV,_,_,_,_
 1122-0,TO004,1122,sappiamo,sappiamo,sapere,VERB,_,_,_,_
 1122-1,TO004,1122,dire,dire,dire,VERB,_,_,_,_
-1122-2,TO004,1122,qual,qual,quale,PRON,_,_,_,_
+1122-2,TO004,1122,qual,qual,qual,PRON,_,_,_,_
 1122-3,TO004,1122,è,è,essere,AUX,_,_,_,_
 1122-4,TO004,1122,l',l',il,DET,_,_,_,SpaceAfter=No
 1122-5,TO004,1122,"informazione,",informazione,informazione,NOUN,_,_,_,_
@@ -7208,7 +7208,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1163-2,TO004,1163,tecnico,tecnico,tecnico,ADJ,_,_,_,_
 1163-3,TO004,1163,come,come,come,ADP,_,_,_,_
 1163-4,TO004,1163,la,la,il,DET,_,_,_,_
-1163-10,_,_,metropolitana,metropolitana,metropolitana,NOUN,_,_,_,_
+1163-10,TO004,1163,metropolitana,metropolitana,metropolitana,NOUN,_,_,_,_
 1163-5,TO004,1163,vi,vi,vi,PRON,_,_,_,_
 1163-6,TO004,1163,sta,sta,stare,AUX,_,_,_,_
 1163-7,TO004,1163,facendo,facendo,fare,VERB,_,_,_,_
@@ -7296,7 +7296,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1172-10,TO004,1172,tutto,tutto,tutto,PRON,_,_,_,_
 1172-11,TO004,1172,"neutro,",neutro,neutro,ADJ,_,_,_,_
 1173-0,TO004,1173,"però,",però,però,ADV,_,_,_,_
-1174-0,TO004,1174,fa,fa,fare,ADV,_,_,_,_
+1174-0,TO004,1174,fa,fa,fare,VERB,_,_,_,_
 1174-1,TO004,1174,delle,delle,di+il,ADP+DET,_,_,_,_
 1174-1a,_,_,_,di,di,ADP,_,_,_,_
 1174-1b,_,_,_,le,il,DET,_,_,_,_
@@ -7392,7 +7392,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1194-4,TO004,1194,che,che,che,PRON,_,_,_,_
 1195-0,TO004,1195,po:rta,porta,portare,VERB,_,_,_,_
 1195-1,TO004,1195,<con,con,con,ADP,_,_,_,_
-1195-2,TO004,1195,"sè>,",sè,sè,PRON,_,_,_,_
+1195-2,TO004,1195,"sé>,",sé,sé,PRON,_,_,_,_
 1196-0,TO004,1196,alcuni,alcuni,alcuno,DET,_,_,_,_
 1196-1,TO004,1196,valori,valori,valore,NOUN,_,_,_,_
 1196-2,TO004,1196,propri.,propri,proprio,DET,_,_,_,_
@@ -7527,7 +7527,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1219-1,TO004,1219,"parole,",parole,parola,NOUN,_,_,_,_
 1220-0,TO004,1220,che,che,che,SCONJ,_,_,_,_
 1220-1,TO004,1220,"<noi>,",noi,noi,PRON,_,_,_,_
-1221-0,TO004,1221,diamo,diamo,dire,VERB,_,_,_,_
+1221-0,TO004,1221,diamo,diamo,dare,VERB,_,_,_,_
 1221-1,TO004,1221,per,per,per,ADP,_,_,_,_
 1221-2,TO004,1221,(.),(.),PAUSE,NVB,_,_,_,_
 1221-3,TO004,1221,scontato,scontato,scontato,ADJ,_,_,_,_
@@ -7578,7 +7578,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1237-0,TO004,1237,sono,sono,essere,AUX,_,_,_,_
 1237-1,TO004,1237,due,due,due,NUM,_,_,_,_
 1237-2,TO004,1237,parole,parole,parola,NOUN,_,_,_,_
-1237-3,TO004,1237,greche.,greche,greca,ADJ,_,_,_,_
+1237-3,TO004,1237,greche.,greche,greco,ADJ,_,_,_,_
 1238-0,TO004,1238,fono,fono,fono,NOUN,_,Language=ell,_,_
 1238-1,TO004,1238,"<suono>,",suono,suono,NOUN,_,_,_,_
 1239-0,TO004,1239,(gramma),gramma,gramma,NOUN,_,Language=ell,_,_
@@ -7749,7 +7749,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1277-0,TO004,1277,neutra.,neutra,neutro,ADJ,_,_,_,_
 1278-0,TO004,1278,"quando,",quando,quando,SCONJ,_,_,_,_
 1278-1,TO004,1278,è,è,essere,AUX,_,_,_,_
-1278-2,TO004,1278,successo,successo,successo,VERB,_,_,_,_
+1278-2,TO004,1278,successo,successo,succedere,VERB,_,_,_,_
 1278-3,TO004,1278,questo.,questo,questo,PRON,_,_,_,_
 1279-0,TO004,1279,per,per,per,ADP,_,_,_,_
 1279-1,TO004,1279,capirlo,capirlo,capire+lo,VERB+PRON,_,_,_,_
@@ -7765,7 +7765,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1281-4,TO004,1281,è,è,essere,AUX,_,_,_,_
 1281-5,TO004,1281,"francese,",francese,francese,ADJ,_,_,_,_
 1281-6,TO004,1281,non,non,non,ADV,_,_,_,_
-1281-7,TO004,1281,americana,americana,americana,ADJ,_,_,_,_
+1281-7,TO004,1281,americana,americana,americano,ADJ,_,_,_,_
 1282-0,TO004,1282,che,che,che,PRON,_,_,_,_
 1282-1,TO004,1282,è,è,essere,AUX,_,_,_,_
 1282-2,TO004,1282,(.),(.),PAUSE,NVB,_,_,_,_
@@ -7862,7 +7862,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1299-3,TO004,1299,concetto,concetto,concetto,NOUN,_,_,_,_
 1299-4,TO004,1299,"di,",di,di,ADP,_,_,_,_
 1300-0,TO004,1300,origine,origine,origine,NOUN,_,_,_,_
-1300-1,TO004,1300,matematica.,matematica,matematica,ADJ,_,_,_,_
+1300-1,TO004,1300,matematica.,matematica,matematico,ADJ,_,_,_,_
 1301-0,TO004,1301,qualcuno,qualcuno,qualcuno,PRON,_,_,_,_
 1301-1,TO004,1301,di,di,di,ADP,_,_,_,_
 1301-2,TO004,1301,voi,voi,voi,PRON,_,_,_,_
@@ -7904,7 +7904,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1306-0,TO004,1306,che,che,che,DET,_,_,_,_
 1306-1,TO004,1306,cosa,cosa,cosa,NOUN,_,_,_,_
 1306-2,TO004,1306,(.),(.),PAUSE,NVB,_,_,_,_
-1306-3,TO004,1306,qual,qual,quale,PRON,_,_,_,_
+1306-3,TO004,1306,qual,qual,qual,PRON,_,_,_,_
 1306-4,TO004,1306,è,è,essere,AUX,_,_,_,_
 1306-5,TO004,1306,la,la,il,DET,_,_,_,_
 1306-6,TO004,1306,tesi,tesi,tesi,NOUN,_,_,_,_
@@ -7971,7 +7971,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1318-4,TO004,1318,vabbè,vabbè,vabbè,INTJ,_,_,_,_
 1318-5,TO004,1318,sì.,sì,sì,ADV,_,_,_,_
 1319-0,TO004,1319,give,give,give,VERB,_,Language=eng,_,_
-1319-1,TO004,1319,a,a,a,ADP,_,Language=eng,_,_
+1319-1,TO004,1319,a,a,a,DET,_,Language=eng,_,_
 1319-2,TO004,1319,bit,bit,bit,NOUN,_,Language=eng,_,_
 1319-3,TO004,1319,of,of,of,ADP,_,Language=eng,_,_
 1319-4,TO004,1319,tea.,tea,tea,NOUN,_,_,_,_
@@ -8042,7 +8042,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1330-0,TO004,1330,quando,quando,quando,SCONJ,_,_,_,_
 1330-1,TO004,1330,dite,dite,dire,VERB,_,_,_,_
 1330-2,TO004,1330,kappa,kappa,kappa,NOUN,_,_,_,_
-1330-3,TO004,1330,media,media,medio,NOUN,_,_,_,_
+1330-3,TO004,1330,media,media,media,NOUN,_,_,_,_
 1330-4,TO004,1330,eccetera,eccetera,eccetera,ADV,_,_,_,_
 1330-5,TO004,1330,eccetera,eccetera,eccetera,ADV,_,_,_,_
 1330-6,TO004,1330,sapete,sapete,sapere,VERB,_,_,_,_
@@ -8176,7 +8176,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1352-0,TO004,1352,"binary,",binary,binary,NOUN,_,Language=eng,_,_
 1353-0,TO004,1353,"binario,",binario,binario,NOUN,_,_,_,_
 1354-0,TO004,1354,"information,",information,information,NOUN,_,Language=eng,_,_
-1355-0,TO004,1355,"units,",units,units,NOUN,_,Language=eng,_,_
+1355-0,TO004,1355,"units,",units,unit,NOUN,_,Language=eng,_,_
 1355-1,TO004,1355,(.),(.),PAUSE,NVB,_,_,_,_
 1355-2,TO004,1355,"perché,",perché,perché,SCONJ,_,_,_,_
 1356-0,TO004,1356,i,i,il,DET,_,_,_,_
@@ -8194,11 +8194,11 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1358-1,TO004,1358,(.),(.),PAUSE,NVB,_,_,_,_
 1358-2,TO004,1358,information,information,information,NOUN,_,Language=eng,_,_
 1358-3,TO004,1358,(.),(.),PAUSE,NVB,_,_,_,_
-1358-4,TO004,1358,unit.,unit,unit,ADJ,_,Language=eng,_,_
+1358-4,TO004,1358,unit.,unit,unit,NOUN,_,Language=eng,_,_
 1359-0,TO004,1359,con,con,con,ADP,_,_,_,_
 1359-1,TO004,1359,la,la,il,DET,_,_,_,_
 1359-2,TO004,1359,teoria,teoria,teoria,NOUN,_,_,_,_
-1359-3,TO004,1359,matematica,matematica,matematica,ADJ,_,_,_,_
+1359-3,TO004,1359,matematica,matematica,matematico,ADJ,_,_,_,_
 1359-4,TO004,1359,dell',dell',di+il,ADP+DET,_,_,_,SpaceAfter=No
 1359-4a,_,_,_,di,di,ADP,_,_,_,_
 1359-4b,_,_,_,l',il,DET,_,_,_,_
@@ -8208,7 +8208,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1360-2,TO004,1360,l',l',il,DET,_,_,_,SpaceAfter=No
 1360-3,TO004,1360,"idea,",idea,idea,NOUN,_,_,_,_
 1361-0,TO004,1361,<che,che,che,SCONJ,_,_,_,_
-1361-1,TO004,1361,tutta,tutta,tutta,DET,_,_,_,_
+1361-1,TO004,1361,tutta,tutta,tutto,DET,_,_,_,_
 1361-2,TO004,1361,l',l',il,DET,_,_,_,SpaceAfter=No
 1361-3,TO004,1361,informazione,informazione,informazione,NOUN,_,_,_,_
 1361-4,TO004,1361,"esistente>,",esistente,esistente,ADJ,_,_,_,_
@@ -8281,14 +8281,14 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1372-11,TO004,1372,byte.,byte,byte,NOUN,_,_,_,_
 1373-0,TO004,1373,ora,ora,ora,ADV,_,_,_,_
 1373-1,TO004,1373,(.),(.),PAUSE,NVB,_,_,_,_
-1373-2,TO004,1373,qual,qual,quale,PRON,_,_,_,_
+1373-2,TO004,1373,qual,qual,qual,PRON,_,_,_,_
 1373-3,TO004,1373,è,è,essere,AUX,_,_,_,_
 1373-4,TO004,1373,il,il,il,DET,_,_,_,_
 1373-5,TO004,1373,punto?,punto,punto,NOUN,_,_,_,_
 1374-0,TO004,1374,di,di,di,ADP,_,_,_,_
 1374-1,TO004,1374,questa,questa,questo,DET,_,_,_,_
 1374-2,TO004,1374,teoria,teoria,teoria,NOUN,_,_,_,_
-1374-3,TO004,1374,matematica,matematica,matematica,ADJ,_,_,_,_
+1374-3,TO004,1374,matematica,matematica,matematico,ADJ,_,_,_,_
 1374-4,TO004,1374,dell',dell',di+il,ADP+DET,_,_,_,SpaceAfter=No
 1374-4a,_,_,_,di,di,ADP,_,_,_,_
 1374-4b,_,_,_,l',il,DET,_,_,_,_
@@ -8340,7 +8340,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1384-2,TO004,1384,misura.,misura,misura,NOUN,_,_,_,_
 1385-0,TO004,1385,la,la,il,DET,_,_,_,_
 1385-1,TO004,1385,<teoria,teoria,teoria,NOUN,_,_,_,_
-1385-2,TO004,1385,matematica>,matematica,matematica,ADJ,_,_,_,_
+1385-2,TO004,1385,matematica>,matematica,matematico,ADJ,_,_,_,_
 1385-3,TO004,1385,dell',dell',di+il,ADP+DET,_,_,_,SpaceAfter=No
 1385-3a,_,_,_,di,di,ADP,_,_,_,_
 1385-3b,_,_,_,l',il,DET,_,_,_,_
@@ -8459,7 +8459,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1404-12,TO004,1404,siamo,siamo,essere,AUX,_,_,_,_
 1404-13,TO004,1404,ormai,ormai,ormai,ADV,_,_,_,_
 1404-14,TO004,1404,totalmente,totalmente,totalmente,ADV,_,_,_,_
-1404-15,TO004,1404,"circondati,",circondati,circondare,ADJ,_,_,_,_
+1404-15,TO004,1404,"circondati,",circondati,circondato,ADJ,_,_,_,_
 1405-0,TO004,1405,in,in,in,ADP,_,_,_,_
 1405-1,TO004,1405,cui,cui,cui,PRON,_,_,_,_
 1405-2,TO004,1405,siamo,siamo,essere,AUX,_,_,_,_
@@ -8478,7 +8478,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1407-8,TO004,1407,di,di,di,ADP,_,_,_,_
 1407-9,TO004,1407,mandare,mandare,mandare,VERB,_,_,_,_
 1407-10,TO004,1407,gli,gli,gli,PRON,_,_,_,_
-1407-11,TO004,1407,essemmesse,esse,SMS,NOUN,_,_,_,_
+1407-11,TO004,1407,essemmesse,essemmesse,SMS,NOUN,_,_,_,_
 1408-0,TO004,1408,che,che,che,SCONJ,_,_,_,_
 1408-1,TO004,1408,è,è,essere,AUX,_,_,_,_
 1408-2,TO004,1408,quella,quella,quello,PRON,_,_,_,_
@@ -8634,7 +8634,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1438-1,TO004,1438,sia,sia,essere,AUX,_,_,_,_
 1438-2,TO004,1438,(.),(.),PAUSE,NVB,_,_,_,_
 1438-3,TO004,1438,<irrilevante>,irrilevante,irrilevante,ADJ,_,_,_,_
-1438-4,TO004,1438,qual,qual,quale,PRON,_,_,_,_
+1438-4,TO004,1438,qual,qual,qual,PRON,_,_,_,_
 1438-5,TO004,1438,è,è,essere,AUX,_,_,_,_
 1438-6,TO004,1438,il,il,il,DET,_,_,_,_
 1438-7,TO004,1438,medium,medium,medium,NOUN,_,_,_,_
@@ -8862,8 +8862,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1487-0,TO004,1487,a,a,a,ADP,_,_,_,_
 1487-1,TO004,1487,leggere,leggere,leggere,VERB,_,_,_,_
 1487-2,TO004,1487,la,la,il,DET,_,_,_,_
-1487-3,TO004,1487,divina,divina,divina,ADJ,_,_,_,_
-1487-4,TO004,1487,commedia.,commedia,Commedia,NOUN,_,_,_,_
+1487-3,TO004,1487,divina,divina,Divina,PROPN,_,_,_,_
+1487-4,TO004,1487,commedia.,commedia,Commedia,PROPN,_,_,_,_
 1488-0,TO004,1488,dal,dal,da+il,ADP+DET,_,_,_,_
 1488-0a,_,_,_,da,da,ADP,_,_,_,_
 1488-0b,_,_,_,il,il,DET,_,_,_,_
@@ -8876,7 +8876,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1489-3,TO004,1489,dal,dal,da+il,ADP+DET,_,_,_,_
 1489-3a,_,_,_,da,da,ADP,_,_,_,_
 1489-3b,_,_,_,il,il,DET,_,_,_,_
-1489-13,_,_,punto,punto,punto,NOUN,_,_,_,_
+1489-13,TO004,1489,punto,punto,punto,NOUN,_,_,_,_
 1489-4,TO004,1489,di,di,di,ADP,_,_,_,_
 1489-5,TO004,1489,vista,vista,vista,NOUN,_,_,_,_
 1489-6,TO004,1489,del,del,di+il,ADP+DET,_,_,_,_
@@ -8908,8 +8908,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1492-4,TO004,1492,meno,meno,meno,ADV,_,_,_,_
 1492-5,TO004,1492,"giga,",giga,giga,NOUN,_,_,_,_
 1492-6,TO004,1492,la,la,il,DET,_,_,_,_
-1492-7,TO004,1492,divina,divina,divina,NOUN,_,_,_,_
-1492-8,TO004,1492,commedia,commedia,Commedia,NOUN,_,_,_,_
+1492-7,TO004,1492,divina,divina,Divina,PROPN,_,_,_,_
+1492-8,TO004,1492,commedia,commedia,Commedia,PROPN,_,_,_,_
 1492-9,TO004,1492,ne,ne,ne,PRON,_,_,_,_
 1492-10,TO004,1492,occupa,occupa,occupare,VERB,_,_,_,_
 1492-11,TO004,1492,pochissimi.,pochissimi,poco,DET,_,_,_,_
@@ -9218,7 +9218,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1548-2,TO004,1548,<musica>,musica,musica,NOUN,_,_,_,_
 1548-3,TO004,1548,di,di,di,ADP,_,_,_,_
 1548-4,TO004,1548,per,per,per,ADP,_,_,_,_
-1548-5,TO004,1548,sè,sè,sé,PRON,_,_,_,_
+1548-5,TO004,1548,sé,sé,sé,PRON,_,_,_,_
 1548-6,TO004,1548,è,è,essere,AUX,_,_,_,_
 1548-7,TO004,1548,un,un,uno,DET,_,_,_,_
 1548-8,TO004,1548,esempio,esempio,esempio,NOUN,_,_,_,_
@@ -9464,7 +9464,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1582-2,TO004,1582,"colore,",colore,colore,NOUN,_,_,_,_
 1583-0,TO004,1583,po:rta,porta,portare,VERB,_,_,_,_
 1583-1,TO004,1583,con,con,con,ADP,_,_,_,_
-1583-2,TO004,1583,"sè,",sè,sè,PRON,_,_,_,_
+1583-2,TO004,1583,"sé,",sé,sé,PRON,_,_,_,_
 1584-0,TO004,1584,<un,un,uno,DET,_,_,_,_
 1584-1,TO004,1584,carico,carico,carico,NOUN,_,_,_,_
 1584-2,TO004,1584,di>,di,di,ADP,_,_,_,_
@@ -9477,7 +9477,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1587-0,TO004,1587,<è,è,essere,AUX,_,_,_,_
 1587-1,TO004,1587,di,di,di,ADP,_,_,_,_
 1587-2,TO004,1587,per,per,per,ADP,_,_,_,_
-1587-3,TO004,1587,sè,sè,sé,PRON,_,_,_,_
+1587-3,TO004,1587,sé,sé,sé,PRON,_,_,_,_
 1587-4,TO004,1587,una,una,uno,PRON,_,_,_,_
 1587-5,TO004,1587,delle,delle,di+il,ADP+DET,_,_,_,_
 1587-5a,_,_,_,di,di,ADP,_,_,_,_
@@ -9602,7 +9602,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1608-3,TO004,1608,ferma,ferma,fermare,VERB,_,_,_,_
 1608-4,TO004,1608,su,su,su,ADP,_,_,_,_
 1608-5,TO004,1608,"significati,",significati,significato,NOUN,_,_,_,_
-1609-0,TO004,1609,espliciti.,espliciti,esplicito,VERB,_,_,_,_
+1609-0,TO004,1609,espliciti.,espliciti,esplicito,ADJ,_,_,_,_
 1610-0,TO004,1610,che,che,che,PRON,_,_,_,_
 1610-1,TO004,1610,"guarda,",guarda,guardare,VERB,_,_,_,_
 1611-0,TO004,1611,a,a,a,ADP,_,_,_,_
@@ -9679,7 +9679,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1621-2,TO004,1621,quali,quali,quale,PRON,_,_,_,_
 1622-0,TO004,1622,<porta>,porta,portare,VERB,_,_,_,_
 1622-1,TO004,1622,con,con,con,ADP,_,_,_,_
-1622-2,TO004,1622,"sè,",sè,sè,PRON,_,_,_,_
+1622-2,TO004,1622,"sé,",sé,sé,PRON,_,_,_,_
 1623-0,TO004,1623,dei,dei,di+il,ADP+DET,_,_,_,_
 1623-0a,_,_,_,di,di,ADP,_,_,_,_
 1623-0b,_,_,_,i,il,DET,_,_,_,_
@@ -10341,7 +10341,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1740-2,TO004,1740,una,una,uno,DET,_,_,_,_
 1740-3,TO004,1740,cosa,cosa,cosa,NOUN,_,_,_,_
 1740-4,TO004,1740,è,è,essere,AUX,_,_,_,_
-1740-5,TO004,1740,stampata,stampata,stampare,ADJ,_,_,_,_
+1740-5,TO004,1740,stampata,stampata,stampato,ADJ,_,_,_,_
 1740-6,TO004,1740,è,è,essere,AUX,_,_,_,_
 1740-7,TO004,1740,diverso,diverso,diverso,ADJ,_,_,_,_
 1740-8,TO004,1740,che,che,che,SCONJ,_,_,_,_
@@ -10514,11 +10514,11 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1765-3a,_,_,_,di,di,ADP,_,_,_,_
 1765-3b,_,_,_,il,il,DET,_,_,_,_
 1765-4,TO004,1765,testo,testo,testo,NOUN,_,_,_,_
-1765-5,TO004,1765,stampato,stampato,stampato,VERB,_,_,_,_
+1765-5,TO004,1765,stampato,stampato,stampare,VERB,_,_,_,_
 1765-6,TO004,1765,in,in,in,ADP,_,_,_,_
 1765-7,TO004,1765,bastoncini.,bastoncini,bastoncino,NOUN,_,_,_,_
 1766-0,TO004,1766,sono,sono,essere,AUX,_,_,_,_
-1766-1,TO004,1766,sciocchezze.,sciocchezze,sciocchezze,VERB,_,_,_,_
+1766-1,TO004,1766,sciocchezze.,sciocchezze,sciocchezza,NOUN,_,_,_,_
 1766-2,TO004,1766,il,il,il,DET,_,_,_,_
 1766-3,TO004,1766,punto,punto,punto,NOUN,_,_,_,_
 1766-4,TO004,1766,"è,",è,essere,AUX,_,_,_,_
@@ -10570,7 +10570,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1778-1,TO004,1778,pennarello,pennarello,pennarello,NOUN,_,_,_,_
 1778-2,TO004,1778,è,è,essere,AUX,_,_,_,_
 1778-3,TO004,1778,"qua,",qua,qua,ADV,_,_,_,_
-1779-0,???,1779,scusi,scusi,scusare,NOUN,_,_,_,_
+1779-0,???,1779,scusi,scusi,scusare,VERB,_,_,_,_
 1779-1,???,1779,"professore,",professore,professore,NOUN,_,_,_,_
 1780-0,TO004,1780,mi,mi,mi,PRON,_,_,_,_
 1780-1,TO004,1780,dica,dica,dire,VERB,_,_,_,_
