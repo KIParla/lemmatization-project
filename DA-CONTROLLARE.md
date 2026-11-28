@@ -19,7 +19,7 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 
 | # | Sezione | Quantità |
 |---|---|---|
-| 1 | Lemmi con probabile refuso o parola inesistente | 43 righe |
+| 1 | Lemmi con probabile refuso o parola inesistente | 12 righe |
 | 3 | VERB con un lemma che non è un infinito | 38 righe |
 | 4 | UPOS probabilmente sbagliato | 61 righe |
 | 5 | Punteggiatura rimasta in form o lemma | 13 righe |
@@ -27,7 +27,7 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 7 | Forma e span diversi per altre ragioni | 104 righe |
 | 9 | PROPN con lemma minuscolo | 5 righe |
 | 10 | Righe X da decidere | 112 righe |
-| 11 | Stessa forma e UPOS, lemmi diversi | 46 coppie |
+| 11 | Stessa forma e UPOS, lemmi diversi | 42 coppie |
 | 12 | Lemmi maiuscoli non PROPN | 3 coppie lemma+UPOS |
 | 14 | Fuori da `wip/` (moduli) | |
 
@@ -35,8 +35,8 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 
 | Gruppo | Contenuto | Quantità | Senza correzione |
 |---|---|---|---|
-| 1.5 | Casi segnati «controllare» | 15 | 15 |
-| 1.6 | Nomi, aggettivi e altre parole con lemma o UPOS sbagliato | 28 | 28 |
+| 1.5 | Casi segnati «controllare» | 8 | 8 |
+| 1.6 | Nomi, aggettivi e altre parole con lemma o UPOS sbagliato | 4 | 4 |
 | 3.1 | Participi e aggettivi verbali | 20 | 20 |
 | 3.7 | Probabili nomi | 11 | 11 |
 | 3.8 | Altro | 7 | 7 |
@@ -62,7 +62,7 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 10.6 | Parole italiane intere | 12 | 12 |
 | 10.7 | Frammenti e monosillabi | 26 | 26 |
 | 11.1 | Ambiguità probabilmente legittime | 15 | 15 |
-| 11.2 | Infinito contro forma flessa | 9 | 9 |
+| 11.2 | Infinito contro forma flessa | 5 | 5 |
 | 11.3 | Grafie, accenti e nomi propri | 14 | 14 |
 | 11.4 | Altro | 8 | 8 |
 | 12.3 | L2 | 2 | 2 |
@@ -72,63 +72,35 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 
 «controllare»: il lemma non è plausibile ma non so quale sia quello giusto. Se è indicata anche la forma, controlla la trascrizione.
 
-### 1.5 Casi segnati «controllare» (15 righe)
+### 1.5 Casi segnati «controllare» (8 righe)
 
 Qui non c’è una proposta: vanno guardati uno per uno.
 
 **Correzione di gruppo:**
 
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| PBC007 858-4 | 1 | `apè` | `apere` | VERB | controllare |  | c' erano anche questi [[apè]] |
-| TOA3006 136-17, 141-43 | 2 | `isa` | `iso` | ADJ | controllare |  | ha più possibilità di entrare a perché [[isa]] ha un curriculum buo~ cioè ha fatto |
-| BOA3001 464-2 | 1 | `lina` | `linare` | VERB | controllare |  | allora aspe~ [[lina]] perdonami però vabbè giusto per farci due |
-| BOA3001 1419-2 | 1 | `merto` | `mrire` | VERB | controllare |  | che è [[merto]] l' anno sc~ |
-| KPC004 760-2 | 1 | `na` | `nare` | VERB | controllare |  | ((canta)) tu [[na]] nare il cielo inglese |
-| BOA3001 613-0 | 1 | `onde` | `ondere` | VERB | controllare |  | [[onde]] evitare problemi (.) che se lei lo |
-| BOA3001 1564-10 | 1 | `pe` | `po` | ADJ | controllare |  | un è che uno va a giro [[pe]] i paese senza maglia |
-| BOA3001 1643-2 | 1 | `pe` | `pa` | NOUN | controllare |  | qualcuno muore [[pe]] fo~ |
-| BOA3001 792-19a | 1 | `pir` | `pire` | VERB | controllare |  | non so di animali fantastici sembravamo due [[pirla]] |
-| BOD1003 795-10 | 1 | `quarantadrammi` | `quarantadrammo` | NOUN | controllare divisione |  | a bologna ci son stati più di [[quarantadrammi]] c' è stato il record (.) però |
-| BOA3010 523-1, 523-6 | 2 | `re` | `are` | VERB | controllare |  | you' [[re]] both smart cioè you' re both smart |
-| PBC007 717-2 | 1 | `recortai` | `recorte` | VERB | controllare |  | della guerra [[recortai]] raccontai dei bombardamenti |
-| TOA3006 86-13 | 1 | `totto` | `turre` | VERB | controllare |  | perché io avevo preso (.) ven~ (.) [[totto]] di una parte ventotto (.) e diciotto |
+| Occorrenze (conversazione token_id) | N   | Forma            | Lemma            | UPOS | Motivo o proposta     | Correzione | Contesto (primo caso)                                                              |
+| ----------------------------------- | --- | ---------------- | ---------------- | ---- | --------------------- | ---------- | ---------------------------------------------------------------------------------- |
+| PBC007 858-4                        | 1   | `apè`            | `apere`          | VERB | controllare           |            | c' erano anche questi [[apè]]                                                      |
+| BOA3001 1419-2                      | 1   | `merto`          | `mrire`          | VERB | controllare           |            | che è [[merto]] l' anno sc~                                                        |
+| KPC004 760-2                        | 1   | `na`             | `nare`           | VERB | controllare           |            | ((canta)) tu [[na]] nare il cielo inglese                                          |
+| BOA3001 1564-10                     | 1   | `pe`             | `po`             | ADJ  | controllare           |            | un è che uno va a giro [[pe]] i paese senza maglia                                 |
+| BOA3001 1643-2                      | 1   | `pe`             | `pa`             | NOUN | controllare           |            | qualcuno muore [[pe]] fo~                                                          |
+| BOD1003 795-10                      | 1   | `quarantadrammi` | `quarantadrammo` | NOUN | controllare divisione |            | a bologna ci son stati più di [[quarantadrammi]] c' è stato il record (.) però     |
+| PBC007 717-2                        | 1   | `recortai`       | `recorte`        | VERB | controllare           |            | della guerra [[recortai]] raccontai dei bombardamenti                              |
+| TOA3006 86-13                       | 1   | `totto`          | `turre`          | VERB | controllare           |            | perché io avevo preso (.) ven~ (.) [[totto]] di una parte ventotto (.) e diciotto  |
 
-### 1.6 Nomi, aggettivi e altre parole con lemma o UPOS sbagliato (28 righe)
+### 1.6 Nomi, aggettivi e altre parole con lemma o UPOS sbagliato (4 righe)
 
 Suggerimento: seguire la colonna «Motivo o proposta».
 
 **Correzione di gruppo:**
 
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOA3001 1589-1 | 1 | `boni` | `bone` | NOUN | buono |  | mh [[boni]] ((ride)) |
-| BOD1005 746-0 | 1 | `enne` | `enere` | VERB | enne / NOUN |  | [[enne]] e o |
-| BOA3015 256-2 | 1 | `estate` | `estato` | ADJ | estate / NOUN |  | e quest' [[estate]] ehm quest' estate m~ lui ha conosciuto |
-| PBC007 1271-2 | 1 | `fotografi` | `fotografio` | ADJ | fotografo |  | anche pittori [[fotografi]] |
-| BOA3001 368-6 | 1 | `gia` | `giare` | VERB | già / ADV |  | intanto ha trentacinque anni (.) che [[gia]] lì |
-| TOD1008 1939-0 | 1 | `giustapposte` | `giustapposta` | ADJ | giustapposto |  | [[giustapposte]] |
-| KPN014 181-1 | 1 | `liscissimi` | `lisci` | ADJ | liscio |  | sono [[liscissimi]] |
-| TOD1005 1378-6 | 1 | `muta` | `mere` | VERB | muto / ADJ |  | e anche se la carta è [[muta]] voi sapete tutti che paesi sono quei |
-| BOA3001 224-0 | 1 | `ndo` | `re` | VERB | dove / ADV |  | [[ndo]] sei (.) via |
-| BOA3001 926-0 | 1 | `ohi` | `oo` | NOUN | ohi / INTJ |  | [[ohi]] jesus |
-| BOA3001 1564-1 | 1 | `ohi` | `oo` | ADJ | ohi / INTJ |  | però [[ohi]] xxxx un è che uno va a |
-| PBC007 875-12 | 1 | `poveretto` | `povereggere` | VERB | poveretto / NOUN o ADJ |  | e mi ricordo anche mio padre che [[poveretto]] alla sera |
-| TOA3006 221-2 | 1 | `poveretto` | `poverettere` | VERB | poveretto / NOUN o ADJ |  | che io [[poveretto]] lui mi sta sempre a sentire che |
-| TOA3006 354-0 | 1 | `presuntuosetti` | `presuntuosettere` | VERB | presuntuosetto / ADJ |  | [[presuntuosetti]] eh eh |
-| TOA3006 133-3 | 1 | `queste` | `quedere` | VERB | questo / PRON |  | e quindi sono [[queste]] le cose da fare |
-| BOD1011 69-2 | 1 | `ragazzi` | `ragazzare` | VERB | ragazzo / NOUN |  | le valigie [[ragazzi]] mettetele più in qua perché lì proprio |
-| BOD2009 410-14 | 1 | `rapporto` | `rapporgere` | VERB | rapporto / NOUN |  | il primo anno abbiamo smesso di averci [[rapporto]] con lui |
-| TOA3006 272-15 | 1 | `regà` | `rege` | VERB | ragazzo / NOUN |  | perché gli i giovani se ne vanno [[regà]] io non voglio andarmene |
-| BOA3001 1004-3 | 1 | `scalinata` | `scalinare` | NOUN | scalinata |  | c' è una [[scalinata]] |
-| BOA3001 382-5 | 1 | `sissima` | `so` | ADJ | sì / INTJ |  | però io ero innamorata per~ [[sissima]] di lui |
-| BOA1009 118-7 | 1 | `sordi` | `sorde` | ADJ | sordo |  | ho un amico che ha i genitori [[sordi]] e lui è udente per cui posso |
-| BOA1009 152-20 | 1 | `sordi` | `sordare` | VERB | sordo / ADJ o NOUN |  | di lingua dei segni di insegnanti sia [[sordi]] che udenti |
-| TOA3008 277-9 | 1 | `stronzissime` | `stronze` | ADJ | stronzo |  | si sono cominciate a fare delle domande [[stronzissime]] |
-| BOA3001 1102-2 | 1 | `stupendo` | `stupere` | VERB | stupendo / ADJ |  | cioè è [[stupendo]] xxx |
-| TOA3008 1470-3, 1474-0 | 2 | `sui` | `suus` | ADJ | sui (latino: sui generis?) |  | va bene molto [[sui]] generis |
-| BOD1005 593-7 | 1 | `vuoto` | `vuore` | VERB | vuoto / ADJ |  | supponiamo che l' insieme delta uno sia [[vuoto]] a noi ci interessa l' aspetto concettuale |
-| TOA3010 322-6 | 1 | `wifi` | `wifo` | NOUN | wifi |  | ho difficoltà ogni volta agganciarmi al [[wifi]] del dell' uni |
+| Occorrenze (conversazione token_id) | N   | Forma            | Lemma              | UPOS | Motivo o proposta          | Correzione | Contesto (primo caso)                                                                       |
+| ----------------------------------- | --- | ---------------- | ------------------ | ---- | -------------------------- | ---------- | ------------------------------------------------------------------------------------------- |
+| BOA3001 1589-1                      | 1   | `boni`           | `bone`             | NOUN | buono                      |            | mh [[boni]] ((ride))                                                                        |
+| BOA3001 224-0                       | 1   | `ndo`            | `re`               | VERB | dove / ADV                 |            | [[ndo]] sei (.) via                                                                         |
+| TOA3006 272-15                      | 1   | `regà`           | `rege`             | VERB | ragazzo / NOUN             |            | perché gli i giovani se ne vanno [[regà]] io non voglio andarmene                           |
+| BOA3001 382-5                       | 1   | `sissima`        | `so`               | ADJ  | sì / INTJ                  |            | però io ero innamorata per~ [[sissima]] di lui                                              |
 
 ## 3. VERB con un lemma che non è un infinito
 
@@ -280,30 +252,6 @@ Da guardare uno per uno.
 | BOA3021 1533-15 | 1 | `tipo` | `tipo` | SCONJ | NOUN o ADV |  | (.) perché di solito la gente legge [[tipo]] le prime tre quattro lettere x |
 | TOA3006 79-9 | 1 | `tipo` | `tipo` | DET | NOUN o ADV |  | poi mi dà fastidio perché io ho [[tipo]] tipo sei sette trenta di cui tipo |
 
-## 5. Punteggiatura rimasta in form o lemma
-
-### 5.1 Punteggiatura da togliere (13 righe)
-
-Suggerimento: togliere la punteggiatura in tutto il gruppo.
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOD2005 589-1 | 1 | `arancioni,,` | `arancione` | ADJ | togliere la punteggiatura |  | sono [[arancioni,,]] |
-| TOA3008 1281-0 | 1 | `bourdieu..` | `Bourdieu` | PROPN | togliere la punteggiatura |  | [[bourdieu..]] |
-| BOD2005 642-0 | 1 | `capi?'` | `capire` | VERB | togliere la punteggiatura |  | [[capi?']] |
-| BOD1011 1448-2 | 1 | `culturali,` | `culturale` | ADJ | togliere la punteggiatura |  | sono pratiche [[culturali,]] di determinati popoli |
-| BOD2007 489-7 | 1 | `era::` | `essere` | AUX | togliere la punteggiatura |  | cioè siamo arrivati lì che la spiaggia [[era::]] cioè non c' era ancora troppa gente |
-| BOD2005 282-15 | 1 | `faccia,,` | `faccia` | NOUN | togliere la punteggiatura |  | senza manco senza manco il sorriso in [[faccia,,]] |
-| BOD2005 99-0 | 1 | `mado':` | `Madonna` | PROPN | togliere la punteggiatura |  | [[mado':]] per me era bellissimo |
-| KPC001 536-12 | 1 | `mado'::` | `Madonna` | PROPN | togliere la punteggiatura |  | l' ha passato okay (.) ma venerdì [[mado'::]] |
-| TOA3008 1998-0 | 1 | `papà.,` | `papà` | NOUN | togliere la punteggiatura |  | [[papà.,]] |
-| TOD1002 811-18 | 1 | `ro:ck,,` | `rock` | NOUN | togliere la punteggiatura |  | è un professore che parla di di [[ro:ck,,]] |
-| TOA3008 1315-1 | 1 | `saint-exupéry.` | `Saint-Exupéry` | PROPN | togliere la punteggiatura |  | de [[saint-exupéry.]] |
-| TOA3008 1313-1 | 1 | `saint~exupéry.` | `Saint-Exupéry` | PROPN | togliere la punteggiatura |  | de [[saint~exupéry.]] |
-| TOD1005 1299-2 | 1 | `un.,` | `uno` | DET | togliere la punteggiatura |  | facciamo (.) [[un.,]] |
-
 ## 6. Forma completata rispetto allo span
 
 La convenzione è che `form` conserva la forma pronunciata. Alcuni casi possono essere refusi dello span, da lasciare.
@@ -369,18 +317,6 @@ La convenzione è che `form` conserva la forma pronunciata. Alcuni casi possono 
 ## 7. Forma e span diversi per altre ragioni
 
 Molti sono refusi della trascrizione corretti in `form` (`OK`). Controlla quelli in cui le due parole sono diverse: possono essere errori di allineamento.
-
-### 7.1 Segmenti «x» (5 righe)
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOA3017 766-6 | 1 | `co~` | `x` | X | span: (c[osa) |  | celiaci eh ma oh eh oh [[co~]] fai |
-| BOA3017 798-3 | 1 | `c~` | `x` | X | span: ci)] |  | ah direi che [[c~]] ce stamo pure a trattene' troppo secondo |
-| BOD2009 189-4 | 1 | `x` | `x` | X | span: ca[xx] |  | ho portato via la [[x]] |
-| TOD1016 26-4 | 1 | `x` | `x` | X | span: xxxxare |  | sì mi ha detto [[x]] mh mh mh |
-| TOD1016 27-5 | 1 | `x` | `x` | X | span: xxxxxare |  | sì sì però è vero [[x]] |
 
 ### 7.3 Forme ridotte o regionali, con span tra parentesi (11 righe)
 
@@ -509,15 +445,6 @@ Selezione automatica per somiglianza. Suggerimento: `OK`, dopo una scorsa (posso
 
 Sembrano parti di nomi propri.
 
-### 9.1 Parti di nomi propri (5 righe)
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| TOD1005bis 451-6 | 1 | `al-kitāb` | `al-Kitāb` | PROPN | PROPN con lemma minuscolo |  | quello che si chiama solo [[al-kitāb]] |
-| BOA1017 149-3; KPC008 674-1, 677-2 | 3 | `de` | `de` | PROPN | PROPN con lemma minuscolo |  | classici cuore di [[de]] amicis eccetera |
-| BOD1011 1574-3 | 1 | `the` | `the` | PROPN | PROPN con lemma minuscolo |  | c' era save [[the]] children |
 
 ## 10. Righe X da decidere
 
@@ -539,17 +466,6 @@ Suggerimento: `OK`.
 | KPC008 114-16 | 1 | `sumak` | `sumak` | X | Language=que |  | è anche un che si traduce anche [[sumak]] kau kausay i~ in quechua |
 | TOD1005bis 114-3 | 1 | `yurid` | `yurid` | X | Language=ara |  | del verbo 'aarada [[yurid]] |
 | TOD1005bis 995-3 | 1 | `ḥā` | `ḥā` | X | Language=ara |  | credo (.) con [[ḥā]] |
-
-### 10.2 Parole o pezzi mascherati con «xx» (5 righe)
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOD1005 774-4 | 1 | `axx` | `axx` | X | X con lemma diverso da x |  | eh per esempio l' [[axx]] seguente |
-| TOA3008 960-1, 961-1 | 2 | `xxcci` | `xxccio` | X | X con lemma diverso da x |  | il [[xxcci]] il xx |
-| TOA3008 714-6 | 1 | `xxismi` | `xxismo` | X | X con lemma diverso da x |  | che i giovani si abbandonano ai [[xxismi]] |
-| BOD1005 114-22 | 1 | `xxxnari` | `xxxnari` | X | X con lemma diverso da x |  | allora noi abbiamo bisogno veramente di due [[xxxnari]] |
 
 ### 10.3 Lettere singole (25 righe)
 
@@ -687,7 +603,7 @@ Lemmi diversi che possono essere entrambi giusti. Suggerimento: `OK`, controllan
 | `paghi` | NOUN | `paga` 1, `pago` 1 | BOA3021 1480-3: mi sa però [[paghi]] di meno anche tipo se lo |  |
 | `puntine` | NOUN | `puntina` 1, `puntino` 1 | BOD1001 1270-11: abissinia e l' appizzò con le [[puntine]] da disegno supra la porta della |  |
 
-### 11.2 Infinito contro forma flessa (9 coppie)
+### 11.2 Infinito contro forma flessa (5 coppie)
 
 Si sovrappongono alla sezione 3.
 
@@ -700,10 +616,6 @@ Si sovrappongono alla sezione 3.
 | `spinto` | VERB | `spingere` 2, `spinto` 1 | BOA3021 1022-28: tocca come a dire mi ha [[spinto]] lui x tipo |  |
 | `stampato` | VERB | `stampare` 2, `stampato` 1 | TOD1002 1765-5: è più vecchio del testo [[stampato]] in bastoncini |  |
 | `attraversato` | VERB | `attraversare` 1, `attraversato` 1 | PBC007 1013-4: dopo sono arrivati hanno [[attraversato]] il fiume il ponte era stato |  |
-| `muta` | VERB | `mere` 1, `mutare` 1 | BOD1005 858-2: ma si [[muta]] nel suo xx mentre la conseguente |  |
-| `poveretto` | VERB | `povereggere` 1, `poverettere` 1 | TOA3006 221-2: che io [[poveretto]] lui mi sta sempre a sentire |  |
-| `ragazzi` | VERB | `ragazzare` 1, `ragazzo` 1 | BOD1011 1390-4: è questa la differenza [[ragazzi]] |  |
-| `scalinata` | NOUN | `scalinare` 1, `scalinata` 1 | BOA3001 1006-9: lo lancia (.) s~ giù dalla [[scalinata]] |  |
 
 ### 11.3 Grafie, accenti e nomi propri (14 coppie)
 
@@ -745,14 +657,6 @@ Da uniformare a una sola grafia.
 
 ## 12. Lemmi maiuscoli non PROPN
 
-### 12.3 L2 (2 coppie)
-
-**Correzione di gruppo:**
-
-| Lemma | UPOS | Righe | Conversazioni | Correzione |
-|---|---|---|---|---|
-| `L2` | NOUN | 19 | BOA1001, BOA1002, BOA1003, BOA1004, BOA1005, BOA1007, BOA1009, BOA1012 |  |
-| `L2` | ADJ | 17 | BOA1001 |  |
 
 ### 12.4 `English` come nome (1 coppia)
 

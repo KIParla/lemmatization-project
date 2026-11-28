@@ -1968,7 +1968,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 368-3,BO003,368,anni.,anni,anno,NOUN,_,_,_,_
 368-4,BO003,368,(.),(.),PAUSE,NVB,_,_,_,_
 368-5,BO003,368,che,che,che,PRON,_,_,_,_
-368-6,BO003,368,gia,gia,giare,VERB,_,_,_,_
+368-6,BO003,368,gia,gia,già,ADV,_,_,_,_
 368-7,BO003,368,lì,lì,lì,ADV,_,_,_,_
 369-0,BO002,369,e,e,e,CCONJ,_,_,_,_
 369-1,BO002,369,tua,tua,tuo,ADJ,_,_,_,_
@@ -2623,7 +2623,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 463-0,BO002,463,((ride)),((ride)),NVB,NVB,_,_,_,_
 464-0,BO003,464,allora,allora,allora,ADV,_,_,_,_
 464-1,BO003,464,aspe~,aspe~,x,X,_,_,_,_
-464-2,BO003,464,"lina,",lina,linare,VERB,_,_,_,_
+464-2,BO003,464,"lina,",lina,Lina,PROPN,_,_,_,_
 464-3,BO003,464,perdo:nami.,perdonami,perdonare+mi,VERB+PRON,_,_,_,_
 464-3a,_,_,_,perdona,perdonare,VERB,_,_,_,_
 464-3b,_,_,_,mi,mi,PRON,_,_,_,_
@@ -3597,7 +3597,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 612-2,BO003,612,sì,sì,sì,ADV,_,_,_,_
 612-3,BO003,612,sì,sì,sì,ADV,_,_,_,_
 612-4,BO003,612,sì],sì,sì,ADV,_,_,_,_
-613-0,BO003,613,onde,onde,ondere,VERB,_,_,_,_
+613-0,BO003,613,onde,onde,onde,ADP,_,_,_,_
 613-1,BO003,613,evitare,evitare,evitare,VERB,_,_,_,_
 613-2,BO003,613,"problemi,",problemi,problema,NOUN,_,_,_,_
 613-3,BO003,613,(.),(.),PAUSE,NVB,_,_,_,_
@@ -4704,9 +4704,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 792-16,BO003,792,"fantastici,",fantastici,fantastico,ADJ,_,_,_,_
 792-17,BO003,792,sembravamo,sembravamo,sembrare,VERB,_,_,_,_
 792-18,BO003,792,due,due,due,NUM,_,_,_,_
-792-19,BO003,792,pirla,pirla,pire+la,VERB+PRON,_,_,_,_
-792-19a,_,_,_,pir,pire,VERB,_,_,_,_
-792-19b,_,_,_,la,la,PRON,_,_,_,_
+792-19,BO003,792,pirla,pirla,pirla,NOUN,_,_,_,_
 793-0,BO002,793,((ride)),((ride)),NVB,NVB,_,_,_,_
 794-0,BO002,794,esa~,esa~,x,X,_,_,_,_
 795-0,BO002,795,due,due,due,NUM,_,_,_,_
@@ -5577,7 +5575,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 925-1,BO003,925,meglio,meglio,meglio,ADV,_,_,_,_
 925-2,BO003,925,terra,terra,terra,NOUN,_,_,_,_
 925-3,BO003,925,terra,terra,terra,NOUN,_,_,_,_
-926-0,BO002,926,ohi,ohi,oo,NOUN,_,_,_,_
+926-0,BO002,926,ohi,ohi,ohi,INTJ,_,_,_,_
 926-1,BO002,926,je[sus],jesus,jesus,NOUN,_,_,_,_
 927-0,BO003,927,[ma]donna,madonna,Madonna,PROPN,_,_,_,_
 927-1,BO003,927,che,che,che,SCONJ,_,_,_,_
@@ -5965,7 +5963,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1004-0,BO002,1004,c',c',ci,PRON,_,_,_,SpaceAfter=No
 1004-1,BO002,1004,è,è,essere,VERB,_,_,_,_
 1004-2,BO002,1004,una,una,uno,DET,_,_,_,_
-1004-3,BO002,1004,"scalinata,",scalinata,scalinare,NOUN,_,_,_,_
+1004-3,BO002,1004,"scalinata,",scalinata,scalinata,NOUN,_,_,_,_
 1005-0,BO003,1005,"sì,",sì,sì,ADV,_,_,_,_
 1006-0,BO002,1006,col,col,con+il,ADP+DET,_,_,_,_
 1006-0a,_,_,_,con,con,ADP,_,_,_,_
@@ -6571,7 +6569,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1101-1,BO003,1101,mh:,mh,mh,INTJ,_,_,_,_
 1102-0,BO002,1102,cioè,cioè,cioè,CCONJ,_,_,_,_
 1102-1,BO002,1102,è,è,essere,AUX,_,_,_,_
-1102-2,BO002,1102,stupe:::ndo,stupendo,stupere,VERB,_,_,_,_
+1102-2,BO002,1102,stupe:::ndo,stupendo,stupendo,ADJ,_,_,_,_
 1102-3,BO002,1102,[xxx],xxx,x,X,_,_,_,_
 1103-0,BO003,1103,[sì],sì,sì,ADV,_,_,_,_
 1103-1,BO003,1103,lui,lui,lui,PRON,_,_,_,_
@@ -9385,7 +9383,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1562-0,BO003,1562,((ride)),((ride)),NVB,NVB,_,_,_,_
 1563-0,BO003,1563,((ride)),((ride)),NVB,NVB,_,_,_,_
 1564-0,BO002,1564,>però<.,però,però,ADV,_,_,_,_
-1564-1,BO002,1564,>ohi<.,ohi,oo,ADJ,_,_,_,_
+1564-1,BO002,1564,>ohi<.,ohi,ohi,INTJ,_,_,_,_
 1564-2,BO002,1564,[xxxx],xxxx,x,X,_,_,_,_
 1564-3,BO002,1564,un,un,uno,DET,_,_,_,_
 1564-4,BO002,1564,è,è,essere,VERB,_,_,_,_
