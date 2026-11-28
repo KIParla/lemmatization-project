@@ -53,7 +53,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 6-0,BO037,6,"[però],",però,però,ADV,_,_,_,_
 7-0,BO037,7,[italiano,italiano,italiano,ADJ,_,_,_,_
 7-1,BO037,7,p]er,per,per,ADP,_,_,_,_
-7-2,BO037,7,stranie[ri].,stranieri,straniere,NOUN,_,_,_,_
+7-2,BO037,7,stranie[ri].,stranieri,straniero,NOUN,_,_,_,_
 8-0,BO026,8,[a]h.,ah,ah,INTJ,_,_,_,_
 9-0,BO037,9,però:,però,però,ADV,_,_,_,_
 9-1,BO037,9,avevo,avevo,avere,AUX,_,_,_,_
@@ -166,7 +166,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 20-3,BO026,20,non,non,non,ADV,_,_,_,_
 20-4,BO026,20,sono,sono,essere,AUX,_,_,_,_
 20-5,BO026,20,una,una,uno,DET,_,_,_,_
-20-6,BO026,20,esperta,esperta,esperta,NOUN,_,_,_,_
+20-6,BO026,20,esperta,esperta,esperto,NOUN,_,_,_,_
 20-7,BO026,20,dell[a,della,di+il,ADP+DET,_,_,_,_
 20-7a,_,_,_,di,di,ADP,_,_,_,_
 20-7b,_,_,_,la,il,DET,_,_,_,_
@@ -240,7 +240,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 29-2,BO037,29,lei,lei,lei,PRON,_,_,_,_
 29-3,BO037,29,ha,ha,avere,AUX,_,_,_,_
 29-4,BO037,29,già,già,già,ADV,_,_,_,_
-29-5,BO037,29,seguito,seguito,seguere,VERB,_,_,_,_
+29-5,BO037,29,seguito,seguito,seguire,VERB,_,_,_,_
 29-6,BO037,29,tesi,tesi,tesi,NOUN,_,_,_,_
 29-7,BO037,29,di,di,di,ADP,_,_,_,_
 29-8,BO037,29,questo,questo,questo,DET,_,_,_,_
@@ -391,7 +391,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 48-8,BO037,48,professoressa,professoressa,professoressa,NOUN,_,_,_,_
 48-9,BO037,48,verdi,verdi,Verdi,PROPN,_,_,_,_
 48-10,BO037,48,(.),(.),PAUSE,NVB,_,_,_,_
-48-11,BO037,48,sia,sia,essere,CCONJ,_,_,_,_
+48-11,BO037,48,sia,sia,sia,CCONJ,_,_,_,_
 48-12,BO037,48,la,la,il,DET,_,_,_,_
 48-13,BO037,48,mia,mia,mio,ADJ,_,_,_,_
 48-14,BO037,48,scuola,scuola,scuola,NOUN,_,_,_,_
@@ -613,7 +613,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 76-0,BO026,76,[lei,lei,lei,PRON,_,_,_,_
 76-1,BO026,76,con]osce,conosce,conoscere,VERB,_,_,_,_
 76-2,BO026,76,lei,lei,lei,PRON,_,_,_,_
-76-3,BO026,76,co,co,co,X,_,_,_,_
+76-3,BO026,76,co~,co~,x,X,_,_,_,_
 76-4,BO026,76,conosce,conosce,conoscere,VERB,_,_,_,_
 76-5,BO026,76,questa,questa,questo,DET,_,_,_,_
 76-6,BO026,76,scuola,scuola,scuola,NOUN,_,_,_,_
@@ -828,7 +828,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 99-2,BO037,99,>udenti,udenti,udente,ADJ,_,_,_,_
 99-3,BO037,99,figli,figli,figlio,NOUN,_,_,_,_
 99-4,BO037,99,di,di,di,ADP,_,_,_,_
-99-5,BO037,99,sordi<,sordi,sordio,NOUN,_,_,_,_
+99-5,BO037,99,sordi<,sordi,sordo,NOUN,_,_,_,_
 99-6,BO037,99,che,che,che,PRON,_,_,_,_
 99-7,BO037,99,fanno,fanno,fare,VERB,_,_,_,_
 99-8,BO037,99,da,da,da,ADP,_,_,_,_
@@ -848,7 +848,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 101-0,BO026,101,[i:l,il,il,DET,_,_,_,_
 101-1,BO026,101,servi]zio,servizio,servizio,NOUN,_,_,_,_
 101-2,BO026,101,dis~,dis~,x,X,_,_,_,_
-101-3,BO026,101,studenti,studenti,studento,NOUN,_,_,_,_
+101-3,BO026,101,studenti,studenti,studente,NOUN,_,_,_,_
 101-4,BO026,101,disabili,disabili,disabile,ADJ,_,_,_,_
 101-5,BO026,101,e::,e,e,CCONJ,_,_,_,_
 101-6,BO026,101,la:,la,il,DET,_,_,_,_
@@ -875,7 +875,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 104-11,BO026,104,io,io,io,PRON,_,_,_,_
 104-12,BO026,104,nella,nella,in+il,ADP+DET,_,_,_,_
 104-12a,_,_,_,in,in,ADP,_,_,_,_
-104-12b,_,_,_,il,il,DET,_,_,_,_
+104-12b,_,_,_,la,il,DET,_,_,_,_
 104-13,BO026,104,gruppo,gruppo,gruppo,NOUN,_,_,_,_
 104-14,BO026,104,di,di,di,ADP,_,_,_,_
 104-15,BO026,104,ricerca,ricerca,ricerca,NOUN,_,_,_,_
@@ -896,7 +896,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 106-0a,_,_,_,su,su,ADP,_,_,_,_
 106-0b,_,_,_,la,il,DET,_,_,_,_
 106-1,BO037,106,"sordità,°",sordità,sordità,NOUN,_,_,_,_
-107-0,BO037,107,sulla,sulla,su+il,ADP+DET,_,_,_,_
+107-0,BO026,107,sulla,sulla,su+il,ADP+DET,_,_,_,_
 107-0a,_,_,_,su,su,ADP,_,_,_,_
 107-0b,_,_,_,la,il,DET,_,_,_,_
 107-1,BO026,107,verifica,verifica,verifica,NOUN,_,_,_,_
@@ -929,7 +929,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 109-12,BO026,109,eh,eh,eh,INTJ,_,_,_,_
 109-13,BO026,109,il,il,il,DET,_,_,_,_
 109-14,BO026,109,servizio,servizio,servizio,NOUN,_,_,_,_
-109-15,BO026,109,studenti,studenti,studento,NOUN,_,_,_,_
+109-15,BO026,109,studenti,studenti,studente,NOUN,_,_,_,_
 109-16,BO026,109,disa[bili].,disabili,disabile,ADJ,_,_,_,_
 110-0,BO037,110,[mh,mh,mh,INTJ,_,_,_,_
 110-1,BO037,110,m]h.,mh,mh,INTJ,_,_,_,_
@@ -997,7 +997,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 118-4,BO037,118,ha,ha,avere,VERB,_,_,_,_
 118-5,BO037,118,i,i,il,DET,_,_,_,_
 118-6,BO037,118,genitori,genitori,genitore,NOUN,_,_,_,_
-118-7,BO037,118,sordi,sordi,sorde,ADJ,_,_,_,_
+118-7,BO037,118,sordi,sordi,sordo,ADJ,_,_,_,_
 118-8,BO037,118,e,e,e,CCONJ,_,_,_,_
 118-9,BO037,118,lui,lui,lui,PRON,_,_,_,_
 118-10,BO037,118,è,è,essere,AUX,_,_,_,_
@@ -1054,7 +1054,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 123-4,BO026,123,nome]?,nome,nome,NOUN,_,_,_,_
 124-0,BO037,124,marina,marina,Marina,PROPN,_,_,_,_
 124-1,BO037,124,gialli.,gialli,Gialli,PROPN,_,_,_,_
-125-0,BO026,125,aspetti,aspetti,aspettere,VERB,_,_,_,_
+125-0,BO026,125,aspetti,aspetti,aspettare,VERB,_,_,_,_
 125-1,BO026,125,(.),(.),PAUSE,NVB,_,_,_,_
 125-2,BO026,125,marina?,marina,Marina,PROPN,_,_,_,_
 126-0,BO037,126,gialli,gialli,Gialli,PROPN,_,_,_,_
@@ -1078,16 +1078,16 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 130-4,BO026,130,"duemiladiciotto,",duemiladiciotto,duemiladiciotto,NUM,_,_,_,_
 131-0,BO037,131,sì.,sì,sì,ADV,_,_,_,_
 132-0,BO026,132,come,come,come,ADP,_,_,_,_
-132-1,BO026,132,data::=,data,dato,NOUN,_,_,_,_
+132-1,BO026,132,data::=,data,data,NOUN,_,_,_,_
 132-2,BO026,132,eh,eh,eh,INTJ,_,_,_,_
 132-3,BO026,132,ipotizzata,ipotizzata,ipotizzare,VERB,_,_,_,_
 132-4,BO026,132,o,o,o,CCONJ,_,_,_,_
 132-5,BO026,132,come:,come,come,ADP,_,_,_,_
 133-0,BO026,133,data,data,dare,VERB,_,_,_,_
-133-1,BO026,133,"ulti[ma],",ultima,ultima,ADJ,_,_,_,_
+133-1,BO026,133,"ulti[ma],",ultima,ultimo,ADJ,_,_,_,_
 134-0,BO037,134,[no,no,no,ADV,_,_,_,_
 134-1,BO037,134,da]ta,data,dare,VERB,_,_,_,_
-134-2,BO037,134,unica,unica,unica,ADJ,_,_,_,_
+134-2,BO037,134,unica,unica,unico,ADJ,_,_,_,_
 134-3,BO037,134,anche,anche,anche,ADV,_,_,_,_
 134-4,BO037,134,perché,perché,perché,SCONJ,_,_,_,_
 134-5,BO037,134,è,è,essere,AUX,_,_,_,_
@@ -1294,7 +1294,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 152-17,BO037,152,di,di,di,ADP,_,_,_,_
 152-18,BO037,152,insegnanti:,insegnanti,insegnante,NOUN,_,_,_,_
 152-19,BO037,152,sia,sia,sia,CCONJ,_,_,_,_
-152-20,BO037,152,sordi,sordi,sordare,VERB,_,_,_,_
+152-20,BO037,152,sordi,sordi,sordo,ADJ,_,_,_,_
 152-21,BO037,152,c[he,che,che,CCONJ,_,_,_,_
 152-22,BO037,152,udenti].,udenti,udente,ADJ,_,_,_,_
 153-0,BO026,153,[certo].,certo,certo,ADJ,_,_,_,_
@@ -1330,11 +1330,11 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 156-3,BO037,156,mettermi,mettermi,mettere+mi,VERB+PRON,_,_,_,_
 156-3a,_,_,_,metter,mettere,VERB,_,_,_,_
 156-3b,_,_,_,mi,mi,PRON,_,_,_,_
-156-5,BO037,156,in],in,in,ADP,_,_,_,_
-156-6,BO037,156,co:ntatto,contatto,contatto,NOUN,_,_,_,_
-156-7,BO037,156,sia,sia,sia,CCONJ,_,_,_,_
-156-8,BO037,156,con,con,con,ADP,_,_,_,_
-156-9,BO037,156,il,il,il,DET,_,_,_,_
+156-30,BO037,156,in],in,in,ADP,_,_,_,_
+156-4,BO037,156,co:ntatto,contatto,contatto,NOUN,_,_,_,_
+156-5,BO037,156,sia,sia,sia,CCONJ,_,_,_,_
+156-6,BO037,156,con,con,con,ADP,_,_,_,_
+156-7,BO037,156,il,il,il,DET,_,_,_,_
 156-10,BO037,156,cienneerre,cienneerre,CNR,NOUN,NormForm=cnr,_,_,_
 156-11,BO037,156,che,che,che,CCONJ,_,_,_,_
 156-12,BO037,156,con,con,con,ADP,_,_,_,_
@@ -1354,7 +1354,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 156-26,BO037,156,purtroppo,purtroppo,purtroppo,ADV,_,_,_,_
 156-27,BO037,156,sono,sono,essere,AUX,_,_,_,_
 156-28,BO037,156,un,un,uno,DET,_,_,_,_
-156-29,BO037,156,po',po',po',ADV,_,_,_,_
+156-29,BO037,156,po',po',poco,ADV,_,_,_,_
 158-0,BO037,158,così,così,così,ADV,_,_,_,_
 158-1,BO037,158,e::hm,ehm,ehm,INTJ,_,_,_,_
 159-0,BO026,159,quindi,quindi,quindi,ADV,_,_,_,_
@@ -1461,7 +1461,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 172-16,BO026,172,glie[lo,glielo,gli+lo,PRON+PRON,_,_,_,_
 172-16a,_,_,_,glie,gli,PRON,_,_,_,_
 172-16b,_,_,_,lo,lo,PRON,_,_,_,_
-172-17,BO026,172,mando].,mando,mare,VERB,_,_,_,_
+172-17,BO026,172,mando].,mando,mandare,VERB,_,_,_,_
 173-0,BO037,173,[grazie,grazie,grazie,NOUN,_,_,_,_
 173-1,BO037,173,m]ille.,mille,mille,NUM,_,_,_,_
 174-0,BO026,174,v[a,va,andare,VERB,_,_,_,_

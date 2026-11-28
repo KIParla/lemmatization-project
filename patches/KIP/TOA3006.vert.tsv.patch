@@ -45,6 +45,15 @@
  78-1	TO054	78	1	i:]o.	io	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=218.956	0x1	_	_	0-1(44)
  79-0	TO030	79	0	cioè,	cioè	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	Begin=218.965	_	_	_	_
  79-1	TO030	79	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+@@ -793,7 +793,7 @@
+ 82-7	TO030	82	7	mu:]sica::	musica	_	_	_	_	_	linguistic	_	_	_	_	1x1,5x2	_	_	0-2(46)
+ 82-8	TO030	82	8	e::::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x4	_	_	_
+ 82-9	TO030	82	9	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-82-10	TO030	82	10	haii:	haii	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
++82-10	TO030	82	10	haii:	hai	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
+ 82-11	TO030	82	11	quei	quei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 82-12	TO030	82	12	votini	votini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 82-13	TO030	82	13	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -854,7 +854,7 @@
  86-27	TO030	86	27	media	media	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(48)
  86-28	TO030	86	28	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(48)
@@ -110,6 +119,23 @@
  268-0	TO030	268	0	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=963.519	_	_	_	_
  268-1	TO030	268	1	è	è	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
  268-2	TO030	268	2	una:::	una	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	2x3	_	_	_
+@@ -3373,11 +3373,11 @@
+ 273-10	TO054	273	10	corso	corso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 273-11	TO054	273	11	di::	di	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	1x2	_	_	_
+ 273-12	TO054	273	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+-273-13	TO054	273	13	[make	make	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(135)
+-273-14	TO054	273	14	up	up	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
+-273-15	TO054	273	15	artist].	artist	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=980.65	_	_	_	0-6(135)
+-274-0	TO030	274	0	[make	make	_	_	_	_	_	linguistic	_	_	_	Begin=979.437	_	_	_	0-4(135)
+-274-1	TO030	274	1	up.	up	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	0-2(135)
++273-13	TO054	273	13	[make	make	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-4(135)
++273-14	TO054	273	14	up	up	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-2(135)
++273-15	TO054	273	15	artist].	artist	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling	End=980.65	_	_	_	0-6(135)
++274-0	TO030	274	0	[make	make	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=979.437	_	_	_	0-4(135)
++274-1	TO030	274	1	up.	up	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling	_	_	_	_	0-2(135)
+ 274-2	TO030	274	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
+ 274-3	TO030	274	3	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
+ 274-4	TO030	274	4	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(135)
 @@ -3690,7 +3690,7 @@
  293-5	TO030	293	5	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  293-6	TO030	293	6	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

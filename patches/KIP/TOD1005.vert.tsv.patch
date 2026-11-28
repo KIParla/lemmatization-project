@@ -271,6 +271,15 @@
  740-6	TO017	740	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  740-7	TO017	740	7	storicamente	storicamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  740-8	TO017	740	8	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -4397,7 +4393,7 @@
+ 763-4	TO017	763	4	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 763-5	TO017	763	5	parlati.	parlati	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1945.168	_	_	_	_
+ 764-0	TO017	764	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=1947.383|End=1947.793	_	_	_	_
+-765-0	TO017	765	0	ricodiamoci	ricodiamoci	_	_	_	_	_	linguistic	_	_	_	Begin=1947.863	_	_	_	_
++765-0	TO017	765	0	ricodiamoci	ricordiamoci	_	_	_	_	_	linguistic	_	_	_	Begin=1947.863	_	_	_	_
+ 765-1	TO017	765	1	q:uesta,	questa	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1949.283	0x1	_	_	_
+ 766-0	TO017	766	0	e:::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1949.478|End=1950.138	0x3	_	_	_
+ 767-0	TO017	767	0	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	Begin=1952.133	_	_	_	_
 @@ -4456,7 +4452,7 @@
  778-2	TO017	778	2	<le:i>,	lei	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1974.56	1x1	Slow=0-3(0)	_	_
  779-0	TO017	779	0	lei	lei	_	_	_	_	_	linguistic	_	_	_	Begin=1974.69	_	_	_	_
@@ -280,6 +289,15 @@
  779-3	TO017	779	3	ricordo	ricordo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  779-4	TO017	779	4	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  779-5	TO017	779	5	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -4477,7 +4473,7 @@
+ 782-4	TO017	782	4	u:~	u~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	0x1	_	_	_
+ 782-5	TO017	782	5	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 782-6	TO017	782	6	varietà	varietà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-782-7	TO017	782	7	liguistica	liguistica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++782-7	TO017	782	7	liguistica	linguistica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 782-8	TO017	782	8	circoscritta,	circoscritta	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1986.1	_	_	_	_
+ 783-0	TO017	783	0	(a)	a	_	_	_	_	_	linguistic	_	_	_	Begin=1986.192	_	_	0-1(0)	_
+ 783-1	TO017	783	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -4487,25 +4483,23 @@
  783-5	TO017	783	5	certa	certa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  783-6	TO017	783	6	area	area	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -349,9 +367,12 @@
  914-11	TO017	914	11	allora,	allora	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2274.35	_	_	_	_
  915-0	TO017	915	0	questo	questo	_	_	_	_	_	linguistic	_	_	_	Begin=2274.405	_	_	_	_
  915-1	TO017	915	1	è,	è	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2274.895	_	_	_	_
-@@ -5283,7 +5277,7 @@
+@@ -5281,9 +5275,9 @@
+ 958-2	TO017	958	2	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 958-3	TO017	958	3	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  958-4	TO017	958	4	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 958-5	TO017	958	5	delle~	delle~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
+-958-5	TO017	958	5	delle~	delle~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
++958-5	TO017	958	5	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  958-6	TO017	958	6	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -958-7	TO017	958	7	elementti	elementti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +958-7	TO017	958	7	elementi	elementi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -429,17 +450,15 @@
  1089-2	TO017	1089	2	è:,	è	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2614.74	0x1	_	_	_
  1090-0	TO017	1090	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=2614.92	_	_	_	_
  1090-1	TO017	1090	1	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -6006,8 +6000,8 @@
+@@ -6006,7 +6000,7 @@
  1116-10	TO017	1116	10	okay,	okay	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2657.798	_	_	_	_
  1117-0	TO017	1117	0	questo	questo	_	_	_	_	_	linguistic	_	_	_	Begin=2658.028	_	_	_	_
  1117-1	TO017	1117	1	parte	parte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1117-2	TO017	1117	2	sancti	sancti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1117-3	TO017	1117	3	benedicti,	benedicti	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2659.978	_	_	_	_
 +1117-2	TO017	1117	2	sancti	sancti	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
-+1117-3	TO017	1117	3	benedicti,	benedicti	_	_	_	_	_	linguistic	_	Language=lat	Intonation=WeaklyRising	End=2659.978	_	_	_	_
+ 1117-3	TO017	1117	3	benedicti,	benedicti	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2659.978	_	_	_	_
  1118-0	TO017	1118	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=2660.098	_	_	_	_
  1118-1	TO017	1118	1	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1118-2	TO017	1118	2	stato	stato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -6025,7 +6019,7 @@
  1120-3	TO017	1120	3	inten~	inten~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
  1120-4	TO017	1120	4	i~	i~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
@@ -524,15 +543,6 @@
  1291-0	??	1291	0	(non	non	_	_	_	_	_	linguistic	_	_	_	Begin=3063.323	_	_	0-3(0)	_
  1291-1	??	1291	1	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
  1291-2	??	1291	2	se)	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
-@@ -7103,7 +7097,7 @@
- 1298-15	TO017	1298	15	nessuno.	nessuno	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3079.41	_	_	_	_
- 1299-0	TO017	1299	0	facciamo	facciamo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=3080.51	_	_	_	_
- 1299-1	TO017	1299	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
--1299-2	TO017	1299	2	un.	un	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3081.5	_	_	_	_
-+1299-2	TO017	1299	2	un.,	un.,	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3081.5	_	_	_	_
- 1300-0	TO017	1300	0	>(allora)	allora	_	_	_	_	_	linguistic	_	_	_	Begin=3081.62	_	Fast=0-6(0)	0-6(0)	_
- 1300-1	TO017	1300	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Fast=0-2(0)	_	_
- 1300-2	TO017	1300	2	arabo	arabo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
 @@ -7255,7 +7249,7 @@
  1323-3	TO017	1323	3	dice	dice	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1323-4	TO017	1323	4	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -603,6 +613,15 @@
  1416-0	TO017	1416	0	m:::h,	mh	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=3337.786|End=3338.356	0x3	_	_	_
  1417-0	TO017	1417	0	dell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=3338.686	_	_	_	_
  1417-1	TO017	1417	1	africa:	africa	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
+@@ -7913,7 +7906,7 @@
+ 1443-5	TO017	1443	5	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
+ 1443-6	TO017	1443	6	sue	sue	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
+ 1443-7	TO017	1443	7	lingue	lingue	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+-1443-8	TO017	1443	8	uffiiali	uffiiali	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
++1443-8	TO017	1443	8	uffiiali	ufficiali	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
+ 1443-9	TO017	1443	9	dove<,	dove	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3395.471	_	Fast=0-4(0)	_	_
+ 1444-0	TO017	1444	0	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=3395.961	_	_	_	_
+ 1444-1	TO017	1444	1	arabo	arabo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -8011,8 +8004,7 @@
  1464-0	TO017	1464	0	più	più	_	_	_	_	_	linguistic	_	_	_	Begin=3434.258	_	_	_	_
  1464-1	TO017	1464	1	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

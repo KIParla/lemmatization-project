@@ -10,6 +10,19 @@ L'ordine dei passi conta.
 La patch si genera e si applica *prima* di aggiungere lemma e UPOS, e il TSV non va ripatchato dopo averla applicata: eventuali ritocchi successivi si fanno direttamente nel TSV.
 ====
 
+== 0. Controllare i `token_id`
+
+CSV e TSV sono accoppiati *solo* tramite `token_id`. Se un CSV usa una numerazione diversa, parole e annotazioni finiscono sui token sbagliati.
+`make_patch.py` e `wip2tsv.py` ora si fermano in questo caso (`token_ids do not match the tsv`). Per riallineare il CSV al TSV *prima della patch* (quello di `main`, per una conversazione non ancora portata su `dev`):
+
+[source,bash]
+----
+python3 ../tools/realign_token_ids.py wip/KIP/BOA1002.csv ../moduli/KIP/tsv/BOA1002.vert.tsv          # controllo
+python3 ../tools/realign_token_ids.py wip/KIP/BOA1002.csv ../moduli/KIP/tsv/BOA1002.vert.tsv --write
+----
+
+Riscrive solo la colonna `token_id`, abbinando le parole di ogni unità per contenuto.
+
 == 1. Generare la patch e il file di review
 
 [source,bash]
@@ -87,6 +100,19 @@ Rifiuta di scrivere se TSV e CSV non concordano su token o forme: vuol dire che 
 git add tsv/BOA1002.vert.tsv
 git commit -m "feat(tsv): lemma, upos and syntactic rows for BOA1002"
 ----
+
+== 4bis. Ricalcolare le colonne di posizione
+
+`prolongations`, `pace`, `guesses` e `overlaps` derivano dallo `span`, ma la patch non le ricalcola quando lo `span` cambia.
+Dalla cartella `tools/`, confrontando con il TSV di partenza:
+
+[source,bash]
+----
+git -C ../moduli/KIP show main:tsv/BOA1002.vert.tsv > /tmp/BOA1002.main.vert.tsv
+.venv/bin/python refresh_positions.py --module KIP /tmp/BOA1002.main.vert.tsv ../moduli/KIP/tsv/BOA1002.vert.tsv --write
+----
+
+Sono ricalcolate solo le unità modificate. Lo script elenca ciò che lascia invariato (parentesi non chiuse, forme corrette a mano, numeri di sovrapposizione che non tornano): va sistemato a mano. Poi si committa il TSV.
 
 == 5. Rigenerare `.eaf` e file lineari
 

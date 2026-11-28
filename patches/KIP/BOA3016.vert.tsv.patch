@@ -1,5 +1,21 @@
 --- a/tsv/BOA3016.vert.tsv
 +++ b/tsv/BOA3016.vert.tsv
+@@ -161,11 +161,11 @@
+ 20-0	BO139	20	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=45.365|End=46.055	_	_	_	_
+ 21-0	BO148	21	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=49.3	_	_	_	_
+ 21-1	BO148	21	1	today	today	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-21-2	BO148	21	2	there'	there'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-21-3	BO148	21	3	s	s	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++21-2	BO148	21	2	there	there	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++21-3	BO148	21	3	's	's	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
+ 21-4	BO148	21	4	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-21-5	BO148	21	5	new	new	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-21-6	BO148	21	6	shit	shit	_	_	_	_	_	linguistic	_	_	_	End=50.73	_	_	_	_
++21-5	BO148	21	5	new	new	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++21-6	BO148	21	6	shit	shit	_	_	_	_	_	linguistic	_	Language=eng	_	End=50.73	_	_	_	_
+ 22-0	BO139	22	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=50.8	_	_	_	_
+ 22-1	BO139	22	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=51.14	_	_	_	_
+ 23-0	BO148	23	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=50.835|End=51.165	_	_	_	_
 @@ -1090,7 +1090,7 @@
  155-4	BO148	155	4	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  155-5	BO148	155	5	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

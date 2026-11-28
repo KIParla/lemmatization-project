@@ -102,7 +102,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 9-5,BO112,9,sono,sono,essere,VERB,_,_,_,_
 9-6,BO112,9,le,le,il,DET,_,_,_,_
 9-7,BO112,9,due,due,due,NUM,_,_,_,_
-9-8,BO112,9,ragazze,ragazze,ragazzo,NOUN,_,_,_,_
+9-8,BO112,9,ragazze,ragazze,ragazza,NOUN,_,_,_,_
 9-9,BO112,9,di,di,di,ADP,_,_,_,_
 9-10,BO112,9,magistrale,magistrale,magistrale,ADJ,_,_,_,_
 9-12,BO112,9,che:,che,che,PRON,_,_,_,_
@@ -287,7 +287,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 24-3,BO112,24,iniziato,iniziato,iniziare,VERB,_,_,_,_
 24-4,BO112,24,a,a,a,ADP,_,_,_,_
 24-5,BO112,24,"spegare,",spegare,spegare,VERB,_,_,Intonation=weakly_rising,_
-25-0,BO112,25,qual,qual,quale,PRON,_,_,_,_
+25-0,BO112,25,qual,qual,qual,PRON,_,_,_,_
 25-1,BO112,25,è,è,essere,AUX,_,_,_,_
 25-2,BO112,25,(.),(.),PAUSE,NVB,_,_,_,_
 25-3,BO112,25,l',l',il,DET,_,_,Truncated=Yes,SpaceAfter=No
@@ -579,7 +579,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 51-2,BO112,51,nell',nell',in+il,ADP+DET,_,_,Truncated=Yes,SpaceAfter=No
 51-2a,_,_,_,in,in,ADP,_,_,_,_
 51-2b,_,_,_,l',il,DET,_,_,_,_
-51-3,BO112,51,"ottocento,",ottocento,Ottocento,PROPN,_,_,Intonation=weakly_rising,_
+51-3,BO112,51,"ottocento,",ottocento,ottocento,NUM,_,_,Intonation=weakly_rising,_
 51-4,BO112,51,e,e,e,CCONJ,_,_,_,_
 51-5,BO112,51,poi,poi,poi,ADV,_,_,_,_
 51-6,BO112,51,ha,ha,avere,AUX,_,_,_,_
@@ -720,7 +720,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 68-7,BO112,68,etnologiche?,etnologiche,etnologico,ADJ,_,_,Intonation=rising,_
 69-0,BO112,69,le,le,il,DET,_,_,_,_
 69-1,BO112,69,valigie,valigie,valigia,NOUN,_,_,_,_
-69-2,BO112,69,ragazzi,ragazzi,ragazzare,VERB,_,_,_,_
+69-2,BO112,69,ragazzi,ragazzi,ragazzo,NOUN,_,_,_,_
 69-3,BO112,69,mettetele,mettetele,mettere+le,VERB+PRON,_,_,_,_
 69-3a,_,_,_,mettete,mettere,VERB,_,_,_,_
 69-3b,_,_,_,le,le,PRON,_,_,_,_
@@ -781,7 +781,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 79-2,BO112,79,il,il,il,DET,_,_,_,_
 79-3,BO112,79,ragazzo,ragazzo,ragazzo,NOUN,_,_,_,_
 79-4,BO112,79,fuori?,fuori,fuori,ADV,_,_,Intonation=rising,_
-80-0,BO112,80,presumo,presumo,presumere,NOUN,_,_,_,_
+80-0,BO112,80,presumo,presumo,presumere,VERB,_,_,_,_
 80-1,BO112,80,che,che,che,PRON,_,_,_,_
 80-2,BO112,80,si,si,si,PRON,_,_,_,_
 80-3,BO112,80,possa,possa,potere,AUX,_,_,_,_
@@ -1307,9 +1307,9 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 141-6,BO112,141,la,la,il,DET,_,_,_,_
 141-7,BO112,141,differe~,differe~,x,X,_,_,Interrupted=Yes,_
 141-8,BO112,141,avete,avete,avere,AUX,_,_,_,_
-141-9,BO112,141,studiato,studiato,studiato,VERB,_,_,_,_
+141-9,BO112,141,studiato,studiato,studiare,VERB,_,_,_,_
 141-10,BO112,141,che,che,che,DET,_,_,_,_
-141-11,BO112,141,cos',cos',cos',PRON,_,_,Truncated=Yes,SpaceAfter=No
+141-11,BO112,141,cos',cos',cosa,PRON,_,_,Truncated=Yes,SpaceAfter=No
 141-12,BO112,141,è,è,essere,AUX,_,_,_,_
 141-13,BO112,141,il,il,il,DET,_,_,_,_
 141-14,BO112,141,governo,governo,governo,NOUN,_,_,_,_
@@ -1375,7 +1375,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 146-6,BO112,146,dell',dell',di+il,ADP+DET,_,_,Truncated=Yes,SpaceAfter=No
 146-6a,_,_,_,di,di,ADP,_,_,_,_
 146-6b,_,_,_,l',il,DET,_,_,_,_
-146-7,BO112,146,ottocento.,ottocento,Ottocento,PROPN,_,_,Intonation=falling,_
+146-7,BO112,146,ottocento.,ottocento,ottocento,NUM,_,_,Intonation=falling,_
 147-0,BO112,147,come,come,come,ADV,_,_,_,_
 147-1,BO112,147,immagina,immagina,immaginare,VERB,_,_,_,_
 147-2,BO112,147,(.),(.),PAUSE,NVB,_,_,_,_
@@ -1510,7 +1510,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 163-5b,_,_,_,l',il,DET,_,_,_,_
 163-6,BO112,163,ottocento,ottocento,ottocento,NOUN,_,_,_,_
 164-0,BO112,164,in,in,in,ADP,_,_,_,_
-164-1,BO112,164,gran,gran,Grande,PROPN,_,_,_,_
+164-1,BO112,164,gran,gran,Gran,PROPN,_,_,_,_
 164-2,BO112,164,bretagna.,bretagna,Bretagna,PROPN,_,_,Intonation=falling,_
 165-0,BO112,165,"quindi,",quindi,quindi,ADV,_,_,Intonation=weakly_rising,_
 166-0,BO112,166,per,per,per,ADP,_,_,_,_
@@ -1585,8 +1585,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 174-3,BO112,174,dell',dell',di+il,ADP+DET,_,_,Truncated=Yes,SpaceAfter=No
 174-3a,_,_,_,di,di,ADP,_,_,_,_
 174-3b,_,_,_,l',il,DET,_,_,_,_
-174-4,BO112,174,"ottocento,",ottocento,Ottocento,PROPN,_,_,Intonation=weakly_rising,_
-174-5,BO112,174,qual,qual,quale,PRON,_,_,_,_
+174-4,BO112,174,"ottocento,",ottocento,ottocento,NUM,_,_,Intonation=weakly_rising,_
+174-5,BO112,174,qual,qual,qual,PRON,_,_,_,_
 174-6,BO112,174,era,era,essere,AUX,_,_,_,_
 174-7,BO112,174,la,la,il,DET,_,_,_,_
 174-8,BO112,174,forma,forma,forma,NOUN,_,_,_,_
@@ -2125,7 +2125,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 238-5,BO112,238,sia,sia,essere,AUX,_,_,_,_
 238-6,BO112,238,"scientificamente,",scientificamente,scientificamente,ADV,_,_,Intonation=weakly_rising,_
 238-7,BO112,238,completamente,completamente,completamente,ADV,_,_,_,_
-238-8,BO112,238,"superato,",superato,superare,ADJ,_,_,Intonation=weakly_rising,_
+238-8,BO112,238,"superato,",superato,superato,ADJ,_,_,Intonation=weakly_rising,_
 239-0,BO112,239,in,in,in,ADP,_,_,_,_
 239-1,BO112,239,realtà,realtà,realtà,NOUN,_,_,_,_
 239-2,BO112,239,permane,permane,permanere,VERB,_,_,_,_
@@ -2627,7 +2627,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 295-3,BO112,295,nell',nell',in+il,ADP+DET,_,_,Truncated=Yes,SpaceAfter=No
 295-3a,_,_,_,in,in,ADP,_,_,_,_
 295-3b,_,_,_,l',il,DET,_,_,_,_
-295-4,BO112,295,ottocento,ottocento,Ottocento,PROPN,_,_,_,_
+295-4,BO112,295,ottocento,ottocento,ottocento,NUM,_,_,_,_
 295-5,BO112,295,gli,gli,il,DET,_,_,_,_
 295-6,BO112,295,evoluzionisti,evoluzionisti,evoluzionista,NOUN,_,_,_,_
 295-7,BO112,295,pensavano,pensavano,pensare,VERB,_,_,_,_
@@ -2722,7 +2722,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 305-6a,_,_,_,di,di,ADP,_,_,_,_
 305-6b,_,_,_,il,il,DET,_,_,_,_
 305-7,BO112,305,tutto.,tutto,tutto,PRON,_,_,Intonation=falling,_
-306-0,BO112,306,qual,qual,quale,PRON,_,_,_,_
+306-0,BO112,306,qual,qual,qual,PRON,_,_,_,_
 306-1,BO112,306,è,è,essere,AUX,_,_,_,_
 306-2,BO112,306,l',l',il,DET,_,_,Truncated=Yes,SpaceAfter=No
 306-3,BO112,306,aspetto,aspetto,aspetto,NOUN,_,_,_,_
@@ -2737,7 +2737,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 307-0,BO112,307,domanda,domanda,domanda,NOUN,_,_,_,_
 307-1,BO112,307,di,di,di,ADP,_,_,_,_
 307-2,BO112,307,esame.,esame,esame,NOUN,_,_,Intonation=falling,_
-308-0,BO112,308,qual,qual,quale,PRON,_,_,_,_
+308-0,BO112,308,qual,qual,qual,PRON,_,_,_,_
 308-1,BO112,308,è,è,essere,AUX,_,_,_,_
 308-2,BO112,308,il,il,il,DET,_,_,_,_
 308-3,BO112,308,concetto,concetto,concetto,NOUN,_,_,_,_
@@ -2889,7 +2889,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 324-1,BO112,324,nell',nell',in+il,ADP+DET,_,_,Truncated=Yes,SpaceAfter=No
 324-1a,_,_,_,in,in,ADP,_,_,_,_
 324-1b,_,_,_,l',il,DET,_,_,_,_
-324-2,BO112,324,"ottocento,",ottocento,Ottocento,PROPN,_,_,Intonation=weakly_rising,_
+324-2,BO112,324,"ottocento,",ottocento,ottocento,NUM,_,_,Intonation=weakly_rising,_
 325-0,BO112,325,venivan,venivan,venire,AUX,_,_,_,_
 325-1,BO112,325,fatti,fatti,fare,VERB,_,_,_,_
 325-2,BO112,325,gli,gli,il,DET,_,_,_,_
@@ -3232,7 +3232,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 362-0,???,362,in,in,in,ADP,_,_,_,_
 362-1,???,362,linea,linea,linea,NOUN,_,_,_,_
 362-2,???,362,di,di,di,ADP,_,_,_,_
-362-3,???,362,massima,massima,massima,ADJ,_,_,_,_
+362-3,???,362,massima,massima,massimo,ADJ,_,_,_,_
 362-4,???,362,si,si,si,PRON,_,_,_,_
 362-5,???,362,può,può,potere,AUX,_,_,_,_
 362-6,???,362,affermare,affermare,affermare,VERB,_,_,_,_
@@ -3248,7 +3248,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 362-14,???,362,ha,ha,avere,VERB,_,_,_,_
 362-15,???,362,bisogno,bisogno,bisogno,NOUN,_,_,_,_
 362-16,???,362,di,di,di,ADP,_,_,_,_
-362-17,???,362,essa.,essa,esso,PRON,_,_,Intonation=falling,_
+362-17,???,362,essa.,essa,essa,PRON,_,_,Intonation=falling,_
 363-0,???,363,ma,ma,ma,CCONJ,_,_,_,_
 363-1,???,363,di,di,di,ADP,_,_,_,_
 363-2,???,363,xx,xx,x,X,_,_,_,_
@@ -3330,12 +3330,12 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 374-6,???,374,trovare,trovare,trovare,VERB,_,_,_,_
 374-7,???,374,quegli,quegli,quello,DET,_,_,_,_
 374-8,???,374,arcaismi,arcaismi,arcaismo,NOUN,_,_,_,_
-374-9,???,374,tali,tali,tali,ADJ,_,_,_,_
+374-9,???,374,tali,tali,tale,ADJ,_,_,_,_
 374-10,???,374,e,e,e,CCONJ,_,_,_,_
 374-11,???,374,tanti,tanti,tanto,PRON,_,_,_,_
 374-12,???,374,da,da,da,ADP,_,_,_,_
 374-13,???,374,dire,dire,dire,VERB,_,_,_,_
-374-14,???,374,ottocento,ottocento,Ottocento,PROPN,_,_,_,_
+374-14,???,374,ottocento,ottocento,ottocento,NUM,_,_,_,_
 374-15,???,374,piuttosto,piuttosto,piuttosto,ADV,_,_,_,_
 374-16,???,374,che,che,che,SCONJ,_,_,_,_
 374-17,???,374,inizio,inizio,inizio,NOUN,_,_,_,_
@@ -3371,7 +3371,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 378-3,???,378,dell',dell',di+il,ADP+DET,_,_,Truncated=Yes,SpaceAfter=No
 378-3a,_,_,_,di,di,ADP,_,_,_,_
 378-3b,_,_,_,l',il,DET,_,_,_,_
-378-4,???,378,ottocento.,ottocento,Ottocento,PROPN,_,_,Intonation=falling,_
+378-4,???,378,ottocento.,ottocento,ottocento,NUM,_,_,Intonation=falling,_
 379-0,BO112,379,ecco.,ecco,ecco,ADV,_,_,Intonation=falling,_
 379-1,BO112,379,culture,culture,cultura,NOUN,_,_,_,_
 379-2,BO112,379,inferiori,inferiori,inferiore,ADJ,_,_,_,_
@@ -3806,8 +3806,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 425-3,BO112,425,dalla,dalla,da+il,ADP+DET,_,_,_,_
 425-3a,_,_,_,da,da,ADP,_,_,_,_
 425-3b,_,_,_,la,il,DET,_,_,_,_
-425-4,BO112,425,singola,singola,singola,ADJ,_,_,_,_
-425-5,BO112,425,specifica,specifica,specifica,ADJ,_,_,_,_
+425-4,BO112,425,singola,singola,singolo,ADJ,_,_,_,_
+425-5,BO112,425,specifica,specifica,specifico,ADJ,_,_,_,_
 425-6,BO112,425,"cultura,",cultura,cultura,NOUN,_,_,Intonation=weakly_rising,_
 426-0,BO112,426,del,del,di+il,ADP+DET,_,_,_,_
 426-0a,_,_,_,di,di,ADP,_,_,_,_
@@ -4011,7 +4011,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 444-7,BO112,444,nell',nell',in+il,ADP+DET,_,_,Truncated=Yes,SpaceAfter=No
 444-7a,_,_,_,in,in,ADP,_,_,_,_
 444-7b,_,_,_,l',il,DET,_,_,_,_
-444-8,BO112,444,"ottocento,",ottocento,Ottocento,PROPN,_,_,Intonation=weakly_rising,_
+444-8,BO112,444,"ottocento,",ottocento,ottocento,NUM,_,_,Intonation=weakly_rising,_
 445-0,BO112,445,e,e,e,CCONJ,_,_,_,_
 445-1,BO112,445,quando,quando,quando,SCONJ,_,_,_,_
 445-2,BO112,445,pian,pian,piano,ADV,_,_,_,_
@@ -4168,7 +4168,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 463-7,BO112,463,tanti,tanti,tanto,PRON,_,_,_,_
 463-8,BO112,463,non,non,non,ADV,_,_,_,_
 463-9,BO112,463,vedo,vedo,vedere,VERB,_,_,_,_
-463-10,BO112,463,tutti,tutti,tutti,PRON,_,_,_,_
+463-10,BO112,463,tutti,tutti,tutto,PRON,_,_,_,_
 463-11,BO112,463,non,non,non,ADV,_,_,_,_
 463-12,BO112,463,si,si,si,PRON,_,_,_,_
 463-13,BO112,463,sa,sa,sapere,VERB,_,_,_,_
@@ -4713,7 +4713,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 530-6,BO112,530,uno,uno,uno,DET,_,_,_,_
 530-7,BO112,530,status,status,status,NOUN,_,_,_,_
 530-8,BO112,530,economico,economico,economico,ADJ,_,_,_,_
-530-9,BO112,530,elevato.,elevato,elevare,ADJ,_,_,Intonation=falling,_
+530-9,BO112,530,elevato.,elevato,elevato,ADJ,_,_,Intonation=falling,_
 531-0,BO112,531,altri,altri,altro,ADJ,_,_,_,_
 531-1,BO112,531,esempi?,esempi,esempio,NOUN,_,_,Intonation=rising,_
 532-0,???,532,una,una,uno,DET,_,_,_,_
@@ -5057,11 +5057,11 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 573-4,BO112,573,del,del,di+il,ADP+DET,_,_,_,_
 573-4a,_,_,_,di,di,ADP,_,_,_,_
 573-4b,_,_,_,il,il,DET,_,_,_,_
-573-5,BO112,573,"sud,",sud,Sud,PROPN,_,_,Intonation=weakly_rising,_
+573-5,BO112,573,"sud,",sud,sud,NOUN,_,_,Intonation=weakly_rising,_
 573-6,BO112,573,del,del,di+il,ADP+DET,_,_,_,_
 573-6a,_,_,_,di,di,ADP,_,_,_,_
 573-6b,_,_,_,il,il,DET,_,_,_,_
-573-7,BO112,573,"nord,",nord,Nord,PROPN,_,_,Intonation=weakly_rising,_
+573-7,BO112,573,"nord,",nord,nord,NOUN,_,_,Intonation=weakly_rising,_
 573-8,BO112,573,"poveri,",poveri,povero,ADJ,_,_,Intonation=weakly_rising,_
 573-9,BO112,573,"ricchi,",ricchi,ricco,ADJ,_,_,Intonation=weakly_rising,_
 573-10,BO112,573,"uomini,",uomini,uomo,NOUN,_,_,Intonation=weakly_rising,_
@@ -5907,7 +5907,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 675-13,BO112,675,ci,ci,ci,PRON,_,_,_,_
 675-14,BO112,675,stiamo,stiamo,stare,AUX,_,_,_,_
 675-15,BO112,675,"avvicinando,",avvicinando,avvicinare,VERB,_,_,Intonation=weakly_rising,_
-676-0,BO112,676,qual,qual,quale,PRON,_,_,_,_
+676-0,BO112,676,qual,qual,qual,PRON,_,_,_,_
 676-1,BO112,676,è,è,essere,AUX,_,_,_,_
 676-2,BO112,676,il,il,il,DET,_,_,_,_
 676-3,BO112,676,mio,mio,mio,ADJ,_,_,_,_
@@ -5926,11 +5926,11 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 679-0,???,679,chi,chi,chi,PRON,_,_,_,_
 679-1,???,679,può,può,potere,AUX,_,_,_,_
 679-2,???,679,produrre,produrre,produrre,VERB,_,_,_,_
-679-3,???,679,più,più,più,ADP,_,_,_,_
+679-3,???,679,più,più,più,ADV,_,_,_,_
 679-4,???,679,"informazioni,",informazioni,informazione,NOUN,_,_,Intonation=weakly_rising,_
 679-5,???,679,[più:,più,più,ADV,_,_,_,_
 679-6,???,679,più,più,più,ADV,_,_,_,_
-679-7,???,679,dati].,dati,dare,NOUN,_,_,Intonation=falling,_
+679-7,???,679,dati].,dati,dato,NOUN,_,_,Intonation=falling,_
 680-0,BO112,680,[sì,sì,sì,ADV,_,_,_,_
 680-1,BO112,680,sì,sì,sì,ADV,_,_,_,_
 680-2,BO112,680,ci,ci,ci,PRON,_,_,_,_
@@ -6257,7 +6257,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 714-2,BO112,714,"tsunami,",tsunami,tsunami,NOUN,_,_,Intonation=weakly_rising,_
 715-0,BO112,715,cercavano,cercavano,cercare,VERB,_,_,_,_
 715-1,BO112,715,una::,una,uno,DET,_,_,_,_
-715-2,BO112,715,era,era,ero,NOUN,_,_,_,_
+715-2,BO112,715,era,era,era,NOUN,_,_,_,_
 715-3,BO112,715,un,un,uno,DET,_,_,_,_
 715-4,BO112,715,pool,pool,pool,NOUN,_,_,_,_
 715-5,BO112,715,di,di,di,ADP,_,_,_,_
@@ -6338,7 +6338,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 727-1,BO112,727,in,in,in,ADP,_,_,_,_
 727-2,BO112,727,pratica,pratica,pratica,NOUN,_,_,_,_
 727-3,BO112,727,la,la,il,DET,_,_,_,_
-727-4,BO112,727,ragazza,ragazza,ragazzo,NOUN,_,_,_,_
+727-4,BO112,727,ragazza,ragazza,ragazza,NOUN,_,_,_,_
 727-5,BO112,727,con,con,con,ADP,_,_,_,_
 727-6,BO112,727,cui,cui,cui,PRON,_,_,_,_
 727-7,BO112,727,lavoravo,lavoravo,lavorare,VERB,_,_,_,_
@@ -6351,7 +6351,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 728-1,BO112,728,c',c',ci,PRON,_,_,Truncated=Yes,SpaceAfter=No
 728-2,BO112,728,era,era,essere,VERB,_,_,_,_
 728-3,BO112,728,una,una,uno,DET,_,_,_,_
-728-4,BO112,728,ragazza,ragazza,ragazzo,NOUN,_,_,_,_
+728-4,BO112,728,ragazza,ragazza,ragazza,NOUN,_,_,_,_
 728-5,BO112,728,dell',dell',di+il,ADP+DET,_,_,Truncated=Yes,SpaceAfter=No
 728-5a,_,_,_,di,di,ADP,_,_,_,_
 728-5b,_,_,_,l',il,DET,_,_,_,_
@@ -6454,12 +6454,12 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 742-0,BO112,742,"impiegata,",impiegata,impiegata,NOUN,_,_,Intonation=weakly_rising,_
 743-0,BO112,743,era,era,essere,AUX,_,_,_,_
 743-1,BO112,743,una,una,uno,DET,_,_,_,_
-743-2,BO112,743,ragazza,ragazza,ragazzo,NOUN,_,_,_,_
+743-2,BO112,743,ragazza,ragazza,ragazza,NOUN,_,_,_,_
 743-3,BO112,743,di,di,di,ADP,_,_,_,_
 743-4,BO112,743,casta,casta,casta,NOUN,_,_,_,_
 743-5,BO112,743,"alta,",alta,alto,ADJ,_,_,Intonation=weakly_rising,_
-744-0a,BO112,744,per,per,per,ADP,_,_,_,_
-744-0b,BO112,744,cui,cui,cui,PRON,_,_,_,_
+744-0,BO112,744,per,per,per,ADP,_,_,_,_
+744-15,BO112,744,cui,cui,cui,PRON,_,_,_,_
 744-1,BO112,744,"ostentatamente,",ostentatamente,ostentatamente,ADV,_,_,Intonation=weakly_rising,_
 744-2,BO112,744,si,si,si,PRON,_,_,_,_
 744-3,BO112,744,è,è,essere,AUX,_,_,_,_
@@ -6976,7 +6976,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 818-11,???,818,matrimonio,matrimonio,matrimonio,NOUN,_,_,_,_
 818-12,???,818,combinato,combinato,combinato,ADJ,_,_,_,_
 818-13,???,818,e,e,e,CCONJ,_,_,_,_
-818-14,???,818,matrimonio,matrimonio,matrimonio,ADJ,_,_,_,_
+818-14,???,818,matrimonio,matrimonio,matrimonio,NOUN,_,_,_,_
 818-15,???,818,"forzato,",forzato,forzato,ADJ,_,_,Intonation=weakly_rising,_
 818-16,???,818,perché,perché,perché,SCONJ,_,_,_,_
 818-17,???,818,quello,quello,quello,PRON,_,_,_,_
@@ -7092,7 +7092,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 833-3,BO112,833,"dote,",dote,dote,NOUN,_,_,Intonation=weakly_rising,_
 833-4,BO112,833,sappiamo,sappiamo,sapere,VERB,_,_,_,_
 833-5,BO112,833,che,che,che,SCONJ,_,_,_,_
-833-6,BO112,833,cos',cos',cos',PRON,_,_,Truncated=Yes,SpaceAfter=No
+833-6,BO112,833,cos',cos',cosa,PRON,_,_,Truncated=Yes,SpaceAfter=No
 833-7,BO112,833,è?,è,essere,AUX,_,_,Intonation=rising,_
 834-0,BO112,834,è,è,essere,AUX,_,_,_,_
 834-1,BO112,834,l',l',il,DET,_,_,Truncated=Yes,SpaceAfter=No
@@ -7183,7 +7183,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 841-2b,_,_,_,la,il,DET,_,_,_,_
 841-3,BO112,841,dote,dote,dote,NOUN,_,_,_,_
 841-4,BO112,841,che,che,che,PRON,_,_,_,_
-841-5,BO112,841,cos',cos',cos',PRON,_,_,Truncated=Yes,SpaceAfter=No
+841-5,BO112,841,cos',cos',cosa,PRON,_,_,Truncated=Yes,SpaceAfter=No
 841-6,BO112,841,è?,è,essere,AUX,_,_,Intonation=rising,_
 842-0,BO112,842,la,la,il,DET,_,_,_,_
 842-1,BO112,842,cosiddetta,cosiddetta,cosiddetto,ADJ,_,_,_,_
@@ -7194,7 +7194,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 842-4b,_,_,_,la,il,DET,_,_,_,_
 842-5,BO112,842,sposa.,sposa,sposo,NOUN,_,_,Intonation=falling,_
 843-0,BO112,843,bride,bride,bride,NOUN,_,Language=eng,_,_
-843-1,BO112,843,welth,welth,welth,NOUN,_,Language=eng,_,_
+843-1,BO112,843,welth,wealth,wealth,NOUN,_,Language=eng,_,_
 844-0,BO112,844,una,una,uno,DET,_,_,_,_
 844-1,BO112,844,volta,volta,volta,NOUN,_,_,_,_
 844-2,BO112,844,si,si,si,PRON,_,_,_,_
@@ -7225,8 +7225,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 845-7,BO112,845,una,una,uno,DET,_,_,_,_
 845-8,BO112,845,transazione,transazione,transazione,NOUN,_,_,_,_
 845-9,BO112,845,"economica,",economica,economico,ADJ,_,_,Intonation=weakly_rising,_
-845-10a,BO112,845,per,per,per,ADP,_,_,_,_
-845-10b,BO112,845,cui,cui,cui,PRON,_,_,_,_
+845-10,BO112,845,per,per,per,ADP,_,_,_,_
+845-17,BO112,845,cui,cui,cui,PRON,_,_,_,_
 845-11,BO112,845,c',c',ci,PRON,_,_,Truncated=Yes,SpaceAfter=No
 845-12,BO112,845,è,è,essere,VERB,_,_,_,_
 845-13,BO112,845,un,un,uno,DET,_,_,_,_
@@ -7448,7 +7448,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 876-6,BO112,876,che,che,che,SCONJ,_,_,_,_
 876-7,BO112,876,fare,fare,fare,VERB,_,_,_,_
 876-8,BO112,876,con,con,con,ADP,_,_,_,_
-877-0,BO112,877,bambine,bambine,bambina,NOUN,_,_,_,_
+877-0,BO112,877,bambine,bambine,bambino,NOUN,_,_,_,_
 877-1,BO112,877,date,date,dato,ADJ,_,_,_,_
 878-0,BO112,878,a,a,a,ADP,_,_,_,_
 878-1,BO112,878,"vecchi,",vecchi,vecchio,ADJ,_,_,Intonation=weakly_rising,_
@@ -7652,7 +7652,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 909-1,BO112,909,fiamma,fiamma,fiamma,NOUN,_,_,_,_
 909-2,BO112,909,che,che,che,PRON,_,_,_,_
 909-3,BO112,909,si,si,si,PRON,_,_,_,_
-909-4,BO112,909,spegne,spegne,spegnere,NOUN,_,_,_,_
+909-4,BO112,909,spegne,spegne,spegnere,VERB,_,_,_,_
 909-5,BO112,909,subito.,subito,subito,ADV,_,_,Intonation=falling,_
 909-6,BO112,909,no?,no,no,ADV,_,_,Intonation=rising,_
 910-0,BO112,910,io,io,io,PRON,_,_,_,_
@@ -7674,7 +7674,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 913-2,BO112,913,studi,studi,studio,NOUN,_,_,_,_
 913-3,BO112,913,simili?,simili,simile,ADJ,_,_,Intonation=rising,_
 913-4,BO112,913,abbiamo,abbiamo,avere,VERB,_,_,_,_
-913-5,BO112,913,dei,dei,dei,DET,_,_,_,_
+913-5,BO112,913,dei,dei,del,DET,_,_,_,_
 913-6,BO112,913,lavori,lavori,lavoro,NOUN,_,_,_,_
 913-7,BO112,913,che,che,che,PRON,_,_,_,_
 913-8,BO112,913,possono,possono,potere,AUX,_,_,_,_
@@ -7713,7 +7713,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 918-2,BO112,918,non,non,non,ADV,_,_,_,_
 918-3,BO112,918,risponde,risponde,rispondere,VERB,_,_,_,_
 918-4,BO112,918,a,a,a,ADP,_,_,_,_
-918-5,BO112,918,dei,dei,dei,DET,_,_,_,_
+918-5,BO112,918,dei,dei,del,DET,_,_,_,_
 918-6,BO112,918,"bisogni,",bisogni,bisogno,NOUN,_,_,Intonation=weakly_rising,_
 919-0,BO112,919,di,di,di,ADP,_,_,_,_
 919-1,BO112,919,stabilità,stabilità,stabilità,NOUN,_,_,_,_
@@ -7954,8 +7954,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 948-22,BO112,948,di,di,di,ADP,_,_,_,_
 948-23,BO112,948,vista,vista,vista,NOUN,_,_,_,_
 948-24,BO112,948,etico.,etico,etico,ADJ,_,_,Intonation=falling,_
-948-25a,BO112,948,d',d',di,NOUN,_,_,Intonation=rising,SpaceAfter=No
-948-25b,BO112,948,accordo?,accordo,accordo,NOUN,_,_,_,_
+948-25,BO112,948,d',d',di,ADP,_,_,Intonation=rising,SpaceAfter=No
+948-26,BO112,948,accordo?,accordo,accordo,NOUN,_,_,_,_
 949-0,BO112,949,"quindi,",quindi,quindi,ADV,_,_,Intonation=weakly_rising,_
 949-1,BO112,949,nel,nel,in+il,ADP+DET,_,_,_,_
 949-1a,_,_,_,in,in,ADP,_,_,_,_
@@ -8228,7 +8228,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 989-0,BO112,989,a,a,a,ADP,_,_,_,_
 989-1,BO112,989,me,me,me,PRON,_,_,_,_
 989-2,BO112,989,venivan,venivan,venire,VERB,_,_,_,_
-989-3,BO112,989,dei,dei,dei,DET,_,_,_,_
+989-3,BO112,989,dei,dei,del,DET,_,_,_,_
 989-4,BO112,989,gran,gran,grande,ADJ,_,_,_,_
 989-5,BO112,989,dubbi.,dubbi,dubbio,NOUN,_,_,Intonation=falling,_
 990-0,BO112,990,di,di,di,ADP,_,_,_,_
@@ -8346,7 +8346,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1003-0,BO112,1003,prima,prima,prima,ADV,_,_,_,_
 1003-1,BO112,1003,di,di,di,ADP,_,_,_,_
 1003-2,BO112,1003,tutto,tutto,tutto,DET,_,_,_,_
-1003-3,BO112,1003,punto,punto,punto,PRON,_,_,_,_
+1003-3,BO112,1003,punto,punto,punto,NOUN,_,_,_,_
 1003-4,BO112,1003,di,di,di,ADP,_,_,_,_
 1003-5,BO112,1003,vista,vista,vista,NOUN,_,_,_,_
 1003-6,BO112,1003,emico.,emico,emico,ADJ,_,_,Intonation=falling,_
@@ -8490,7 +8490,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1030-3,BO112,1030,matrimoni,matrimoni,matrimonio,NOUN,_,_,_,_
 1030-4,BO112,1030,combinati,combinati,combinato,ADJ,_,_,_,_
 1030-5,BO112,1030,con,con,con,ADP,_,_,_,_
-1030-6,BO112,1030,dei,dei,dei,DET,_,_,_,_
+1030-6,BO112,1030,dei,dei,del,DET,_,_,_,_
 1030-7,BO112,1030,"sensali,",sensali,sensale,ADJ,_,_,Intonation=weakly_rising,_
 1031-0,BO112,1031,e,e,e,CCONJ,_,_,_,_
 1031-1,BO112,1031,(.),(.),PAUSE,NVB,_,_,_,_
@@ -8615,7 +8615,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1041-10,BO112,1041,del,del,di+il,ADP+DET,_,_,_,_
 1041-10a,_,_,_,di,di,ADP,_,_,_,_
 1041-10b,_,_,_,il,il,DET,_,_,_,_
-1041-11,BO112,1041,"sud,",sud,Sud,PROPN,_,_,Intonation=weakly_rising,_
+1041-11,BO112,1041,"sud,",sud,sud,NOUN,_,_,Intonation=weakly_rising,_
 1042-0,BO112,1042,decido,decido,decidere,VERB,_,_,_,_
 1042-1,BO112,1042,di,di,di,ADP,_,_,_,_
 1042-2,BO112,1042,fare,fare,fare,VERB,_,_,_,_
@@ -9445,7 +9445,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1149-2,BO112,1149,"individui,",individui,individuo,NOUN,_,_,Intonation=weakly_rising,_
 1150-0,BO112,1150,per,per,per,ADP,_,_,_,_
 1150-1,BO112,1150,produrre,produrre,produrre,VERB,_,_,_,_
-1150-2,BO112,1150,dei,dei,dei,DET,_,_,_,_
+1150-2,BO112,1150,dei,dei,del,DET,_,_,_,_
 1150-3,BO112,1150,figli,figli,figlio,NOUN,_,_,_,_
 1150-4,BO112,1150,legittimi.,legittimi,legittimo,ADJ,_,_,Intonation=falling,_
 1151-0,BO112,1151,quindi,quindi,quindi,ADV,_,_,_,_
@@ -10024,7 +10024,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1235-9,BO112,1235,totalmente.,totalmente,totalmente,ADV,_,_,Intonation=falling,_
 1236-0,BO112,1236,ci,ci,ci,PRON,_,_,_,_
 1236-1,BO112,1236,sono,sono,essere,VERB,_,_,_,_
-1236-2,BO112,1236,dei,dei,dei,DET,_,_,_,_
+1236-2,BO112,1236,dei,dei,del,DET,_,_,_,_
 1236-3,BO112,1236,"suggerimenti,",suggerimenti,suggerimento,NOUN,_,_,Intonation=weakly_rising,_
 1236-4,BO112,1236,rispetto,rispetto,rispetto,NOUN,_,_,_,_
 1236-5,BO112,1236,a,a,a,ADP,_,_,_,_
@@ -10523,7 +10523,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1305-10,BO112,1305,dalla,dalla,da+il,ADP+DET,_,_,_,_
 1305-10a,_,_,_,da,da,ADP,_,_,_,_
 1305-10b,_,_,_,la,il,DET,_,_,_,_
-1305-11,BO112,1305,ragazza,ragazza,ragazzo,NOUN,_,_,_,_
+1305-11,BO112,1305,ragazza,ragazza,ragazza,NOUN,_,_,_,_
 1305-12,BO112,1305,là,là,là,ADV,_,_,_,_
 1305-13,BO112,1305,in,in,in,ADP,_,_,_,_
 1305-14,BO112,1305,"fondo,",fondo,fondo,NOUN,_,_,Intonation=weakly_rising,_
@@ -10903,7 +10903,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1351-2,BO112,1351,è,è,essere,AUX,_,_,_,_
 1351-3,BO112,1351,lei.,lei,lei,PRON,_,_,Intonation=falling,_
 1351-4,BO112,1351,la,la,il,DET,_,_,_,_
-1351-5,BO112,1351,ragazza.,ragazza,ragazzo,NOUN,_,_,Intonation=falling,_
+1351-5,BO112,1351,ragazza.,ragazza,ragazza,NOUN,_,_,Intonation=falling,_
 1352-0,???,1352,perché,perché,perché,SCONJ,_,_,_,_
 1352-1,???,1352,(.),(.),PAUSE,NVB,_,_,_,_
 1352-2,???,1352,e:h,eh,eh,INTJ,_,_,_,_
@@ -10972,7 +10972,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1357-3,BO112,1357,ricordo,ricordo,ricordare,VERB,_,_,_,_
 1357-4,BO112,1357,"prego,",prego,prego,INTJ,_,_,Intonation=weakly_rising,_
 1357-5,BO112,1357,la,la,il,DET,_,_,_,_
-1357-6,BO112,1357,ragazza,ragazza,ragazzo,NOUN,_,_,_,_
+1357-6,BO112,1357,ragazza,ragazza,ragazza,NOUN,_,_,_,_
 1357-7,BO112,1357,coi,coi,con+il,ADP+DET,_,_,_,_
 1357-7a,_,_,_,con,con,ADP,_,_,_,_
 1357-7b,_,_,_,i,il,DET,_,_,_,_
@@ -11219,7 +11219,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1390-1,BO112,1390,questa,questa,questo,PRON,_,_,_,_
 1390-2,BO112,1390,la,la,il,DET,_,_,_,_
 1390-3,BO112,1390,differenza,differenza,differenza,NOUN,_,_,_,_
-1390-4,BO112,1390,ragazzi.,ragazzi,ragazzo,VERB,_,_,Intonation=falling,_
+1390-4,BO112,1390,ragazzi.,ragazzi,ragazzo,NOUN,_,_,Intonation=falling,_
 1391-0,BO112,1391,"cioè,",cioè,cioè,CCONJ,_,_,Intonation=weakly_rising,_
 1392-0,BO112,1392,il,il,il,DET,_,_,_,_
 1392-1,BO112,1392,contesto,contesto,contesto,NOUN,_,_,_,_
@@ -11702,7 +11702,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1447-7,???,1447,che,che,che,PRON,_,_,_,_
 1448-0,???,1448,sono,sono,essere,AUX,_,_,_,_
 1448-1,???,1448,pratiche,pratiche,pratica,NOUN,_,_,_,_
-1448-2,???,1448,"culturali,","culturali,",culturale,ADJ,_,_,_,_
+1448-2,???,1448,"culturali,",culturali,culturale,ADJ,_,_,_,_
 1448-3,???,1448,(di,di,di,ADP,_,_,_,_
 1448-4,???,1448,determinati),determinati,determinato,ADJ,_,_,_,_
 1448-5,???,1448,"popoli,",popoli,popolo,NOUN,_,_,Intonation=weakly_rising,_
@@ -11757,7 +11757,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1453-12,BO112,1453,che,che,che,SCONJ,_,_,_,_
 1453-13,BO112,1453,ci,ci,ci,PRON,_,_,_,_
 1453-14,BO112,1453,sono,sono,essere,VERB,_,_,_,_
-1453-15,BO112,1453,dei,dei,dei,DET,_,_,_,_
+1453-15,BO112,1453,dei,dei,del,DET,_,_,_,_
 1453-16,BO112,1453,temi,temi,tema,NOUN,_,_,_,_
 1453-17,BO112,1453,particolarmente,particolarmente,particolarmente,ADV,_,_,_,_
 1453-18,BO112,1453,sensibili.,sensibili,sensibile,ADJ,_,_,Intonation=falling,_
@@ -11804,7 +11804,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1462-2,BO112,1462,infibulazione,infibulazione,infibulazione,NOUN,_,_,_,_
 1462-3,BO112,1462,sapete,sapete,sapere,VERB,_,_,_,_
 1462-4,BO112,1462,che,che,che,PRON,_,_,_,_
-1462-5,BO112,1462,cos',cos',cos',PRON,_,_,Truncated=Yes,SpaceAfter=No
+1462-5,BO112,1462,cos',cos',cosa,PRON,_,_,Truncated=Yes,SpaceAfter=No
 1462-6,BO112,1462,è?,è,essere,AUX,_,_,Intonation=rising,_
 1463-0,BO112,1463,mh.,mh,mh,INTJ,_,_,Intonation=falling,_
 1464-0,BO112,1464,e::,e,e,CCONJ,_,_,_,_
@@ -11849,7 +11849,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1475-3,BO112,1475,con,con,con,ADP,_,_,_,_
 1475-4,BO112,1475,una,una,uno,DET,_,_,_,_
 1475-5,BO112,1475,(.),(.),PAUSE,NVB,_,_,_,_
-1475-6,BO112,1475,specifica,specifica,specifica,ADJ,_,_,_,_
+1475-6,BO112,1475,specifica,specifica,specifico,ADJ,_,_,_,_
 1475-7,BO112,1475,sensibilità.,sensibilità,sensibilità,NOUN,_,_,Intonation=falling,_
 1476-0,BO112,1476,vale,vale,valere,VERB,_,_,_,_
 1476-1,BO112,1476,a,a,a,ADP,_,_,_,_
@@ -12009,8 +12009,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1500-6,BO112,1500,tutta,tutta,tutto,DET,_,_,_,_
 1500-7,BO112,1500,un',un',uno,DET,_,_,Truncated=Yes,SpaceAfter=No
 1500-8,BO112,1500,altra,altra,altro,PRON,_,_,_,_
-1500-9a,BO112,1500,cosa,cosa,cosa,NOUN,_,_,_,_
-1500-9b,BO112,1500,allora,allora,allora,ADV,_,_,_,_
+1500-9,BO112,1500,cosa,cosa,cosa,NOUN,_,_,_,_
+1500-10,BO112,1500,allora,allora,allora,ADV,_,_,_,_
 1500-11,BO112,1500,le,le,il,DET,_,_,_,_
 1500-12,BO112,1500,emmegieffe,emmegieffe,MGF,NOUN,NormForm=mgf,_,_,_
 1500-15,BO112,1500,sono,sono,essere,AUX,_,_,_,_
@@ -12487,8 +12487,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1562-5,BO112,1562,effe.,effe,effe,NOUN,_,_,Intonation=falling,_
 1562-6,BO112,1562,tutti,tutti,tutto,PRON,_,_,_,_
 1562-7,BO112,1562,sono,sono,essere,AUX,_,_,_,_
-1562-8a,BO112,1562,d',d',di,PRON,_,_,_,SpaceAfter=No
-1562-8b,BO112,1562,accordo,accordo,accordo,NOUN,_,_,_,_
+1562-8,BO112,1562,d',d',di,ADP,_,_,_,SpaceAfter=No
+1562-19,BO112,1562,accordo,accordo,accordo,NOUN,_,_,_,_
 1562-9,BO112,1562,con,con,con,ADP,_,_,_,_
 1562-10,BO112,1562,l',l',il,DET,_,_,Truncated=Yes,SpaceAfter=No
 1562-11,BO112,1562,emme,emme,emme,NOUN,_,_,_,_
@@ -12669,7 +12669,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1588-1,BO112,1588,che,che,che,SCONJ,_,_,_,_
 1589-0,BO112,1589,ci,ci,ci,PRON,_,_,_,_
 1589-1,BO112,1589,sono,sono,essere,VERB,_,_,_,_
-1589-2,BO112,1589,dei,dei,dei,DET,_,_,_,_
+1589-2,BO112,1589,dei,dei,del,DET,_,_,_,_
 1589-3,BO112,1589,bisogni,bisogni,bisogno,NOUN,_,_,_,_
 1589-4,BO112,1589,primari,primari,primario,ADJ,_,_,_,_
 1589-5,BO112,1589,da,da,da,ADP,_,_,_,_
@@ -12914,7 +12914,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1619-1,BO112,1619,di,di,di,ADP,_,_,_,_
 1619-2,BO112,1619,e:h,eh,eh,INTJ,_,_,_,_
 1619-3,BO112,1619,avere,avere,avere,VERB,_,_,_,_
-1619-4,BO112,1619,dei,dei,dei,DET,_,_,_,_
+1619-4,BO112,1619,dei,dei,del,DET,_,_,_,_
 1619-5,BO112,1619,parti,parti,parto,NOUN,_,_,_,_
 1619-6,BO112,1619,migliori.,migliori,migliore,ADJ,_,_,Intonation=falling,_
 1619-7,BO112,1619,ecco,ecco,ecco,ADV,_,_,_,_
@@ -12937,11 +12937,11 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1622-2,BO112,1622,se,se,se,SCONJ,_,_,_,_
 1622-3,BO112,1622,volete,volete,volere,AUX,_,_,_,_
 1622-4,BO112,1622,avere,avere,avere,VERB,_,_,_,_
-1622-5,BO112,1622,dei,dei,dei,DET,_,_,_,_
+1622-5,BO112,1622,dei,dei,del,DET,_,_,_,_
 1622-6,BO112,1622,figli,figli,figlio,NOUN,_,_,_,_
 1622-7,BO112,1622,"sani,",sani,sano,ADJ,_,_,Intonation=weakly_rising,_
 1623-0,BO112,1623,e,e,e,CCONJ,_,_,_,_
-1623-1,BO112,1623,dei,dei,dei,DET,_,_,_,_
+1623-1,BO112,1623,dei,dei,del,DET,_,_,_,_
 1623-2,BO112,1623,parti,parti,parto,NOUN,_,_,_,_
 1623-3,BO112,1623,"efficaci,",efficaci,efficace,ADJ,_,_,Intonation=weakly_rising,_
 1624-0,BO112,1624,è,è,essere,AUX,_,_,_,_
@@ -13216,7 +13216,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1661-1,BO112,1661,"domande,",domande,domanda,NOUN,_,_,Intonation=weakly_rising,_
 1661-2,BO112,1661,dubbi?,dubbi,dubbio,NOUN,_,_,Intonation=rising,_
 1662-0,BO112,1662,bene,bene,bene,ADV,_,_,_,_
-1662-1,BO112,1662,raggazzi,raggazzi,raggazzo,NOUN,_,_,_,_
+1662-1,BO112,1662,raggazzi,ragazzi,ragazzo,NOUN,_,_,_,_
 1662-2,BO112,1662,ci,ci,ci,PRON,_,_,_,_
 1662-3,BO112,1662,vediamo,vediamo,vedere,VERB,_,_,_,_
 1662-4,BO112,1662,(.),(.),PAUSE,NVB,_,_,_,_

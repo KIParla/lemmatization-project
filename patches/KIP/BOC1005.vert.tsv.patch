@@ -45,6 +45,15 @@
  48-15	BO105	48	15	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  48-16	BO105	48	16	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  48-17	BO105	48	17	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -559,7 +559,7 @@
+ 59-25	BO104	59	25	criticità,	criticità	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
+ 59-26	BO104	59	26	porta	porta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 59-27	BO104	59	27	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-59-28	BO104	59	28	sè.	sè	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=243.221	_	_	_	_
++59-28	BO104	59	28	sé.	sé	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=243.221	_	_	_	_
+ 60-0	BO105	60	0	un:	un	_	_	_	_	_	linguistic	_	_	_	Begin=243.723	1x1	_	_	_
+ 60-1	BO105	60	1	ti~	ti~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
+ 60-2	BO105	60	2	un:	un	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 @@ -722,7 +722,7 @@
  75-3	BO105	75	3	essere	essere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  75-4	BO105	75	4	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -99,6 +108,15 @@
  103-7	BO105	103	7	dal	dal	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  103-8	BO105	103	8	soggetto	soggetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  103-9	BO105	103	9	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -954,7 +955,7 @@
+ 108-1	BO104	108	1	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 108-2	BO104	108	2	prove	prove	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 108-3	BO104	108	3	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-108-4	BO104	108	4	sè,	sè	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++108-4	BO104	108	4	sé,	sé	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
+ 108-5	BO104	108	5	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+ 108-6	BO104	108	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 108-7	BO104	108	7	costruzione	costruzione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1000,12 +1001,12 @@
  117-4	BO104	117	4	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  117-5	BO104	117	5	prova,	prova	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
@@ -418,23 +436,24 @@
  338-0	BO105	338	0	le	le	_	_	_	_	_	linguistic	_	_	_	Begin=1220.29	_	_	_	_
  338-1	BO105	338	1	m~	m~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
  338-2	BO105	338	2	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2843,25 +2848,25 @@
+@@ -2842,26 +2847,26 @@
+ 342-12	BO105	342	12	mole,	mole	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
  342-13	BO105	342	13	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  342-14	BO105	342	14	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 342-15	BO105	342	15	computer	computer	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-342-15	BO105	342	15	computer	computer	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -342-16	BO105	342	16	assitent	assitent	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -342-17	BO105	342	17	language	language	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -342-18	BO105	342	18	learning,	learning	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1244.68	_	_	_	_
++342-15	BO105	342	15	computer	computer	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 +342-16	BO105	342	16	assistant	assistant	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 +342-17	BO105	342	17	language	language	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 +342-18	BO105	342	18	learning,	learning	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=1244.68	_	_	_	_
  343-0	BO105	343	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1244.86	_	_	_	_
  343-1	BO105	343	1	ultimamente	ultimamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--343-2	BO105	343	2	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 343-2	BO105	343	2	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -343-3	BO105	343	3	mobile	mobile	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -343-4	BO105	343	4	assisted	assisted	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -343-5	BO105	343	5	language	language	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+343-2	BO105	343	2	anche	anche	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 +343-3	BO105	343	3	mobile	mobile	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 +343-4	BO105	343	4	assisted	assisted	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 +343-5	BO105	343	5	language	language	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
@@ -673,8 +692,9 @@
  400-1	BO105	400	1	mole?	mole	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1442.798	_	_	_	_
  401-0	BO105	401	0	quello	quello	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1443.41	_	_	_	_
  401-1	BO105	401	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 401-2	BO105	401	2	on	on	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-401-2	BO105	401	2	on	on	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -401-3	BO105	401	3	[mobile]?	mobile	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1444.65	_	_	_	0-6(78)
++401-2	BO105	401	2	on	on	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 +401-3	BO105	401	3	[mobile]?	mobile	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Rising	End=1444.65	_	_	_	0-6(78)
  402-0	BO104	402	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1443.821	_	_	_	0-2(78)
  402-1	BO104	402	1	il]	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(78)

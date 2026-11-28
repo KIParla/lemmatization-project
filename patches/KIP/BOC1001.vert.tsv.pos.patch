@@ -897,7 +897,7 @@
 -55-6	BO088	55	6	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -55-7	BO088	55	7	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -55-8	BO088	55	8	periodo,	periodo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	7x1	_	_	_
--55-9	BO089	55	9	e:hm	ehm	_	_	_	_	_	linguistic	_	_	_	End=208.703	_	_	_	_
+-55-9	BO088	55	9	e:hm	ehm	_	_	_	_	_	linguistic	_	_	_	End=208.703	_	_	_	_
 -56-0	BO088	56	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=209.775	_	_	_	_
 -56-1	BO088	56	1	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -56-2	BO088	56	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -911,7 +911,7 @@
 +50-10	BO088	50	10	e:hm	ehm	ehm	INTJ	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 +50-11	BO088	50	11	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +50-12	BO088	50	12	contenuto,	contenuto	contenuto	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=185.468	_	_	_	_
-+51-0	BO087	51	0	mhmh	mhmh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=185.515|End=185.838	_	_	_	_
++51-0	BO087	51	0	mhmh	mhmh	mhmh	INTJ	_	_	_	linguistic	_	_	_	Begin=185.515|End=185.838	_	_	_	_
 +52-0	BO088	52	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=186.041	0x2	_	_	_
 +52-1	BO088	52	1	oppure	oppure	oppure	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +52-2	BO088	52	2	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -957,7 +957,7 @@
 +55-6	BO088	55	6	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +55-7	BO088	55	7	questo	questo	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +55-8	BO088	55	8	periodo,	periodo	periodo	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	7x1	_	_	_
-+55-9	BO089	55	9	e:hm	ehm	ehm	INTJ	_	_	_	linguistic	_	_	_	End=208.703	_	_	_	_
++55-9	BO088	55	9	e:hm	ehm	ehm	INTJ	_	_	_	linguistic	_	_	_	End=208.703	_	_	_	_
 +56-0	BO088	56	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=209.775	_	_	_	_
 +56-1	BO088	56	1	prima	prima	prima	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +56-2	BO088	56	2	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1155,8 +1155,8 @@
 +67-4	BO088	67	4	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +67-5	BO088	67	5	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +67-6	BO088	67	6	abbazia	abbazia	abbazia	NOUN	_	_	_	linguistic	_	_	_	End=254.576	_	_	_	_
-+68-0	BO087	68	0	[mhmh]	mhmh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=253.123|End=253.653	_	_	_	0-4(15)
-+69-0	BO087	69	0	mhmh	mhmh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=254.625|End=254.943	_	_	_	_
++68-0	BO087	68	0	[mhmh]	mhmh	mhmh	INTJ	_	_	_	linguistic	_	_	_	Begin=253.123|End=253.653	_	_	_	0-4(15)
++69-0	BO087	69	0	mhmh	mhmh	mhmh	INTJ	_	_	_	linguistic	_	_	_	Begin=254.625|End=254.943	_	_	_	_
 +70-0	BO088	70	0	la	la	il	DET	_	_	_	linguistic	_	_	_	Begin=254.955	_	_	_	_
 +70-1	BO088	70	1	biblioteca	biblioteca	biblioteca	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +70-2	BO088	70	2	no	no	no	ADV	_	_	_	linguistic	_	_	_	End=256.197	_	_	_	_
@@ -1313,7 +1313,7 @@
 +76-17	BO088	76	17	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +76-18	BO088	76	18	canti	canti	canto	NOUN	_	_	_	linguistic	_	_	_	End=273.651	_	_	_	_
 +77-0	BO088	77	0	gregoriani	gregoriani	gregoriano	ADJ	_	_	_	linguistic	_	_	_	Begin=273.983|End=274.751	_	_	_	_
-+78-0	BO087	78	0	mhmh	mhmh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=274.785|End=275.266	_	_	_	_
++78-0	BO087	78	0	mhmh	mhmh	mhmh	INTJ	_	_	_	linguistic	_	_	_	Begin=274.785|End=275.266	_	_	_	_
 +79-0	BO088	79	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=275.306	_	_	_	_
 +79-1	BO088	79	1	appunto	appunto	appunto	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +79-2	BO088	79	2	è:	è	essere	AUX	_	_	_	linguistic	_	_	_	End=276.431	0x1	_	_	_
@@ -1438,7 +1438,7 @@
 +88-1	BO088	88	1	beh	beh	beh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +88-2	BO088	88	2	praticamente	praticamente	praticamente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +88-3	BO088	88	3	so[no],	sono	essere	AUX	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=311.627	_	_	_	2-4(16)
-+89-0	BO087	89	0	[qual]	qual	quale	PRON	_	_	_	linguistic	_	_	_	Begin=311.263	_	_	_	0-4(16)
++89-0	BO087	89	0	[qual]	qual	qual	PRON	_	_	_	linguistic	_	_	_	Begin=311.263	_	_	_	0-4(16)
 +89-1	BO087	89	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +89-2	BO087	89	2	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +89-3	BO087	89	3	altro	altro	altro	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1480,7 +1480,7 @@
 +94-1	BO088	94	1	praticamente	praticamente	praticamente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +94-2	BO088	94	2	è	è	essere	AUX	_	_	_	linguistic	_	_	_	End=328.573	_	_	_	_
 +95-0	BO088	95	0	(vi	vi	vi	PRON	_	_	_	linguistic	_	_	_	Begin=329.551	_	_	0-2(0)	_
-+95-1	BO088	95	1	troviamo)	troviamo	trovare	NOUN	_	_	_	linguistic	_	_	_	_	_	_	0-8(0)	_
++95-1	BO088	95	1	troviamo)	troviamo	trovare	VERB	_	_	_	linguistic	_	_	_	_	_	_	0-8(0)	_
 +95-2	BO088	95	2	all'	all'	a+il	ADP+DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +95-2a	BO088	95	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +95-2b	BO088	95	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -1540,7 +1540,7 @@
 +95-15b	BO088	95	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +95-16	BO088	95	16	anno	anno	anno	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +95-17	BO088	95	17	liturgico	liturgico	liturgico	ADJ	_	_	_	linguistic	_	_	_	End=338.078	_	_	_	_
-+96-0	BO087	96	0	mhmh,	mhmh	mh	INTJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=338.097|End=338.507	_	_	_	_
++96-0	BO087	96	0	mhmh,	mhmh	mhmh	INTJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=338.097|End=338.507	_	_	_	_
 +97-0	BO088	97	0	e:::hm:	ehm	ehm	INTJ	_	_	_	linguistic	_	_	_	Begin=339.536|End=340.325	0x3,2x1	_	_	_
 +98-0	BO087	98	0	legate	legate	legare	VERB	_	_	_	linguistic	_	_	_	Begin=340.325	_	_	_	_
 +98-1	BO087	98	1	appunto	appunto	appunto	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1676,7 +1676,7 @@
 +107-8a	BO087	107	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +107-8b	BO087	107	_	_	i	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +107-9	BO087	107	9	vangeli::	vangeli	Vangelo	PROPN	_	_	_	linguistic	_	_	_	End=365.903	6x2	_	_	_
-+108-0	BO088	108	0	mhmh	mhmh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=365.955|End=366.613	_	_	_	_
++108-0	BO088	108	0	mhmh	mhmh	mhmh	INTJ	_	_	_	linguistic	_	_	_	Begin=365.955|End=366.613	_	_	_	_
 +109-0	BO087	109	0	canonici,	canonici	canonico	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=366.761	_	_	_	_
 +109-1	BO087	109	1	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +109-2	BO087	109	2	nell'	nell'	in+il	ADP+DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -1881,7 +1881,7 @@
 +123-14	BO087	123	14	perciò	perciò	perciò	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +123-15	BO087	123	15	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +123-16	BO087	123	16	che	che	che	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+123-17	BO087	123	17	cos'	cos'	cos'	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++123-17	BO087	123	17	cos'	cos'	cosa	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +123-18	BO087	123	18	erano	erano	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +123-19	BO087	123	19	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +123-20	BO087	123	20	gesuiti,	gesuiti	gesuita	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
@@ -2134,7 +2134,7 @@
 +131-24a	BO088	131	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +131-24b	BO088	131	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +131-25	BO088	131	25	istruzione,	istruzione	istruzione	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=501.31	_	_	_	_
-+132-0	BO087	132	0	mhmh,	mhmh	mh	INTJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=501.393|End=501.996	_	_	_	_
++132-0	BO087	132	0	mhmh,	mhmh	mhmh	INTJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=501.393|End=501.996	_	_	_	_
 +133-0	BO088	133	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=502.008	0x2	_	_	_
 +133-1	BO088	133	1	appunto	appunto	appunto	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-2	BO088	133	2	che:::	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	2x3	_	_	_
@@ -2396,7 +2396,7 @@
 +147-0	BO087	147	0	[bibliote]che	biblioteche	biblioteca	NOUN	_	_	_	linguistic	_	_	_	Begin=563.7	_	_	_	0-8(28)
 +147-1	BO087	147	1	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +147-2	BO087	147	2	presto	presto	presto	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+147-3	BO087	147	3	crebbero	crebbero	creare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++147-3	BO087	147	3	crebbero	crebbero	crescere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +147-4	BO087	147	4	siamo	siamo	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +147-5	BO087	147	5	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +147-6	BO087	147	6	età	età	età	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2911,7 +2911,7 @@
 +183-8b	BO088	183	_	_	i	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +183-9	BO088	183	9	casi,	casi	caso	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=691.597	_	_	_	_
 +184-0	BO087	184	0	[sì,	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=688.665	_	_	_	0-2(35)
-+184-1	BO087	184	1	brava].	brava	brava	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=689.773	_	_	_	0-5(35)
++184-1	BO087	184	1	brava].	brava	bravo	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=689.773	_	_	_	0-5(35)
 +185-0	BO088	185	0	[e::hm]	ehm	ehm	INTJ	_	_	_	linguistic	_	_	_	Begin=691.775|End=692.554	0x2	_	_	0-3(36)
 +186-0	BO087	186	0	[però	però	però	ADV	_	_	_	linguistic	_	_	_	Begin=691.811	_	_	_	0-4(36)
 +186-1	BO087	186	1	erano	erano	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(36)
@@ -3410,7 +3410,7 @@
 +205-0	BO088	205	0	il	il	il	DET	_	_	_	linguistic	_	_	_	Begin=766.13	_	_	_	_
 +205-1	BO088	205	1	primo	primo	primo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +205-2	BO088	205	2	portogallo	portogallo	Portogallo	PROPN	_	_	_	linguistic	_	_	_	End=767.401	_	_	_	_
-+206-0	BO087	206	0	brava,	brava	brava	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=767.336	_	_	_	_
++206-0	BO087	206	0	brava,	brava	bravo	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=767.336	_	_	_	_
 +206-1	BO087	206	1	[sì:],	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=768.35	1x1	_	_	0-2(42)
 +207-0	BO088	207	0	[e::]h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=768.053	0x2	_	_	0-1(42)
 +207-1	BO088	207	1	seguito	seguito	seguire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3509,7 +3509,7 @@
 +221-0	BO088	221	0	la	la	il	DET	_	_	_	linguistic	_	_	_	Begin=808.641	_	_	_	_
 +221-1	BO088	221	1	russia	russia	Russia	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +221-2	BO088	221	2	si[curamente],	sicuramente	sicuramente	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=810.474	_	_	_	2-11(45)
-+222-0	BO087	222	0	[brava,	brava	brava	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=809.445	_	_	_	0-5(45)
++222-0	BO087	222	0	[brava,	brava	bravo	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=809.445	_	_	_	0-5(45)
 +222-1	BO087	222	1	la]	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(45)
 +222-2	BO087	222	2	russia.	russia	Russia	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	End=810.773	_	_	_	_
 +223-0	BO087	223	0	bene,	bene	bene	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=812.081|End=812.773	_	_	_	_

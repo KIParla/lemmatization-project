@@ -1,6 +1,6 @@
 --- a/tsv/PBC007.vert.tsv
 +++ b/tsv/PBC007.vert.tsv
-@@ -1,8151 +1,8997 @@
+@@ -1,8150 +1,8996 @@
  token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
 -0-0	BOR005	0	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=0.98|End=1.698	_	_	_	_
 -1-0	BOR005	1	0	inizio	inizio	_	_	_	_	_	linguistic	_	_	_	Begin=2.9	_	_	_	_
@@ -620,7 +620,7 @@
 +37-1	BOR005	37	1	okay	okay	ok	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +37-2	BOR005	37	2	e:h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	End=103.505	0x1	_	_	_
 +38-0	BOI019	38	0	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	Begin=103.81	_	_	_	_
-+38-1	BOI019	38	1	partita	partita	partire	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++38-1	BOI019	38	1	partita	partita	partita	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +38-2	BOI019	38	2	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +38-3	BOI019	38	3	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	End=105.32	_	_	_	_
 +39-0	BOI019	39	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=105.93	_	_	_	_
@@ -723,7 +723,7 @@
 +57-1	BOI019	57	1	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +57-2	BOI019	57	2	direi	direi	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +57-3	BOI019	57	3	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+57-4	BOI019	57	4	po'	po'	po'	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++57-4	BOI019	57	4	po'	po'	poco	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +57-5	BOI019	57	5	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +57-6	BOI019	57	6	meno	meno	meno	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +57-7	BOI019	57	7	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1174,7 +1174,7 @@
 +88-3	BOI019	88	3	era	era	essere	VERB	_	_	_	linguistic	_	_	_	End=230.29	_	_	_	_
 +89-0	BOI019	89	0	u~	u~	uno	DET	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=230.81	_	_	_	_
 +89-1	BOI019	89	1	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+89-2	BOI019	89	2	signora	signora	signore	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++89-2	BOI019	89	2	signora	signora	signora	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +89-3	BOI019	89	3	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +89-4	BOI019	89	4	faceva	faceva	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +89-5	BOI019	89	5	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2143,7 +2143,7 @@
 +188-0	BOI019	188	0	in	in	in	ADP	_	_	_	linguistic	_	_	_	Begin=485.27	_	_	_	_
 +188-1	BOI019	188	1	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +188-2	BOI019	188	2	piccolo	piccolo	piccolo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+188-3	BOI019	188	3	negozietto	negozietto	negozio	NOUN	_	_	_	linguistic	_	_	_	End=487.5	_	_	_	_
++188-3	BOI019	188	3	negozietto	negozietto	negozietto	NOUN	_	_	_	linguistic	_	_	_	End=487.5	_	_	_	_
 +189-0	BOI019	189	0	dove	dove	dove	ADV	_	_	_	linguistic	_	_	_	Begin=488.37	_	_	_	_
 +189-1	BOI019	189	1	adesso	adesso	adesso	ADV	_	_	_	linguistic	_	_	_	End=489.45	_	_	_	_
 +190-0	BOI019	190	0	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=490.85	_	_	_	_
@@ -2275,7 +2275,7 @@
 +190-12	BOI019	190	12	picc~	picc~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +190-13	BOI019	190	13	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +190-14	BOI019	190	14	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+190-15	BOI019	190	15	stanzina	stanzina	stanza	NOUN	_	_	_	linguistic	_	_	_	End=496.5	_	_	_	_
++190-15	BOI019	190	15	stanzina	stanzina	stanzina	NOUN	_	_	_	linguistic	_	_	_	End=496.5	_	_	_	_
 +191-0	BOR005	191	0	mhmh	mhmh	mhmh	INTJ	_	_	_	linguistic	_	_	_	Begin=496.7|End=497.01	_	_	_	_
 +192-0	BOI019	192	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=497.38	_	_	_	_
 +192-1	BOI019	192	1	fu	fu	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3541,7 +3541,7 @@
 +306-2	BOI019	306	2	l~	l~	il	DET	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +306-3	BOI019	306	3	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +306-4	BOI019	306	4	mia	mia	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+306-5	BOI019	306	5	prima	prima	prima	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++306-5	BOI019	306	5	prima	prima	primo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
  306-6	BOI019	306	6	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=817.23	_	_	_	_
 -307-0	BOI019	307	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=817.57	_	_	_	_
 +307-0	BOI019	307	0	la	la	il	DET	_	_	_	linguistic	_	_	_	Begin=817.57	_	_	_	_
@@ -4379,7 +4379,7 @@
 +383-0	BOI019	383	0	da	da	da	ADP	_	_	_	linguistic	_	_	_	Begin=998.13	_	_	_	_
 +383-1	BOI019	383	1	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +383-2	BOI019	383	2	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+383-3	BOI019	383	3	quel	quel	quello	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++383-3	BOI019	383	3	quel	quel	quello	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +383-4	BOI019	383	4	periodo	periodo	periodo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +383-5	BOI019	383	5	al	al	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +383-5a	BOI019	383	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -4400,7 +4400,7 @@
 +385-0b	BOI019	385	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +385-1	BOI019	385	1	chiesa	chiesa	chiesa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +385-2	BOI019	385	2	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+385-3	BOI019	385	3	san	san	san	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++385-3	BOI019	385	3	san	san	santo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +385-4	BOI019	385	4	giuseppe	giuseppe	Giuseppe	PROPN	_	_	_	linguistic	_	_	_	End=1008.26	_	_	_	_
 +386-0	BOR005	386	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=1008.26|End=1008.873	_	_	_	_
 +387-0	BOI019	387	0	naturalmente	naturalmente	naturalmente	ADV	_	_	_	linguistic	_	_	_	Begin=1009.3	_	_	_	_
@@ -5050,7 +5050,7 @@
 +444-2	BOI019	444	2	ventuno	ventuno	ventuno	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +444-3	BOI019	444	3	aprile	aprile	aprile	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +444-4	BOI019	444	4	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+444-5	BOI019	444	5	cos'	cos'	cos'	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++444-5	BOI019	444	5	cos'	cos'	cosa	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +444-6	BOI019	444	6	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +444-7	BOI019	444	7	ventuno	ventuno	ventuno	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +444-8	BOI019	444	8	aprile	aprile	aprile	NOUN	_	_	_	linguistic	_	_	_	End=1160.026	_	_	_	_
@@ -5685,7 +5685,7 @@
 +502-4	BOR005	502	4	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +502-5	BOR005	502	5	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +502-6	BOR005	502	6	magari	magari	magari	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+502-7	BOR005	502	7	una	una	una	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++502-7	BOR005	502	7	una	una	uno	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +502-8	BOR005	502	8	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +502-9	BOR005	502	9	le	le	le	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +502-10	BOR005	502	10	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5821,7 +5821,7 @@
 +505-1	BOI019	505	1	ehm	ehm	ehm	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +505-2	BOI019	505	2	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +505-3	BOI019	505	3	morte	morte	morire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+505-4	BOI019	505	4	tutte	tutte	tutte	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++505-4	BOI019	505	4	tutte	tutte	tutto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +505-5	BOI019	505	5	però	però	però	ADV	_	_	_	linguistic	_	_	_	End=1325.19	_	_	_	_
 +506-0	BOR005	506	0	qualche	qualche	qualche	ADJ	_	_	_	linguistic	_	_	_	Begin=1326.53	_	_	_	_
 +506-1	BOR005	506	1	ricordo	ricordo	ricordo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5936,7 +5936,7 @@
 -521-11	BOI019	521	11	loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -521-12	BOI019	521	12	>mani<	mani	_	_	_	_	_	linguistic	_	_	_	End=1377.29	_	Fast=0-4(0)	_	_
 +519-0	BOI019	519	0	con	con	con	ADP	_	_	_	linguistic	_	_	_	Begin=1368.07	_	_	_	_
-+519-1	BOI019	519	1	quelle	quelle	quello	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++519-1	BOI019	519	1	quelle	quelle	quello	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +519-2	BOI019	519	2	pietre,	pietre	pietra	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1369.43	_	_	_	_
 +520-0	BOI019	520	0	dove	dove	dove	ADV	_	_	_	linguistic	_	_	_	Begin=1370.165	_	_	_	_
 +520-1	BOI019	520	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5954,7 +5954,7 @@
 +521-3	BOI019	521	3	elementari	elementari	elementare	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +521-4	BOI019	521	4	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +521-5	BOI019	521	5	scrivere	scrivere	scrivere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+521-6	BOI019	521	6	quel	quel	quello	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++521-6	BOI019	521	6	quel	quel	quello	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +521-7	BOI019	521	7	nome	nome	nome	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +521-8	BOI019	521	8	proprio	proprio	proprio	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +521-9	BOI019	521	9	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6416,7 +6416,7 @@
 +546-0	BOI019	546	0	era	era	essere	AUX	_	_	_	linguistic	_	_	_	Begin=1444.6	_	_	_	_
 +546-1	BOI019	546	1	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +546-2	BOI019	546	2	paese	paese	paese	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+546-3	BOI019	546	3	appunto	appunto	appunto	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++546-3	BOI019	546	3	appunto	appunto	appunto	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +546-4	BOI019	546	4	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +546-5	BOI019	546	5	Romagna	Romagna	Romagna	PROPN	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
 +546-6	BOI019	546	6	meldola	meldola	Meldola	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7291,7 +7291,7 @@
 +637-0	BOI019	637	0	tutto	tutto	tutto	DET	_	_	_	linguistic	_	_	_	Begin=1699.08	_	_	_	_
 +637-1	BOI019	637	1	occupato	occupato	occupare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +637-2	BOI019	637	2	tutto	tutto	tutto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+637-3	BOI019	637	3	occupato	occupato	occupare	ADJ	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
++637-3	BOI019	637	3	occupato	occupato	occupato	ADJ	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  637-4	BOI019	637	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -637-5	BOI019	637	5	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -637-6	BOI019	637	6	occupato	occupato	_	_	_	_	_	linguistic	_	_	_	End=1702.62	_	_	_	_
@@ -7340,12 +7340,11 @@
 -643-6	BOI019	643	6	un::	un	_	_	_	_	_	linguistic	_	_	_	End=1727.041	1x2	_	_	_
 -644-0	BOI019	644	0	un::	un	_	_	_	_	_	linguistic	_	_	_	Begin=1727.93|End=1728.62	1x2	_	_	_
 -645-0	BOI019	645	0	un	un	_	_	_	_	_	linguistic	_	_	_	Begin=1729.42	_	_	_	_
--645-1	BOI019	645	1	lasciapassare	lasciapassare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--645-2	BOI019	645	2	passare,	passare,	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
--645-3	BOI019	645	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--645-4	BOI019	645	4	nullaosta	nullaosta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--645-5	BOI019	645	5	osta	osta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--645-6	BOI019	645	6	di	di	_	_	_	_	_	linguistic	_	_	_	End=1731.76	_	_	_	_
+-645-1	BOI019	645	1	lasciapassare,	lasciapassare	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
+-645-3	BOI019	645	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-645-4	BOI019	645	3	nulla	nulla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-645-5	BOI019	645	4	osta	osta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-645-6	BOI019	645	5	di	di	_	_	_	_	_	linguistic	_	_	_	End=1731.76	_	_	_	_
 -646-0	BOI019	646	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=1732.49	_	_	_	_
 -646-1	BOI019	646	1	di::	di	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	_	_
 -646-2	BOI019	646	2	m:h	mh	_	_	_	_	_	linguistic	_	_	_	End=1733.399	0x1	_	_	_
@@ -7447,12 +7446,11 @@
 +643-6	BOI019	643	6	un::	un	uno	DET	_	_	_	linguistic	_	_	_	End=1727.041	1x2	_	_	_
 +644-0	BOI019	644	0	un::	un	uno	DET	_	_	_	linguistic	_	_	_	Begin=1727.93|End=1728.62	1x2	_	_	_
 +645-0	BOI019	645	0	un	un	uno	DET	_	_	_	linguistic	_	_	_	Begin=1729.42	_	_	_	_
-+645-1	BOI019	645	1	lasciapassare	lasciapassare	lasciapassare	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+645-2	BOI019	645	2	passare,	passare,	passare,	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+645-3	BOI019	645	3	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+645-4	BOI019	645	4	nullaosta	nullaosta	nullaosta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+645-5	BOI019	645	5	osta	osta	ostare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+645-6	BOI019	645	6	di	di	di	ADP	_	_	_	linguistic	_	_	_	End=1731.76	_	_	_	_
++645-1	BOI019	645	1	lasciapassare,	lasciapassare	lasciapassare	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++645-3	BOI019	645	2	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++645-4	BOI019	645	3	nulla	nulla	nulla	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
++645-5	BOI019	645	4	osta	osta	osta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++645-6	BOI019	645	5	di	di	di	ADP	_	_	_	linguistic	_	_	_	End=1731.76	_	_	_	_
 +646-0	BOI019	646	0	di	di	di	ADP	_	_	_	linguistic	_	_	_	Begin=1732.49	_	_	_	_
 +646-1	BOI019	646	1	di::	di	di	ADP	_	_	_	linguistic	_	_	_	_	1x2	_	_	_
 +646-2	BOI019	646	2	m:h	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=1733.399	0x1	_	_	_
@@ -7722,7 +7720,7 @@
 +670-5	BOI019	670	5	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +670-6	BOI019	670	6	roba	roba	roba	NOUN	_	_	_	linguistic	_	_	_	End=1808.36	_	_	_	_
 +671-0	BOI019	671	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=1808.77	_	_	_	_
-+671-1	BOI019	671	1	quella	quella	quello	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++671-1	BOI019	671	1	quella	quella	quello	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +671-2	BOI019	671	2	villetta	villetta	villetta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +671-3	BOI019	671	3	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +671-4	BOI019	671	4	stata	stata	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8067,13 +8065,13 @@
 +694-4	BOR005	694	4	diciamo	diciamo	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +694-5	BOR005	694	5	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +694-6	BOR005	694	6	tenere	tenere	tenere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+694-7	BOR005	694	7	viva	viva	viva	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++694-7	BOR005	694	7	viva	viva	vivo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +694-8	BOR005	694	8	questa	questa	questo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +694-9	BOR005	694	9	memoria	memoria	memoria	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +694-10	BOR005	694	10	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +694-11	BOR005	694	11	tramandarla	tramandarla	tramandarla	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +694-12	BOR005	694	12	ai	ai	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+694-12a	BOR005	694	_	_	ai	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
++694-12a	BOR005	694	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +694-12b	BOR005	694	_	_	i	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +694-13	BOR005	694	13	giovani	giovani	giovane	NOUN	_	_	_	linguistic	_	_	_	End=1885.4	_	_	_	_
 +695-0	BOI019	695	0	i	i	il	DET	_	_	_	linguistic	_	_	_	Begin=1886.74	_	_	_	_
@@ -8216,7 +8214,7 @@
 +705-10	BOI019	705	10	bam~	bam~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +705-11	BOI019	705	11	molt~	molt~	molto	ADJ	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +705-12	BOI019	705	12	molti	molti	molto	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+705-13	BOI019	705	13	ragazzini	ragazzini	ragazzo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++705-13	BOI019	705	13	ragazzini	ragazzini	ragazzino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +705-14	BOI019	705	14	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +705-15	BOI019	705	15	venivano	venivano	venire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +705-16	BOI019	705	16	dal	dal	da+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8274,7 +8272,7 @@
 +709-2	BOI019	709	2	allora	allora	allora	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +709-3	BOI019	709	3	arrivo	arrivo	arrivare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +709-4	BOI019	709	4	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+709-5	BOI019	709	5	piccolina,	piccolina	piccolo	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++709-5	BOI019	709	5	piccolina,	piccolina	piccolino	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +709-6	BOI019	709	6	giovanissima	giovanissima	giovane	ADJ	_	_	_	linguistic	_	_	_	End=1928.51	_	_	_	_
 +710-0	BOI019	710	0	m::h	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=1929.18	0x2	_	_	_
 +710-1	BOI019	710	1	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
@@ -8728,11 +8726,11 @@
 +733-3	BOI019	733	3	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +733-3a	BOI019	733	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +733-3b	BOI019	733	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+733-4	BOI019	733	4	natale	natale	natale	ADJ	_	_	_	linguistic	_	_	_	End=2002.83	_	_	_	_
++733-4	BOI019	733	4	natale	natale	Natale	PROPN	_	_	_	linguistic	_	_	_	End=2002.83	_	_	_	_
 +734-0	BOI019	734	0	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=2003.49	_	_	_	_
 +734-0a	BOI019	734	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +734-0b	BOI019	734	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+734-1	BOI019	734	1	natale	natale	natale	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++734-1	BOI019	734	1	natale	natale	Natale	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +734-2	BOI019	734	2	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +734-3	BOI019	734	3	guerra	guerra	guerra	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +734-4	BOI019	734	4	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8759,7 +8757,7 @@
 +736-7	BOI019	736	7	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +736-8	BOI019	736	8	giorno	giorno	giorno	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +736-9	BOI019	736	9	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+736-10	BOI019	736	10	natale	natale	natale	ADJ	_	_	_	linguistic	_	_	_	End=2013.526	_	_	_	_
++736-10	BOI019	736	10	natale	natale	Natale	PROPN	_	_	_	linguistic	_	_	_	End=2013.526	_	_	_	_
 +737-0	BOI019	737	0	e::hm::	ehm	ehm	INTJ	_	_	_	linguistic	_	_	_	Begin=2014.12|End=2015.14	0x2,2x2	_	_	_
 +738-0	BOI019	738	0	noi	noi	noi	PRON	_	_	_	linguistic	_	_	_	Begin=2015.94	_	_	_	_
 +738-1	BOI019	738	1	eravamo	eravamo	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9117,7 +9115,7 @@
 +759-8	BOI019	759	8	mai	mai	mai	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +759-9	BOI019	759	9	sentito	sentito	sentire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +759-10	BOI019	759	10	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+759-11	BOI019	759	11	cos'	cos'	cos'	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++759-11	BOI019	759	11	cos'	cos'	cosa	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +759-12	BOI019	759	12	era	era	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +759-13	BOI019	759	13	era	era	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +759-14	BOI019	759	14	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9188,7 +9186,7 @@
 +772-4	BOI019	772	4	della	della	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +772-4a	BOI019	772	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +772-4b	BOI019	772	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+772-5	BOI019	772	5	cioccolata	cioccolata	cioccolato	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++772-5	BOI019	772	5	cioccolata	cioccolata	cioccolata	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
  772-6	BOI019	772	6	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	_	_	_	_	_
 -772-7	BOI019	772	7	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -772-8	BOI019	772	8	avevamo	avevamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9222,18 +9220,18 @@
 +772-9	BOI019	772	9	mai	mai	mai	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +772-10	BOI019	772	10	mangiato	mangiato	mangiare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +772-11	BOI019	772	11	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+772-12	BOI019	772	12	cioccolata	cioccolata	cioccolato	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++772-12	BOI019	772	12	cioccolata	cioccolata	cioccolata	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +772-13	BOI019	772	13	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +772-14	BOI019	772	14	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +772-15	BOI019	772	15	era	era	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +772-16	BOI019	772	16	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+772-17	BOI019	772	17	cioccolata	cioccolata	cioccolato	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++772-17	BOI019	772	17	cioccolata	cioccolata	cioccolata	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +772-18	BOI019	772	18	ai	ai	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +772-18a	BOI019	772	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +772-18b	BOI019	772	_	_	i	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +772-19	BOI019	772	19	miei	miei	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +772-20	BOI019	772	20	tempi	tempi	tempo	NOUN	_	_	_	linguistic	_	_	_	End=2126.26	_	_	_	_
-+773-0	BOI019	773	0	cioccolatini	cioccolatini	cioccolato	NOUN	_	_	_	linguistic	_	_	_	Begin=2126.63	_	_	_	_
++773-0	BOI019	773	0	cioccolatini	cioccolatini	cioccolatino	NOUN	_	_	_	linguistic	_	_	_	Begin=2126.63	_	_	_	_
 +773-1	BOI019	773	1	poi	poi	poi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +773-2	BOI019	773	2	neanche	neanche	neanche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +773-3	BOI019	773	3	per~	per~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	End=2128.16	_	_	_	_
@@ -9396,7 +9394,7 @@
 -796-4	BOI019	796	4	così	così	_	_	_	_	_	linguistic	_	_	_	End=2186.99	_	_	_	_
 +780-0	BOI019	780	0	siccome	siccome	siccome	SCONJ	_	_	_	linguistic	_	_	_	Begin=2142.32	_	_	_	_
 +780-1	BOI019	780	1	m::h	mh	mh	INTJ	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
-+780-2	BOI019	780	2	sai	sai	sai	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++780-2	BOI019	780	2	sai	sai	sapere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +780-3	BOI019	780	3	nelle	nelle	in+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +780-3a	BOI019	780	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +780-3b	BOI019	780	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -9660,7 +9658,7 @@
 +808-14	BOI019	808	14	africani	africani	africano	ADJ	_	_	_	linguistic	_	_	_	End=2218.3	_	_	_	_
 +809-0	BOI019	809	0	comunque	comunque	comunque	ADV	_	_	_	linguistic	_	_	_	Begin=2218.53	_	_	_	_
 +809-1	BOI019	809	1	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+809-2	BOI019	809	2	eran	eran	erande	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++809-2	BOI019	809	2	eran	eran	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +809-3	BOI019	809	3	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +809-4	BOI019	809	4	dei	dei	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +809-4a	BOI019	809	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -10261,7 +10259,7 @@
 +845-1	BOI019	845	1	invece	invece	invece	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +845-2	BOI019	845	2	adesso	adesso	adesso	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +845-3	BOI019	845	3	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+845-4	BOI019	845	4	ragazze	ragazze	ragazzo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++845-4	BOI019	845	4	ragazze	ragazze	ragazza	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +845-5	BOI019	845	5	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +845-6	BOI019	845	6	giovani	giovani	giovane	ADJ	_	_	_	linguistic	_	_	_	End=2319.2	_	_	_	_
 +846-0	BOI019	846	0	a	a	a	ADP	_	_	_	linguistic	_	_	_	Begin=2319.5	_	_	_	_
@@ -10272,7 +10270,7 @@
 +846-5	BOI019	846	5	ancora	ancora	ancora	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +846-6	BOI019	846	6	bambine	bambine	bambino	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +846-7	BOI019	846	7	>tredici	tredici	tredici	NUM	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
-+846-8	BOI019	846	8	quattordici<	quattordici	quattordice	NOUN	_	_	_	linguistic	_	_	_	_	_	Fast=0-11(0)	_	_
++846-8	BOI019	846	8	quattordici<	quattordici	quattordici	NUM	_	_	_	linguistic	_	_	_	_	_	Fast=0-11(0)	_	_
 +846-9	BOI019	846	9	eravamo	eravamo	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +846-10	BOI019	846	10	bambine	bambine	bambino	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +846-11	BOI019	846	11	però	però	però	ADV	_	_	_	linguistic	_	_	_	End=2323.5	_	_	_	_
@@ -10653,7 +10651,7 @@
 +875-9	BOI019	875	9	mio	mio	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +875-10	BOI019	875	10	padre	padre	padre	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +875-11	BOI019	875	11	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+875-12	BOI019	875	12	poveretto	poveretto	povereggere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++875-12	BOI019	875	12	poveretto	poveretto	poveretto	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +875-13	BOI019	875	13	alla	alla	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +875-13a	BOI019	875	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +875-13b	BOI019	875	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -10836,7 +10834,7 @@
 +887-6	BOI019	887	6	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +887-6a	BOI019	887	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +887-6b	BOI019	887	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+887-7	BOI019	887	7	natale	natale	natale	NOUN	_	_	_	linguistic	_	_	_	End=2466.21	_	_	_	_
++887-7	BOI019	887	7	natale	natale	Natale	PROPN	_	_	_	linguistic	_	_	_	End=2466.21	_	_	_	_
 +888-0	BOI019	888	0	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=2466.44	_	_	_	_
 +888-0a	BOI019	888	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +888-0b	BOI019	888	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -10940,7 +10938,7 @@
 -903-0	BOI019	903	0	con	con	_	_	_	_	_	linguistic	_	_	_	Begin=2519.3	_	_	_	_
 -903-1	BOI019	903	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -903-2	BOI019	903	2	bache~	bache~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=2520.13	_	_	_	_
--904-0	BOI019	904	0	raus	raus	_	_	_	_	_	linguistic	_	_	_	Begin=2520.67	_	_	_	_
+-904-0	BOI019	904	0	raus	raus	_	_	_	_	_	linguistic	_	Language=deu	_	Begin=2520.67	_	_	_	_
 -904-1	BOI019	904	1	rau	rau	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -904-2	BOI019	904	2	au	au	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -904-3	BOI019	904	3	au	au	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10989,7 +10987,7 @@
 +892-10	BOI019	892	10	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +892-11	BOI019	892	11	poi	poi	poi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +892-12	BOI019	892	12	dopo	dopo	dopo	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+892-13	BOI019	892	13	occupata	occupata	occupare	NOUN	_	_	_	linguistic	_	_	_	End=2484.67	_	_	_	_
++892-13	BOI019	892	13	occupata	occupata	occupare	VERB	_	_	_	linguistic	_	_	_	End=2484.67	_	_	_	_
 +893-0	BOI019	893	0	dalle	dalle	da+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=2485.11	_	_	_	_
 +893-0a	BOI019	893	_	_	da	da	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +893-0b	BOI019	893	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -11061,7 +11059,7 @@
 +903-0	BOI019	903	0	con	con	con	ADP	_	_	_	linguistic	_	_	_	Begin=2519.3	_	_	_	_
 +903-1	BOI019	903	1	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +903-2	BOI019	903	2	bache~	bache~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	End=2520.13	_	_	_	_
-+904-0	BOI019	904	0	raus	raus	raus	X	_	_	_	linguistic	_	_	_	Begin=2520.67	_	_	_	_
++904-0	BOI019	904	0	raus	raus	raus	X	_	_	_	linguistic	_	Language=deu	_	Begin=2520.67	_	_	_	_
 +904-1	BOI019	904	1	rau	rau	rau	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +904-2	BOI019	904	2	au	au	au	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +904-3	BOI019	904	3	au	au	au	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -11083,9 +11081,9 @@
 +906-5	BOI019	906	5	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +906-6	BOI019	906	6	frutta	frutta	frutta	NOUN	_	_	_	linguistic	_	_	_	End=2527.6	_	_	_	_
 +907-0	BOI019	907	0	era	era	essere	AUX	_	_	_	linguistic	_	_	_	Begin=2528.57	_	_	_	_
-+907-1	BOI019	907	1	natale	natale	natale	ADJ	_	_	_	linguistic	_	_	_	End=2529.53	_	_	_	_
++907-1	BOI019	907	1	natale	natale	Natale	PROPN	_	_	_	linguistic	_	_	_	End=2529.53	_	_	_	_
 +908-0	BOI019	908	0	era	era	essere	AUX	_	_	_	linguistic	_	_	_	Begin=2530.75	_	_	_	_
-+908-1	BOI019	908	1	natale	natale	natale	ADJ	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
++908-1	BOI019	908	1	natale	natale	Natale	PROPN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  908-2	BOI019	908	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -908-3	BOI019	908	3	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -908-4	BOI019	908	4	riempirono	riempirono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -11410,7 +11408,7 @@
 +932-5	BOI019	932	5	mano	mano	mano	NOUN	_	_	_	linguistic	_	_	_	End=2611.33	_	_	_	_
 +933-0	BOI019	933	0	è	è	essere	AUX	_	_	_	linguistic	_	_	_	Begin=2613.1	_	_	_	_
 +933-1	BOI019	933	1	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+933-2	BOI019	933	2	natale	natale	natale	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++933-2	BOI019	933	2	natale	natale	Natale	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +933-3	BOI019	933	3	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +933-3a	BOI019	933	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +933-3b	BOI019	933	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -11515,7 +11513,7 @@
 +940-0	BOI019	940	0	parlando	parlando	parlare	VERB	_	_	_	linguistic	_	_	_	Begin=2638.34	_	_	_	_
 +940-1	BOI019	940	1	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +940-2	BOI019	940	2	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+940-3	BOI019	940	3	ragazze	ragazze	ragazzo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++940-3	BOI019	940	3	ragazze	ragazze	ragazza	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +940-4	BOI019	940	4	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +940-5	BOI019	940	5	pativano	pativano	patire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +940-6	BOI019	940	6	come	come	come	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -11731,11 +11729,11 @@
 +955-3	BOI019	955	3	fu	fu	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +955-4	BOI019	955	4	fu	fu	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +955-5	BOI019	955	5	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+955-6	BOI019	955	6	natale	natale	natale	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++955-6	BOI019	955	6	natale	natale	Natale	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +955-7	BOI019	955	7	dolce	dolce	dolce	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +955-8	BOI019	955	8	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +955-9	BOI019	955	9	dolce	dolce	dolce	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+955-10	BOI019	955	10	natale	natale	natale	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++955-10	BOI019	955	10	natale	natale	Natale	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +955-11	BOI019	955	11	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +955-11a	BOI019	955	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +955-11b	BOI019	955	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -11923,7 +11921,7 @@
 +968-12	BOI019	968	12	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +968-13	BOI019	968	13	tutti	tutti	tutto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +968-14	BOI019	968	14	questi	questi	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+968-15	BOI019	968	15	racconti	racconti	racconte	NOUN	_	_	_	linguistic	_	_	_	End=2724.67	_	_	_	_
++968-15	BOI019	968	15	racconti	racconti	racconto	NOUN	_	_	_	linguistic	_	_	_	End=2724.67	_	_	_	_
 +969-0	BOI019	969	0	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=2725.61|End=2725.79	_	_	_	_
 +970-0	BOI019	970	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=2726.37	_	_	_	_
 +970-1	BOI019	970	1	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	End=2726.95	_	_	_	_
@@ -11950,7 +11948,7 @@
 +974-7	BOI019	974	7	attorno	attorno	attorno	ADV	_	_	_	linguistic	_	_	_	End=2737.1	_	_	_	_
 +975-0	BOI019	975	0	era	era	essere	AUX	_	_	_	linguistic	_	_	_	Begin=2737.38	_	_	_	_
 +975-1	BOI019	975	1	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+975-2	BOI019	975	2	natale	natale	natale	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++975-2	BOI019	975	2	natale	natale	Natale	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +975-3	BOI019	975	3	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +975-3a	BOI019	975	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +975-3b	BOI019	975	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -11989,9 +11987,9 @@
 +977-0	BOI019	977	0	con	con	con	ADP	_	_	_	linguistic	_	_	_	Begin=2743.2	_	_	_	_
 +977-1	BOI019	977	1	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +977-2	BOI019	977	2	mia	mia	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+977-3	BOI019	977	3	nonna	nonna	nonno	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++977-3	BOI019	977	3	nonna	nonna	nonna	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +977-4	BOI019	977	4	dicevo	dicevo	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+977-5	BOI019	977	5	nonna	nonna	nonno	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++977-5	BOI019	977	5	nonna	nonna	nonna	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +977-6	BOI019	977	6	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +977-7	BOI019	977	7	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +977-8	BOI019	977	8	prete	prete	prete	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -12183,7 +12181,7 @@
 +983-2	BOI019	983	2	tanto	tanto	tanto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +983-3	BOI019	983	3	regalo	regalo	regalo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +983-4	BOI019	983	4	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+983-5	BOI019	983	5	racconti	racconti	racconte	NOUN	_	_	_	linguistic	_	_	_	End=2758.573	_	_	_	_
++983-5	BOI019	983	5	racconti	racconti	racconto	NOUN	_	_	_	linguistic	_	_	_	End=2758.573	_	_	_	_
 +984-0	BOI019	984	0	adesso	adesso	adesso	ADV	_	_	_	linguistic	_	_	_	Begin=2758.98	_	_	_	_
 +984-1	BOI019	984	1	ce	ce	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +984-2	BOI019	984	2	n'	n'	ne	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -12239,7 +12237,7 @@
 +989-9	BOI019	989	9	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +989-10	BOI019	989	10	era	era	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +989-11	BOI019	989	11	dentro	dentro	dentro	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+989-12	BOI019	989	12	quelle	quelle	quelle	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++989-12	BOI019	989	12	quelle	quelle	quello	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +989-13	BOI019	989	13	scarpe	scarpe	scarpa	NOUN	_	_	_	linguistic	_	_	_	End=2777.97	_	_	_	_
 +990-0	BOI019	990	0	quindi::	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	Begin=2779.03|End=2779.53	5x2	_	_	_
 +991-0	BOR005	991	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=2780.0	_	_	_	_
@@ -12519,7 +12517,7 @@
 +1002-1	BOI019	1002	1	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1002-2	BOI019	1002	2	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1002-3	BOI019	1002	3	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1002-4	BOI019	1002	4	nessun	nessun	nessun	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1002-4	BOI019	1002	4	nessun	nessun	nessuno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1002-5	BOI019	1002	5	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1002-6	BOI019	1002	6	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1002-7	BOI019	1002	7	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -12623,7 +12621,7 @@
 +1013-1	BOI019	1013	1	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1013-2	BOI019	1013	2	arrivati	arrivati	arrivare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1013-3	BOI019	1013	3	hanno	hanno	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1013-4	BOI019	1013	4	attraversato	attraversato	attraversato	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1013-4	BOI019	1013	4	attraversato	attraversato	attraversare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1013-5	BOI019	1013	5	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1013-6	BOI019	1013	6	fiume	fiume	fiume	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1013-7	BOI019	1013	7	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -13319,7 +13317,7 @@
 +1050-10	BOI019	1050	10	erano	erano	essere	VERB	_	_	_	linguistic	_	_	_	End=2972.048	_	_	_	_
 +1051-0	BOI019	1051	0	erano	erano	essere	AUX	_	_	_	linguistic	_	_	_	Begin=2972.38	_	_	_	_
 +1051-1	BOI019	1051	1	poco	poco	poco	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1051-2	BOI019	1051	2	distante	distante	distare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1051-2	BOI019	1051	2	distante	distante	distante	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1051-3	BOI019	1051	3	poi	poi	poi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1051-4	BOI019	1051	4	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1051-5	BOI019	1051	5	l'	l'	lo	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -13549,7 +13547,7 @@
 +1070-6	BOI019	1070	6	ragazzo	ragazzo	ragazzo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1070-7	BOI019	1070	7	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	End=3030.86	_	_	_	_
 +1071-0	BOI019	1071	0	ti	ti	ti	PRON	_	_	_	linguistic	_	_	_	Begin=3031.15	_	_	_	_
-+1071-1	BOI019	1071	1	presento	presento	presentire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1071-1	BOI019	1071	1	presento	presento	presentare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1071-2	BOI019	1071	2	neri	neri	nero	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1071-3	BOI019	1071	3	no	no	no	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1071-4	BOI019	1071	4	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -13567,7 +13565,7 @@
 +1072-2	BOI019	1072	2	qualcosa	qualcosa	qualcosa	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1072-3	BOI019	1072	3	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1072-4	BOI019	1072	4	raccontare	raccontare	raccontare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1072-5	BOI019	1072	5	sai	sai	saio	NOUN	_	_	_	linguistic	_	_	_	End=3038.973	_	_	_	_
++1072-5	BOI019	1072	5	sai	sai	sapere	VERB	_	_	_	linguistic	_	_	_	End=3038.973	_	_	_	_
 +1073-0	BOI019	1073	0	lo	lo	lo	PRON	_	_	_	linguistic	_	_	_	Begin=3041.36	_	_	_	_
 +1073-1	BOI019	1073	1	invita	invita	invitare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1073-2	BOI019	1073	2	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -14071,7 +14069,7 @@
 +1107-1	BOI019	1107	1	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1107-2	BOI019	1107	2	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1107-3	BOI019	1107	3	erano	erano	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1107-4	BOI019	1107	4	eran	eran	erande	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1107-4	BOI019	1107	4	eran	eran	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1107-5	BOI019	1107	5	talmente	talmente	talmente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1107-6	BOI019	1107	6	assimilati	assimilati	assimilare	VERB	_	_	_	linguistic	_	_	_	End=3129.9	_	_	_	_
 +1108-0	BOI019	1108	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=3130.14	_	_	_	_
@@ -14131,7 +14129,7 @@
 +1115-0	BOI019	1115	0	in	in	in	ADP	_	_	_	linguistic	_	_	_	Begin=3145.94	_	_	_	_
 +1115-1	BOI019	1115	1	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1115-2	BOI019	1115	2	preghiera	preghiera	preghiera	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1115-3	BOI019	1115	3	cattolica	cattolica	cattolica	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1115-3	BOI019	1115	3	cattolica	cattolica	cattolico	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1115-4	BOI019	1115	4	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1115-4a	BOI019	1115	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1115-4b	BOI019	1115	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -14154,7 +14152,7 @@
 +1117-3	BOI019	1117	3	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1117-4	BOI019	1117	4	conoscesse	conoscesse	conoscere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1117-5	BOI019	1117	5	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+1117-6	BOI019	1117	6	eran	eran	erande	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1117-6	BOI019	1117	6	eran	eran	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1117-7	BOI019	1117	7	degli	degli	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1117-7a	BOI019	1117	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1117-7b	BOI019	1117	_	_	gli	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -15141,7 +15139,7 @@
 +1185-2b	BOI019	1185	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1185-3	BOI019	1185	3	villette	villette	villetta	NOUN	_	_	_	linguistic	_	_	_	End=3336.25	_	_	_	_
 +1186-0	BOI019	1186	0	poco	poco	poco	ADV	_	_	_	linguistic	_	_	_	Begin=3337.51	_	_	_	_
-+1186-1	BOI019	1186	1	distante	distante	distare	ADJ	_	_	_	linguistic	_	_	_	End=3339.02	_	_	_	_
++1186-1	BOI019	1186	1	distante	distante	distante	ADJ	_	_	_	linguistic	_	_	_	End=3339.02	_	_	_	_
 +1187-0	BOI019	1187	0	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=3339.81	_	_	_	_
 +1187-1	BOI019	1187	1	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1187-2	BOI019	1187	2	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -15237,7 +15235,7 @@
 +1202-5	BOI019	1202	5	tedeschi	tedeschi	tedesco	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1202-6	BOI019	1202	6	dentro	dentro	dentro	ADV	_	_	_	linguistic	_	_	_	End=3386.57	_	_	_	_
 +1203-0	BOI019	1203	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=3386.92	_	_	_	_
-+1203-1	BOI019	1203	1	treblinka	treblinka	treblinko	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1203-1	BOI019	1203	1	treblinka	treblinka	Treblinka	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1203-2	BOI019	1203	2	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1203-3	BOI019	1203	3	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1203-4	BOI019	1203	4	mucchio	mucchio	mucchio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -15459,7 +15457,7 @@
 +1215-4	BOI019	1215	4	vedere	vedere	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1215-5	BOI019	1215	5	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1215-6	BOI019	1215	6	cose	cose	cosa	NOUN	_	_	_	linguistic	_	_	_	End=3434.18	_	_	_	_
-+1216-0	BOR005	1216	0	imma[gino]	immagino	immagino	NOUN	_	_	_	linguistic	_	_	_	Begin=3434.284|End=3435.14	_	_	_	4-8(20)
++1216-0	BOR005	1216	0	imma[gino]	immagino	immaginare	VERB	_	_	_	linguistic	_	_	_	Begin=3434.284|End=3435.14	_	_	_	4-8(20)
 +1217-0	BOI019	1217	0	[ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=3434.63	_	_	_	0-2(20)
 +1217-1	BOI019	1217	1	quando]	quando	quando	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(20)
 +1217-2	BOI019	1217	2	quando	quando	quando	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -15841,7 +15839,7 @@
 +1246-0	BOI019	1246	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=3506.84	_	_	_	_
 +1246-1	BOI019	1246	1	tu	tu	tu	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1246-2	BOI019	1246	2	lo	lo	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1246-3	BOI019	1246	3	visiti	visiti	visito	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1246-3	BOI019	1246	3	visiti	visiti	visitare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1246-4	BOI019	1246	4	andando	andando	andare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1246-5	BOI019	1246	5	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1246-6	BOI019	1246	6	praga	praga	praga	NOUN	_	_	_	linguistic	_	_	_	End=3509.11	_	_	_	_
@@ -15903,7 +15901,7 @@
 +1255-2	BOI019	1255	2	austria	austria	austria	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1255-3	BOI019	1255	3	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1255-4	BOI019	1255	4	imperatrice	imperatrice	imperatrice	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1255-5	BOI019	1255	5	teresa	teresa	tereso	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1255-5	BOI019	1255	5	teresa	teresa	Teresa	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1255-6	BOI019	1255	6	d'	d'	di	ADP	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1255-7	BOI019	1255	7	austria	austria	austria	NOUN	_	_	_	linguistic	_	_	_	End=3536.15	_	_	_	_
 +1256-0	BOI019	1256	0	attra~	attra~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=3536.64	_	_	_	_
@@ -16007,7 +16005,7 @@
 +1264-0	BOI019	1264	0	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	Begin=3557.64	_	_	_	_
 +1264-1	BOI019	1264	1	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1264-2	BOI019	1264	2	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1264-3	BOI019	1264	3	era	era	era	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1264-3	BOI019	1264	3	era	era	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1264-4	BOI019	1264	4	come	come	come	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1264-5	BOI019	1264	5	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1264-6	BOI019	1264	6	villaggio	villaggio	villaggio	NOUN	_	_	_	linguistic	_	_	_	End=3559.51	_	_	_	_
@@ -16091,7 +16089,7 @@
 +1268-2	BOI019	1268	2	era	era	essere	VERB	_	_	_	linguistic	_	_	_	End=3571.7	_	_	_	_
 +1269-0	BOI019	1269	0	tut~	tut~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=3572.19	_	_	_	_
 +1269-1	BOI019	1269	1	erano	erano	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1269-2	BOI019	1269	2	tutti	tutti	tutti	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1269-2	BOI019	1269	2	tutti	tutti	tutto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1269-3	BOI019	1269	3	artisti	artisti	artista	NOUN	_	_	_	linguistic	_	_	_	End=3574.12	_	_	_	_
 +1270-0	BOI019	1270	0	soprattutto	soprattutto	soprattutto	ADV	_	_	_	linguistic	_	_	_	Begin=3574.59	_	_	_	_
 +1270-1	BOI019	1270	1	musicisti	musicisti	musicista	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -16099,7 +16097,7 @@
 +1270-3	BOI019	1270	3	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	End=3577.04	_	_	_	_
 +1271-0	BOI019	1271	0	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	Begin=3577.49	_	_	_	_
 +1271-1	BOI019	1271	1	pittori,	pittori	pittore	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+1271-2	BOI019	1271	2	fotografi,	fotografi	fotografio	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3579.828	_	_	_	_
++1271-2	BOI019	1271	2	fotografi,	fotografi	fotografo	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3579.828	_	_	_	_
 +1272-0	BOI019	1272	0	tutti	tutti	tutto	PRON	_	_	_	linguistic	_	_	_	Begin=3580.3	_	_	_	_
 +1272-1	BOI019	1272	1	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  1272-2	BOI019	1272	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -16212,7 +16210,7 @@
 +1283-0	BOI019	1283	0	la	la	il	DET	_	_	_	linguistic	_	_	_	Begin=3608.22	_	_	_	_
 +1283-1	BOI019	1283	1	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1283-2	BOI019	1283	2	croce	croce	croce	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1283-3	BOI019	1283	3	rossa	rossa	rossa	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1283-3	BOI019	1283	3	rossa	rossa	rosso	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1283-12	BOI019	1283	4	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1283-4	BOI019	1283	5	croce	croce	croce	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1283-5	BOI019	1283	6	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -16729,9 +16727,9 @@
 +1310-3	BOI019	1310	3	sua	sua	suo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1310-4	BOI019	1310	4	testa	testa	testa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1310-5	BOI019	1310	5	pensa	pensa	pensare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1310-6	BOI019	1310	6	mo	mo	mo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1310-6	BOI019	1310	6	mo	mo	mo	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1310-7	BOI019	1310	7	te	te	te	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1310-8	BOI019	1310	8	quanta	quanta	quanta	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1310-8	BOI019	1310	8	quanta	quanta	quanto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1310-9	BOI019	1310	9	roba	roba	roba	NOUN	_	_	_	linguistic	_	_	_	End=3672.0	_	_	_	_
 +1311-0	BOI019	1311	0	in	in	in	ADP	_	_	_	linguistic	_	_	_	Begin=3672.89	_	_	_	_
 +1311-1	BOI019	1311	1	più	più	più	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -16769,7 +16767,7 @@
 +1316-0	BOI019	1316	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=3687.75|End=3688.14	_	_	_	_
 +1317-0	BOI019	1317	0	lì	lì	lì	ADV	_	_	_	linguistic	_	_	_	Begin=3688.51	_	_	_	_
 +1317-1	BOI019	1317	1	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+1317-2	BOI019	1317	2	eran	eran	erande	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1317-2	BOI019	1317	2	eran	eran	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1317-3	BOI019	1317	3	delle	delle	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1317-3a	BOI019	1317	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1317-3b	BOI019	1317	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -16865,7 +16863,7 @@
 +1325-4	BOI019	1325	4	terezin	terezin	terezine	NOUN	_	_	_	linguistic	_	_	_	End=3721.25	_	_	_	_
 +1326-0	BOI019	1326	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=3721.86	_	_	_	_
 +1326-1	BOI019	1326	1	quando	quando	quando	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1326-2	BOI019	1326	2	leggi	leggi	legge	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1326-2	BOI019	1326	2	leggi	leggi	leggere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1326-3	BOI019	1326	3	quel	quel	quello	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1326-4	BOI019	1326	4	libro	libro	libro	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1326-5	BOI019	1326	5	ti	ti	ti	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -16947,7 +16945,7 @@
 +1337-7	BOI019	1337	7	poi	poi	poi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1337-8	BOI019	1337	8	dopo	dopo	dopo	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1337-9	BOI019	1337	9	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+1337-10	BOI019	1337	10	eran	eran	eran	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1337-10	BOI019	1337	10	eran	eran	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1337-11	BOI019	1337	11	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1337-12	BOI019	1337	12	malattie	malattie	malattia	NOUN	_	_	_	linguistic	_	_	_	End=3749.83	_	_	_	_
 +1338-0	BOI019	1338	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=3750.15	_	_	_	_
@@ -16962,9 +16960,9 @@
 +1339-6	BOI019	1339	6	robe	robe	roba	NOUN	_	_	_	linguistic	_	_	_	End=3754.675	_	_	_	_
 +1340-0	BOR005	1340	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=3754.675|End=3754.93	_	_	_	_
 +1341-0	BOI019	1341	0	pensa	pensa	pensare	VERB	_	_	_	linguistic	_	_	_	Begin=3757.42	_	_	_	_
-+1341-1	BOI019	1341	1	mo	mo	mo	NOUN	_	_	_	linguistic	_	_	_	End=3758.35	_	_	_	_
++1341-1	BOI019	1341	1	mo	mo	mo	ADV	_	_	_	linguistic	_	_	_	End=3758.35	_	_	_	_
 +1342-0	BOI019	1342	0	pensa	pensa	pensare	VERB	_	_	_	linguistic	_	_	_	Begin=3758.61	_	_	_	_
-+1342-1	BOI019	1342	1	mo	mo	mo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1342-1	BOI019	1342	1	mo	mo	mo	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1342-2	BOI019	1342	2	ecco	ecco	ecco	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1342-3	BOI019	1342	3	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1342-4	BOI019	1342	4	qui	qui	qui	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_

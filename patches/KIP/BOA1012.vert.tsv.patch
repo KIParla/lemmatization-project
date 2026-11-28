@@ -1,187 +1,39 @@
 --- a/tsv/BOA1012.vert.tsv
 +++ b/tsv/BOA1012.vert.tsv
-@@ -17,7 +17,7 @@
- 3-7	BO042	3	7	e::	e	e	CCONJ	_	_	_	linguistic	_	_	_	End=14.04	0x2	_	_	_
- 4-0	BO026	4	0	[mh]	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=13.065|End=13.38	_	_	_	0-2(0)
- 5-0	BO042	5	0	italiano	italiano	italiano	NOUN	_	_	_	linguistic	_	_	_	Begin=14.565	_	_	_	_
--5-1	BO042	5	1	elledue.	elledue	L2	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=15.608	_	_	_	_
-+5-1	BO042	5	1	elledue.	elledue	L2	NOUN	_	_	_	linguistic	NormForm=L2	_	Intonation=Falling	End=15.608	_	_	_	_
- 6-0	BO042	6	0	e:	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=16.204	0x1	_	_	_
- 6-1	BO042	6	1	volevo	volevo	volere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 6-2	BO042	6	2	chiedere	chiedere	chiedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -37,7 +37,7 @@
- 7-8	BO042	7	8	farlo	farlo	fare+lo	VERB+PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 7-8a	BO042	7	_	_	far	fare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 7-8b	BO042	7	_	_	lo	lo	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
--7-9	BO042	7	9	però	però	però	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+7-9	BO042	7	9	però	però	però	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 7-10	BO042	7	10	volevo	volevo	volere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 7-11	BO042	7	11	chiederglielo,	chiederglielo	chiedere+gli+lo	VERB+PRON+PRON	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=23.758	_	_	_	_
- 7-11a	BO042	7	_	_	chieder	chiedere	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
-@@ -82,7 +82,7 @@
- 17-0	BO026	17	0	anna,	anna	Anna	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=38.233|End=38.698	_	_	_	_
- 18-0	BO042	18	0	verdi.	verdi	Verdi	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	Begin=39.295|End=40.065	_	_	_	_
- 19-0	BO026	19	0	°verdi.°	verdi	Verdi	PROPN	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=44.605|End=45.308	_	_	_	_
--20-0	BO026	20	0	quindi	quindi	quindi	CCONJ	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=45.89	_	_	_	_
-+20-0	BO026	20	0	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=45.89	_	_	_	_
- 20-1	BO026	20	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 20-2	BO026	20	2	lei	lei	lei	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 20-3	BO026	20	3	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -98,7 +98,7 @@
- 21-2	BO042	21	2	già	già	già	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(4)
- 21-3	BO042	21	3	iscritta	iscritta	iscrivere	VERB	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-8(4)
- 21-4	BO042	21	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(4)
--21-5	BO042	21	5	esa]tto.	esatto	esatto	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=50.06	_	_	_	0-3(4)
-+21-5	BO042	21	5	esa]tto.	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=50.06	_	_	_	0-3(4)
- 22-0	BO026	22	0	[e::]	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=50.395|End=50.886	0x2	_	_	0-1(5)
- 23-0	BO042	23	0	[anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	Begin=50.395	_	_	_	0-5(5)
- 23-1	BO042	23	1	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(5)
-@@ -156,7 +156,7 @@
- 30-22	BO026	30	22	da	da	da	ADP	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
- 30-23	BO026	30	23	nessuna	nessuna	nessuno	DET	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
- 30-24	BO026	30	24	parte°	parte	parte	NOUN	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
--30-25	BO026	30	25	però	però	però	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+30-25	BO026	30	25	però	però	però	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 30-26	BO026	30	26	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 30-27	BO026	30	27	lei	lei	lei	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 30-28	BO026	30	28	vuole	vuole	volere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -165,7 +165,7 @@
- 30-31	BO026	30	31	iscrivere	iscrivere	iscrivere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 30-32	BO026	30	32	ad	ad	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 30-33	BO026	30	33	entrambi.	entrambi	entrambi	PRON	_	_	_	linguistic	_	_	Intonation=Falling	End=71.016	_	_	_	_
--31-0	BO042	31	0	mi~	mi~	mi	PRON	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=72.06	_	_	_	_
-+31-0	BO042	31	0	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	Begin=72.06	_	_	_	_
- 31-1	BO042	31	1	[mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(9)
- 31-2	BO042	31	2	dica	dica	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(9)
- 31-3	BO042	31	3	lei],	lei	lei	PRON	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=73.28	_	_	_	0-3(9)
-@@ -190,12 +190,12 @@
- 33-2	BO042	33	2	solo	solo	solo	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 33-3	BO042	33	3	quello	quello	quello	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 33-4	BO042	33	4	aperto	aperto	aperto	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
--33-5	BO042	33	5	giu[sto]?	giusto	giusto	ADV	_	_	_	linguistic	_	_	Intonation=Rising	End=78.088	_	_	_	3-6(10)
-+33-5	BO042	33	5	giu[sto]?	giusto	giusto	ADJ	_	_	_	linguistic	_	_	Intonation=Rising	End=78.088	_	_	_	3-6(10)
- 34-0	BO026	34	0	[sì].	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=77.681|End=78.058	_	_	_	0-2(10)
- 35-0	BO026	35	0	sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=78.118|End=78.327	_	_	_	_
- 36-0	BO042	36	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=78.331	0x2	_	_	_
- 36-1	BO042	36	1	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=79.768	_	_	_	_
--37-0	BO042	37	0	quindi	quindi	quindi	CCONJ	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=80.188	_	_	_	_
-+37-0	BO042	37	0	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=80.188	_	_	_	_
- 37-1	BO042	37	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 37-2	BO042	37	2	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 37-3	BO042	37	3	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-@@ -243,13 +243,13 @@
- 42-2	BO026	42	2	giorno:	giorno	giorno	NOUN	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
- 42-3	BO026	42	3	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 42-4	BO026	42	4	[sa	sa	sapere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(13)
--42-5	BO026	42	5	dove]	dove	dove	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(13)
-+42-5	BO026	42	5	dove]	dove	dove	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(13)
- 42-6	BO026	42	6	vede	vede	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 42-7	BO026	42	7	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 42-8	BO026	42	8	suo	suo	suo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 42-9	BO026	42	9	nome:	nome	nome	NOUN	_	_	_	linguistic	_	_	_	End=95.95	3x1	_	_	_
--43-0	BO042	43	0	[certo].	certo	certo	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=94.21|End=94.773	_	_	_	0-5(13)
--44-0	BO042	44	0	<q[uindi]>,	quindi	quindi	CCONJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=96.3|End=96.88	_	Slow=0-6(0)	_	1-6(14)
-+43-0	BO042	43	0	[certo].	certo	certo	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=94.21|End=94.773	_	_	_	0-5(13)
-+44-0	BO042	44	0	<q[uindi]>,	quindi	quindi	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=96.3|End=96.88	_	Slow=0-6(0)	_	1-6(14)
- 45-0	BO026	45	0	[se	se	se	SCONJ	_	_	_	linguistic	_	_	_	Begin=96.52	_	_	_	0-2(14)
- 45-1	BO026	45	1	pro]prio	proprio	proprio	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(14)
- 45-2	BO026	45	2	vuole	vuole	volere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -282,7 +282,7 @@
- 46-11	BO042	46	11	no]me,	nome	nome	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=105.67	_	_	_	0-2(16)
- 47-0	BO026	47	0	[sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=104.246	_	_	_	0-2(16)
- 47-1	BO026	47	1	sì].	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=105.018	_	_	_	0-2(16)
--48-0	BO026	48	0	quindi	quindi	quindi	CCONJ	_	_	_	linguistic	_	_	_	Begin=106.296	_	_	_	_
-+48-0	BO026	48	0	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	Begin=106.296	_	_	_	_
- 48-1	BO026	48	1	farò	farò	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 48-2	BO026	48	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 48-3	BO026	48	3	prova	prova	prova	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -294,12 +294,12 @@
- 50-1	BO026	50	1	dodici	dodici	dodici	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 50-2	BO026	50	2	giugno,	giugno	giugno	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=110.788	_	_	_	_
- 51-0	BO026	51	0	e:	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=111.173	0x1	_	_	_
--51-1	BO026	51	1	però	però	però	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+51-1	BO026	51	1	però	però	però	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 51-2	BO026	51	2	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 51-3	BO026	51	3	oltre::	oltre	oltre	ADP	_	_	_	linguistic	_	_	_	_	4x2	_	_	_
- 51-4	BO026	51	4	luglio	luglio	luglio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 51-5	BO026	51	5	eh.	eh	eh	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	End=114.21	_	_	_	_
--52-0	BO042	52	0	certo	certo	certo	ADV	_	_	_	linguistic	_	_	_	Begin=115.091	_	_	_	_
-+52-0	BO042	52	0	certo	certo	certo	ADJ	_	_	_	linguistic	_	_	_	Begin=115.091	_	_	_	_
- 52-1	BO042	52	1	no	no	no	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 52-2	BO042	52	2	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 52-3	BO042	52	3	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -316,7 +316,7 @@
- 53-4	BO026	53	4	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 53-5	BO026	53	5	ricordo	ricordo	ricordare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 53-6	BO026	53	6	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
--53-7	BO026	53	7	me	me	me	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+53-7	BO026	53	7	me	me	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 53-8	BO026	53	8	lo	lo	lo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 53-9	BO026	53	9	aveva	aveva	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 53-10	BO026	53	10	già	già	già	ADV	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-@@ -368,7 +368,7 @@
- 59-3	BO042	59	3	iniziano	iniziano	iniziare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 59-4	BO042	59	4	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 59-5	BO042	59	5	dodici.	dodici	dodici	NUM	_	_	_	linguistic	_	_	Intonation=Falling	End=136.26	_	_	_	_
--60-0	BO042	60	0	<q[uindi>],	quindi	quindi	CCONJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=138.09|End=139.298	_	Slow=0-6(0)	_	1-6(19)
-+60-0	BO042	60	0	<q[uindi>],	quindi	quindi	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=138.09|End=139.298	_	Slow=0-6(0)	_	1-6(19)
- 61-0	BO026	61	0	[e:	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=138.243	0x1	_	_	0-1(19)
- 61-1	BO026	61	1	lì	lì	lì	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(19)
- 61-2	BO026	61	2	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(19)
-@@ -377,7 +377,7 @@
- 61-5	BO026	61	5	q[uando	quando	quando	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	1-6(20)
- 61-6	BO026	61	6	è]	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(20)
- 61-7	BO026	61	7	inserit[a:]	inserita	inserire	VERB	_	_	_	linguistic	_	_	_	End=141.85	7x1	_	_	7-8(21)
--62-0	BO042	62	0	[certo].	certo	certo	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=140.133|End=140.651	_	_	_	0-5(20)
-+62-0	BO042	62	0	[certo].	certo	certo	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=140.133|End=140.651	_	_	_	0-5(20)
- 63-0	BO042	63	0	[i]o	io	io	PRON	_	_	_	linguistic	_	_	_	Begin=141.53	_	_	_	0-1(21)
- 63-1	BO042	63	1	so	so	sapere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 63-2	BO042	63	2	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -399,7 +399,7 @@
- 63-17a	BO042	63	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 63-17b	BO042	63	_	_	gli	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 63-18	BO042	63	18	spostamenti	spostamenti	spostamento	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
--63-19	BO042	63	19	però,	però	però	CCONJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=148.39	_	_	_	_
-+63-19	BO042	63	19	però,	però	però	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=148.39	_	_	_	_
- 64-0	BO026	64	0	[°mh	mh	mh	INTJ	_	_	_	linguistic	_	_	Volume=Low	Begin=145.43	_	_	_	0-2(22)
- 64-1	BO026	64	1	mh.°]	mh	mh	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	End=145.873	_	_	_	0-2(22)
- 65-0	BO042	65	0	in	in	in	ADP	_	_	_	linguistic	_	_	_	Begin=148.64	_	_	_	_
-@@ -465,9 +465,9 @@
- 74-3	BO042	74	3	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(27)
- 74-4	BO042	74	4	penso	penso	pensare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(27)
- 74-5	BO042	74	5	di]	di	di	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(27)
--74-6	BO042	74	6	farcela	farcela	fare+ce+la	VERB+PRON+PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+74-6	BO042	74	6	farcela	farcela	fare+ci+la	VERB+PRON+PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 74-6a	BO042	74	_	_	far	fare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
--74-6b	BO042	74	_	_	ce	ce	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+74-6b	BO042	74	_	_	ce	ci	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 74-6c	BO042	74	_	_	la	la	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 74-7	BO042	74	7	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 74-8	BO042	74	8	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -484,7 +484,7 @@
- 77-1	BO026	77	1	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 77-2	BO026	77	2	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 77-3	BO026	77	3	dodici.	dodici	dodici	NUM	_	_	_	linguistic	_	_	Intonation=Falling	End=180.176	_	_	_	_
--78-0	BO042	78	0	esatto.	esatto	esatto	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=180.586|End=181.158	_	_	_	_
-+78-0	BO042	78	0	esatto.	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=180.586|End=181.158	_	_	_	_
- 79-0	BO042	79	0	luglio.	luglio	luglio	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	Begin=183.82|End=184.465	_	_	_	_
- 80-0	BO026	80	0	comunque	comunque	comunque	ADV	_	_	_	linguistic	_	_	_	Begin=187.861	_	_	_	_
- 80-1	BO026	80	1	lei	lei	lei	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -494,7 +494,7 @@
- 80-4a	BO026	80	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 80-4b	BO026	80	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 80-5	BO026	80	5	liste.	liste	lista	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=189.761	_	_	_	_
--81-0	BO042	81	0	c[erto].	certo	certo	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=189.761|End=190.548	_	_	_	1-5(28)
-+81-0	BO042	81	0	c[erto].	certo	certo	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=189.761|End=190.548	_	_	_	1-5(28)
- 82-0	BO026	82	0	[che	che	che	PRON	_	_	_	linguistic	_	_	_	Begin=189.931	_	_	_	0-3(28)
- 82-1	BO026	82	1	sarann]o	saranno	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(28)
- 82-2	BO026	82	2	online	online	online	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -529,7 +529,7 @@
- 87-4	BO026	87	4	s[tesso]	stesso	stesso	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	1-6(30)
- 87-5	BO026	87	5	giorno.	giorno	giorno	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=200.24	_	_	_	_
- 88-0	BO042	88	0	[sì].	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=199.485|End=199.94	_	_	_	0-2(30)
--89-0	BO042	89	0	certo.	certo	certo	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=200.391|End=200.961	_	_	_	_
-+89-0	BO042	89	0	certo.	certo	certo	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=200.391|End=200.961	_	_	_	_
- 90-0	BO042	90	0	°eh	eh	eh	INTJ	_	_	_	linguistic	_	_	ProsodicLink=Yes|Volume=Low	Begin=201.56	_	_	_	_
- 90-1	BO042	90	1	mh°	mh	mh	INTJ	_	_	_	linguistic	_	_	Volume=Low	End=202.082	_	_	_	_
- 91-0	BO026	91	0	a	a	a	ADP	_	_	_	linguistic	_	_	_	Begin=202.306	_	_	_	_
+@@ -17,8 +17,7 @@
+ 3-7	BO042	3	7	e::	e	_	_	_	_	_	linguistic	_	_	_	End=14.04	0x2	_	_	_
+ 4-0	BO026	4	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=13.065|End=13.38	_	_	_	0-2(0)
+ 5-0	BO042	5	0	italiano	italiano	_	_	_	_	_	linguistic	_	_	_	Begin=14.565	_	_	_	_
+-5-1	BO042	5	1	elle	elle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-5-2	BO042	5	2	due.	due	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=15.608	_	_	_	_
++5-1	BO042	5	1	elledue.	elledue	_	_	_	_	_	linguistic	NormForm=L2	_	Intonation=Falling	End=15.608	_	_	_	_
+ 6-0	BO042	6	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=16.204	0x1	_	_	_
+ 6-1	BO042	6	1	volevo	volevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 6-2	BO042	6	2	chiedere	chiedere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -149,7 +148,7 @@
+ 30-31	BO026	30	31	iscrivere	iscrivere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 30-32	BO026	30	32	ad	ad	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 30-33	BO026	30	33	entrambi.	entrambi	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=71.016	_	_	_	_
+-31-0	BO042	31	0	mi~	mi~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=72.06	_	_	_	_
++31-0	BO042	31	0	mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=72.06	_	_	_	_
+ 31-1	BO042	31	1	[mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(9)
+ 31-2	BO042	31	2	dica	dica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(9)
+ 31-3	BO042	31	3	lei],	lei	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=73.28	_	_	_	0-3(9)
+@@ -157,7 +156,7 @@
+ 32-1	BO026	32	1	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-4(9)
+ 32-2	BO026	32	2	or~	or~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-3(9)
+ 32-3	BO026	32	3	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(9)
+-32-4	BO026	32	4	a]ll:	all	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	0-1(9)
++32-4	BO026	32	4	a]ll~	all~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	2x1	_	_	0-1(9)
+ 32-5	BO026	32	5	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 32-6	BO026	32	6	allo	allo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 32-7	BO026	32	7	scritto	scritto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -517,7 +516,7 @@
+ 94-7	BO026	94	7	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 94-8	BO026	94	8	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 94-9	BO026	94	9	facendo	facendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-94-10	BO026	94	10	prorio	prorio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++94-10	BO026	94	10	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 94-11	BO026	94	11	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 94-12	BO026	94	12	lista:	lista	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
+ 94-13	BO026	94	13	[apposta].	apposta	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=211.08	_	_	_	0-7(34)

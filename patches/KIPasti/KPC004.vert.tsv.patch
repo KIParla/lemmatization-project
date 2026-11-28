@@ -13,29 +13,7 @@
  25-0	PKP027	25	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=49.94	_	_	_	_
  25-1	PKP027	25	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  25-2	PKP027	25	2	m:h	mh	_	_	_	_	_	linguistic	_	_	_	End=50.67	0x1	_	_	_
-@@ -162,8 +162,8 @@
- 27-4	PKP028	27	4	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 27-5	PKP028	27	5	pare	pare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 27-6	PKP028	27	6	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--27-7	PKP028	27	7	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--27-8	PKP028	27	8	gosling	gosling	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+27-7	PKP028	27	7	ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+27-8	PKP028	27	8	gosling	gosling	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
- 27-9	PKP028	27	9	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	End=55.485	_	_	_	_
- 28-0	PKP027	28	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=55.545	_	_	_	_
- 28-1	PKP027	28	1	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -201,8 +201,8 @@
- 36-13	PKP027	36	13	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 36-14	PKP027	36	14	comunque:	comunque	_	_	_	_	_	linguistic	_	_	_	End=70.37	7x1	_	_	_
- 37-0	PKP028	37	0	mado	mado	_	_	_	_	_	linguistic	_	_	_	Begin=70.95	_	_	_	_
--37-1	PKP028	37	1	>ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
--37-2	PKP028	37	2	gosling	gosling	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
-+37-1	PKP028	37	1	>ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	Fast=0-4(0)	_	_
-+37-2	PKP028	37	2	gosling	gosling	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	Fast=0-7(0)	_	_
- 37-3	PKP028	37	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
- 37-4	PKP028	37	4	troppo	troppo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
- 37-5	PKP028	37	5	bello<	bello	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
-@@ -213,12 +213,12 @@
+@@ -213,7 +213,7 @@
  39-0	PKP028	39	0	al	al	_	_	_	_	_	linguistic	_	_	_	Begin=73.78	_	_	_	_
  39-1	PKP028	39	1	film	film	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  39-2	PKP028	39	2	s[u	su	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	1-2(5)
@@ -44,13 +22,6 @@
  39-4	PKP028	39	4	bar~]	bar~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=75.08	_	_	_	0-4(5)
  40-0	PKP027	40	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=74.455	_	_	_	0-2(5)
  40-1	PKP027	40	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(5)
--40-2	PKP027	40	2	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(5)
--40-3	PKP027	40	3	gosl]ing	gosling	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(5)
-+40-2	PKP027	40	2	ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-4(5)
-+40-3	PKP027	40	3	gosl]ing	gosling	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-4(5)
- 40-4	PKP027	40	4	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 40-5	PKP027	40	5	sono	sono	_	_	_	_	_	linguistic	_	_	_	End=75.995	_	_	_	_
- 41-0	PKP027	41	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=76.185|End=76.375	_	_	_	_
 @@ -271,9 +271,9 @@
  51-1	PKP028	51	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  51-2	PKP028	51	2	interessa	interessa	_	_	_	_	_	linguistic	_	_	_	End=93.779	_	_	_	_
@@ -73,13 +44,13 @@
 -68-2	PKP028	68	2	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -68-3	PKP028	68	3	suo(i)	suoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	3-4(0)	_
 -68-4	PKP028	68	4	ami[ci]<,	amici	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=126.58	_	_	_	3-5(7)
-+68-0	PKP028	68	0	però<	però	_	_	_	_	_	linguistic	_	_	_	Begin=125.007	_	_	_	_
-+68-1	PKP028	68	1	parlando	parlando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+68-2	PKP028	68	2	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+68-3	PKP028	68	3	>con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	3-4(0)	_
-+68-4	PKP028	68	4	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	3-5(7)
-+68-5	PKP028	68	5	suo(i)	suoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+68-6	PKP028	68	6	ami[ci]<,	amici	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=126.58	_	_	_	_
++68-5	PKP028	68	0	però<	però	_	_	_	_	_	linguistic	_	_	_	Begin=125.007	_	_	_	_
++68-0	PKP028	68	1	parlando	parlando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++68-6	PKP028	68	2	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++68-1	PKP028	68	3	>con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++68-2	PKP028	68	4	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++68-3	PKP028	68	5	suo(i)	suoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	3-4(0)	_
++68-4	PKP028	68	6	ami[ci]<,	amici	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=126.58	_	_	_	3-5(7)
  69-0	PKP027	69	0	[che]	che	_	_	_	_	_	linguistic	_	_	_	Begin=126.435	_	_	_	0-3(7)
  69-1	PKP027	69	1	film	film	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  69-2	PKP027	69	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -109,21 +80,21 @@
 -128-10	PKP028	128	10	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -128-11	PKP028	128	11	insieme<	insieme	_	_	_	_	_	linguistic	_	_	_	End=244.093	_	_	_	_
 +128-0	PKP028	128	0	però<	però	_	_	_	_	_	linguistic	_	_	_	Begin=241.166	_	_	_	_
-+128-1	PKP028	128	1	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-2	PKP028	128	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+128-3	PKP028	128	3	idea	idea	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-4	PKP028	128	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-5	PKP028	128	5	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-6	PKP028	128	6	>in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-7	PKP028	128	7	qualche	qualche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-8	PKP028	128	8	modo	modo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-9	PKP028	128	9	poi<	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-10	PKP028	128	10	torni	torni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-11	PKP028	128	11	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-12	PKP028	128	12	vivono	vivono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-13	PKP028	128	13	>questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-14	PKP028	128	14	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+128-15	PKP028	128	15	insieme<	insieme	_	_	_	_	_	linguistic	_	_	_	End=244.093	_	_	_	_
++128-12	PKP028	128	1	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++128-1	PKP028	128	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++128-2	PKP028	128	3	idea	idea	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++128-3	PKP028	128	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++128-4	PKP028	128	5	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++128-13	PKP028	128	6	>in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++128-5	PKP028	128	7	qualche	qualche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++128-6	PKP028	128	8	modo	modo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++128-14	PKP028	128	9	poi<	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++128-7	PKP028	128	10	torni	torni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++128-8	PKP028	128	11	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++128-15	PKP028	128	12	vivono	vivono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++128-9	PKP028	128	13	>questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++128-10	PKP028	128	14	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++128-11	PKP028	128	15	insieme<	insieme	_	_	_	_	_	linguistic	_	_	_	End=244.093	_	_	_	_
  129-0	PKP028	129	0	>chiaramente	chiaramente	_	_	_	_	_	linguistic	_	_	_	Begin=244.39	_	Fast=0-11(0)	_	_
  129-1	PKP028	129	1	questo<	questo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
  129-2	PKP028	129	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -153,26 +124,6 @@
  154-10	PKP027	154	10	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  154-11	PKP027	154	11	pro~	pro~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=296.968	_	_	_	_
  155-0	PKP028	155	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=296.978	_	_	_	_
-@@ -998,8 +1004,8 @@
- 156-4	PKP028	156	4	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 156-5	PKP028	156	5	film	film	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 156-6	PKP028	156	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--156-7	PKP028	156	7	nicholas	nicholas	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--156-8	PKP028	156	8	sparks	sparks	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+156-7	PKP028	156	7	nicholas	nicholas	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+156-8	PKP028	156	8	sparks	sparks	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
- 156-9	PKP028	156	9	quin~	quin~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=300.235	_	_	_	_
- 157-0	PKP028	157	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=300.26	_	_	_	_
- 157-1	PKP028	157	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1012,7 +1018,7 @@
- 158-2	PKP027	158	2	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(26)
- 158-3	PKP027	158	3	film	film	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(26)
- 158-4	PKP027	158	4	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(26)
--158-5	PKP027	158	5	sparks]	sparks	_	_	_	_	_	linguistic	_	_	_	End=301.492	_	_	_	0-6(26)
-+158-5	PKP027	158	5	sparks]	sparks	_	_	_	_	_	linguistic	_	Language=eng	_	End=301.492	_	_	_	0-6(26)
- 159-0	PKP027	159	0	ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=301.83	_	_	_	_
- 159-1	PKP027	159	1	okay	okay	_	_	_	_	_	linguistic	_	_	_	End=302.202	_	_	_	_
- 160-0	PKP028	160	0	>quindi<	quindi	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=302.38	_	Fast=0-6(0)	_	_
 @@ -1043,7 +1049,7 @@
  161-11	PKP027	161	11	niente	niente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  161-12	PKP027	161	12	di:	di	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
@@ -217,113 +168,15 @@
  221-0	PKP027	221	0	[eh]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=425.797	_	_	_	0-2(40)
  221-1	PKP027	221	1	vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  221-2	PKP027	221	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1582,8 +1588,8 @@
- 244-4	PKP028	244	4	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 244-5	PKP028	244	5	e:::h	eh	_	_	_	_	_	linguistic	_	_	_	End=464.467	0x3	_	_	_
- 245-0	PKP028	245	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=464.75	_	_	_	_
--245-1	PKP028	245	1	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--245-2	PKP028	245	2	gosling	gosling	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+245-1	PKP028	245	1	ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+245-2	PKP028	245	2	gosling	gosling	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
- 245-3	PKP028	245	3	lì	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 245-4	PKP028	245	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 245-5	PKP028	245	5	veramente:	veramente	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	8x1	_	_	_
-@@ -1602,8 +1608,8 @@
- 247-3	PKP027	247	3	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 247-4	PKP027	247	4	innamorato	innamorato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 247-5	PKP027	247	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--247-6	PKP027	247	6	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--247-7	PKP027	247	7	gosling	gosling	_	_	_	_	_	linguistic	_	_	_	End=472.561	_	_	_	_
-+247-6	PKP027	247	6	ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+247-7	PKP027	247	7	gosling	gosling	_	_	_	_	_	linguistic	_	Language=eng	_	End=472.561	_	_	_	_
- 248-0	PKP028	248	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=473.493	_	_	_	_
- 248-1	PKP028	248	1	lì	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 248-2	PKP028	248	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1613,8 +1619,8 @@
+@@ -1613,7 +1619,7 @@
  248-6	PKP028	248	6	paura	paura	_	_	_	_	_	linguistic	_	_	_	End=474.814	_	_	_	_
  249-0	PKP028	249	0	come	come	_	_	_	_	_	linguistic	_	_	_	Begin=475.625	_	_	_	_
  249-1	PKP028	249	1	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -249-2	PKP028	249	2	drive	drive	_	_	_	_	_	linguistic	_	_	_	End=476.478	_	_	_	_
--250-0	PKP027	250	0	>paola	paola	_	_	_	_	_	linguistic	_	_	_	Begin=478.355	_	Fast=0-5(0)	_	_
 +249-2	PKP028	249	2	drive	drive	_	_	_	_	_	linguistic	_	Language=eng	_	End=476.478	_	_	_	_
-+250-0	PKP027	250	0	>paola	paola	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=478.355	_	Fast=0-5(0)	_	_
+ 250-0	PKP027	250	0	>paola	paola	_	_	_	_	_	linguistic	_	_	_	Begin=478.355	_	Fast=0-5(0)	_	_
  250-1	PKP027	250	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
  250-2	PKP027	250	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
- 250-3	PKP027	250	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
-@@ -1623,8 +1629,8 @@
- 250-6	PKP027	250	6	la<	la	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
- 250-7	PKP027	250	7	filmografia	filmografia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 250-8	PKP027	250	8	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--250-9	PKP027	250	9	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--250-10	PKP027	250	10	gosling	gosling	_	_	_	_	_	linguistic	_	_	_	End=480.483	_	_	_	_
-+250-9	PKP027	250	9	ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+250-10	PKP027	250	10	gosling	gosling	_	_	_	_	_	linguistic	_	Language=eng	_	End=480.483	_	_	_	_
- 251-0	PKP028	251	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=480.106	_	_	_	_
- 251-1	PKP028	251	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 251-2	PKP028	251	2	scelgo	scelgo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1639,8 +1645,8 @@
- 251-11	PKP028	251	11	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(1)	_	_
- 251-12	PKP028	251	12	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Slow=0-2(1)	_	_
- 251-13	PKP028	251	13	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-1(1)	_	_
--251-14	PKP028	251	14	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(1)	_	_
--251-15	PKP028	251	15	gosling	gosling	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-7(1)	_	_
-+251-14	PKP028	251	14	ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	Slow=0-4(1)	_	_
-+251-15	PKP028	251	15	gosling	gosling	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	Slow=0-7(1)	_	_
- 251-16	PKP028	251	16	>non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(1)	_	_
- 251-17	PKP028	251	17	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(1)	_	_
- 251-18	PKP028	251	18	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(1)	_	_
-@@ -1664,16 +1670,16 @@
- 253-6	PKP028	253	6	>che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
- 253-7	PKP028	253	7	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
- 253-8	PKP028	253	8	vedono<	vedono	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
--253-9	PKP028	253	9	chocolat	chocolat	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+253-9	PKP028	253	9	chocolat	chocolat	_	_	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
- 253-10	PKP028	253	10	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 253-11	PKP028	253	11	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 253-12	PKP028	253	12	sta:::	sta	_	_	_	_	_	linguistic	_	_	_	End=489.667	2x3	_	_	_
--254-0	PKP027	254	0	johnny	johnny	_	_	_	_	_	linguistic	_	_	_	Begin=489.874	_	_	_	_
--254-1	PKP027	254	1	de[pp]	depp	_	_	_	_	_	linguistic	_	_	_	End=490.461	_	_	_	2-4(46)
--255-0	PKP028	255	0	[john]ny	johnny	_	_	_	_	_	linguistic	_	_	_	Begin=490.283	_	_	_	0-4(46)
--255-1	PKP028	255	1	depp	depp	_	_	_	_	_	linguistic	_	_	_	End=490.742	_	_	_	_
-+254-0	PKP027	254	0	johnny	johnny	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=489.874	_	_	_	_
-+254-1	PKP027	254	1	de[pp]	depp	_	_	_	_	_	linguistic	_	Language=eng	_	End=490.461	_	_	_	2-4(46)
-+255-0	PKP028	255	0	[john]ny	johnny	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=490.283	_	_	_	0-4(46)
-+255-1	PKP028	255	1	depp	depp	_	_	_	_	_	linguistic	_	Language=eng	_	End=490.742	_	_	_	_
- 256-0	PKP028	256	0	anche	anche	_	_	_	_	_	linguistic	_	_	_	Begin=491.822	_	_	_	_
--256-1	PKP028	256	1	chocolat	chocolat	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+256-1	PKP028	256	1	chocolat	chocolat	_	_	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
- 256-2	PKP028	256	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 256-3	PKP028	256	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 256-4	PKP028	256	4	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1684,22 +1690,22 @@
- 257-0	PKP027	257	0	me	me	_	_	_	_	_	linguistic	_	_	_	Begin=493.671	_	_	_	_
- 257-1	PKP027	257	1	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 257-2	PKP027	257	2	ricordo	ricordo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--257-3	PKP027	257	3	chocolat	chocolat	_	_	_	_	_	linguistic	_	_	_	End=494.552	_	_	_	_
-+257-3	PKP027	257	3	chocolat	chocolat	_	_	_	_	_	linguistic	_	Language=fra	_	End=494.552	_	_	_	_
- 258-0	PKP027	258	0	vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=496.101|End=496.505	_	_	_	_
- 259-0	PKP027	259	0	>però	però	_	_	_	_	_	linguistic	_	_	_	Begin=497.273	_	Fast=0-4(0)	_	_
--259-1	PKP027	259	1	johnny	johnny	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
--259-2	PKP027	259	2	depp	depp	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-+259-1	PKP027	259	1	johnny	johnny	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	Fast=0-6(0)	_	_
-+259-2	PKP027	259	2	depp	depp	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	Fast=0-4(0)	_	_
- 259-3	PKP027	259	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
- 259-4	PKP027	259	4	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
- 259-5	PKP027	259	5	bravo	bravo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
- 259-6	PKP027	259	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
- 259-7	PKP027	259	7	attore	attore	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
- 259-8	PKP027	259	8	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
--259-9	PKP027	259	9	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-+259-9	PKP027	259	9	ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	Fast=0-4(0)	_	_
- 259-10	PKP027	259	10	go~	go~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-3(0)	_	_
- 259-11	PKP027	259	11	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
--259-12	PKP027	259	12	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
--259-13	PKP027	259	13	gosling<	gosling	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-7(0)	_	_
-+259-12	PKP027	259	12	ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	Fast=0-4(0)	_	_
-+259-13	PKP027	259	13	gosling<	gosling	_	_	_	_	_	linguistic	_	Language=eng	PauseAfter=Yes	_	_	Fast=0-7(0)	_	_
- 259-14	PKP027	259	14	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 259-15	PKP027	259	15	attore	attore	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 259-16	PKP027	259	16	puro	puro	_	_	_	_	_	linguistic	_	_	_	End=500.677	_	_	_	_
 @@ -1736,9 +1742,9 @@
  267-1	PKP028	267	1	dicendo	dicendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  267-2	PKP028	267	2	quanto	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -336,32 +189,7 @@
  268-1	PKP028	268	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  268-2	PKP028	268	2	persona	persona	_	_	_	_	_	linguistic	_	_	_	End=514.251	_	_	_	_
  269-0	PKP027	269	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=514.501	_	_	_	_
-@@ -1769,8 +1775,8 @@
- 271-7	PKP028	271	7	vado	vado	_	_	_	_	_	linguistic	_	_	_	End=519.245	_	_	_	_
- 272-0	PKP027	272	0	di::	di	_	_	_	_	_	linguistic	_	_	_	Begin=518.591	1x2	_	_	_
- 272-1	PKP027	272	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--272-2	PKP027	272	2	megan	megan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--272-3	PKP027	272	3	fox	fox	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+272-2	PKP027	272	2	megan	megan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+272-3	PKP027	272	3	fox	fox	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
- 272-4	PKP027	272	4	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 272-5	PKP027	272	5	vedo	vedo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 272-6	PKP027	272	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1783,18 +1789,18 @@
- 273-1	PKP027	273	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 273-2	PKP027	273	2	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 273-3	PKP027	273	3	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--273-4	PKP027	273	4	transformer	transformer	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+273-4	PKP027	273	4	transformer	transformer	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
- 273-5	PKP027	273	5	uno,	uno	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
--273-6	PKP027	273	6	transformer	transformer	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+273-6	PKP027	273	6	transformer	transformer	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
- 273-7	PKP027	273	7	due,	due	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
--273-8	PKP027	273	8	transformer	transformer	_	_	_	_	_	linguistic	_	_	_	End=524.212	_	_	_	_
-+273-8	PKP027	273	8	transformer	transformer	_	_	_	_	_	linguistic	_	Language=eng	_	End=524.212	_	_	_	_
- 274-0	PKP027	274	0	alla	alla	_	_	_	_	_	linguistic	_	_	_	Begin=524.212	_	_	_	_
- 274-1	PKP027	274	1	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 274-2	PKP027	274	2	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -1794,7 +1800,7 @@
  274-3	PKP027	274	3	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  274-4	PKP027	274	4	film	film	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  274-5	PKP027	274	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -370,28 +198,6 @@
  274-7	PKP027	274	7	merda	merda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  274-8	PKP027	274	8	pure	pure	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  274-9	PKP027	274	9	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1825,8 +1831,8 @@
- 277-0	PKP028	277	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=531.463	_	_	_	_
- 277-1	PKP028	277	1	dico	dico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 277-2	PKP028	277	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--277-3	PKP028	277	3	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--277-4	PKP028	277	4	gosling	gosling	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+277-3	PKP028	277	3	ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+277-4	PKP028	277	4	gosling	gosling	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
- 277-5	PKP028	277	5	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 277-6	PKP028	277	6	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 277-7	PKP028	277	7	mai	mai	_	_	_	_	_	linguistic	_	_	_	End=532.83	_	_	_	_
-@@ -1862,8 +1868,8 @@
- 282-9	PKP027	282	9	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 282-10	PKP027	282	10	filmografia	filmografia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 282-11	PKP027	282	11	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--282-12	PKP027	282	12	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--282-13	PKP027	282	13	gosling	gosling	_	_	_	_	_	linguistic	_	_	_	End=540.631	_	_	_	_
-+282-12	PKP027	282	12	ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+282-13	PKP027	282	13	gosling	gosling	_	_	_	_	_	linguistic	_	Language=eng	_	End=540.631	_	_	_	_
- 283-0	PKP027	283	0	vediamo	vediamo	_	_	_	_	_	linguistic	_	_	_	Begin=540.676	_	_	_	_
- 283-1	PKP027	283	1	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 283-2	PKP027	283	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1903,14 +1909,14 @@
  286-11	PKP028	286	11	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  286-12	PKP028	286	12	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -419,26 +225,6 @@
  290-15	PKP028	290	15	quella	quella	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
  290-16	PKP028	290	16	bionda	bionda	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
  290-17	PKP028	290	17	>e	e	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(1)	_	_
-@@ -1940,8 +1946,8 @@
- 291-2	PKP027	291	2	faceva	faceva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 291-3	PKP027	291	3	tate	tate	_	_	_	_	_	linguistic	_	_	_	End=559.475	_	_	_	_
- 292-0	PKP027	292	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=559.814	_	_	_	_
--292-1	PKP027	292	1	sharon	sharon	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--292-2	PKP027	292	2	tate	tate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+292-1	PKP027	292	1	sharon	sharon	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+292-2	PKP027	292	2	tate	tate	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
- 292-3	PKP027	292	3	>quella	quella	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
- 292-4	PKP027	292	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
- 292-5	PKP027	292	5	f~<	f~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-2(0)	_	_
-@@ -1967,7 +1973,7 @@
- 294-4	PKP027	294	4	l]a	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(58)
- 294-5	PKP027	294	5	moglie	moglie	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 294-6	PKP027	294	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--294-7	PKP027	294	7	polansky	polansky	_	_	_	_	_	linguistic	_	_	_	End=566.777	_	_	_	_
-+294-7	PKP027	294	7	polansky	polansky	_	_	_	_	_	linguistic	_	Language=eng	_	End=566.777	_	_	_	_
- 295-0	PKP028	295	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=565.651|End=565.889	_	_	_	0-2(58)
- 296-0	PKP028	296	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=566.965|End=567.139	_	_	_	_
- 297-0	PKP028	297	0	mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=567.335	_	_	_	_
 @@ -1993,7 +1999,7 @@
  299-6	PKP027	299	6	faccia	faccia	_	_	_	_	_	linguistic	_	_	_	End=571.733	_	_	_	_
  300-0	PKP028	300	0	lei	lei	_	_	_	_	_	linguistic	_	_	_	Begin=571.993	_	_	_	_
@@ -448,17 +234,6 @@
  301-0	PKP028	301	0	>e	e	_	_	_	_	_	linguistic	_	_	_	Begin=572.864	_	Fast=0-1(0)	_	_
  301-1	PKP028	301	1	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
  301-2	PKP028	301	2	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-@@ -2004,8 +2010,8 @@
- 301-7	PKP028	301	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 301-8	PKP028	301	8	pattin[a~]	pattina~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=575.01	_	_	_	6-8(59)
- 302-0	PKP027	302	0	[a]h	ah	_	_	_	_	_	linguistic	_	_	_	Begin=574.931	_	_	_	0-1(59)
--302-1	PKP027	302	1	margot	margot	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--302-2	PKP027	302	2	robbie	robbie	_	_	_	_	_	linguistic	_	_	_	End=575.858	_	_	_	_
-+302-1	PKP027	302	1	margot	margot	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+302-2	PKP027	302	2	robbie	robbie	_	_	_	_	_	linguistic	_	Language=eng	_	End=575.858	_	_	_	_
- 303-0	PKP028	303	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=576.156|End=576.496	_	_	_	_
- 304-0	PKP028	304	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=576.739|End=576.987	_	_	_	_
- 305-0	PKP028	305	0	dovrebbe	dovrebbe	_	_	_	_	_	linguistic	_	_	_	Begin=577.171	_	_	_	_
 @@ -2039,7 +2045,7 @@
  311-9	PKP028	311	9	ame~	ame~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
  311-10	PKP028	311	10	e:h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
@@ -468,17 +243,6 @@
  311-13	PKP028	311	13	ve'?	ve'	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Truncated=Yes	End=584.999	_	_	_	_
  312-0	PKP027	312	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=584.365	_	_	_	0-2(61)
  312-1	PKP027	312	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(61)
-@@ -2064,8 +2070,8 @@
- 317-5	PKP027	317	5	però	però	_	_	_	_	_	linguistic	_	_	_	End=590.69	_	_	_	_
- 318-0	PKP028	318	0	°chi?°	chi	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Volume=Low	Begin=591.773|End=592.01	_	_	_	_
- 319-0	PKP027	319	0	e::::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=592.01	0x4	_	_	_
--319-1	PKP027	319	1	emma	emma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--319-2	PKP027	319	2	stone	stone	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+319-1	PKP027	319	1	emma	emma	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+319-2	PKP027	319	2	stone	stone	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
- 319-3	PKP027	319	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 319-4	PKP027	319	4	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 319-5	PKP027	319	5	brava	brava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2081,7 +2087,7 @@
  320-7	PKP028	320	7	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  320-8	PKP028	320	8	particolare	particolare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -488,26 +252,6 @@
  321-0	PKP027	321	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=597.823	_	_	_	0-1(62)
  321-1	PKP027	321	1	bella	bella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(62)
  321-2	PKP027	321	2	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(62)
-@@ -2110,15 +2116,15 @@
- 323-9	PKP028	323	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 323-10	PKP028	323	10	brava°	brava	_	_	_	_	_	linguistic	_	_	Volume=Low	End=603.946	_	_	_	_
- 324-0	PKP027	324	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=604.193	0x2	_	_	_
--324-1	PKP027	324	1	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--324-2	PKP027	324	2	gosling	gosling	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-+324-1	PKP027	324	1	ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+324-2	PKP027	324	2	gosling	gosling	_	_	_	_	_	linguistic	_	Language=eng	PauseAfter=Yes	_	_	_	_	_
- 324-3	PKP027	324	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 324-4	PKP027	324	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 324-5	PKP027	324	5	cos'	cos'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 324-6	PKP027	324	6	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 324-7	PKP027	324	7	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--324-8	PKP027	324	8	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--324-9	PKP027	324	9	[°gosling°]?	gosling	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Volume=Low	End=606.698	_	_	_	0-7(64)
-+324-8	PKP027	324	8	ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+324-9	PKP027	324	9	[°gosling°]?	gosling	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Rising|Volume=Low	End=606.698	_	_	_	0-7(64)
- 325-0	PKP028	325	0	[tra	tra	_	_	_	_	_	linguistic	_	_	_	Begin=606.071	_	_	_	0-3(64)
- 325-1	PKP028	325	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(64)
- 325-2	PKP028	325	2	altr]o	altro	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-4(64)
 @@ -2131,8 +2137,8 @@
  325-9	PKP028	325	9	aveva	aveva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  325-10	PKP028	325	10	fa~	fa~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=608.044	_	_	_	_
@@ -753,26 +497,6 @@
  384-0	PKP028	384	0	LUI	lui	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Volume=High	Begin=709.954	_	_	_	_
  384-1	PKP028	384	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  384-2	PKP028	384	2	mado::	mado	_	_	_	_	_	linguistic	_	_	_	_	3x2	_	_	_
-@@ -2526,7 +2532,7 @@
- 396-0	PKP027	396	0	>c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=728.272	_	Fast=0-2(0)	_	_
- 396-1	PKP027	396	1	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
- 396-2	PKP027	396	2	pure	pure	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
--396-3	PKP027	396	3	justin	justin	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-+396-3	PKP027	396	3	justin	justin	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	Fast=0-6(0)	_	_
- 396-4	PKP027	396	4	ti~	ti~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-3(0)	_	_
- 396-5	PKP027	396	5	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
- 396-6	PKP027	396	6	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-@@ -2534,8 +2540,8 @@
- 396-8	PKP027	396	8	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
- 396-9	PKP027	396	9	destra<	destra	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
- 396-10	PKP027	396	10	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--396-11	PKP027	396	11	justin	justin	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--396-12	PKP027	396	12	timberlake	timberlake	_	_	_	_	_	linguistic	_	_	_	End=730.933	_	_	_	_
-+396-11	PKP027	396	11	justin	justin	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+396-12	PKP027	396	12	timberlake	timberlake	_	_	_	_	_	linguistic	_	Language=eng	_	End=730.933	_	_	_	_
- 397-0	PKP027	397	0	e:::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=731.01	0x3	_	_	_
- 397-1	PKP027	397	1	te	te	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 397-2	PKP027	397	2	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2553,9 +2559,9 @@
  399-2	PKP027	399	2	sì<	sì	_	_	_	_	_	linguistic	_	_	_	End=735.704	_	Fast=0-2(0)	_	_
  400-0	PKP027	400	0	°vediamo°	vediamo	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=735.904|End=736.207	_	_	_	_
@@ -786,16 +510,8 @@
  402-0	PKP027	402	0	in	in	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=739.224	_	_	_	_
  402-1	PKP027	402	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  402-2	PKP027	402	2	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2568,12 +2574,12 @@
- 403-3	PKP028	403	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 403-4	PKP028	403	4	dove?	dove	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=742.021	_	_	_	_
- 404-0	PKP027	404	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=742.055	_	_	_	_
--404-1	PKP027	404	1	london	london	_	_	_	_	_	linguistic	_	_	_	End=742.862	_	_	_	_
--405-0	PKP028	405	0	london	london	_	_	_	_	_	linguistic	_	_	_	Begin=744.508	_	_	_	_
--405-1	PKP028	405	1	tipton	tipton	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+404-1	PKP027	404	1	london	london	_	_	_	_	_	linguistic	_	Language=eng	_	End=742.862	_	_	_	_
-+405-0	PKP028	405	0	london	london	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=744.508	_	_	_	_
-+405-1	PKP028	405	1	tipton	tipton	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
+@@ -2573,7 +2579,7 @@
+ 405-1	PKP028	405	1	tipton	tipton	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  405-2	PKP028	405	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  405-3	PKP028	405	3	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -405-4	PKP028	405	4	star	star	_	_	_	_	_	linguistic	_	_	_	End=746.159	_	_	_	_
@@ -987,7 +703,7 @@
  490-3	PKP028	490	3	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  490-4	PKP028	490	4	esatto	esatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  490-5	PKP028	490	5	marzo	marzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3329,16 +3335,16 @@
+@@ -3329,8 +3335,8 @@
  533-2	PKP028	533	2	A]DORI	adori	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	0-1(103)
  533-3	PKP028	533	3	quella	quella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  533-4	PKP028	533	4	ca[nzone]	canzone	_	_	_	_	_	linguistic	_	_	_	End=1119.476	_	_	_	2-7(104)
@@ -998,9 +714,8 @@
  534-2	PKP027	534	2	d]entro	dentro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(104)
  534-3	PKP027	534	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  534-4	PKP027	534	4	quadro	quadro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 534-5	PKP027	534	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--534-6	PKP027	534	6	<chagall>	chagall	_	_	_	_	_	linguistic	_	_	_	End=1121.849	_	Slow=0-7(0)	_	_
-+534-6	PKP027	534	6	<chagall>	chagall	_	_	_	_	_	linguistic	_	Language=fra	_	End=1121.849	_	Slow=0-7(0)	_	_
+@@ -3338,7 +3344,7 @@
+ 534-6	PKP027	534	6	<chagall>	chagall	_	_	_	_	_	linguistic	_	_	_	End=1121.849	_	Slow=0-7(0)	_	_
  535-0	PKP028	535	0	mado'	mado'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	Begin=1121.799	_	_	_	_
  535-1	PKP028	535	1	per[ò	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	3-4(106)
 -535-2	PKP028	535	2	xx]	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=1122.919	_	_	_	0-2(106)
@@ -1040,16 +755,12 @@
  541-5	PKP027	541	5	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
  541-6	PKP027	541	6	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
  541-7	PKP027	541	7	riflettori<	riflettori	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-10(0)	_	_
-@@ -3431,10 +3437,10 @@
- 546-9	PKP028	546	9	ricordo	ricordo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 546-10	PKP028	546	10	più?	più	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1145.252	_	_	_	_
+@@ -3433,8 +3439,8 @@
  547-0	PKP027	547	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=1145.297	_	_	_	_
--547-1	PKP027	547	1	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--547-2	PKP027	547	2	[gosling]	gosling	_	_	_	_	_	linguistic	_	_	_	End=1146.398	_	_	_	0-7(108)
+ 547-1	PKP027	547	1	ryan	ryan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 547-2	PKP027	547	2	[gosling]	gosling	_	_	_	_	_	linguistic	_	_	_	End=1146.398	_	_	_	0-7(108)
 -548-0	PKP028	548	0	[sweeney	sweeney	_	_	_	_	_	linguistic	_	_	_	Begin=1145.766	_	_	_	0-7(108)
 -548-1	PKP028	548	1	t]odd?	todd	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1146.711	_	_	_	0-1(108)
-+547-1	PKP027	547	1	ryan	ryan	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+547-2	PKP027	547	2	[gosling]	gosling	_	_	_	_	_	linguistic	_	Language=eng	_	End=1146.398	_	_	_	0-7(108)
 +548-0	PKP028	548	0	[sweeney	sweeney	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=1145.766	_	_	_	0-7(108)
 +548-1	PKP028	548	1	t]odd?	todd	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Rising	End=1146.711	_	_	_	0-1(108)
  549-0	PKP027	549	0	dei	dei	_	_	_	_	_	linguistic	_	_	_	Begin=1147.223	_	_	_	_
@@ -1112,22 +823,19 @@
  582-5	PKP028	582	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  582-6	PKP028	582	6	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  582-7	PKP028	582	7	musical	musical	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3675,11 +3681,11 @@
+@@ -3675,10 +3681,10 @@
  586-0	PKP028	586	0	°sono	sono	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=1216.182	_	_	_	_
  586-1	PKP028	586	1	mezzi::°	mezzi	_	_	_	_	_	linguistic	_	_	Volume=Low	End=1217.522	4x2	_	_	_
  587-0	PKP027	587	0	vedi	vedi	_	_	_	_	_	linguistic	_	_	_	Begin=1218.136	_	_	_	_
 -587-1	PKP027	587	1	cats	cats	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--587-2	PKP027	587	2	musical	musical	_	_	_	_	_	linguistic	_	_	_	End=1219.393	_	_	_	_
 +587-1	PKP027	587	1	cats	cats	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+587-2	PKP027	587	2	musical	musical	_	_	_	_	_	linguistic	_	Language=eng	_	End=1219.393	_	_	_	_
+ 587-2	PKP027	587	2	musical	musical	_	_	_	_	_	linguistic	_	_	_	End=1219.393	_	_	_	_
  588-0	PKP027	588	0	[vedi]	vedi	_	_	_	_	_	linguistic	_	_	_	Begin=1220.271|End=1220.601	_	_	_	0-4(116)
 -589-0	PKP028	589	0	[cats	cats	_	_	_	_	_	linguistic	_	_	_	Begin=1220.289	_	_	_	0-4(116)
--589-1	PKP028	589	1	m]usical	musical	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(116)
 +589-0	PKP028	589	0	[cats	cats	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=1220.289	_	_	_	0-4(116)
-+589-1	PKP028	589	1	m]usical	musical	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-1(116)
+ 589-1	PKP028	589	1	m]usical	musical	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(116)
  589-2	PKP028	589	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1221.252	_	_	_	_
  590-0	PKP027	590	0	se	se	_	_	_	_	_	linguistic	_	_	_	Begin=1221.038	_	_	_	_
- 590-1	PKP027	590	1	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3710,7 +3716,7 @@
  593-9	PKP027	593	9	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  593-10	PKP027	593	10	[assoluto	assoluto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(119)
@@ -1146,7 +854,7 @@
 -601-2	PKP028	601	2	fa°	fa	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	Volume=Low	End=1245.766	_	_	_	_
 +601-0	PKP028	601	0	#°ch'	ch'	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified|Language=NO_ISO_CODE	SpaceAfter=No|Volume=Low	Begin=1245.225	_	_	_	_
 +601-1	PKP028	601	1	amma	amma	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=avere	Volume=Low	_	_	_	_	_
-+601-2	PKP028	601	2	fa'°	fa'	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	Truncated=Yes|Volume=Low	End=1245.766	_	_	_	_
++601-2	PKP028	601	2	fa'°	fa'	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	Volume=Low|Truncated=Yes	End=1245.766	_	_	_	_
  602-0	PKP028	602	0	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	Begin=1246.784	_	_	_	_
  602-1	PKP028	602	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  602-2	PKP028	602	2	vero	vero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

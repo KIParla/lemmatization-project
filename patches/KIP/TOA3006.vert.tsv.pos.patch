@@ -210,7 +210,7 @@
 +13-9	TO030	13	9	anche,	anche	anche	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +13-10	TO030	13	10	forse	forse	forse	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +13-11	TO030	13	11	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+13-12	TO030	13	12	roma	roma	Roma	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++13-12	TO030	13	12	roma	roma	Roma	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +13-13	TO030	13	13	no?	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Rising	_	_	_	_	_
 +13-14	TO030	13	14	no.	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +13-15	TO030	13	15	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -560,7 +560,7 @@
 +28-22	TO030	28	22	lor	lor	lor	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +28-23	TO030	28	23	per	per	per	ADP	_	_	_	linguistic	_	_	_	End=79.962	_	_	_	_
 +29-0	TO030	29	0	m:h	mh	mh	INTJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=80.692	0x1	_	_	_
-+29-1	TO030	29	1	boh.	boh	boh	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
++29-1	TO030	29	1	boh.	boh	boh	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +29-2	TO030	29	2	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
 +29-3	TO030	29	3	m::h	mh	mh	INTJ	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
 +29-4	TO030	29	4	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -731,7 +731,7 @@
 +41-4	TO030	41	4	metti	metti	mettere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +41-5	TO030	41	5	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +41-6	TO030	41	6	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+41-7	TO030	41	7	dams.	dams	dams	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
++41-7	TO030	41	7	dams.	dams	DAMS	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +41-8	TO030	41	8	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +41-9	TO030	41	9	noi	noi	noi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +41-10	TO030	41	10	abbiam	abbiam	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -742,7 +742,7 @@
 +41-15	TO030	41	15	di,	di	di	ADP	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	0-2(23)
 +41-16	TO030	41	16	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	0-4(23)
 +41-17	TO030	41	17	il]	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(23)
-+41-18	TO030	41	18	dams	dams	dams	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++41-18	TO030	41	18	dams	dams	DAMS	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +41-19	TO030	41	19	va	va	andare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +41-20	TO030	41	20	bene	bene	bene	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +41-21	TO030	41	21	solo	solo	solo	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -873,7 +873,7 @@
 +49-1	TO030	49	1	va	va	andare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +49-2	TO030	49	2	bene	bene	bene	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +49-3	TO030	49	3	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+49-4	TO030	49	4	dams,	dams	dams	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++49-4	TO030	49	4	dams,	dams	DAMS	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +49-5	TO030	49	5	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +49-6	TO030	49	6	invece	invece	invece	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +49-7	TO030	49	7	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -881,14 +881,14 @@
 +49-9	TO030	49	9	vogliono	vogliono	volere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +49-10	TO030	49	10	filosofia:	filosofia	filosofia	NOUN	_	_	_	linguistic	_	_	_	_	8x1	_	_	_
 +49-11	TO030	49	11	e::	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
-+49-12	TO030	49	12	lettere.	lettere	lettere	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
++49-12	TO030	49	12	lettere.	lettere	lettera	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +49-13	TO030	49	13	che:,	che	che	PRON	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	2x1	_	_	_
 +49-14	TO030	49	14	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +49-15	TO030	49	15	sta:,	sta	stare	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	2x1	_	_	_
 +49-16	TO030	49	16	però	però	però	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +49-17	TO030	49	17	a:nche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 +49-18	TO030	49	18	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+49-19	TO030	49	19	dams	dams	dams	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++49-19	TO030	49	19	dams	dams	DAMS	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +49-20	TO030	49	20	[secondo	secondo	secondo	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(28)
 +49-21	TO030	49	21	me].	me	me	PRON	_	_	_	linguistic	_	_	Intonation=Falling	End=135.617	_	_	_	0-2(28)
 +50-0	TO054	50	0	[ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	Begin=134.545	_	_	_	0-2(28)
@@ -1050,7 +1050,7 @@
 +59-7	TO054	59	7	al	al	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(34)
 +59-7a	TO054	59	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +59-7b	TO054	59	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+59-8	TO054	59	8	dams]	dams	dams	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(34)
++59-8	TO054	59	8	dams]	dams	DAMS	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(34)
  59-9	TO054	59	9	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=160.338	_	_	_	_
 -60-0	TO030	60	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=159.14	_	_	_	0-1(34)
 -60-1	TO030	60	1	imposs]ibile	impossibile	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(34)
@@ -1066,7 +1066,7 @@
 +60-4	TO030	60	4	al	al	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +60-4a	TO030	60	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +60-4b	TO030	60	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+60-5	TO030	60	5	dams.	dams	dams	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=161.222	_	_	_	_
++60-5	TO030	60	5	dams.	dams	DAMS	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	End=161.222	_	_	_	_
 +61-0	TO054	61	0	politicamen[te	politicamente	politicamente	ADV	_	_	_	linguistic	_	_	_	Begin=161.594	_	_	_	11-13(35)
  61-1	TO054	61	1	xxx]	x	_	_	_	_	_	unknown	_	_	Syllables=3	End=163.11	_	_	_	0-3(35)
 -62-0	TO030	62	0	[come	come	_	_	_	_	_	linguistic	_	_	_	Begin=162.199	_	_	_	0-4(35)
@@ -1190,7 +1190,7 @@
 +64-5	TO030	64	5	cioè],	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	0-4(36)
 +64-6	TO030	64	6	allora	allora	allora	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +64-7	TO030	64	7	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+64-8	TO030	64	8	musica,	musica	musicare	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++64-8	TO030	64	8	musica,	musica	musica	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +64-9	TO030	64	9	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
 +64-10	TO030	64	10	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +64-11	TO030	64	11	prendere:	prendere	prendere	VERB	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	7x1	_	_	_
@@ -1263,7 +1263,7 @@
 +68-0	TO054	68	0	[esat]to.	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=183.94|End=184.629	_	_	_	0-4(38)
 +69-0	TO030	69	0	no	no	no	ADV	_	_	_	linguistic	_	_	_	Begin=184.616	_	_	_	_
 +69-1	TO030	69	1	poi	poi	poi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+69-2	TO030	69	2	musica,	musica	musica	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++69-2	TO030	69	2	musica,	musica	musica	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +69-3	TO030	69	3	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +69-4	TO030	69	4	nel	nel	in+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +69-4a	TO030	69	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -1427,7 +1427,7 @@
 +70-11	TO030	70	11	come	come	come	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +70-12	TO030	70	12	prendere,	prendere	prendere	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +70-13	TO030	70	13	tren[ta.	trenta	trenta	NUM	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	4-6(40)
-+70-14	TO030	70	14	ven]tisette.	ventisette	ventisetta	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=203.326	_	_	_	0-3(40)
++70-14	TO030	70	14	ven]tisette.	ventisette	ventisette	NUM	_	_	_	linguistic	_	_	Intonation=Falling	End=203.326	_	_	_	0-3(40)
 +71-0	TO054	71	0	[(lo	lo	lo	PRON	_	_	_	linguistic	_	_	_	Begin=198.04	_	_	0-2(0)	0-2(41)
 +71-1	TO054	71	1	so)]	so	sapere	VERB	_	_	_	linguistic	_	_	_	End=198.517	_	_	0-2(0)	0-2(41)
 +72-0	TO054	72	0	[uh].	uh	uh	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=202.499|End=202.777	_	_	_	0-2(40)
@@ -1464,7 +1464,7 @@
 +73-28	TO030	73	28	avete	avete	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +73-29	TO030	73	29	fatto,	fatto	fare	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=210.235	_	_	_	_
 +74-0	TO030	74	0	perché,	perché	perché	SCONJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=210.575|End=211.088	_	_	_	_
-+75-0	TO054	75	0	devi	devi	devo	NOUN	_	_	_	linguistic	_	_	_	Begin=211.583	_	_	_	_
++75-0	TO054	75	0	devi	devi	dovere	AUX	_	_	_	linguistic	_	_	_	Begin=211.583	_	_	_	_
 +75-1	TO054	75	1	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +75-2	TO054	75	2	forz~	forz~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +75-3	TO054	75	3	[forza	forza	forzare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(42)
@@ -1554,7 +1554,7 @@
 -82-7	TO030	82	7	mu:]sica::	musica	_	_	_	_	_	linguistic	_	_	_	_	1x1,5x2	_	_	0-2(46)
 -82-8	TO030	82	8	e::::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x4	_	_	_
 -82-9	TO030	82	9	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--82-10	TO030	82	10	haii:	haii	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
+-82-10	TO030	82	10	haii:	hai	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
 -82-11	TO030	82	11	quei	quei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -82-12	TO030	82	12	votini	votini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -82-13	TO030	82	13	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1629,9 +1629,9 @@
 +82-7	TO030	82	7	mu:]sica::	musica	musica	NOUN	_	_	_	linguistic	_	_	_	_	1x1,5x2	_	_	0-2(46)
 +82-8	TO030	82	8	e::::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	0x4	_	_	_
 +82-9	TO030	82	9	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+82-10	TO030	82	10	haii:	haii	haire	VERB	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
++82-10	TO030	82	10	haii:	hai	avere	VERB	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
 +82-11	TO030	82	11	quei	quei	quello	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+82-12	TO030	82	12	votini	votini	voto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++82-12	TO030	82	12	votini	votini	votino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +82-13	TO030	82	13	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +82-13a	TO030	82	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +82-13b	TO030	82	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -1642,7 +1642,7 @@
 +82-17a	TO030	82	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +82-17b	TO030	82	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +82-18	TO030	82	18	scrittu:re,	scritture	scrittura	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	6x1	_	_	_
-+82-19	TO030	82	19	quelle	quelle	quelle	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++82-19	TO030	82	19	quelle	quelle	quello	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +82-20	TO030	82	20	robe	robe	roba	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +82-21	TO030	82	21	lì	lì	lì	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +82-22	TO030	82	22	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1823,7 +1823,7 @@
 +89-24	TO030	89	24	ho	ho	avere	AUX	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
 +89-25	TO030	89	25	preso	preso	prendere	VERB	_	_	_	linguistic	_	_	_	_	_	Slow=0-5(0)	_	_
 +89-26	TO030	89	26	ventotto,	ventotto	ventotto	NUM	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	Slow=0-8(0)	_	_
-+89-27	TO030	89	27	bo:h.	boh	boh	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	_	1x1	Slow=0-3(0)	_	_
++89-27	TO030	89	27	bo:h.	boh	boh	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	_	1x1	Slow=0-3(0)	_	_
 +89-28	TO030	89	28	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	Slow=0-4(0)	_	_
 +89-29	TO030	89	29	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
 +89-30	TO030	89	30	me~	me~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Slow=0-3(0)	_	_
@@ -1831,7 +1831,7 @@
 +89-31a	TO030	89	_	_	da	dare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +89-31b	TO030	89	_	_	mi	mi	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +89-32	TO030	89	32	almeno	almeno	almeno	ADV	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
-+89-33	TO030	89	33	ve:nti.	venti	vente	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	_	1x1	Slow=0-5(0)	_	_
++89-33	TO030	89	33	ve:nti.	venti	venti	NUM	_	_	_	linguistic	_	_	Intonation=Falling	_	1x1	Slow=0-5(0)	_	_
 +89-34	TO030	89	34	da~	da~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Slow=0-3(0)	_	_
 +89-35	TO030	89	35	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	Slow=0-1(0)	_	_
 +89-36	TO030	89	36	che,	che	che	PRON	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	Slow=0-3(0)	_	_
@@ -1968,7 +1968,7 @@
 +96-9	TO030	96	9	<una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	0-3(54)
 +96-10	TO030	96	10	quan]tità>	quantità	quantità	NOUN	_	_	_	linguistic	_	_	_	_	_	Slow=0-8(0)	_	0-4(54)
 +96-11	TO030	96	11	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+96-12	TO030	96	12	trenta	trenta	trento	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++96-12	TO030	96	12	trenta	trenta	trenta	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +96-13	TO030	96	13	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +96-14	TO030	96	14	lo:de,	lode	lode	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	1x1	_	_	_
 +96-15	TO030	96	15	che	che	che	PRON	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
@@ -1997,7 +1997,7 @@
 -100-1	TO054	100	1	quanto	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(56)
 -100-2	TO054	100	2	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(56)
 +98-2	TO054	98	2	quindi].	quindi	quindi	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=288.254	_	_	_	0-6(55)
-+99-0	TO030	99	0	capisci?	capisci	capisce	NOUN	_	_	_	linguistic	_	_	Intonation=Rising	Begin=290.387	_	_	_	_
++99-0	TO030	99	0	capisci?	capisci	capire	VERB	_	_	_	linguistic	_	_	Intonation=Rising	Begin=290.387	_	_	_	_
 +99-1	TO030	99	1	non	non	non	ADV	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
 +99-2	TO030	99	2	[e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	0x2	_	_	0-2(56)
 +99-3	TO030	99	3	no]?	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Rising	End=292.303	_	_	_	0-2(56)
@@ -2021,10 +2021,10 @@
 +101-0	TO030	101	0	[io,	io	io	PRON	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=292.551	_	_	_	0-2(57)
 +101-1	TO030	101	1	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(57)
 +101-2	TO030	101	2	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(57)
-+101-3	TO030	101	3	media	media	medio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(57)
++101-3	TO030	101	3	media	media	media	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(57)
 +101-4	TO030	101	4	avevo],	avevo	avere	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	0-5(57)
 +101-5	TO030	101	5	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+101-6	TO030	101	6	media	media	medio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++101-6	TO030	101	6	media	media	media	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +101-7	TO030	101	7	avevo:	avevo	avere	VERB	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 +101-8	TO030	101	8	ventisette,	ventisette	ventisette	NUM	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
  101-9	TO030	101	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -2066,7 +2066,7 @@
 -102-32	TO030	102	32	arrotondi	arrotondi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -102-33	TO030	102	33	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -102-34	TO030	102	34	ventisette,	ventisette	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
-+101-10	TO030	101	10	boh	boh	boh	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++101-10	TO030	101	10	boh	boh	boh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +101-11	TO030	101	11	punto	punto	punto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +101-12	TO030	101	12	se::tte,	sette	sette	NUM	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=298.49	1x2	_	_	_
 +102-0	TO030	102	0	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	Begin=298.559	_	_	_	_
@@ -2108,7 +2108,7 @@
 +102-31	TO030	102	31	lo	lo	lo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +102-32	TO030	102	32	arrotondi	arrotondi	arrotondare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +102-33	TO030	102	33	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+102-34	TO030	102	34	ventisette,	ventisette	ventisetta	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
++102-34	TO030	102	34	ventisette,	ventisette	ventisette	NUM	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
  102-35	TO030	102	35	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -102-36	TO030	102	36	cioè.	cioè	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=309.539	_	_	_	_
 -103-0	TO054	103	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=301.421	_	_	_	0-2(58)
@@ -2341,7 +2341,7 @@
 +109-4	TO030	109	4	questa	questa	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +109-5	TO030	109	5	cosa,	cosa	cosa	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +109-6	TO030	109	6	perc~	perc~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+109-7	TO030	109	7	(>beh	beh	beh	ADV	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	Fast=0-3(0)	0-3(0)	_
++109-7	TO030	109	7	(>beh	beh	beh	INTJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	Fast=0-3(0)	0-3(0)	_
 +109-8	TO030	109	8	ma<)	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	0-2(0)	_
 +109-9	TO030	109	9	poi	poi	poi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +109-10	TO030	109	10	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2350,7 +2350,7 @@
 +109-13	TO030	109	13	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +109-14	TO030	109	14	hai	hai	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +109-15	TO030	109	15	sentito	sentito	sentire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+109-16	TO030	109	16	cos'	cos'	cos'	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++109-16	TO030	109	16	cos'	cos'	cosa	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +109-17	TO030	109	17	hanno	hanno	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +109-18	TO030	109	18	det[to:	detto	dire	VERB	_	_	_	linguistic	_	_	_	_	4x1	_	_	3-5(62)
 +109-19	TO030	109	19	alla,	alla	a+il	ADP+DET	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	0-4(62)
@@ -2525,7 +2525,7 @@
 -113-49	TO030	113	49	andati:	andati	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	5x1	_	_	0-6(67)
 +113-18	TO030	113	18	no?	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Rising	_	_	_	_	0-2(65)
 +113-19	TO030	113	19	quindi::	quindi	quindi	X	_	_	_	linguistic	_	_	_	_	5x2	_	_	0-6(65)
-+113-20	TO030	113	20	>boh<]	boh	boh	X	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	0-3(65)
++113-20	TO030	113	20	>boh<]	boh	boh	INTJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	0-3(65)
 +113-21	TO030	113	21	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
 +113-22	TO030	113	22	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
 +113-23	TO030	113	23	piacere	piacere	piacere	NOUN	_	_	_	linguistic	_	_	_	_	_	Slow=0-7(0)	_	_
@@ -2594,7 +2594,7 @@
 +117-0	TO054	117	0	no::	no	no	ADV	_	_	_	linguistic	_	_	_	Begin=371.708	1x2	_	_	_
 +117-1	TO054	117	1	assolutamente.	assolutamente	assolutamente	ADV	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +117-2	TO054	117	2	meritata	meritata	meritare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+117-3	TO054	117	3	tutta.	tutta	tutta	DET	_	_	_	linguistic	_	_	Intonation=Falling	End=374.536	_	_	_	_
++117-3	TO054	117	3	tutta.	tutta	tutto	DET	_	_	_	linguistic	_	_	Intonation=Falling	End=374.536	_	_	_	_
 +118-0	TO030	118	0	(no	no	no	ADV	_	_	_	linguistic	_	_	_	Begin=374.831	_	_	0-2(0)	_
 +118-1	TO030	118	1	no)	no	no	ADV	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
  118-2	TO030	118	2	[x]	x	_	_	_	_	_	unknown	_	_	Syllables=1	End=375.379	_	_	_	0-1(68)
@@ -3059,7 +3059,7 @@
 +133-0	TO030	133	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=425.618	_	_	_	_
 +133-1	TO030	133	1	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-2	TO030	133	2	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+133-3	TO030	133	3	queste	queste	quedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++133-3	TO030	133	3	queste	queste	questo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-4	TO030	133	4	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-5	TO030	133	5	cose	cose	cosa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-6	TO030	133	6	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3112,7 +3112,7 @@
 +136-14	TO030	136	14	entrare	entrare	entrare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +136-15	TO030	136	15	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +136-16	TO030	136	16	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+136-17	TO030	136	17	isa	isa	iso	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++136-17	TO030	136	17	isa	isa	Isa	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +136-18	TO030	136	18	ha	ha	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +136-19	TO030	136	19	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +136-20	TO030	136	20	curriculum	curriculum	curriculum	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3550,7 +3550,7 @@
 +141-40	TO030	141	40	>preso	preso	prendere	VERB	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
 +141-41	TO030	141	41	mia	mia	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
 +141-42	TO030	141	42	mamma<	mamma	mamma	NOUN	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
-+141-43	TO030	141	43	isa	isa	iso	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++141-43	TO030	141	43	isa	isa	Isa	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +141-44	TO030	141	44	l'	l'	lo	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +141-45	TO030	141	45	ha	ha	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +141-46	TO030	141	46	fatta	fatta	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3560,7 +3560,7 @@
 +143-0	TO054	143	0	(°fi::[go°)]	figo	figo	NOUN	_	_	_	linguistic	_	_	Volume=Low	Begin=468.989|End=469.919	1x2	_	0-4(0)	2-4(79)
 +144-0	TO030	144	0	[ca]pito?	capito	capire	VERB	_	_	_	linguistic	_	_	Intonation=Rising	Begin=469.743	_	_	_	0-2(79)
 +144-1	TO030	144	1	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+144-2	TO030	144	2	son	son	son	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-2	TO030	144	2	son	son	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +144-3	TO030	144	3	tutte	tutte	tutto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +144-4	TO030	144	4	cose,	cose	cosa	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +144-5	TO030	144	5	che:::	che	che	PRON	_	_	_	linguistic	_	_	_	_	2x3	_	_	_
@@ -3615,7 +3615,7 @@
 +147-14	TO030	147	14	contrasti	contrasti	contrasto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +147-15	TO030	147	15	su	su	su	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +147-16	TO030	147	16	questa	questa	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+147-17	TO030	147	17	cosa,	cosa	coso	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++147-17	TO030	147	17	cosa,	cosa	cosa	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +147-18	TO030	147	18	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +147-19	TO030	147	19	lei	lei	lei	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +147-20	TO030	147	20	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3660,7 +3660,7 @@
 +150-9	TO030	150	9	lei	lei	lei	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +150-10	TO030	150	10	dice	dice	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +150-11	TO030	150	11	cose,	cose	cosa	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+150-12	TO030	150	12	pensa	pensa	penso	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++150-12	TO030	150	12	pensa	pensa	pensare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +150-13	TO030	150	13	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +150-14	TO030	150	14	bello	bello	bello	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +150-15	TO030	150	15	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3749,7 +3749,7 @@
 +155-21	TO030	155	21	detto<	detto	dire	VERB	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
 +155-22	TO030	155	22	[ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	0-2(85)
 +155-23	TO030	155	23	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(85)
-+155-24	TO030	155	24	rossi],	rossi	ruotere	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	0-5(85)
++155-24	TO030	155	24	rossi],	rossi	Rossi	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	0-5(85)
 +155-25	TO030	155	25	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +155-26	TO030	155	26	infatti	infatti	infatti	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +155-27	TO030	155	27	(lui	lui	lui	PRON	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	_
@@ -3857,7 +3857,7 @@
 -163-8	TO030	163	8	ottobre,	ottobre	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
 +162-5	TO030	162	5	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +162-6	TO030	162	6	gli	gli	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+162-7	TO030	162	7	mandi	mandi	mando	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++162-7	TO030	162	7	mandi	mandi	mandare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +162-8	TO030	162	8	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +162-9	TO030	162	9	sceneggiatura	sceneggiatura	sceneggiatura	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +162-10	TO030	162	10	o	o	o	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4212,7 +4212,7 @@
 +176-11	TO030	176	11	comunque,	comunque	comunque	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +176-12	TO030	176	12	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +176-13	TO030	176	13	tipo	tipo	tipo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+176-14	TO030	176	14	penso	penso	penso	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++176-14	TO030	176	14	penso	penso	pensare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +176-15	TO030	176	15	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +176-16	TO030	176	16	ne	ne	ne	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +176-17	TO030	176	17	prendano,	prendano	prendere	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
@@ -4494,7 +4494,7 @@
 +187-4	TO030	187	4	cose	cose	cosa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +187-5	TO030	187	5	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +187-6	TO030	187	6	dici,	dici	dire	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+187-7	TO030	187	7	boh.	boh	boh	ADV	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
++187-7	TO030	187	7	boh.	boh	boh	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +187-8	TO030	187	8	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +187-9	TO030	187	9	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +187-10	TO030	187	10	pago	pago	pagare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4600,7 +4600,7 @@
 +189-1	TO054	189	1	al	al	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(95)
 +189-1a	TO054	189	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +189-1b	TO054	189	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+189-2	TO054	189	2	dam]s	dams	dams	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(95)
++189-2	TO054	189	2	dam]s	dams	DAMS	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(95)
 +189-3	TO054	189	3	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +189-4	TO054	189	4	bologna?	bologna	Bologna	PROPN	_	_	_	linguistic	_	_	Intonation=Rising	End=650.65	_	_	_	_
 +190-0	TO030	190	0	sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=650.65|End=651.0	_	_	_	_
@@ -4621,7 +4621,7 @@
 +191-14	TO030	191	14	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +191-15	TO030	191	15	magistrale	magistrale	magistrale	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +191-16	TO030	191	16	di::::	di	di	ADP	_	_	_	linguistic	_	_	_	_	1x4	_	_	_
-+191-17	TO030	191	17	torino	torino	torino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++191-17	TO030	191	17	torino	torino	Torino	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +191-18	TO030	191	18	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +191-19	TO030	191	19	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +191-20	TO030	191	20	abbastanza	abbastanza	abbastanza	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4911,12 +4911,12 @@
 +196-21	TO030	196	21	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +196-22	TO030	196	22	magistrale	magistrale	magistrale	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +196-23	TO030	196	23	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+196-24	TO030	196	24	torino	torino	torino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++196-24	TO030	196	24	torino	torino	Torino	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +196-25	TO030	196	25	[di:	di	di	ADP	_	_	_	linguistic	_	_	_	_	1x1	_	_	0-2(99)
 +196-26	TO030	196	26	del]	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(99)
 +196-26a	TO030	196	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +196-26b	TO030	196	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+196-27	TO030	196	27	dams.	dams	dams	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
++196-27	TO030	196	27	dams.	dams	DAMS	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +196-28	TO030	196	28	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +196-29	TO030	196	29	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +196-30	TO030	196	30	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -5436,7 +5436,7 @@
 +220-10	TO030	220	10	cioè::,	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=766.714	3x2	_	_	_
 +221-0	TO030	221	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=767.22	_	_	_	_
 +221-1	TO030	221	1	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+221-2	TO030	221	2	poveretto.	poveretto	poverettere	VERB	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
++221-2	TO030	221	2	poveretto.	poveretto	poveretto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +221-3	TO030	221	3	lui	lui	lui	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +221-4	TO030	221	4	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +221-5	TO030	221	5	sta	sta	stare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5632,7 +5632,7 @@
 +224-50	TO030	224	50	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +224-51	TO030	224	51	ho	ho	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +224-52	TO030	224	52	guarda:to,	guardato	guardare	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	5x1	_	_	_
-+224-53	TO030	224	53	sai,	sai	sai	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++224-53	TO030	224	53	sai,	sai	sapere	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +224-54	TO030	224	54	(faccio)	faccio	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	0-6(0)	_
 +224-55	TO030	224	55	[un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(110)
 +224-56	TO030	224	56	po'	po'	poco	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(110)
@@ -5764,7 +5764,7 @@
 +228-0	TO030	228	0	[qualcosa	qualcosa	qualcosa	PRON	_	_	_	linguistic	_	_	_	Begin=808.775	_	_	_	0-8(111)
 +228-1	TO030	228	1	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(111)
 +228-2	TO030	228	2	inventerò].	inventerò	inventare	VERB	_	_	_	linguistic	_	_	Intonation=Falling	End=810.269	_	_	_	0-9(111)
-+229-0	TO054	229	0	concorsi[(ni,)]	concorsini	concorso	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=811.402|End=812.513	_	_	8-10(0)	8-10(112)
++229-0	TO054	229	0	concorsi[(ni,)]	concorsini	concorsino	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=811.402|End=812.513	_	_	8-10(0)	8-10(112)
 +230-0	TO030	230	0	[allo	allo	a+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=812.081	_	_	_	0-4(112)
 +230-0a	TO030	230	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +230-0b	TO030	230	_	_	lo	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -5906,7 +5906,7 @@
 +237-20	TO054	237	20	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +237-21	TO054	237	21	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +237-22	TO054	237	22	dici	dici	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+237-23	TO054	237	23	boh::	boh	boh	NOUN	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
++237-23	TO054	237	23	boh::	boh	boh	INTJ	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
 +237-24	TO054	237	24	ora:	ora	ora	ADV	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 +237-25	TO054	237	25	mo	mo	mo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +237-26	TO054	237	26	altri	altri	altro	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6355,7 +6355,7 @@
 +253-14	TO030	253	14	voglio	voglio	volere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +253-15	TO030	253	15	uscire	uscire	uscire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +253-16	TO030	253	16	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+253-17	TO030	253	17	centodieci.	centodieci	centodiece	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=913.222	_	_	_	_
++253-17	TO030	253	17	centodieci.	centodieci	centodieci	NUM	_	_	_	linguistic	_	_	Intonation=Falling	End=913.222	_	_	_	_
 +254-0	TO030	254	0	cioè,	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	Begin=913.477	_	_	_	_
  254-1	TO030	254	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -254-2	TO030	254	2	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6399,7 +6399,7 @@
 +254-14	TO030	254	14	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +254-15	TO030	254	15	arrivare	arrivare	arrivare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +254-16	TO030	254	16	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+254-17	TO030	254	17	diciott'	diciott'	diciotta	NUM	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++254-17	TO030	254	17	diciott'	diciott'	diciotto	NUM	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +254-18	TO030	254	18	anni,	anni	anno	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +254-19	TO030	254	19	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +254-20	TO030	254	20	[non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(124)
@@ -6638,7 +6638,7 @@
 +265-27	TO054	265	27	o	o	o	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +265-28	TO054	265	28	almeno	almeno	almeno	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +265-29	TO054	265	29	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+265-30	TO054	265	30	italia,	italia	Italia	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++265-30	TO054	265	30	italia,	italia	Italia	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +265-31	TO054	265	31	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +265-32	TO054	265	32	meno	meno	meno	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +265-33	TO054	265	33	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6828,7 +6828,7 @@
 +273-4	TO054	273	4	facendo	facendo	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +273-5	TO054	273	5	qua	qua	qua	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +273-6	TO054	273	6	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+273-7	TO054	273	7	torino,	torino	torino	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
++273-7	TO054	273	7	torino,	torino	Torino	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
  273-8	TO054	273	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -273-9	TO054	273	9	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -273-10	TO054	273	10	corso	corso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6837,11 +6837,11 @@
 +273-10	TO054	273	10	corso	corso	corso	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +273-11	TO054	273	11	di::	di	di	ADP	_	_	_	linguistic	_	_	PauseAfter=Yes	_	1x2	_	_	_
  273-12	TO054	273	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
--273-13	TO054	273	13	[make	make	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(135)
--273-14	TO054	273	14	up	up	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
--273-15	TO054	273	15	artist].	artist	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=980.65	_	_	_	0-6(135)
--274-0	TO030	274	0	[make	make	_	_	_	_	_	linguistic	_	_	_	Begin=979.437	_	_	_	0-4(135)
--274-1	TO030	274	1	up.	up	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	0-2(135)
+-273-13	TO054	273	13	[make	make	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-4(135)
+-273-14	TO054	273	14	up	up	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-2(135)
+-273-15	TO054	273	15	artist].	artist	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling	End=980.65	_	_	_	0-6(135)
+-274-0	TO030	274	0	[make	make	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=979.437	_	_	_	0-4(135)
+-274-1	TO030	274	1	up.	up	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling	_	_	_	_	0-2(135)
 -274-2	TO030	274	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
 -274-3	TO030	274	3	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
 -274-4	TO030	274	4	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(135)
@@ -6877,11 +6877,11 @@
 -277-3	TO054	277	3	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -277-4	TO054	277	4	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -277-5	TO054	277	5	benedetto	benedetto	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-+273-13	TO054	273	13	[make	make	make	X	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(135)
-+273-14	TO054	273	14	up	up	up	X	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
-+273-15	TO054	273	15	artist].	artist	artist	X	_	_	_	linguistic	_	_	Intonation=Falling	End=980.65	_	_	_	0-6(135)
-+274-0	TO030	274	0	[make	make	make	X	_	_	_	linguistic	_	_	_	Begin=979.437	_	_	_	0-4(135)
-+274-1	TO030	274	1	up.	up	up	X	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	0-2(135)
++273-13	TO054	273	13	[make	make	make	X	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-4(135)
++273-14	TO054	273	14	up	up	up	X	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-2(135)
++273-15	TO054	273	15	artist].	artist	artist	X	_	_	_	linguistic	_	Language=eng	Intonation=Falling	End=980.65	_	_	_	0-6(135)
++274-0	TO030	274	0	[make	make	make	X	_	_	_	linguistic	_	Language=eng	_	Begin=979.437	_	_	_	0-4(135)
++274-1	TO030	274	1	up.	up	up	X	_	_	_	linguistic	_	Language=eng	Intonation=Falling	_	_	_	_	0-2(135)
 +274-2	TO030	274	2	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
 +274-3	TO030	274	3	me	me	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
 +274-4	TO030	274	4	l'	l'	lo	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(135)
@@ -6935,7 +6935,7 @@
 -277-14	TO054	277	14	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -277-15	TO054	277	15	italia?	italia	_	_	_	_	_	linguistic	_	_	Intonation=Rising|PauseAfter=Yes	_	_	_	_	_
 +277-14	TO054	277	14	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+277-15	TO054	277	15	italia?	italia	Italia	NOUN	_	_	_	linguistic	_	_	Intonation=Rising|PauseAfter=Yes	_	_	_	_	_
++277-15	TO054	277	15	italia?	italia	Italia	PROPN	_	_	_	linguistic	_	_	Intonation=Rising|PauseAfter=Yes	_	_	_	_	_
  277-16	TO054	277	16	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -277-17	TO054	277	17	perché,	perché	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 -277-18	TO054	277	18	quale	quale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7015,14 +7015,14 @@
 +278-12	TO030	278	12	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +278-13	TO030	278	13	oscar	oscar	oscar	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +278-14	TO030	278	14	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+278-15	TO030	278	15	quest'	quest'	quest'	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++278-15	TO030	278	15	quest'	quest'	questo	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +278-16	TO030	278	16	anno	anno	anno	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +278-17	TO030	278	17	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +278-18	TO030	278	18	suicide	suicide	suicida	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +278-19	TO030	278	19	squad,	squad	squad	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +278-20	TO030	278	20	[però	però	però	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(137)
 +278-21	TO030	278	21	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(137)
-+278-22	TO030	278	22	america	america	americo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(137)
++278-22	TO030	278	22	america	america	America	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(137)
 +278-23	TO030	278	23	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(137)
 +278-24	TO030	278	24	andati.	andati	andare	VERB	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	0-6(137)
 +278-25	TO030	278	25	certo.	certo	certo	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	0-5(137)
@@ -7188,7 +7188,7 @@
 +284-7	TO030	284	7	penso	penso	pensare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +284-8	TO030	284	8	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +284-9	TO030	284	9	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+284-10	TO030	284	10	italia	italia	Italia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++284-10	TO030	284	10	italia	italia	Italia	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +284-11	TO030	284	11	alla	alla	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +284-11a	TO030	284	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +284-11b	TO030	284	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -7213,7 +7213,7 @@
 +284-28	TO030	284	28	be:ne	bene	bene	ADV	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 +284-29	TO030	284	29	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +284-30	TO030	284	30	ho	ho	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+284-31	TO030	284	31	nessuna	nessuna	nessuna	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++284-31	TO030	284	31	nessuna	nessuna	nessuno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +284-32	TO030	284	32	voglia	voglia	voglia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +284-33	TO030	284	33	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +284-34	TO030	284	34	andarmene.	andarmene	andare+mi+ne	VERB+PRON+PRON	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
@@ -7338,10 +7338,10 @@
 +287-21	TO030	287	21	rispetto	rispetto	rispetto	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +287-22	TO030	287	22	ad	ad	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +287-23	TO030	287	23	altri	altri	altro	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+287-24	TO030	287	24	posti	posti	posta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++287-24	TO030	287	24	posti	posti	posto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +287-25	TO030	287	25	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +287-26	TO030	287	26	minchia	minchia	minchia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+287-27	TO030	287	27	vai	vai	vai	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
++287-27	TO030	287	27	vai	vai	andare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +287-28	TO030	287	28	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +287-29	TO030	287	29	settimana	settimana	settimana	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +287-30	TO030	287	30	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7422,7 +7422,7 @@
 +290-18	TO030	290	18	panorama	panorama	panorama	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +290-19	TO030	290	19	televisivo	televisivo	televisivo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +290-20	TO030	290	20	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+290-21	TO030	290	21	italia	italia	Italia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++290-21	TO030	290	21	italia	italia	Italia	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +290-22	TO030	290	22	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +290-23	TO030	290	23	po'	po'	poco	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +290-24	TO030	290	24	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7479,7 +7479,7 @@
 +292-7	TO030	292	7	sky.	sky	sky	CCONJ	_	_	_	linguistic	_	_	Intonation=Falling	End=1067.37	_	_	_	_
 +293-0	TO030	293	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=1067.692	_	_	_	_
 +293-1	TO030	293	1	io::,	io	io	PRON	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	1x2	_	_	_
-+293-2	TO030	293	2	boh.	boh	boh	ADV	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
++293-2	TO030	293	2	boh.	boh	boh	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +293-3	TO030	293	3	capito	capito	capire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +293-4	TO030	293	4	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +293-5	TO030	293	5	l'	l'	lo	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -7563,7 +7563,7 @@
 +293-35	TO030	293	35	vorrei]	vorrei	volere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(145)
 +293-36	TO030	293	36	mai	mai	mai	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +293-37	TO030	293	37	dire	dire	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+293-38	TO030	293	38	vado	vado	vado	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++293-38	TO030	293	38	vado	vado	andare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +293-39	TO030	293	39	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +293-40	TO030	293	40	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +293-41	TO030	293	41	torno	torno	tornare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7692,7 +7692,7 @@
 +300-11	TO030	300	11	internet	internet	internet	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +300-12	TO030	300	12	sicuro	sicuro	sicuro	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +300-13	TO030	300	13	entro	entro	entro	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+300-14	TO030	300	14	guarda.	guarda	guarda	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=1097.711	_	_	_	_
++300-14	TO030	300	14	guarda.	guarda	guardare	VERB	_	_	_	linguistic	_	_	Intonation=Falling	End=1097.711	_	_	_	_
 +301-0	TO054	301	0	[(due	due	due	NUM	_	_	_	linguistic	_	_	_	Begin=1093.949	_	_	0-3(0)	0-3(146)
 +301-1	TO054	301	1	cosine)]	cosine	cosina	NOUN	_	_	_	linguistic	_	_	_	End=1094.512	_	_	0-6(0)	0-6(146)
 +302-0	TO054	302	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1097.711	0x2	_	_	_
@@ -7730,7 +7730,7 @@
 +302-15	TO054	302	15	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	End=1103.175	_	_	_	_
 +303-0	TO054	303	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=1103.905	_	_	_	_
 +303-1	TO054	303	1	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+303-2	TO054	303	2	italia,	italia	Italia	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
++303-2	TO054	303	2	italia,	italia	Italia	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
  303-3	TO054	303	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -303-4	TO054	303	4	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 -303-5	TO054	303	5	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7798,7 +7798,7 @@
 +305-0	TO054	305	0	laddove	laddove	laddove	ADV	_	_	_	linguistic	_	_	_	Begin=1109.898	_	_	_	_
 +305-1	TO054	305	1	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +305-2	TO054	305	2	altri	altri	altro	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+305-3	TO054	305	3	posti,	posti	posta	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++305-3	TO054	305	3	posti,	posti	posto	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +305-4	TO054	305	4	come	come	come	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +305-5	TO054	305	5	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +305-6	TO054	305	6	germa::nia,	germania	germania	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	4x2	_	_	_
@@ -8044,7 +8044,7 @@
 +315-24	TO030	315	24	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +315-25	TO030	315	25	era	era	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +315-26	TO030	315	26	stato	stato	stato	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+315-27	TO030	315	27	malissimo.	malissimo	malo	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=1142.07	_	_	_	_
++315-27	TO030	315	27	malissimo.	malissimo	male	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=1142.07	_	_	_	_
 +316-0	TO054	316	0	[sì].	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=1138.484|End=1138.875	_	_	_	0-2(150)
 +317-0	TO054	317	0	e:h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=1142.09	0x1	_	_	_
 +317-1	TO054	317	1	[ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(151)
@@ -8131,8 +8131,8 @@
 +323-32	TO054	323	32	vuol	vuol	volere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +323-33	TO054	323	33	dire	dire	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +323-34	TO054	323	34	stare	stare	stare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+323-35	TO054	323	35	fermi	fermi	fermare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+323-36	TO054	323	36	piantati	piantati	piantare	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++323-35	TO054	323	35	fermi	fermi	fermo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++323-36	TO054	323	36	piantati	piantati	piantare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +323-37	TO054	323	37	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +323-38	TO054	323	38	[terra].	terra	terra	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=1164.352	_	_	_	0-5(154)
 +324-0	TO030	324	0	[sì].	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=1163.871|End=1164.352	_	_	_	0-2(154)
@@ -8376,7 +8376,7 @@
 +333-1	TO030	333	1	già	già	già	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(157)
 +333-2	TO030	333	2	qualcosa.	qualcosa	qualcosa	PRON	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	0-8(157)
 +333-3	TO030	333	3	invece	invece	invece	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(157)
-+333-4	TO030	333	4	andrea	andrea	andreo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(157)
++333-4	TO030	333	4	andrea	andrea	Andrea	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(157)
 +333-5	TO030	333	5	l'	l'	lo	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(157)
 +333-6	TO030	333	6	ha	ha	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(157)
 +333-7	TO030	333	7	vis]suto	vissuto	vivere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(157)
@@ -8561,7 +8561,7 @@
 +339-10	TO030	339	10	fat]to	fatto	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(162)
 +339-11	TO030	339	11	parlare	parlare	parlare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +339-12	TO030	339	12	[con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(163)
-+339-13	TO030	339	13	stefania	stefania	stefanio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(163)
++339-13	TO030	339	13	stefania	stefania	Stefania	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(163)
 +339-14	TO030	339	14	e::]	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	0x2	_	_	0-1(163)
 +339-15	TO030	339	15	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +339-16	TO030	339	16	stracontenta.	stracontenta	stracontento	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=1215.513	_	_	_	_
@@ -8630,7 +8630,7 @@
 +348-11	TO030	348	11	[è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(166)
 +348-12	TO030	348	12	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(166)
 +348-13	TO030	348	13	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(166)
-+348-14	TO030	348	14	tori]no	torino	torino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(166)
++348-14	TO030	348	14	tori]no	torino	Torino	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(166)
 +348-15	TO030	348	15	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +348-16	TO030	348	16	più	più	più	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +348-17	TO030	348	17	buona	buona	buono	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8773,7 +8773,7 @@
 +353-26	TO054	353	26	sotto	sotto	sotto	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(169)
 +353-27	TO054	353	27	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(169)
 +353-28	TO054	353	28	na:so],	naso	naso	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1251.972	1x1	_	_	0-4(169)
-+354-0	TO030	354	0	[presuntuosetti.	presuntuosetti	presuntuosettere	VERB	_	_	_	linguistic	_	_	Intonation=Falling	Begin=1250.044	_	_	_	0-14(169)
++354-0	TO030	354	0	[presuntuosetti.	presuntuosetti	presuntuosetto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=1250.044	_	_	_	0-14(169)
 +354-1	TO030	354	1	eh.	eh	eh	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	0-2(169)
 +354-2	TO030	354	2	eh].	eh	eh	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	End=1251.961	_	_	_	0-2(169)
 +355-0	TO054	355	0	sia	sia	essere	AUX	_	_	_	linguistic	_	_	_	Begin=1252.382	_	_	_	_
@@ -8885,7 +8885,7 @@
 +364-1	TO030	364	1	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +364-2	TO030	364	2	me	me	me	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +364-3	TO030	364	3	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+364-4	TO030	364	4	avevi	avevi	avere	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++364-4	TO030	364	4	avevi	avevi	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +364-5	TO030	364	5	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +364-6	TO030	364	6	già	già	già	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +364-7	TO030	364	7	detto.	detto	dire	VERB	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_

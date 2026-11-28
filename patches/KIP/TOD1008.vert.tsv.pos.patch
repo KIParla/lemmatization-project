@@ -137,11 +137,11 @@
 -16-7	TO062	16	7	laurea,	laurea	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=53.956	_	_	_	_
 -17-0	TO062	17	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=54.656	0x1	_	_	_
 -17-1	TO062	17	1	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--17-2	TO062	17	2	erasmus,	erasmus	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	_	_	_	_	_
+-17-2	TO062	17	2	erasmus,	erasmus	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 -17-3	TO062	17	3	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -17-4	TO062	17	4	studenti	studenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -17-5	TO062	17	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--17-6	TO062	17	6	erasmus	erasmus	_	_	_	_	_	linguistic	_	Language=eng	_	End=57.209	_	_	_	_
+-17-6	TO062	17	6	erasmus	erasmus	_	_	_	_	_	linguistic	_	_	_	End=57.209	_	_	_	_
 -18-0	TO062	18	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=57.219	_	_	_	_
 -18-1	TO062	18	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -18-2	TO062	18	2	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -191,11 +191,11 @@
 +16-7	TO062	16	7	laurea,	laurea	laurea	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=53.956	_	_	_	_
 +17-0	TO062	17	0	e:	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=54.656	0x1	_	_	_
 +17-1	TO062	17	1	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+17-2	TO062	17	2	erasmus,	erasmus	erasmus	NOUN	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	_	_	_	_	_
++17-2	TO062	17	2	erasmus,	erasmus	erasmus	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +17-3	TO062	17	3	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +17-4	TO062	17	4	studenti	studenti	studente	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +17-5	TO062	17	5	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+17-6	TO062	17	6	erasmus	erasmus	erasmus	NOUN	_	_	_	linguistic	_	Language=eng	_	End=57.209	_	_	_	_
++17-6	TO062	17	6	erasmus	erasmus	erasmus	NOUN	_	_	_	linguistic	_	_	_	End=57.209	_	_	_	_
 +18-0	TO062	18	0	in	in	in	ADP	_	_	_	linguistic	_	_	_	Begin=57.219	_	_	_	_
 +18-1	TO062	18	1	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +18-2	TO062	18	2	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1389,7 +1389,7 @@
 +131-1	TO062	131	1	tu:tta	tutta	tutto	DET	_	_	_	linguistic	_	_	_	End=322.773	1x1	_	_	_
 +132-0	TO062	132	0	tutto	tutto	tutto	DET	_	_	_	linguistic	_	_	_	Begin=322.868	_	_	_	_
 +132-1	TO062	132	1	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+132-2	TO062	132	2	canzoniere	canzoniere	Canzoniere	NOUN	_	_	_	linguistic	_	_	_	End=324.274	_	_	_	_
++132-2	TO062	132	2	canzoniere	canzoniere	Canzoniere	PROPN	_	_	_	linguistic	_	_	_	End=324.274	_	_	_	_
 +133-0	TO062	133	0	è	è	essere	AUX	_	_	_	linguistic	_	_	_	Begin=324.569	_	_	_	_
 +133-1	TO062	133	1	splendidamente	splendidamente	splendidamente	ADV	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  133-2	TO062	133	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -1469,7 +1469,7 @@
 +140-4	TO062	140	4	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +140-5	TO062	140	5	disposizione	disposizione	disposizione	NOUN	_	_	_	linguistic	_	_	_	End=339.489	_	_	_	_
 +141-0	TO062	141	0	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	Begin=339.983	_	_	_	_
-+141-1	TO062	141	1	fanno	fanno	fare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++141-1	TO062	141	1	fanno	fanno	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +141-2	TO062	141	2	però	però	però	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +141-3	TO062	141	3	capi:re,	capire	capire	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	3x1	_	_	_
 +141-4	TO062	141	4	vedete	vedete	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1498,7 +1498,7 @@
 +145-0b	TO062	145	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +145-1	TO062	145	1	canzoniere	canzoniere	Canzoniere	PROPN	_	_	_	linguistic	_	_	_	End=349.855	_	_	_	_
 +146-0	TO062	146	0	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	Begin=350.126	_	_	_	_
-+146-1	TO062	146	1	fanno	fanno	fare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++146-1	TO062	146	1	fanno	fanno	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +146-2	TO062	146	2	però	però	però	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +146-3	TO062	146	3	capi:re	capire	capire	VERB	_	_	_	linguistic	_	_	PauseAfter=Yes	_	3x1	_	_	_
  146-4	TO062	146	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -1901,7 +1901,7 @@
 +187-1b	TO062	187	_	_	i	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +187-2	TO062	187	2	rerum	rerum	Rerum	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
 +187-3	TO062	187	3	vulgarium	vulgarium	Vulgarium	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
-+187-4	TO062	187	4	fragmenta	fragmenta	Fragmenta	NOUN	_	_	_	linguistic	_	Language=lat	_	End=457.569	_	_	_	_
++187-4	TO062	187	4	fragmenta	fragmenta	Fragmenta	PROPN	_	_	_	linguistic	_	Language=lat	_	End=457.569	_	_	_	_
 +188-0	TO062	188	0	sulla	sulla	su+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=457.964	_	_	_	_
 +188-0a	TO062	188	_	_	su	su	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +188-0b	TO062	188	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -2418,7 +2418,7 @@
 +234-7	TO062	234	7	sé	sé	sé	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +234-8	TO062	234	8	ste:sso	stesso	stesso	ADJ	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 +234-9	TO062	234	9	dicendo	dicendo	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+234-10	TO062	234	10	dante	dante	Dante	ADP	_	_	_	linguistic	_	_	_	End=580.746	_	_	_	_
++234-10	TO062	234	10	dante	dante	Dante	PROPN	_	_	_	linguistic	_	_	_	End=580.746	_	_	_	_
 +235-0	TO062	235	0	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=581.001|End=581.264	_	_	_	_
 +236-0	TO062	236	0	il	il	il	DET	_	_	_	linguistic	_	_	_	Begin=581.634	_	_	_	_
 +236-1	TO062	236	1	nome	nome	nome	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2437,7 +2437,7 @@
 +238-2b	TO062	238	_	_	gli	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +238-3	TO062	238	3	stu:di	studi	studio	NOUN	_	_	_	linguistic	_	_	_	End=589.926	2x1	_	_	_
 +239-0	TO062	239	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=590.862|End=591.153	_	_	_	_
-+240-0	TO062	240	0	spe:ro	spero	sperare	NOUN	_	_	_	linguistic	_	_	_	Begin=591.222	2x1	_	_	_
++240-0	TO062	240	0	spe:ro	spero	sperare	VERB	_	_	_	linguistic	_	_	_	Begin=591.222	2x1	_	_	_
 +240-1	TO062	240	1	abbia:te	abbiate	avere	AUX	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 +240-2	TO062	240	2	intercettato	intercettato	intercettare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +240-3	TO062	240	3	prima	prima	prima	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2579,7 +2579,7 @@
 +245-0	TO062	245	0	nella	nella	in+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=602.474	_	_	_	_
 +245-0a	TO062	245	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +245-0b	TO062	245	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+245-1	TO062	245	1	commedia	commedia	Commedia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++245-1	TO062	245	1	commedia	commedia	Commedia	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +245-2	TO062	245	2	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +245-3	TO062	245	3	distinguono	distinguono	distinguere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +245-4	TO062	245	4	dante	dante	Dante	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2629,7 +2629,7 @@
 +253-8	TO062	253	8	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +253-9	TO062	253	9	dante	dante	Dante	PROPN	_	_	_	linguistic	_	_	_	End=625.759	_	_	_	_
 +254-0	TO062	254	0	quando	quando	quando	SCONJ	_	_	_	linguistic	_	_	_	Begin=626.131	_	_	_	_
-+254-1	TO062	254	1	beatrice	beatrice	Beatrice	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++254-1	TO062	254	1	beatrice	beatrice	Beatrice	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +254-2	TO062	254	2	lo	lo	lo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +254-3	TO062	254	3	incontra	incontra	incontrare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +254-4	TO062	254	4	alla	alla	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2987,7 +2987,7 @@
 +270-2	TO062	270	2	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +270-3	TO062	270	3	>rerum	rerum	Rerum	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-5(0)	_	_
 +270-4	TO062	270	4	vulgarum<	vulgarum	Vulgarum	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-8(0)	_	_
-+270-5	TO062	270	5	fragmenta	fragmenta	Fragmenta	NOUN	_	_	_	linguistic	_	Language=lat	_	End=660.388	_	_	_	_
++270-5	TO062	270	5	fragmenta	fragmenta	Fragmenta	PROPN	_	_	_	linguistic	_	Language=lat	_	End=660.388	_	_	_	_
 +271-0	TO062	271	0	chi	chi	chi	PRON	_	_	_	linguistic	_	_	_	Begin=660.816	_	_	_	_
 +271-1	TO062	271	1	dice	dice	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +271-2	TO062	271	2	i:o,	io	io	PRON	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=661.963	0x1	_	_	_
@@ -3102,7 +3102,7 @@
 +289-4	TO062	289	4	umanità,	umanità	umanità	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +289-5	TO062	289	5	ve	ve	vi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +289-6	TO062	289	6	li	li	li	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+289-7	TO062	289	7	farò	farò	fare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++289-7	TO062	289	7	farò	farò	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +289-8	TO062	289	8	vedere	vedere	vedere	VERB	_	_	_	linguistic	_	_	_	End=716.249	_	_	_	_
 +290-0	TO062	290	0	perché:	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	Begin=716.686	5x1	_	_	_
 +290-1	TO062	290	1	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -3145,7 +3145,7 @@
 +294-4	TO062	294	4	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
 +294-5	TO062	294	5	cinquecentina	cinquecentina	cinquecentina	NOUN	_	_	_	linguistic	_	_	_	_	_	Fast=0-13(0)	_	_
 +294-6	TO062	294	6	(bisondava)<	bisondava	x	X	_	_	_	linguistic	_	_	_	End=730.274	_	Fast=0-9(0)	0-9(0)	_
-+295-0	TO062	295	0	bisognava	bisognava	bisognare	AUX	_	_	_	linguistic	_	_	_	Begin=730.355	_	_	_	_
++295-0	TO062	295	0	bisognava	bisognava	bisognare	VERB	_	_	_	linguistic	_	_	_	Begin=730.355	_	_	_	_
 +295-1	TO062	295	1	andare	andare	andare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +295-2	TO062	295	2	fisicame:nte	fisicamente	fisicamente	ADV	_	_	_	linguistic	_	_	_	_	7x1	_	_	_
 +295-3	TO062	295	3	nelle	nelle	in+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3553,7 +3553,7 @@
 +326-4	TO062	326	4	librario	librario	librario	ADJ	_	_	_	linguistic	_	_	_	End=800.8	_	_	_	_
 +327-0	TO062	327	0	la	la	il	DET	_	_	_	linguistic	_	_	_	Begin=801.286	_	_	_	_
 +327-1	TO062	327	1	bilblioteca	bilblioteca	Bilblioteca	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+327-2	TO062	327	2	apostolica	apostolica	Apostolico	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++327-2	TO062	327	2	apostolica	apostolica	Apostolica	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +327-3	TO062	327	3	vatica:na	vaticana	Vaticana	PROPN	_	_	_	linguistic	_	_	_	End=803.226	5x1	_	_	_
 +328-0	TO062	328	0	che	che	che	PRON	_	_	_	linguistic	_	_	_	Begin=803.343	_	_	_	_
 +328-1	TO062	328	1	sta	sta	stare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3611,9 +3611,9 @@
 +334-8	TO062	334	8	cu:i	cui	cui	PRON	_	_	_	linguistic	_	_	_	End=819.35	1x1	_	_	_
 +335-0	TO062	335	0	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=819.562	_	_	_	_
 +335-1	TO062	335	1	vi	vi	vi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+335-2	TO062	335	2	faccio	faccio	fare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++335-2	TO062	335	2	faccio	faccio	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +335-3	TO062	335	3	vedere	vedere	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+335-4	TO062	335	4	pri:ma	prima	prima	ADJ	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
++335-4	TO062	335	4	pri:ma	prima	primo	ADJ	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 +335-5	TO062	335	5	questa	questa	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +335-6	TO062	335	6	pa:gina	pagina	pagina	NOUN	_	_	_	linguistic	_	_	_	End=821.759	1x1	_	_	_
 +336-0	TO062	336	0	quando	quando	quando	SCONJ	_	_	_	linguistic	_	_	_	Begin=822.272	_	_	_	_
@@ -3732,7 +3732,7 @@
 -353-3	TO062	353	3	po'	po'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 -353-4	TO062	353	4	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -353-5	TO062	353	5	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--353-6	TO062	353	6	fi:le	file	_	_	_	_	_	linguistic	_	Language=eng	_	End=864.46	1x1	_	_	_
+-353-6	TO062	353	6	fi:le	file	_	_	_	_	_	linguistic	_	_	_	End=864.46	1x1	_	_	_
 -354-0	TO062	354	0	beh	beh	_	_	_	_	_	linguistic	_	_	_	Begin=864.486	_	_	_	_
 -354-1	TO062	354	1	dipende	dipende	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -354-2	TO062	354	2	dal	dal	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
@@ -3751,7 +3751,7 @@
 +353-3	TO062	353	3	po'	po'	poco	ADV	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +353-4	TO062	353	4	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +353-5	TO062	353	5	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+353-6	TO062	353	6	fi:le	file	file	NOUN	_	_	_	linguistic	_	Language=eng	_	End=864.46	1x1	_	_	_
++353-6	TO062	353	6	fi:le	file	file	NOUN	_	_	_	linguistic	_	_	_	End=864.46	1x1	_	_	_
 +354-0	TO062	354	0	beh	beh	beh	INTJ	_	_	_	linguistic	_	_	_	Begin=864.486	_	_	_	_
 +354-1	TO062	354	1	dipende	dipende	dipendere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +354-2	TO062	354	2	dal	dal	da+il	ADP+DET	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
@@ -3764,7 +3764,7 @@
 -355-1	TO062	355	1	collegamenti,	collegamenti	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=868.316	_	_	_	_
 -356-0	TO062	356	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=868.336	_	_	_	_
 -356-1	TO062	356	1	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--356-2	TO062	356	2	file	file	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
+-356-2	TO062	356	2	file	file	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -356-3	TO062	356	3	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -356-4	TO062	356	4	grossi,	grossi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 -356-5	TO062	356	5	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3881,7 +3881,7 @@
 +355-1	TO062	355	1	collegamenti,	collegamenti	collegamento	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=868.316	_	_	_	_
 +356-0	TO062	356	0	però	però	però	ADV	_	_	_	linguistic	_	_	_	Begin=868.336	_	_	_	_
 +356-1	TO062	356	1	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+356-2	TO062	356	2	file	file	file	NOUN	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++356-2	TO062	356	2	file	file	file	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +356-3	TO062	356	3	molto	molto	molto	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +356-4	TO062	356	4	grossi,	grossi	grosso	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +356-5	TO062	356	5	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3914,7 +3914,7 @@
 +364-1	TO062	364	1	°l'	l'	lo	PRON	_	_	_	linguistic	_	_	SpaceAfter=No|Volume=Low	_	_	_	_	_
 +364-2	TO062	364	2	ho	ho	avere	AUX	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
 +364-3	TO062	364	3	già	già	già	ADV	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
-+364-4	TO062	364	4	perso°	perso	prendere	VERB	_	_	_	linguistic	_	_	Volume=Low	End=893.946	_	_	_	_
++364-4	TO062	364	4	perso°	perso	perdere	VERB	_	_	_	linguistic	_	_	Volume=Low	End=893.946	_	_	_	_
 +365-0	TO062	365	0	nella	nella	in+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=894.71	_	_	_	_
 +365-0a	TO062	365	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +365-0b	TO062	365	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -4234,7 +4234,7 @@
 +388-2a	TO062	388	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +388-2b	TO062	388	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +388-3	TO062	388	3	de~	de~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+388-4	TO062	388	4	fa	fa	fare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++388-4	TO062	388	4	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +388-5	TO062	388	5	eseguire	eseguire	eseguire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +388-6	TO062	388	6	delle	delle	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +388-6a	TO062	388	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -4389,8 +4389,8 @@
 -416-5	TO062	416	5	nostro	nostro	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
 -416-6	TO062	416	6	tremilacentonovantacinque<	tremilacentonovantacinque	_	_	_	_	_	linguistic	_	_	_	End=1024.951	_	Fast=0-25(0)	_	_
 -417-0	TO062	417	0	leggiamo	leggiamo	_	_	_	_	_	linguistic	_	_	_	Begin=1025.204|End=1025.847	_	_	_	_
--418-0	TO062	418	0	<francisci>	francisci	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=1026.429|End=1027.693	_	Slow=0-9(0)	_	_
--419-0	TO062	419	0	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=1028.4|End=1029.435	_	_	_	_
+-418-0	TO062	418	0	<francisci>	francisci	_	_	_	_	_	linguistic	_	_	_	Begin=1026.429|End=1027.693	_	Slow=0-9(0)	_	_
+-419-0	TO062	419	0	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	_	Begin=1028.4|End=1029.435	_	_	_	_
 -420-0	TO062	420	0	laureati	laureati	_	_	_	_	_	linguistic	_	Language=lat	PauseAfter=Yes	Begin=1030.31	_	_	_	_
 +415-5	TO062	415	5	emergerà.	emergerà	emergere	VERB	_	_	_	linguistic	_	_	Intonation=Falling	End=1021.416	_	_	_	_
 +416-0	TO062	416	0	>allora,	allora	allora	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=1022.291	_	Fast=0-6(0)	_	_
@@ -4403,8 +4403,8 @@
 +416-5	TO062	416	5	nostro	nostro	nostro	ADJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
 +416-6	TO062	416	6	tremilacentonovantacinque<	tremilacentonovantacinque	tremilacentonovantacinque	NUM	_	_	_	linguistic	_	_	_	End=1024.951	_	Fast=0-25(0)	_	_
 +417-0	TO062	417	0	leggiamo	leggiamo	leggere	VERB	_	_	_	linguistic	_	_	_	Begin=1025.204|End=1025.847	_	_	_	_
-+418-0	TO062	418	0	<francisci>	francisci	Francisci	PROPN	_	_	_	linguistic	_	Language=lat	_	Begin=1026.429|End=1027.693	_	Slow=0-9(0)	_	_
-+419-0	TO062	419	0	petrarchae	petrarchae	Petrarchae	PROPN	_	_	_	linguistic	_	Language=lat	_	Begin=1028.4|End=1029.435	_	_	_	_
++418-0	TO062	418	0	<francisci>	francisci	Francisci	PROPN	_	_	_	linguistic	_	_	_	Begin=1026.429|End=1027.693	_	Slow=0-9(0)	_	_
++419-0	TO062	419	0	petrarchae	petrarchae	Petrarchae	PROPN	_	_	_	linguistic	_	_	_	Begin=1028.4|End=1029.435	_	_	_	_
 +420-0	TO062	420	0	laureati	laureati	laureatus	ADJ	_	_	_	linguistic	_	Language=lat	PauseAfter=Yes	Begin=1030.31	_	_	_	_
  420-1	TO062	420	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -420-2	TO062	420	2	poetae	poetae	_	_	_	_	_	linguistic	_	Language=lat	_	End=1032.626	_	_	_	_
@@ -4423,7 +4423,7 @@
 +420-2	TO062	420	2	poetae	poetae	poeta	NOUN	_	_	_	linguistic	_	Language=lat	_	End=1032.626	_	_	_	_
 +421-0	TO062	421	0	rerum	rerum	Rerum	PROPN	_	_	_	linguistic	_	Language=lat	_	Begin=1033.49	_	_	_	_
 +421-1	TO062	421	1	vulgarium	vulgarium	Vulgarium	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
-+421-2	TO062	421	2	fragmenta.	fragmenta	Fragmenta	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=1035.608	_	_	_	_
++421-2	TO062	421	2	fragmenta.	fragmenta	Fragmenta	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	End=1035.608	_	_	_	_
 +422-0	TO062	422	0	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	Begin=1036.512	_	_	_	_
 +422-1	TO062	422	1	prima	prima	prima	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +422-2	TO062	422	2	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -4477,7 +4477,7 @@
 +425-1	TO062	425	1	laurea:to	laureato	laureato	ADJ	_	_	_	linguistic	_	_	_	End=1043.502	5x1	_	_	_
 +426-0	TO062	426	0	rerum	rerum	Rerum	PROPN	_	_	_	linguistic	_	Language=lat	_	Begin=1044.636	_	_	_	_
 +426-1	TO062	426	1	vulgarium	vulgarium	Vulgarium	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
-+426-2	TO062	426	2	fragmenta	fragmenta	Fragmenta	NOUN	_	_	_	linguistic	_	Language=lat	_	End=1046.363	_	_	_	_
++426-2	TO062	426	2	fragmenta	fragmenta	Fragmenta	PROPN	_	_	_	linguistic	_	Language=lat	_	End=1046.363	_	_	_	_
 +427-0	TO062	427	0	frammenti	frammenti	frammento	NOUN	_	_	_	linguistic	_	_	_	Begin=1046.439	_	_	_	_
 +427-1	TO062	427	1	delle	delle	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +427-1a	TO062	427	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -4532,7 +4532,7 @@
 -435-2	TO062	435	2	dite	dite	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 +432-2	TO062	432	2	rerum	rerum	Rerum	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
 +432-3	TO062	432	3	vulgarium	vulgarium	Vulgarium	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
-+432-4	TO062	432	4	fragmenta	fragmenta	Fragmenta	NOUN	_	_	_	linguistic	_	Language=lat	_	End=1062.097	_	_	_	_
++432-4	TO062	432	4	fragmenta	fragmenta	Fragmenta	PROPN	_	_	_	linguistic	_	Language=lat	_	End=1062.097	_	_	_	_
 +433-0	TO062	433	0	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	Begin=1062.189	_	_	_	_
 +433-1	TO062	433	1	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +433-2	TO062	433	2	neutro	neutro	neutro	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4572,7 +4572,7 @@
 +435-4	TO062	435	4	il::	il	il	DET	_	_	_	linguistic	_	_	_	End=1069.158	1x2	_	_	_
 +436-0	TO062	436	0	rerum	rerum	Rerum	PROPN	_	_	_	linguistic	_	Language=lat	_	Begin=1070.021	_	_	_	_
 +436-1	TO062	436	1	vulgarium	vulgarium	Vulgarium	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
-+436-2	TO062	436	2	fragmenta	fragmenta	Fragmenta	NOUN	_	_	_	linguistic	_	Language=lat	_	End=1071.381	_	_	_	_
++436-2	TO062	436	2	fragmenta	fragmenta	Fragmenta	PROPN	_	_	_	linguistic	_	Language=lat	_	End=1071.381	_	_	_	_
 +437-0	TO062	437	0	intendendo	intendendo	intendere	VERB	_	_	_	linguistic	_	_	_	Begin=1071.587	_	_	_	_
 +437-1	TO062	437	1	il:	il	il	DET	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 +437-2	TO062	437	2	canzoniere	canzoniere	Canzoniere	PROPN	_	_	_	linguistic	_	_	_	End=1073.151	_	_	_	_
@@ -4622,8 +4622,8 @@
 -447-2	TO062	447	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -447-3	TO062	447	3	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -447-4	TO062	447	4	francesco?	francesco	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1093.699	_	_	_	_
--448-0	TO062	448	0	francisci	francisci	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=1093.738	_	_	_	_
--448-1	TO062	448	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
+-448-0	TO062	448	0	francisci	francisci	_	_	_	_	_	linguistic	_	_	_	Begin=1093.738	_	_	_	_
+-448-1	TO062	448	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -448-2	TO062	448	2	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -448-3	TO062	448	3	laureati	laureati	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
 -448-4	TO062	448	4	poetae	poetae	_	_	_	_	_	linguistic	_	Language=lat	_	End=1095.785	_	_	_	_
@@ -4829,7 +4829,7 @@
 +442-1	TO062	442	1	i:	i	il	DET	_	_	_	linguistic	_	_	_	End=1080.942	0x1	_	_	_
 +443-0	TO062	443	0	rerum	rerum	Rerum	PROPN	_	_	_	linguistic	_	Language=lat	_	Begin=1081.463	_	_	_	_
 +443-1	TO062	443	1	vulgarium	vulgarium	Vulgarium	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
-+443-2	TO062	443	2	fragmenta	fragmenta	Fragmenta	NOUN	_	_	_	linguistic	_	Language=lat	_	End=1083.366	_	_	_	_
++443-2	TO062	443	2	fragmenta	fragmenta	Fragmenta	PROPN	_	_	_	linguistic	_	Language=lat	_	End=1083.366	_	_	_	_
 +444-0	TO062	444	0	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=1083.786	_	_	_	_
 +444-1	TO062	444	1	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +444-2	TO062	444	2	frammenti:	frammenti	frammento	NOUN	_	_	_	linguistic	_	_	_	_	8x1	_	_	_
@@ -4859,8 +4859,8 @@
 +447-2	TO062	447	2	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +447-3	TO062	447	3	questo	questo	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +447-4	TO062	447	4	francesco?	francesco	Francesco	PROPN	_	_	_	linguistic	_	_	Intonation=Rising	End=1093.699	_	_	_	_
-+448-0	TO062	448	0	francisci	francisci	Francisci	PROPN	_	_	_	linguistic	_	Language=lat	_	Begin=1093.738	_	_	_	_
-+448-1	TO062	448	1	petrarchae	petrarchae	Petrarchae	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++448-0	TO062	448	0	francisci	francisci	Francisci	PROPN	_	_	_	linguistic	_	_	_	Begin=1093.738	_	_	_	_
++448-1	TO062	448	1	petrarchae	petrarchae	Petrarchae	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +448-2	TO062	448	2	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +448-3	TO062	448	3	laureati	laureati	laureatus	ADJ	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
 +448-4	TO062	448	4	poetae	poetae	poeta	NOUN	_	_	_	linguistic	_	Language=lat	_	End=1095.785	_	_	_	_
@@ -4889,7 +4889,7 @@
 +455-3b	TO062	455	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +455-4	TO062	455	4	milletrecentoquarantuno	milletrecentoquarantuno	milletrecentoquarantuno	NUM	_	_	_	linguistic	_	_	_	End=1109.137	_	_	_	_
 +456-0	TO062	456	0	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=1109.627	_	_	_	_
-+456-1	TO062	456	1	petrarca	petrarca	Petrarca	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
++456-1	TO062	456	1	petrarca	petrarca	Petrarca	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +456-2	TO062	456	2	aveva	aveva	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +456-3	TO062	456	3	ricevuto	ricevuto	ricevere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +456-4	TO062	456	4	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5283,7 +5283,7 @@
 -506-1	TO062	506	1	ai	ai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -506-2	TO062	506	2	sonetti	sonetti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -506-3	TO062	506	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--506-4	TO062	506	4	shakespeare,	shakespeare	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=1246.989	_	_	_	_
+-506-4	TO062	506	4	shakespeare,	shakespeare	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1246.989	_	_	_	_
 -507-0	TO062	507	0	pensate	pensate	_	_	_	_	_	linguistic	_	_	_	Begin=1247.827	_	_	_	_
 -507-1	TO062	507	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -507-2	TO062	507	2	tutta	tutta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5455,7 +5455,7 @@
 +506-1b	TO062	506	_	_	i	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +506-2	TO062	506	2	sonetti	sonetti	sonetto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +506-3	TO062	506	3	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+506-4	TO062	506	4	shakespeare,	shakespeare	Shakespeare	PROPN	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=1246.989	_	_	_	_
++506-4	TO062	506	4	shakespeare,	shakespeare	Shakespeare	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1246.989	_	_	_	_
 +507-0	TO062	507	0	pensate	pensate	pensare	VERB	_	_	_	linguistic	_	_	_	Begin=1247.827	_	_	_	_
 +507-1	TO062	507	1	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +507-2	TO062	507	2	tutta	tutta	tutto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5512,7 +5512,7 @@
 +514-0	TO062	514	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=1266.85|End=1267.511	0x2	_	_	_
 +515-0	TO062	515	0	poi	poi	poi	ADV	_	_	_	linguistic	_	_	_	Begin=1267.549	_	_	_	_
 +515-1	TO062	515	1	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+515-2	TO062	515	2	trionfi,	trionfi	trionfo	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++515-2	TO062	515	2	trionfi,	trionfi	Trionfi	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +515-3	TO062	515	3	poi	poi	poi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +515-4	TO062	515	4	alla	alla	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +515-4a	TO062	515	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -5998,7 +5998,7 @@
 +557-3	TO062	557	3	no:i	noi	noi	PRON	_	_	_	linguistic	_	_	_	End=1368.427	1x1	_	_	_
 +558-0	TO062	558	0	cerchia:mo	cerchiamo	cercare	VERB	_	_	_	linguistic	_	_	_	Begin=1368.762	6x1	_	_	_
 +558-1	TO062	558	1	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+558-2	TO062	558	2	far	far	fare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++558-2	TO062	558	2	far	far	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +558-3	TO062	558	3	laurea:re	laureare	laureare	VERB	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
 +558-4	TO062	558	4	entro	entro	entro	ADP	_	_	_	linguistic	_	_	_	End=1371.152	_	_	_	_
 +559-0	TO062	559	0	la	la	il	DET	_	_	_	linguistic	_	_	_	Begin=1371.632	_	_	_	_
@@ -6056,7 +6056,7 @@
 +568-3	TO062	568	3	dare	dare	dare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +568-4	TO062	568	4	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +568-5	TO062	568	5	esame	esame	esame	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+568-6	TO062	568	6	prima	prima	prima	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++568-6	TO062	568	6	prima	prima	primo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +568-7	TO062	568	7	possibile	possibile	possibile	NOUN	_	_	_	linguistic	_	_	_	End=1390.664	_	_	_	_
 +569-0	TO062	569	0	come	come	come	ADV	_	_	_	linguistic	_	_	_	Begin=1391.27	_	_	_	_
 +569-1	TO062	569	1	faccio?	faccio	fare	VERB	_	_	_	linguistic	_	_	Intonation=Rising	End=1392.05	_	_	_	_
@@ -6579,7 +6579,7 @@
 -618-6	TO062	618	6	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -618-7	TO062	618	7	americani	americani	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -618-8	TO062	618	8	chiamano	chiamano	_	_	_	_	_	linguistic	_	_	_	End=1497.013	_	_	_	_
--619-0	TO062	619	0	retrival	retrival	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=1497.221	_	_	_	_
+-619-0	TO062	619	0	retrival	retrieval	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=1497.221	_	_	_	_
 -619-1	TO062	619	1	practice,	practice	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=1498.721	_	_	_	_
 -620-0	TO062	620	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1498.908|End=1499.244	_	_	_	_
 -621-0	TO062	621	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1499.836|End=1500.409	0x2	_	_	_
@@ -6629,7 +6629,7 @@
 +618-6	TO062	618	6	gli	gli	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +618-7	TO062	618	7	americani	americani	americano	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +618-8	TO062	618	8	chiamano	chiamano	chiamare	VERB	_	_	_	linguistic	_	_	_	End=1497.013	_	_	_	_
-+619-0	TO062	619	0	retrival	retrival	retrival	NOUN	_	_	_	linguistic	_	Language=eng	_	Begin=1497.221	_	_	_	_
++619-0	TO062	619	0	retrival	retrieval	retrieval	NOUN	_	_	_	linguistic	_	Language=eng	_	Begin=1497.221	_	_	_	_
 +619-1	TO062	619	1	practice,	practice	practice	NOUN	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=1498.721	_	_	_	_
 +620-0	TO062	620	0	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	Begin=1498.908|End=1499.244	_	_	_	_
 +621-0	TO062	621	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=1499.836|End=1500.409	0x2	_	_	_
@@ -7399,7 +7399,7 @@
 +683-0	TO062	683	0	non	non	non	ADV	_	_	_	linguistic	_	_	_	Begin=1630.138	_	_	_	_
 +683-1	TO062	683	1	sarà	sarà	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +683-2	TO062	683	2	facile	facile	facile	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+683-3	TO062	683	3	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++683-3	TO062	683	3	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +683-4	TO062	683	4	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +683-5	TO062	683	5	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +683-6	TO062	683	6	fo:rma	forma	forma	NOUN	_	_	_	linguistic	_	_	_	End=1632.466	1x1	_	_	_
@@ -7469,7 +7469,7 @@
 +692-7	TO062	692	7	cos'	cos'	cosa	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +692-8	TO062	692	8	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +692-9	TO062	692	9	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+692-10	TO062	692	10	canzoniere.	canzoniere	Canzoniere	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=1652.47	_	_	_	_
++692-10	TO062	692	10	canzoniere.	canzoniere	canzoniere	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=1652.47	_	_	_	_
 +693-0	TO062	693	0	e:::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=1654.554|End=1655.184	0x3	_	_	_
 +694-0	TO062	694	0	lo	lo	il	DET	_	_	_	linguistic	_	_	_	Begin=1655.207	_	_	_	_
 +694-1	TO062	694	1	studente	studente	studente	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7482,7 +7482,7 @@
 +694-7a	TO062	694	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +694-7b	TO062	694	_	_	i	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +694-8	TO062	694	8	testi	testi	testo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+694-9	TO062	694	9	letterati	letterati	letterato	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++694-9	TO062	694	9	letterati	letterati	letterato	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +694-10	TO062	694	10	>eccetera<	eccetera	eccetera	ADV	_	_	_	linguistic	_	_	_	End=1658.48	_	Fast=0-8(0)	_	_
 +695-0	TO062	695	0	questa	questa	questo	PRON	_	_	_	linguistic	_	_	_	Begin=1658.512	_	_	_	_
 +695-1	TO062	695	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7878,7 +7878,7 @@
 +724-3b	TO062	724	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +724-4	TO062	724	4	milletrecentododici	milletrecentododici	milletrecentododici	NUM	_	_	_	linguistic	_	_	_	End=1731.213	_	_	_	_
 +725-0	TO062	725	0	un	un	uno	DET	_	_	_	linguistic	_	_	_	Begin=1731.236	_	_	_	_
-+725-1	TO062	725	1	pochino	pochino	poco	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
++725-1	TO062	725	1	pochino	pochino	pochino	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +725-2	TO062	725	2	più	più	più	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +725-3	TO062	725	3	giovane	giovane	giovane	ADJ	_	_	_	linguistic	_	_	_	End=1732.338	_	_	_	_
 +726-0	TO062	726	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=1732.828	_	_	_	_
@@ -8034,7 +8034,7 @@
 +745-11b	TO062	745	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +745-12	TO062	745	12	chiesa	chiesa	chiesa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +745-13	TO062	745	13	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+745-14	TO062	745	14	santa	santa	Santa	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++745-14	TO062	745	14	santa	santa	Santo	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +745-15	TO062	745	15	chiara	chiara	Chiara	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +745-16	TO062	745	16	d'	d'	di	ADP	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +745-17	TO062	745	17	avignone	avignone	Avignone	PROPN	_	_	_	linguistic	_	_	_	End=1783.82	_	_	_	_
@@ -8355,7 +8355,7 @@
 +774-5b	TO062	774	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +774-6	TO062	774	6	chiesa	chiesa	chiesa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +774-7	TO062	774	7	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+774-8	TO062	774	8	santa	santa	Santa	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++774-8	TO062	774	8	santa	santa	Santo	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +774-9	TO062	774	9	chiara	chiara	Chiara	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +774-10	TO062	774	10	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +774-11	TO062	774	11	avignone	avignone	Avignone	PROPN	_	_	_	linguistic	_	_	_	End=1851.137	_	_	_	_
@@ -8366,7 +8366,7 @@
 +775-4	TO062	775	4	di:cono	dicono	dire	VERB	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 +775-5	TO062	775	5	chie:sa	chiesa	chiesa	NOUN	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
 +775-6	TO062	775	6	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+775-7	TO062	775	7	santa	santa	Santa	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++775-7	TO062	775	7	santa	santa	Santo	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +775-8	TO062	775	8	chiara	chiara	Chiara	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +775-9	TO062	775	9	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +775-10	TO062	775	10	avignone	avignone	Avignone	PROPN	_	_	_	linguistic	_	_	_	End=1854.868	_	_	_	_
@@ -8445,7 +8445,7 @@
 +780-3	TO062	780	3	trecento	trecento	trecento	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +780-4	TO062	780	4	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +780-5	TO062	780	5	esisteva	esisteva	esistere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+780-6	TO062	780	6	nessuna	nessuna	nessuna	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++780-6	TO062	780	6	nessuna	nessuna	nessuno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +780-7	TO062	780	7	chiera	chiera	x	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +780-8	TO062	780	8	chiesa	chiesa	chiesa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +780-9	TO062	780	9	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8614,7 +8614,7 @@
 +796-1	TO062	796	1	trattava	trattava	trattare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +796-2	TO062	796	2	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +796-3	TO062	796	3	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+796-4	TO062	796	4	<cappella>	cappella	cappello	NOUN	_	_	_	linguistic	_	_	_	_	_	Slow=0-8(0)	_	_
++796-4	TO062	796	4	<cappella>	cappella	cappella	NOUN	_	_	_	linguistic	_	_	_	_	_	Slow=0-8(0)	_	_
 +796-5	TO062	796	5	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +796-6	TO062	796	6	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +796-7	TO062	796	7	monaste:ro	monastero	monastero	NOUN	_	_	_	linguistic	_	_	_	_	6x1	_	_	_
@@ -8873,7 +8873,7 @@
 +820-3	TO062	820	3	parleremo,	parleremo	parlare	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1956.067	_	_	_	_
 +821-0	TO062	821	0	perché:	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	Begin=1956.303	5x1	_	_	_
 +821-1	TO062	821	1	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+821-2	TO062	821	2	canzoniere	canzoniere	Canzoniere	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++821-2	TO062	821	2	canzoniere	canzoniere	Canzoniere	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +821-3	TO062	821	3	così	così	così	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +821-4	TO062	821	4	come	come	come	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +821-5	TO062	821	5	noi	noi	noi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8967,7 +8967,7 @@
 +830-5b	TO062	830	_	_	i	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +830-6	TO062	830	6	>rerum	rerum	Rerum	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-5(0)	_	_
 +830-7	TO062	830	7	vulgarium	vulgarium	Vulgarium	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-9(0)	_	_
-+830-8	TO062	830	8	fragmenta<	fragmenta	Fragmenta	NOUN	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-9(0)	_	_
++830-8	TO062	830	8	fragmenta<	fragmenta	Fragmenta	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-9(0)	_	_
 +830-9	TO062	830	9	lo	lo	lo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +830-10	TO062	830	10	faremo	faremo	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +830-11	TO062	830	11	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9114,10 +9114,10 @@
 -846-3	TO062	846	3	n:atura	natura	_	_	_	_	_	linguistic	_	Language=lat	_	_	0x1	_	_	_
 -846-4	TO062	846	4	moris	moris	_	_	_	_	_	linguistic	_	Language=lat	_	End=2018.624	_	_	_	_
 -847-0	TO062	847	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=2018.649	_	_	_	_
--847-1	TO062	847	1	guillaume	guillaume	_	_	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
+-847-1	TO062	847	1	guillaume	guillaume	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -847-2	TO062	847	2	de	de	_	_	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
--847-3	TO062	847	3	saint	saint	_	_	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
--847-4	TO062	847	4	thierry	thierry	_	_	_	_	_	linguistic	_	Language=fra	_	End=2019.9	_	_	_	_
+-847-3	TO062	847	3	saint	saint	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-847-4	TO062	847	4	thierry	thierry	_	_	_	_	_	linguistic	_	_	_	End=2019.9	_	_	_	_
 -848-0	TO062	848	0	delle	delle	_	_	_	_	_	linguistic	_	_	_	Begin=2019.962	_	_	_	_
 -848-1	TO062	848	1	pa:rti	parti	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 -848-2	TO062	848	2	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9188,15 +9188,15 @@
 +845-4a	TO062	845	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +845-4b	TO062	845	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +846-0	TO062	846	0	degni	degni	Degno	PROPN	_	_	_	linguistic	_	Language=lat	_	Begin=2016.368	_	_	_	_
-+846-1	TO062	846	1	de	de	De	ADP	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++846-1	TO062	846	1	de	de	De	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
 +846-2	TO062	846	2	dignitate	dignitate	Dignitato	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
 +846-3	TO062	846	3	n:atura	natura	Natura	PROPN	_	_	_	linguistic	_	Language=lat	_	_	0x1	_	_	_
 +846-4	TO062	846	4	moris	moris	Moris	PROPN	_	_	_	linguistic	_	Language=lat	_	End=2018.624	_	_	_	_
 +847-0	TO062	847	0	di	di	di	ADP	_	_	_	linguistic	_	_	_	Begin=2018.649	_	_	_	_
-+847-1	TO062	847	1	guillaume	guillaume	Guillaume	PROPN	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
++847-1	TO062	847	1	guillaume	guillaume	Guillaume	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +847-2	TO062	847	2	de	de	de	ADP	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
-+847-3	TO062	847	3	saint	saint	Saint	PROPN	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
-+847-4	TO062	847	4	thierry	thierry	Thierry	PROPN	_	_	_	linguistic	_	Language=fra	_	End=2019.9	_	_	_	_
++847-3	TO062	847	3	saint	saint	Saint	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++847-4	TO062	847	4	thierry	thierry	Thierry	PROPN	_	_	_	linguistic	_	_	_	End=2019.9	_	_	_	_
 +848-0	TO062	848	0	delle	delle	di+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=2019.962	_	_	_	_
 +848-0a	TO062	848	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +848-0b	TO062	848	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -10244,7 +10244,7 @@
 +945-1	TO062	945	1	ogni	ogni	ogni	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +945-2	TO062	945	2	settima:na	settimana	settimana	NOUN	_	_	_	linguistic	_	_	_	_	6x1	_	_	_
 +945-3	TO062	945	3	vi	vi	vi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+945-4	TO062	945	4	faccio	faccio	fare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++945-4	TO062	945	4	faccio	faccio	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +945-5	TO062	945	5	firma:re	firmare	firmare	VERB	_	_	_	linguistic	_	_	_	End=2234.095	4x1	_	_	_
 +946-0	TO062	946	0	non	non	non	ADV	_	_	_	linguistic	_	_	_	Begin=2234.196	_	_	_	_
 +946-1	TO062	946	1	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10295,7 +10295,7 @@
 +952-2a	TO062	952	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +952-2b	TO062	952	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +952-3	TO062	952	3	settimana	settimana	settimana	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+952-4	TO062	952	4	faccio	faccio	fare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++952-4	TO062	952	4	faccio	faccio	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +952-5	TO062	952	5	passare	passare	passare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +952-6	TO062	952	6	questo	questo	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +952-7	TO062	952	7	foglio	foglio	foglio	NOUN	_	_	_	linguistic	_	_	_	End=2251.413	_	_	_	_
@@ -11134,7 +11134,7 @@
 +1028-5	TO062	1028	5	qui:	qui	qui	ADV	_	_	_	linguistic	_	_	_	End=2425.258	2x1	_	_	_
 +1029-0	TO062	1029	0	questo	questo	questo	DET	_	_	_	linguistic	_	_	_	Begin=2425.816	_	_	_	_
 +1029-1	TO062	1029	1	li:bro	libro	libro	NOUN	_	_	_	linguistic	_	_	_	End=2426.656	1x1	_	_	_
-+1030-0	TO062	1030	0	fa	fa	fare	ADV	_	_	_	linguistic	_	_	_	Begin=2427.669	_	_	_	_
++1030-0	TO062	1030	0	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	Begin=2427.669	_	_	_	_
 +1030-1	TO062	1030	1	pa:rte	parte	parte	NOUN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	1x1	_	_	_
  1030-2	TO062	1030	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -1030-3	TO062	1030	3	sono	sono	_	_	_	_	_	linguistic	_	_	_	End=2429.125	_	_	_	_
@@ -11316,7 +11316,7 @@
 +1038-5	TO062	1038	5	questo	questo	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1038-6	TO062	1038	6	libro	libro	libro	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1038-7	TO062	1038	7	qui:	qui	qui	ADV	_	_	_	linguistic	_	_	_	End=2447.971	2x1	_	_	_
-+1039-0	TO062	1039	0	petrarca	petrarca	Petrarca	ADV	_	_	_	linguistic	_	_	_	Begin=2448.412	_	_	_	_
++1039-0	TO062	1039	0	petrarca	petrarca	Petrarca	PROPN	_	_	_	linguistic	_	_	_	Begin=2448.412	_	_	_	_
 +1039-1	TO062	1039	1	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1039-2	TO062	1039	2	enrico	enrico	Enrico	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1039-3	TO062	1039	3	fenzi,	fenzi	Fenzi	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
@@ -11346,7 +11346,7 @@
 +1043-4	TO062	1043	4	leggere	leggere	leggere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1043-5	TO062	1043	5	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1043-6	TO062	1043	6	grandi	grandi	grande	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1043-7	TO062	1043	7	opere.	opere	opere	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=2458.439	_	_	_	_
++1043-7	TO062	1043	7	opere.	opere	opera	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=2458.439	_	_	_	_
 +1044-0	TO062	1044	0	ve	ve	vi	PRON	_	_	_	linguistic	_	_	_	Begin=2459.24	_	_	_	_
 +1044-1	TO062	1044	1	la	la	la	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1044-2	TO062	1044	2	segnalo	segnalo	segnalare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -11457,7 +11457,7 @@
 +1058-0a	TO062	1058	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1058-0b	TO062	1058	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1058-1	TO062	1058	1	grandi	grandi	grande	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1058-2	TO062	1058	2	opere,	opere	opere	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2498.677	_	_	_	_
++1058-2	TO062	1058	2	opere,	opere	opera	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2498.677	_	_	_	_
 +1059-0	TO062	1059	0	>sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	Begin=2498.703	_	Fast=0-4(0)	_	_
 +1059-1	TO062	1059	1	proprio<	proprio	proprio	ADV	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
 +1059-2	TO062	1059	2	esplicitamente	esplicitamente	esplicitamente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -11676,7 +11676,7 @@
 +1069-3a	TO062	1069	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1069-3b	TO062	1069	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1069-4	TO062	1069	4	grandi	grandi	grande	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1069-5	TO062	1069	5	opere.	opere	opere	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=2527.82	_	_	_	_
++1069-5	TO062	1069	5	opere.	opere	opera	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=2527.82	_	_	_	_
 +1070-0	TO062	1070	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=2528.531|End=2528.931	0x2	_	_	_
 +1071-0	TO062	1071	0	qualsiasi	qualsiasi	qualsiasi	DET	_	_	_	linguistic	_	_	_	Begin=2528.962	_	_	_	_
 +1071-1	TO062	1071	1	autore:	autore	autore	NOUN	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
@@ -13809,7 +13809,7 @@
 -1280-0	??	1280	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=3031.126	_	_	_	_
 -1280-1	??	1280	1	faccio	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1280-2	??	1280	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--1280-3	??	1280	3	erasmus	erasmus	_	_	_	_	_	linguistic	_	Language=eng	_	End=3032.363	_	_	_	_
+-1280-3	??	1280	3	erasmus	erasmus	_	_	_	_	_	linguistic	_	_	_	End=3032.363	_	_	_	_
 -1281-0	TO062	1281	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=3032.421	_	_	_	_
 -1281-1	TO062	1281	1	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1281-2	TO062	1281	2	e:	e	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
@@ -14209,7 +14209,7 @@
 +1280-0	??	1280	0	io	io	io	PRON	_	_	_	linguistic	_	_	_	Begin=3031.126	_	_	_	_
 +1280-1	??	1280	1	faccio	faccio	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1280-2	??	1280	2	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+1280-3	??	1280	3	erasmus	erasmus	erasmus	NOUN	_	_	_	linguistic	_	Language=eng	_	End=3032.363	_	_	_	_
++1280-3	??	1280	3	erasmus	erasmus	erasmus	NOUN	_	_	_	linguistic	_	_	_	End=3032.363	_	_	_	_
 +1281-0	TO062	1281	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=3032.421	_	_	_	_
 +1281-1	TO062	1281	1	ah	ah	ah	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1281-2	TO062	1281	2	e:	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
@@ -14506,7 +14506,7 @@
 +1324-2	TO062	1324	2	ventisette	ventisette	ventisette	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1324-3	TO062	1324	3	o::	o	o	CCONJ	_	_	_	linguistic	_	_	_	End=3173.223	0x2	_	_	_
 +1325-0	TO062	1325	0	vi	vi	vi	PRON	_	_	_	linguistic	_	_	_	Begin=3173.375	_	_	_	_
-+1325-1	TO062	1325	1	faccio	faccio	fare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1325-1	TO062	1325	1	faccio	faccio	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1325-2	TO062	1325	2	fare	fare	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1325-3	TO062	1325	3	lezione	lezione	lezione	NOUN	_	_	_	linguistic	_	_	_	End=3174.775	_	_	_	_
 +1326-0	TO062	1326	0	da:	da	da	ADP	_	_	_	linguistic	_	_	_	Begin=3174.843	1x1	_	_	_
@@ -14521,7 +14521,7 @@
 +1327-2	TO062	1327	2	libro	libro	libro	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1327-3	TO062	1327	3	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1327-4	TO062	1327	4	le	le	le	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1327-5	TO062	1327	5	>faccio	faccio	fare	AUX	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
++1327-5	TO062	1327	5	>faccio	faccio	fare	VERB	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
 +1327-6	TO062	1327	6	fare	fare	fare	VERB	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
 +1327-7	TO062	1327	7	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
 +1327-8	TO062	1327	8	lezione<	lezione	lezione	NOUN	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
@@ -15042,7 +15042,7 @@
 +1377-5	TO062	1377	5	confronti	confronti	confronto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1377-6	TO062	1377	6	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1377-7	TO062	1377	7	capi:re	capire	capire	VERB	_	_	_	linguistic	_	_	_	End=3337.701	3x1	_	_	_
-+1378-0	TO062	1378	0	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	Begin=3337.917	_	_	_	_
++1378-0	TO062	1378	0	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	Begin=3337.917	_	_	_	_
 +1378-1	TO062	1378	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1378-2	TO062	1378	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1378-3	TO062	1378	3	specificità	specificità	specificità	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -15492,7 +15492,7 @@
 +1428-0	TO062	1428	0	aveva	aveva	avere	AUX	_	_	_	linguistic	_	_	_	Begin=3466.202|End=3466.832	_	_	_	_
 +1429-0	TO062	1429	0	esemplato	esemplato	esemplare	VERB	_	_	_	linguistic	_	_	_	Begin=3467.293	_	_	_	_
 +1429-1	TO062	1429	1	o	o	o	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1429-2	TO062	1429	2	fatto	fatto	fare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1429-2	TO062	1429	2	fatto	fatto	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1429-3	TO062	1429	3	esemplare	esemplare	esemplare	VERB	_	_	_	linguistic	_	_	_	End=3470.103	_	_	_	_
 +1430-0	TO062	1430	0	come	come	come	ADV	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=3470.303	_	_	_	_
  1430-1	TO062	1430	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -15512,8 +15512,8 @@
 -1433-4	TO062	1433	4	beh	beh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1433-5	TO062	1433	5	allora	allora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1433-6	TO062	1433	6	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1433-7	TO062	1433	7	a	a	_	_	_	_	_	linguistic	_	_	_	End=3482.209	_	_	_	_
--1433-8	TO062	_	0	posto	posto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1433-7	TO062	1433	7	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1433-8	TO062	1433	8	posto	posto	_	_	_	_	_	linguistic	_	_	_	End=3482.209	_	_	_	_
 -1434-0	TO062	1434	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=3482.75	_	_	_	_
 -1434-1	TO062	1434	1	riproduco	riproduco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1434-2	TO062	1434	2	questo	questo	_	_	_	_	_	linguistic	_	_	_	End=3484.207	_	_	_	_
@@ -15590,8 +15590,8 @@
 +1433-4	TO062	1433	4	beh	beh	beh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1433-5	TO062	1433	5	allora	allora	allora	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1433-6	TO062	1433	6	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1433-7	TO062	1433	7	a	a	a	ADP	_	_	_	linguistic	_	_	_	End=3482.209	_	_	_	_
-+1433-8	TO062	_	0	posto	posto	posto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1433-7	TO062	1433	7	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1433-8	TO062	1433	8	posto	posto	posto	NOUN	_	_	_	linguistic	_	_	_	End=3482.209	_	_	_	_
 +1434-0	TO062	1434	0	io	io	io	PRON	_	_	_	linguistic	_	_	_	Begin=3482.75	_	_	_	_
 +1434-1	TO062	1434	1	riproduco	riproduco	riprodurre	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1434-2	TO062	1434	2	questo	questo	questo	DET	_	_	_	linguistic	_	_	_	End=3484.207	_	_	_	_
@@ -16016,7 +16016,7 @@
 -1482-2	TO062	1482	2	pubblico	pubblico	_	_	_	_	_	linguistic	_	_	_	End=3624.937	_	_	_	_
 -1483-0	TO062	1483	0	i	i	_	_	_	_	_	linguistic	_	_	_	Begin=3625.978	_	_	_	_
 -1483-1	TO062	1483	1	manoscritti	manoscritti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1483-2	TO062	1483	2	destignati	destignati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1483-2	TO062	1483	2	destignati	destinati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1483-3	TO062	1483	3	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1483-4	TO062	1483	4	pubblicazione	pubblicazione	_	_	_	_	_	linguistic	_	_	_	End=3628.321	_	_	_	_
 -1484-0	TO062	1484	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=3629.089	_	_	_	_
@@ -16068,7 +16068,7 @@
 +1471-0	TO062	1471	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=3589.381|End=3589.701	_	_	_	_
 +1472-0	TO062	1472	0	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	Begin=3590.23|End=3590.913	_	_	_	_
 +1473-0	TO062	1473	0	petrarca	petrarca	Petrarca	PROPN	_	_	_	linguistic	_	_	_	Begin=3591.3	_	_	_	_
-+1473-1	TO062	1473	1	fa	fa	fare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1473-1	TO062	1473	1	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1473-2	TO062	1473	2	copiare	copiare	copiare	VERB	_	_	_	linguistic	_	_	_	End=3592.997	_	_	_	_
 +1474-0	TO062	1474	0	il	il	il	DET	_	_	_	linguistic	_	_	_	Begin=3593.033	_	_	_	_
 +1474-1	TO062	1474	1	su:o	suo	suo	ADJ	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
@@ -16094,7 +16094,7 @@
 +1477-1	TO062	1477	1	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1477-2	TO062	1477	2	risposta	risposta	risposta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1477-3	TO062	1477	3	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1477-4	TO062	1477	4	bisogna	bisogna	bisognare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1477-4	TO062	1477	4	bisogna	bisogna	bisognare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1477-5	TO062	1477	5	dare	dare	dare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1477-6	TO062	1477	6	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1477-7	TO062	1477	7	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	End=3606.45	_	_	_	_
@@ -16131,7 +16131,7 @@
 +1482-2	TO062	1482	2	pubblico	pubblico	pubblico	ADJ	_	_	_	linguistic	_	_	_	End=3624.937	_	_	_	_
 +1483-0	TO062	1483	0	i	i	il	DET	_	_	_	linguistic	_	_	_	Begin=3625.978	_	_	_	_
 +1483-1	TO062	1483	1	manoscritti	manoscritti	manoscritto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1483-2	TO062	1483	2	destignati	destignati	destinato	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1483-2	TO062	1483	2	destignati	destinati	destinato	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1483-3	TO062	1483	3	alla	alla	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1483-3a	TO062	1483	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1483-3b	TO062	1483	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -16319,7 +16319,7 @@
 +1510-2	TO062	1510	2	intermedio,	intermedio	intermedio	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3707.29	_	_	_	_
 +1511-0	TO062	1511	0	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	Begin=3707.333	_	_	_	_
 +1511-1	TO062	1511	1	come	come	come	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1511-2	TO062	1511	2	faceva	faceva	fare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1511-2	TO062	1511	2	faceva	faceva	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1511-3	TO062	1511	3	a	a	a	ADP	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  1511-4	TO062	1511	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -1511-5	TO062	1511	5	esemplare	esemplare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -17954,7 +17954,7 @@
 +1661-5a	TO062	1661	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1661-5b	TO062	1661	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1661-6	TO062	1661	6	pubblicazione.	pubblicazione	pubblicazione	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=4104.67	_	_	_	_
-+1662-0	TO062	1662	0	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	Begin=4105.808	_	_	_	_
++1662-0	TO062	1662	0	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	Begin=4105.808	_	_	_	_
 +1662-1	TO062	1662	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1662-2	TO062	1662	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1662-3	TO062	1662	3	cosa	cosa	cosa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -18338,7 +18338,7 @@
 +1695-1	TO062	1695	1	suo	suo	suo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1695-2	TO062	1695	2	copista	copista	copista	NOUN	_	_	_	linguistic	_	_	_	End=4188.587	_	_	_	_
 +1696-0	TO062	1696	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=4188.926	_	_	_	_
-+1696-1	TO062	1696	1	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1696-1	TO062	1696	1	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1696-2	TO062	1696	2	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1696-3	TO062	1696	3	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1696-4	TO062	1696	4	risultato	risultato	risultato	NOUN	_	_	_	linguistic	_	_	_	End=4190.377	_	_	_	_
@@ -18582,7 +18582,7 @@
 -1728-0	TO062	1728	0	fra	fra	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=4284.842	_	_	_	_
 +1717-2	TO062	1717	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1717-3	TO062	1717	3	mia	mia	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1717-4	TO062	1717	4	freccina?	freccina	freccia	NOUN	_	_	_	linguistic	_	_	Intonation=Rising	End=4250.845	_	_	_	_
++1717-4	TO062	1717	4	freccina?	freccina	freccina	NOUN	_	_	_	linguistic	_	_	Intonation=Rising	End=4250.845	_	_	_	_
 +1718-0	TO062	1718	0	lo	lo	il	DET	_	_	_	linguistic	_	_	_	Begin=4251.829	_	_	_	_
 +1718-1	TO062	1718	1	s:pecchio	specchio	specchio	NOUN	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 +1718-2	TO062	1718	2	della	della	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -19243,8 +19243,8 @@
 -1785-6	TO062	1785	6	dove	dove	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1785-7	TO062	1785	7	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 -1785-8	TO062	1785	8	è:	è	_	_	_	_	_	linguistic	_	_	_	End=4452.476	0x1	_	_	_
--1786-0	TO062	1786	0	francisci	francisci	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=4452.883	_	_	_	_
--1786-1	TO062	1786	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
+-1786-0	TO062	1786	0	francisci	francisci	_	_	_	_	_	linguistic	_	_	_	Begin=4452.883	_	_	_	_
+-1786-1	TO062	1786	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1786-2	TO062	1786	2	laureati	laureati	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
 -1786-3	TO062	1786	3	poetae::	poetae	_	_	_	_	_	linguistic	_	Language=lat	_	_	5x2	_	_	_
 -1786-4	TO062	1786	4	rerum	rerum	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
@@ -19322,13 +19322,13 @@
 +1785-6	TO062	1785	6	dove	dove	dove	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1785-7	TO062	1785	7	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1785-8	TO062	1785	8	è:	è	essere	VERB	_	_	_	linguistic	_	_	_	End=4452.476	0x1	_	_	_
-+1786-0	TO062	1786	0	francisci	francisci	Francisci	PROPN	_	_	_	linguistic	_	Language=lat	_	Begin=4452.883	_	_	_	_
-+1786-1	TO062	1786	1	petrarchae	petrarchae	Petrarchae	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
++1786-0	TO062	1786	0	francisci	francisci	Francisci	PROPN	_	_	_	linguistic	_	_	_	Begin=4452.883	_	_	_	_
++1786-1	TO062	1786	1	petrarchae	petrarchae	Petrarchae	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1786-2	TO062	1786	2	laureati	laureati	laureatus	ADJ	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
 +1786-3	TO062	1786	3	poetae::	poetae	poeta	NOUN	_	_	_	linguistic	_	Language=lat	_	_	5x2	_	_	_
 +1786-4	TO062	1786	4	rerum	rerum	Rerum	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
 +1786-5	TO062	1786	5	vulagarum	vulagarum	Vulagarum	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
-+1786-6	TO062	1786	6	fragmenta	fragmenta	Fragmenta	NOUN	_	_	_	linguistic	_	Language=lat	_	End=4456.31	_	_	_	_
++1786-6	TO062	1786	6	fragmenta	fragmenta	Fragmenta	PROPN	_	_	_	linguistic	_	Language=lat	_	End=4456.31	_	_	_	_
 +1787-0	TO062	1787	0	è	è	essere	AUX	_	_	_	linguistic	_	_	_	Begin=4456.323	_	_	_	_
 +1787-1	TO062	1787	1	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1787-2	TO062	1787	2	carta	carta	carta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -19708,7 +19708,7 @@
 +1817-2	TO062	1817	2	undici,	undici	undici	NUM	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +1817-3	TO062	1817	3	dodici.	dodici	dodici	NUM	_	_	_	linguistic	_	_	Intonation=Falling	End=4522.534	_	_	_	_
 +1818-0	TO062	1818	0	allora	allora	allora	ADV	_	_	_	linguistic	_	_	_	Begin=4523.865|End=4524.531	_	_	_	_
-+1819-0	TO062	1819	0	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	Begin=4527.393	_	_	_	_
++1819-0	TO062	1819	0	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	Begin=4527.393	_	_	_	_
 +1819-1	TO062	1819	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1819-2	TO062	1819	2	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1819-3	TO062	1819	3	problema	problema	problema	NOUN	_	_	_	linguistic	_	_	_	End=4528.48	_	_	_	_
@@ -19898,7 +19898,7 @@
 +1837-6	TO062	1837	6	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1837-7	TO062	1837	7	sempre	sempre	sempre	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1837-8	TO062	1837	8	pensate	pensate	pensare	VERB	_	_	_	linguistic	_	_	_	End=4578.203	_	_	_	_
-+1838-0	TO062	1838	0	dante	dante	Dante	NOUN	_	_	_	linguistic	_	_	_	Begin=4578.697	_	_	_	_
++1838-0	TO062	1838	0	dante	dante	Dante	PROPN	_	_	_	linguistic	_	_	_	Begin=4578.697	_	_	_	_
 +1838-1	TO062	1838	1	attraversa	attraversa	attraversare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1838-2	TO062	1838	2	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1838-3	TO062	1838	3	re:gno	regno	regno	NOUN	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
@@ -20169,7 +20169,7 @@
 +1854-5	TO062	1854	5	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1854-6	TO062	1854	6	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1854-7	TO062	1854	7	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1854-8	TO062	1854	8	canzoniere	canzoniere	Canzoniere	NOUN	_	_	_	linguistic	_	_	_	End=4626.973	_	_	_	_
++1854-8	TO062	1854	8	canzoniere	canzoniere	canzoniere	NOUN	_	_	_	linguistic	_	_	_	End=4626.973	_	_	_	_
 +1855-0	TO062	1855	0	non	non	non	ADV	_	_	_	linguistic	_	_	_	Begin=4627.065	_	_	_	_
 +1855-1	TO062	1855	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1855-2	TO062	1855	2	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -20261,7 +20261,7 @@
 +1863-2	TO062	1863	2	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1863-3	TO062	1863	3	propriamente	propriamente	propriamente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1863-4	TO062	1863	4	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1863-5	TO062	1863	5	canzoniere	canzoniere	Canzoniere	NOUN	_	_	_	linguistic	_	_	_	End=4646.434	_	_	_	_
++1863-5	TO062	1863	5	canzoniere	canzoniere	canzoniere	NOUN	_	_	_	linguistic	_	_	_	End=4646.434	_	_	_	_
 +1864-0	TO062	1864	0	a	a	a	ADP	_	_	_	linguistic	_	_	_	Begin=4646.567	_	_	_	_
 +1864-1	TO062	1864	1	che	che	che	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1864-2	TO062	1864	2	genere	genere	genere	NOUN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
@@ -20991,7 +20991,7 @@
 +1928-3	TO062	1928	3	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1928-4	TO062	1928	4	poesie	poesie	poesia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1928-5	TO062	1928	5	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1928-6	TO062	1928	6	dante	dante	Dante	NOUN	_	_	_	linguistic	_	_	_	End=4796.567	_	_	_	_
++1928-6	TO062	1928	6	dante	dante	Dante	PROPN	_	_	_	linguistic	_	_	_	End=4796.567	_	_	_	_
 +1929-0	TO062	1929	0	inse:rite	inserite	inserire	VERB	_	_	_	linguistic	_	_	_	Begin=4796.575	3x1	_	_	_
 +1929-1	TO062	1929	1	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1929-2	TO062	1929	2	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -21020,9 +21020,9 @@
 +1935-2	TO062	1935	2	vero	vero	vero	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1935-3	TO062	1935	3	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1935-4	TO062	1935	4	proprio	proprio	proprio	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1935-5	TO062	1935	5	canzoniere.	canzoniere	Canzoniere	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=4810.57	_	_	_	_
++1935-5	TO062	1935	5	canzoniere.	canzoniere	canzoniere	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=4810.57	_	_	_	_
 +1936-0	TO062	1936	0	un	un	uno	DET	_	_	_	linguistic	_	_	_	Begin=4811.122	_	_	_	_
-+1936-1	TO062	1936	1	canzoniere	canzoniere	Canzoniere	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1936-1	TO062	1936	1	canzoniere	canzoniere	canzoniere	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1936-2	TO062	1936	2	puro	puro	puro	ADJ	_	_	_	linguistic	_	_	_	End=4812.345	_	_	_	_
 +1937-0	TO062	1937	0	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	Begin=4812.43	_	_	_	_
 +1937-1	TO062	1937	1	u:na	una	uno	DET	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	0x1	_	_	_
@@ -21031,7 +21031,7 @@
 +1938-1	TO062	1938	1	assemblaggio	assemblaggio	assemblaggio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1938-2	TO062	1938	2	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1938-3	TO062	1938	3	parti	parti	parte	NOUN	_	_	_	linguistic	_	_	_	End=4817.162	_	_	_	_
-+1939-0	TO062	1939	0	giustapposte	giustapposte	giustapposta	ADJ	_	_	_	linguistic	_	_	_	Begin=4818.358|End=4819.418	_	_	_	_
++1939-0	TO062	1939	0	giustapposte	giustapposte	giustapposto	ADJ	_	_	_	linguistic	_	_	_	Begin=4818.358|End=4819.418	_	_	_	_
 +1940-0	TO062	1940	0	a	a	a	ADP	_	_	_	linguistic	_	_	_	Begin=4821.507	_	_	_	_
 +1940-1	TO062	1940	1	cu:i	cui	cui	PRON	_	_	_	linguistic	_	_	_	End=4822.214	1x1	_	_	_
 +1941-0	TO062	1941	0	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=4822.675	_	_	_	_
@@ -21309,14 +21309,14 @@
 +1952-1	TO062	1952	1	co:se	cose	cosa	NOUN	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 +1952-2	TO062	1952	2	volgari	volgari	volgare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1952-3	TO062	1952	3	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1952-4	TO062	1952	4	messer	messer	messer	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1952-4	TO062	1952	4	messer	messer	messere	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1952-5	TO062	1952	5	francesco	francesco	Francesco	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1952-6	TO062	1952	6	petrarca	petrarca	Petrarca	PROPN	_	_	_	linguistic	_	_	_	End=4861.852	_	_	_	_
 +1953-0	TO062	1953	0	s:onetti	sonetti	sonetto	NOUN	_	_	_	linguistic	_	_	_	Begin=4862.736	0x1	_	_	_
 +1953-1	TO062	1953	1	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1953-2	TO062	1953	2	canzoni	canzoni	canzone	NOUN	_	_	_	linguistic	_	_	_	End=4864.383	_	_	_	_
 +1954-0	TO062	1954	0	di	di	di	ADP	_	_	_	linguistic	_	_	_	Begin=4864.645	_	_	_	_
-+1954-1	TO062	1954	1	messer	messer	messer	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1954-1	TO062	1954	1	messer	messer	messere	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1954-2	TO062	1954	2	francesco	francesco	Francesco	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1954-3	TO062	1954	3	petrarca	petrarca	Petrarca	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1954-4	TO062	1954	4	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -21348,7 +21348,7 @@
 +1958-2	TO062	1958	2	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1958-3	TO062	1958	3	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1958-4	TO062	1958	4	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1958-5	TO062	1958	5	nessuna	nessuna	nessuna	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1958-5	TO062	1958	5	nessuna	nessuna	nessuno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1958-6	TO062	1958	6	indicazione	indicazione	indicazione	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1958-7	TO062	1958	7	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1958-8	TO062	1958	8	vita	vita	vita	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -21921,7 +21921,7 @@
 +2004-2	TO062	2004	2	canzoniere	canzoniere	Canzoniere	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2004-3	TO062	2004	3	>rerum	rerum	Rerum	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-5(0)	_	_
 +2004-4	TO062	2004	4	vulgarium	vulgarium	Vulgarium	PROPN	_	_	_	linguistic	_	Language=lat	_	_	_	Fast=0-9(0)	_	_
-+2004-5	TO062	2004	5	fragmenta<	fragmenta	Fragmenta	VERB	_	_	_	linguistic	_	Language=lat	_	End=5007.987	_	Fast=0-9(0)	_	_
++2004-5	TO062	2004	5	fragmenta<	fragmenta	Fragmenta	PROPN	_	_	_	linguistic	_	Language=lat	_	End=5007.987	_	Fast=0-9(0)	_	_
 +2005-0	TO062	2005	0	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	Begin=5008.001	_	_	_	_
 +2005-1	TO062	2005	1	termini	termini	termine	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2005-2	TO062	2005	2	tardissimi	tardissimi	tardo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -21933,7 +21933,7 @@
 +2006-2	TO062	2006	2	cose	cose	cosa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2006-3	TO062	2006	3	volgari	volgari	volgare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2006-4	TO062	2006	4	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+2006-5	TO062	2006	5	messer	messer	messer	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++2006-5	TO062	2006	5	messer	messer	messere	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2006-6	TO062	2006	6	francesco	francesco	Francesco	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2006-7	TO062	2006	7	petrarca	petrarca	Petrarca	PROPN	_	_	_	linguistic	_	_	_	End=5013.63	_	_	_	_
 +2007-0	TO062	2007	0	oppure	oppure	oppure	CCONJ	_	_	_	linguistic	_	_	_	Begin=5013.66	_	_	_	_
@@ -21946,9 +21946,9 @@
 +2009-3	TO062	2009	3	dire	dire	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2009-4	TO062	2009	4	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2009-5	TO062	2009	5	genere	genere	genere	NOUN	_	_	_	linguistic	_	_	_	End=5017.054	_	_	_	_
-+2010-0	TO062	2010	0	canzoniere	canzoniere	Canzoniere	NOUN	_	_	_	linguistic	_	_	_	Begin=5017.387	_	_	_	_
++2010-0	TO062	2010	0	canzoniere	canzoniere	Canzoniere	PROPN	_	_	_	linguistic	_	_	_	Begin=5017.387	_	_	_	_
 +2010-1	TO062	2010	1	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+2010-2	TO062	2010	2	trionfi	trionfi	trionfo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++2010-2	TO062	2010	2	trionfi	trionfi	Trionfi	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2010-3	TO062	2010	3	insieme	insieme	insieme	ADV	_	_	_	linguistic	_	_	_	End=5019.59	_	_	_	_
 +2011-0	TO062	2011	0	che	che	che	DET	_	_	_	linguistic	_	_	_	Begin=5019.99	_	_	_	_
 +2011-1	TO062	2011	1	cosa	cosa	cosa	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -24140,7 +24140,7 @@
 +2232-11	TO062	2232	11	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2232-12	TO062	2232	12	lo	lo	lo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2232-13	TO062	2232	13	attende.	attende	attendere	VERB	_	_	_	linguistic	_	_	Intonation=Falling	End=5575.487	_	_	_	_
-+2233-0	TO062	2233	0	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	Begin=5577.332	_	_	_	_
++2233-0	TO062	2233	0	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	Begin=5577.332	_	_	_	_
 +2233-1	TO062	2233	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2233-2	TO062	2233	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2233-3	TO062	2233	3	cosa	cosa	cosa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_

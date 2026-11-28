@@ -51,11 +51,11 @@ _,_,11-3,TOI003,11,xx,xx,x,X,_,_,_,_
 _,_,11-4,TOI003,11,altre,altre,altro,ADJ,_,_,_,_
 _,_,11-5,TOI003,11,[lingue],lingue,lingua,NOUN,_,_,_,_
 _,_,12-0,TOI002,12,[che],che,che,SCONJ,_,_,_,_
-_,_,12-1,TOI002,12,lingue,lingue,lingue,NUM,_,_,_,_
-_,_,12-2,TOI002,12,cono:sci?,conosci,conosce,NOUN,_,_,_,_
+_,_,12-1,TOI002,12,lingue,lingue,lingua,NOUN,_,_,_,_
+_,_,12-2,TOI002,12,cono:sci?,conosci,conoscere,VERB,_,_,_,_
 _,_,13-0,TOI003,13,eh?,eh,eh,INTJ,_,_,_,_
 _,_,14-0,TOI002,14,che,che,che,SCONJ,_,_,_,_
-_,_,14-1,TOI002,14,lingue,lingue,lingue,NUM,_,_,_,_
+_,_,14-1,TOI002,14,lingue,lingue,lingua,NOUN,_,_,_,_
 _,_,14-2,TOI002,14,conosci?,conosci,conoscere,VERB,_,_,_,_
 _,_,15-0,TOI003,15,vabbè,vabbè,vabbè,INTJ,_,_,_,_
 _,_,15-1,TOI003,15,l',l',il,DET,_,_,_,SpaceAfter=No
@@ -108,7 +108,7 @@ _,_,24-5,TOR002,24,lì?°,lì,lì,ADV,_,_,_,_
 _,_,25-0,TOR001,25,ma,ma,ma,CCONJ,_,_,_,_
 _,_,25-1,TOR001,25,ba:sta,basta,bastare,VERB,_,_,_,_
 _,_,25-2,TOR001,25,con,con,con,ADP,_,_,_,_
-_,_,25-3,TOR001,25,ste,ste,queste,DET,_,_,_,_
+_,_,25-3,TOR001,25,ste,ste,questo,DET,_,_,_,_
 _,_,25-4,TOR001,25,lu:ci,luci,luce,NOUN,_,_,_,_
 _,_,25-5,TOR001,25,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,26-0,TOI003,26,quanti,quanti,quanto,PRON,_,_,_,_
@@ -139,7 +139,7 @@ _,_,35-2,TOI002,35,un',un',uno,DET,_,_,_,SpaceAfter=No
 _,_,35-3,TOI002,35,intervista,intervista,intervista,NOUN,_,_,_,_
 _,_,35-4,TOI002,35,doppia,doppia,doppio,ADJ,_,_,_,_
 _,_,35-5,TOI002,35,o,o,o,CCONJ,_,_,_,_
-_,_,35-6,TOI002,35,singola?,singola,singola,ADJ,_,_,_,_
+_,_,35-6,TOI002,35,singola?,singola,singolo,ADJ,_,_,_,_
 _,_,36-0,TOR001,36,doppia,doppia,doppio,ADJ,_,_,_,_
 _,_,36-1,TOR001,36,doppia,doppia,doppio,ADJ,_,_,_,_
 _,_,36-2,TOR001,36,la,la,la,PRON,_,_,_,_
@@ -159,8 +159,8 @@ _,_,40-5,TOI003,40,letto?,letto,letto,NOUN,_,_,_,_
 _,_,40-6,TOI003,40,lui.,lui,lui,PRON,_,_,_,_
 _,_,41-0,TOR001,41,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,42-0,TOR002,42,((ride)),((ride)),NVB,NVB,_,_,_,_
-_,_,43-0,TOR003,43,((ride)),((ride)),NVB,NVB,_,_,_,_
-_,_,44-0,TOI002,44,((ride)),((ride)),NVB,NVB,_,_,_,_
+_,_,43-0,TOI002,43,((ride)),((ride)),NVB,NVB,_,_,_,_
+_,_,44-0,TOR003,44,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,45-0,TOI003,45,e::h,eh,eh,INTJ,_,_,_,_
 _,_,45-1,TOI003,45,devo,devo,dovere,AUX,_,_,_,_
 _,_,45-2,TOI003,45,crocettare,crocettare,crocettare,VERB,_,_,_,_
@@ -258,8 +258,8 @@ _,_,67-0,TOI002,67,dodici.,dodici,dodici,NUM,_,_,_,_
 _,_,68-0,TOI003,68,un,un,uno,DET,_,_,_,_
 _,_,68-1,TOI003,68,sacco,sacco,sacco,NOUN,_,_,_,_
 _,_,69-0,TOR002,69,((ride)),((ride)),NVB,NVB,_,_,_,_
-_,_,70-0,TOR003,70,((ride)),((ride)),NVB,NVB,_,_,_,_
-_,_,71-0,TOI002,71,((ride)),((ride)),NVB,NVB,_,_,_,_
+_,_,70-0,TOI002,70,((ride)),((ride)),NVB,NVB,_,_,_,_
+_,_,71-0,TOR003,71,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,72-0,TOI003,72,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,73-0,TOR001,73,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,74-0,TOI003,74,[x],x,x,X,_,_,_,_
@@ -331,7 +331,7 @@ _,_,85-3,TOI003,85,un',un',uno,DET,_,_,_,SpaceAfter=No
 _,_,85-4,TOI003,85,azienda,azienda,azienda,NOUN,_,_,_,_
 _,_,85-5,TOI003,85,unica,unica,unico,ADJ,_,_,_,_
 _,_,85-6,TOI003,85,in,in,in,ADP,_,_,_,_
-_,_,85-7,TOI003,85,italia,italia,Italia,NOUN,_,_,_,_
+_,_,85-7,TOI003,85,italia,italia,Italia,PROPN,_,_,_,_
 _,_,85-8,TOI003,85,(.),(.),PAUSE,NVB,_,_,_,_
 _,_,85-9,TOI003,85,[che,che,che,PRON,_,_,_,_
 _,_,85-10,TOI003,85,fa],fa,fare,VERB,_,_,_,_
@@ -504,8 +504,8 @@ _,_,119-5,TOI003,119,mario,mario,mario,NOUN,_,_,_,_
 _,_,119-6,TOI003,119,rossi,rossi,rossi,NOUN,_,_,_,_
 _,_,120-0,TOR001,120,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,121-0,TOR002,121,((ride)),((ride)),NVB,NVB,_,_,_,_
-_,_,122-0,TOR003,122,((ride)),((ride)),NVB,NVB,_,_,_,_
-_,_,123-0,TOI002,123,((ride)),((ride)),NVB,NVB,_,_,_,_
+_,_,122-0,TOI002,122,((ride)),((ride)),NVB,NVB,_,_,_,_
+_,_,123-0,TOR003,123,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,124-0,TOR001,124,eh,eh,eh,INTJ,_,_,_,_
 _,_,124-1,TOR001,124,quindi,quindi,quindi,ADV,_,_,_,_
 _,_,124-2,TOR001,124,lavori,lavori,lavorare,VERB,_,_,_,_
@@ -674,7 +674,7 @@ _,_,147-0,TOI003,147,m:h,mh,mh,INTJ,_,_,_,_
 _,_,147-1,TOI003,147,(.),(.),PAUSE,NVB,_,_,_,_
 _,_,147-2,TOI003,147,MAGARI,magari,magari,ADV,_,_,_,_
 _,_,148-0,TOI003,148,sai,sai,sapere,VERB,_,_,_,_
-_,_,148-1,TOI003,148,quanta,quanta,quanta,DET,_,_,_,_
+_,_,148-1,TOI003,148,quanta,quanta,quanto,DET,_,_,_,_
 _,_,148-2,TOI003,148,corruzione,corruzione,corruzione,NOUN,_,_,_,_
 _,_,148-3,TOI003,148,(.),(.),PAUSE,NVB,_,_,_,_
 _,_,148-4,TOI003,148,sai,sai,sapere,VERB,_,_,_,_
@@ -695,8 +695,8 @@ _,_,148-16,TOI003,148,lì,lì,lì,ADV,_,_,_,_
 _,_,148-17,TOI003,148,"però,",però,però,ADV,_,_,_,_
 _,_,149-0,TOR001,149,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,150-0,TOR002,150,((ride)),((ride)),NVB,NVB,_,_,_,_
-_,_,151-0,TOR003,151,((ride)),((ride)),NVB,NVB,_,_,_,_
-_,_,152-0,TOI002,152,((ride)),((ride)),NVB,NVB,_,_,_,_
+_,_,151-0,TOI002,151,((ride)),((ride)),NVB,NVB,_,_,_,_
+_,_,152-0,TOR003,152,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,153-0,TOI003,153,avevi,avevi,avere,AUX,_,_,_,_
 _,_,153-1,TOI003,153,era,era,essere,AUX,_,_,_,_
 _,_,153-2,TOI003,153,più,più,più,ADV,_,_,_,_
@@ -899,8 +899,8 @@ _,_,175-2,TOI003,175,in,in,in,ADP,_,_,_,_
 _,_,175-3,TOI003,175,messico.,messico,messico,NOUN,_,_,_,_
 _,_,176-0,TOR001,176,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,177-0,TOR002,177,((ride)),((ride)),NVB,NVB,_,_,_,_
-_,_,178-0,TOR003,178,((ride)),((ride)),NVB,NVB,_,_,_,_
-_,_,179-0,TOI002,179,((ride)),((ride)),NVB,NVB,_,_,_,_
+_,_,178-0,TOI002,178,((ride)),((ride)),NVB,NVB,_,_,_,_
+_,_,179-0,TOR003,179,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,180-0,TOR001,180,(nel,nel,in+il,ADP+DET,_,_,_,_
 _,_,180-0a,_,_,_,in,in,ADP,_,_,_,_
 _,_,180-0b,_,_,_,il,il,DET,_,_,_,_

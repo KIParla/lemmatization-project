@@ -855,7 +855,7 @@
 +29-0	BO141	29	0	è	è	essere	AUX	_	_	_	linguistic	_	_	_	Begin=112.923	_	_	_	_
 +29-1	BO141	29	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +29-2	BO141	29	2	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+29-3	BO141	29	3	fa	fa	fare	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
++29-3	BO141	29	3	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +29-4	BO141	29	4	ehm	ehm	ehm	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +29-5	BO141	29	5	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +29-6	BO141	29	6	quella	quella	quello	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2493,7 +2493,7 @@
 +104-0	BO141	104	0	porta	porta	portare	VERB	_	_	_	linguistic	_	_	_	Begin=413.604	_	_	_	_
 +104-1	BO141	104	1	avanti	avanti	avanti	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +104-2	BO141	104	2	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+104-3	BO141	104	3	nel~	nel~	in	ADP	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
++104-3	BO141	104	3	nel~	nel~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +104-4	BO141	104	4	nello:	nello	in+il	ADP+DET	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 +104-4a	BO141	104	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +104-4b	BO141	104	_	_	lo	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -2932,7 +2932,7 @@
 -139-3	BO141	139	3	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -139-4	BO141	139	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -139-5	BO141	139	5	brand-new	brand-new	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
--139-6	BO141	139	6	ananchored	ananchored	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
+-139-6	BO141	139	6	ananchored	unanchored	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 -139-7	BO141	139	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -139-8	BO141	139	8	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -139-9	BO141	139	9	quello	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3214,7 +3214,7 @@
 -162-8	BO141	162	8	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -162-9	BO141	162	9	(ama~)	ama~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	0-4(0)	_
 -162-10	BO141	162	10	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--162-11	BO141	162	11	marketing	marketing	_	_	_	_	_	linguistic	_	Language=eng	_	End=648.6	_	_	_	_
+-162-11	BO141	162	11	marketing	marketing	_	_	_	_	_	linguistic	_	_	_	End=648.6	_	_	_	_
 -163-0	BO141	163	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=648.626	_	_	_	_
 -163-1	BO141	163	1	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -163-2	BO141	163	2	qualche	qualche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3577,7 +3577,7 @@
 +134-16a	BO141	134	_	_	da	da	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +134-16b	BO141	134	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +134-17	BO141	134	17	situazione].	situazione	situazione	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=536.386	_	_	_	0-10(1)
-+135-0	BO117	135	0	[qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	Begin=535.289	_	_	_	0-4(1)
++135-0	BO117	135	0	[qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	Begin=535.289	_	_	_	0-4(1)
 +135-1	BO117	135	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(1)
 +135-2	BO117	135	2	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(1)
 +135-3	BO117	135	3	rap]porto	rapporto	rapporto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(1)
@@ -3624,7 +3624,7 @@
 +137-9b	BO141	137	_	_	i	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +137-10	BO141	137	10	costrutti	costrutti	costrutto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +137-11	BO141	137	11	presentativi	presentativi	presentativo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+137-12	BO141	137	12	ho	ho	ho	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++137-12	BO141	137	12	ho	ho	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +137-13	BO141	137	13	ics	ics	ics	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +137-14	BO141	137	14	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +137-15	BO141	137	15	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -3650,7 +3650,7 @@
 +139-3	BO141	139	3	come	come	come	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +139-4	BO141	139	4	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +139-5	BO141	139	5	brand-new	brand-new	brand-new	ADJ	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+139-6	BO141	139	6	ananchored	ananchored	ananchored	ADJ	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++139-6	BO141	139	6	ananchored	unanchored	unanchored	ADJ	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 +139-7	BO141	139	7	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +139-8	BO141	139	8	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +139-9	BO141	139	9	quello	quello	quello	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3719,7 +3719,7 @@
 +144-1	BO117	144	1	bene,	bene	bene	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=577.469	_	_	_	_
 +145-0	BO117	145	0	okay,	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=578.564|End=579.619	_	_	_	_
 +146-0	BO117	146	0	m:::h	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=580.24|End=581.751	0x3	_	_	_
-+147-0	BO117	147	0	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	Begin=582.606	_	_	_	_
++147-0	BO117	147	0	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	Begin=582.606	_	_	_	_
 +147-1	BO117	147	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +147-2	BO117	147	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +147-3	BO117	147	3	parte	parte	parte	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3958,7 +3958,7 @@
 +162-10	BO141	162	10	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +162-10a	BO141	162	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +162-10b	BO141	162	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+162-11	BO141	162	11	marketing	marketing	marketing	NOUN	_	_	_	linguistic	_	Language=eng	_	End=648.6	_	_	_	_
++162-11	BO141	162	11	marketing	marketing	marketing	NOUN	_	_	_	linguistic	_	_	_	End=648.6	_	_	_	_
 +163-0	BO141	163	0	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	Begin=648.626	_	_	_	_
 +163-1	BO141	163	1	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +163-2	BO141	163	2	qualche	qualche	qualche	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4299,7 +4299,7 @@
 +174-9b	BO117	174	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +174-10	BO117	174	10	[linguaggio	linguaggio	linguaggio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-10(13)
 +174-11	BO117	174	11	manipolatorio],	manipolatorio	manipolatorio	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	0-13(13)
-+174-12	BO117	174	12	cos'	cos'	cos'	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++174-12	BO117	174	12	cos'	cos'	cosa	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +174-13	BO117	174	13	è?	è	essere	AUX	_	_	_	linguistic	_	_	Intonation=Rising	End=688.517	_	_	_	_
 +175-0	BO141	175	0	[s::ì,	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=685.834	0x2	_	_	0-2(13)
 +175-1	BO141	175	1	sì]	sì	sì	ADV	_	_	_	linguistic	_	_	_	End=686.91	_	_	_	0-2(13)
@@ -4476,7 +4476,7 @@
 +189-1	BO117	189	1	perché]	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(14)
 +189-2	BO117	189	2	maniopola~	maniopola~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +189-3	BO117	189	3	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+189-4	BO117	189	4	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++189-4	BO117	189	4	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +189-5	BO117	189	5	è	è	essere	AUX	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  189-6	BO117	189	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -189-7	BO117	189	7	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4664,7 +4664,7 @@
 +190-6	BO117	190	6	articoli	articoli	articolo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +190-7	BO117	190	7	definiti,	definiti	definito	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=759.731	_	_	_	_
 +191-0	BO117	191	0	abbiam	abbiam	avere	AUX	_	_	_	linguistic	_	_	_	Begin=759.754	_	_	_	_
-+191-1	BO117	191	1	visto	visto	visto	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++191-1	BO117	191	1	visto	visto	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +191-2	BO117	191	2	tutta	tutta	tutto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +191-3	BO117	191	3	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +191-4	BO117	191	4	serie	serie	serie	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_

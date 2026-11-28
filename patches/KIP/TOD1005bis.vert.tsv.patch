@@ -24,8 +24,8 @@
  28-5	TO017	28	5	sarebbe?	sarebbe	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=65.137	_	_	_	_
 -29-0	??	29	0	°xxxxxx°	xxxxxx	_	_	_	_	_	unknown	_	_	Volume=Low|Syllables=6	Begin=65.931|End=67.11	_	_	_	_
 +29-0	??	29	0	madha	madha	_	_	_	_	_	linguistic	_	_	Syllables=6	Begin=65.931	_	_	_	_
-+29-1	???	29	1	turid	turid	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+29-2	???	29	2	alan	alan	_	_	_	_	_	linguistic	_	_	_	End=67.11	_	_	_	_
++29-1	??	29	1	turid	turid	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++29-2	??	29	2	alan	alan	_	_	_	_	_	linguistic	_	_	_	End=67.11	_	_	_	_
  30-0	TO017	30	0	°bravissimo	bravissimo	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=67.538	_	_	_	_
  30-1	TO017	30	1	lui.°	lui	_	_	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	End=68.423	_	_	_	_
  31-0	TO017	31	0	beh	beh	_	_	_	_	_	linguistic	_	_	_	Begin=68.892|End=69.392	_	_	_	_
@@ -114,6 +114,15 @@
  147-0	TO017	147	0	nel	nel	_	_	_	_	_	linguistic	_	_	_	Begin=323.467	_	_	_	_
  147-1	TO017	147	1	mondo	mondo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  147-2	TO017	147	2	arabo	arabo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -880,7 +881,7 @@
+ 153-5	TO017	153	5	xx,	xx	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=341.211	_	_	_	_
+ 154-0	TO017	154	0	avete	avete	_	_	_	_	_	linguistic	_	_	_	Begin=342.037	_	_	_	_
+ 154-1	TO017	154	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-154-2	TO017	154	2	co:,	co	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=343.008	1x1	_	_	_
++154-2	TO017	154	2	co~,	co~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|Intonation=WeaklyRising	End=343.008	1x1	_	_	_
+ 155-0	TO017	155	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=343.024	_	_	_	_
+ 155-1	TO017	155	1	palmira,	palmira	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=343.811	_	_	_	_
+ 156-0	TO017	156	0	nella	nella	_	_	_	_	_	linguistic	_	_	_	Begin=343.912	_	_	_	_
 @@ -908,7 +909,8 @@
  157-6	TO017	157	6	invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  157-7	TO017	157	7	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -142,17 +151,15 @@
  167-1	TO017	167	1	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  167-2	TO017	167	2	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  167-3	TO017	167	3	arabia	arabia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1001,8 +1003,8 @@
+@@ -1001,7 +1003,7 @@
  175-3	TO017	175	3	altrettanto	altrettanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  175-4	TO017	175	4	strani	strani	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  175-5	TO017	175	5	(in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
 -175-6	TO017	175	6	qu~	qu~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	0-3(0)	_
--175-7	TO017	175	7	questo)	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-6(0)	_
-+175-7	TO017	175	6	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-6(0)	_
-+175-19	TO017	175	7	questo)	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++175-6	TO017	175	6	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	_
+ 175-7	TO017	175	7	questo)	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-6(0)	_
  175-8	TO017	175	8	dialetto	dialetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  175-9	TO017	175	9	dialetto	dialetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 175-10	TO017	175	10	uzbeko	uzbeko	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1010,13 +1012,13 @@
  175-12	TO017	175	12	bukhara	bukhara	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  175-13	TO017	175	13	invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -391,7 +398,7 @@
 -319-10	TO017	319	10	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -319-11	TO017	319	11	anni	anni	_	_	_	_	_	linguistic	_	_	_	End=772.561	_	_	_	_
 +319-10	TO017	319	9	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+319-12	TO017	319	10	anni	anni	_	_	_	_	_	linguistic	_	_	_	End=772.561	_	_	_	_
++319-11	TO017	319	10	anni	anni	_	_	_	_	_	linguistic	_	_	_	End=772.561	_	_	_	_
  320-0	TO017	320	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=773.236	_	_	_	_
  320-1	TO017	320	1	facciamo	facciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  320-2	TO017	320	2	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -705,8 +712,10 @@
  485-1	TO017	485	1	celebra	celebra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -485-2	TO017	485	2	il~	il~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 -485-3	TO017	485	3	i~	i~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
--485-4	TO017	485	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--485-5	TO017	485	5	re	re	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++485-2	TO017	485	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++485-3	TO017	485	3	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 485-4	TO017	485	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 485-5	TO017	485	5	re	re	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -485-6	TO017	485	6	neo	neo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -485-7	TO017	485	7	assiro	assiro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -485-8	TO017	485	8	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	_	_	_	_	_
@@ -724,12 +733,8 @@
 -485-20	TO017	485	20	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -485-21	TO017	485	21	neo	neo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -485-22	TO017	485	22	assiro	assiro	_	_	_	_	_	linguistic	_	_	_	End=1286.331	_	_	_	_
-+485-2	TO017	485	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+485-4	TO017	485	3	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+485-5	TO017	485	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+485-6	TO017	485	5	re	re	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+485-7	TO017	485	6	neoassiro	neoassiro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+485-8	TO017	485	7	salmanassar	salmanassar	_	_	_	_	_	linguistic	_	_	Syllables=3	_	_	_	_	_
++485-6	TO017	485	6	neoassiro	neoassiro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++485-7	TO017	485	7	salmanassar	salmanassar	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +485-9	TO017	485	8	terzo.	terzo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +485-10	TO017	485	9	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +485-11	TO017	485	10	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -742,7 +747,7 @@
 +485-18	TO017	485	17	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +485-19	TO017	485	18	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +485-20	TO017	485	19	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+485-21	TO017	485	20	neoassiro	neoassiro	_	_	_	_	_	linguistic	_	_	_	End=1286.331	_	_	_	_
++485-22	TO017	485	20	neoassiro	neoassiro	_	_	_	_	_	linguistic	_	_	_	End=1286.331	_	_	_	_
  486-0	TO017	486	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1286.45	_	_	_	_
  486-1	TO017	486	1	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  486-2	TO017	486	2	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -967,17 +972,15 @@
  551-3	TO017	551	3	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  551-4	TO017	551	4	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  551-5	TO017	551	5	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3448,8 +3434,8 @@
+@@ -3448,7 +3434,7 @@
  551-7	TO017	551	7	prima	prima	_	_	_	_	_	linguistic	_	_	_	End=1453.266	_	_	_	_
  552-0	TO017	552	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1453.343|End=1453.825	0x2	_	_	_
  553-0	TO017	553	0	della	della	_	_	_	_	_	linguistic	_	_	_	Begin=1454.187|End=1454.843	_	_	_	_
 -554-0	TO017	554	0	u~	u~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=1455.006	_	_	_	_
--554-1	TO017	554	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+554-1	TO017	554	0	un	un	_	_	_	_	_	linguistic	_	_	_	Begin=1455.006	_	_	_	_
-+554-20	TO017	554	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++554-0	TO017	554	0	un	un	_	_	_	_	_	linguistic	_	_	_	Begin=1455.006	_	_	_	_
+ 554-1	TO017	554	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  554-2	TO017	554	2	migliaio	migliaio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  554-3	TO017	554	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 554-4	TO017	554	4	anni	anni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3457,7 +3443,7 @@
  554-6	TO017	554	6	dell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  554-7	TO017	554	7	iscrizione	iscrizione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -987,17 +990,15 @@
  554-10	TO017	554	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  554-11	TO017	554	11	quella	quella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  554-12	TO017	554	12	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3475,8 +3461,8 @@
+@@ -3475,7 +3461,7 @@
  556-0	TO017	556	0	(da)	da	_	_	_	_	_	linguistic	_	_	_	Begin=1463.064	_	_	0-2(0)	_
  556-1	TO017	556	1	passato,	passato	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1464.123	_	_	_	_
  557-0	TO017	557	0	remoto.	remoto	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=1464.32|End=1464.902	_	_	_	_
 -558-0	TO017	558	0	i~	i~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=1466.458	_	_	_	_
--558-1	TO017	558	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+558-1	TO017	558	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=1466.458	_	_	_	_
-+558-23	TO017	558	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++558-0	TO017	558	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=1466.458	_	_	_	_
+ 558-1	TO017	558	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  558-2	TO017	558	2	documento	documento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  558-3	TO017	558	3	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 558-4	TO017	558	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3496,7 +3482,7 @@
  558-18	TO017	558	18	impronunciabile	impronunciabile	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  558-19	TO017	558	19	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1187,12 +1188,11 @@
  723-1	TO017	723	1	arabo,	arabo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1845.143	_	_	_	_
 -724-0	TO017	724	0	((parla_in_arabo))	((parla_in_arabo))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1845.837|End=1847.805	_	_	_	_
 -725-0	TO017	725	0	i~	i~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=1848.807	_	_	_	_
--725-1	TO017	725	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +724-0	TO017	724	0	laam	laam	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1845.837	_	_	_	_
 +724-1	TO017	724	1	baab	baab	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +724-2	TO017	724	2	nuun	nuun	_	_	_	_	_	linguistic	_	_	_	End=1847.805	_	_	_	_
-+725-1	TO017	725	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=1848.807	_	_	_	_
-+725-6	TO017	725	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++725-0	TO017	725	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=1848.807	_	_	_	_
+ 725-1	TO017	725	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  725-2	TO017	725	2	bianco.	bianco	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 -725-3	TO017	725	3	in~	in~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +725-3	TO017	725	3	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1510,21 +1510,21 @@
 -908-10	TO017	908	10	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -908-11	TO017	908	11	sappiamo,	sappiamo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2322.302	_	_	_	_
 +908-0	TO017	908	0	<continua>	continua	_	_	_	_	_	linguistic	_	_	_	Begin=2317.932	_	Slow=0-11(0)	_	_
-+908-1	TO017	908	1	<una	una	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8(0)	_	_
-+908-2	TO017	908	2	continua>	continua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+908-3	TO017	908	3	serie	serie	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+908-4	TO017	908	4	di	di	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
-+908-5	TO017	908	5	bu:chi	buchi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+908-6	TO017	908	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+908-7	TO017	908	7	informazioni	informazioni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++908-12	TO017	908	1	<una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++908-1	TO017	908	2	continua>	continua	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-8(0)	_	_
++908-2	TO017	908	3	serie	serie	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++908-3	TO017	908	4	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++908-4	TO017	908	5	bu:chi	buchi	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
++908-5	TO017	908	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++908-6	TO017	908	7	informazioni	informazioni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +908-13	TO017	908	8	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +908-14	TO017	908	9	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +908-15	TO017	908	10	mancano	mancano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+908-8	TO017	908	11	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+908-9	TO017	908	12	cose	cose	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+908-10	TO017	908	13	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+908-11	TO017	908	14	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+908-12	TO017	908	15	sappiamo,	sappiamo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2322.302	_	_	_	_
++908-7	TO017	908	11	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++908-8	TO017	908	12	cose	cose	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++908-9	TO017	908	13	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++908-10	TO017	908	14	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++908-11	TO017	908	15	sappiamo,	sappiamo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2322.302	_	_	_	_
  909-0	TO017	909	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=2324.594|End=2325.241	_	_	_	_
  910-0	TO017	910	0	quella	quella	_	_	_	_	_	linguistic	_	_	_	Begin=2325.52	_	_	_	_
  910-1	TO017	910	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

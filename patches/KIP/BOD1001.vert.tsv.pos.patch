@@ -548,7 +548,7 @@
 -44-2	BO013	44	2	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -44-3	BO013	44	3	dati	dati	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 +32-11	BO013	32	11	italiano	italiano	italiano	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+32-12	BO013	32	12	parlato	parlato	parlare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++32-12	BO013	32	12	parlato	parlato	parlato	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +32-13	BO013	32	13	invece	invece	invece	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +32-14	BO013	32	14	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +32-15	BO013	32	15	contemporaneo	contemporaneo	contemporaneo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1005,7 +1005,7 @@
 -83-3	BO013	83	3	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -83-4	BO013	83	4	conoscenza	conoscenza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -83-5	BO013	83	5	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+74-0	BO013	74	0	[beh]	beh	beh	ADV	_	_	_	linguistic	_	_	_	Begin=160.395	_	_	_	0-3(24)
++74-0	BO013	74	0	[beh]	beh	beh	INTJ	_	_	_	linguistic	_	_	_	Begin=160.395	_	_	_	0-3(24)
 +74-1	BO013	74	1	vabbè	vabbè	vabbè	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +74-2	BO013	74	2	dai	dai	dare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +74-3	BO013	74	3	uno	uno	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1211,7 +1211,7 @@
 +87-17	TO999	87	15	euro	euro	euro	NOUN	_	_	_	linguistic	_	_	_	End=199.247	_	_	_	_
 +88-0	BO013	88	0	sai	sai	sapere	VERB	_	_	_	linguistic	_	_	_	Begin=199.558	_	_	_	_
 +88-1	BO013	88	1	cosa?	cosa	cosa	PRON	_	_	_	linguistic	_	_	Intonation=Rising	_	_	_	_	_
-+88-2	BO013	88	2	alcune	alcune	alcuna	DET	_	_	_	linguistic	_	_	_	End=200.558	_	_	_	_
++88-2	BO013	88	2	alcune	alcune	alcuno	DET	_	_	_	linguistic	_	_	_	End=200.558	_	_	_	_
 +89-0	BO013	89	0	alcune	alcune	alcuno	DET	_	_	_	linguistic	_	_	_	Begin=200.909	_	_	_	_
 +89-1	BO013	89	1	cose	cose	cosa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +89-2	BO013	89	2	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1576,7 +1576,7 @@
 +116-12	TO999	116	12	quaranta,	quaranta	quaranta	NUM	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=316.405	_	_	_	_
 +117-0	BO013	117	0	è	è	essere	AUX	_	_	_	linguistic	_	_	_	Begin=319.2	_	_	_	_
 +117-1	BO013	117	1	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+117-2	BO013	117	2	filino	filino	filo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++117-2	BO013	117	2	filino	filino	filino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +117-3	BO013	117	3	scomodo,	scomodo	scomodo	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=320.508	_	_	_	_
 +118-0	BO013	118	0	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	Begin=356.864	_	_	_	_
 +118-1	BO013	118	1	insomma	insomma	insomma	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2671,7 +2671,7 @@
 +202-0	BO013	202	0	dentro,	dentro	dentro	ADP	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=910.3	_	_	_	_
 +202-1	BO013	202	1	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +202-2	BO013	202	2	certa	certa	certo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+202-3	BO013	202	3	logica	logica	logico	NOUN	_	_	_	linguistic	_	_	_	End=911.911	_	_	_	_
++202-3	BO013	202	3	logica	logica	logica	NOUN	_	_	_	linguistic	_	_	_	End=911.911	_	_	_	_
 +203-0	BO013	203	0	una	una	uno	DET	_	_	_	linguistic	_	_	_	Begin=913.205	_	_	_	_
 +203-1	BO013	203	1	logica	logica	logica	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +203-2	BO013	203	2	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2871,7 +2871,7 @@
 +227-2	BO013	227	2	cambia	cambia	cambiare	VERB	_	_	_	linguistic	_	_	_	End=1009.013	_	_	_	_
 +228-0	BO013	228	0	abbiamo	abbiamo	avere	AUX	_	_	_	linguistic	_	_	_	Begin=1011.573	_	_	_	_
 +228-1	BO013	228	1	visto	visto	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+228-2	BO013	228	2	rapidissimamente	rapidissimamente	rapidissimamente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
++228-2	BO013	228	2	rapidissimamente	rapidissimamente	rapidamente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +228-3	BO013	228	3	nel	nel	in+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +228-3a	BO013	228	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +228-3b	BO013	228	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -4790,7 +4790,7 @@
 +323-1	BO013	323	1	certo	certo	certo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +323-2	BO013	323	2	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +323-3	BO013	323	3	era	era	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+323-4	BO013	323	4	stato	stato	stato	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++323-4	BO013	323	4	stato	stato	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +323-5	BO013	323	5	erro:ri	errori	errore	NOUN	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
  323-6	BO013	323	6	((legge))	((legge))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1388.706	_	_	_	_
 -324-0	BO013	324	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1389.031	_	_	_	_
@@ -5134,7 +5134,7 @@
 +338-2	BO013	338	2	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +338-3	BO013	338	3	rubava	rubava	rubare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +338-4	BO013	338	4	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+338-5	BO013	338	5	dolci	dolci	dolci	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++338-5	BO013	338	5	dolci	dolci	dolce	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +338-6	BO013	338	6	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +338-7	BO013	338	7	marmellata.	marmellata	marmellata	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +338-8	BO013	338	8	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5303,7 +5303,7 @@
 +345-8	BO013	345	8	orata	orata	orata	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +345-9	BO013	345	9	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +345-10	BO013	345	10	a	a	a	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+345-11	BO013	345	11	mammà	mammà	mamma	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++345-11	BO013	345	11	mammà	mammà	mammà	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +345-12	BO013	345	12	ancora	ancora	ancora	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +345-13	BO013	345	13	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +345-14	BO013	345	14	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5504,7 +5504,7 @@
 +352-0	BO013	352	0	a	a	a	DET	_	_	_	linguistic	_	_	_	Begin=1518.975	_	_	_	_
 +352-1	BO013	352	1	mammà,	mammà	mammà	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +352-2	BO013	352	2	era	era	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+352-3	BO013	352	3	russa	russa	russa	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++352-3	BO013	352	3	russa	russa	russo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +352-4	BO013	352	4	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +352-5	BO013	352	5	faccia	faccia	faccia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
  352-6	BO013	352	6	((legge))	((legge))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1520.812	_	_	_	_
@@ -5552,7 +5552,7 @@
 +354-4	BO013	354	4	alla	alla	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +354-4a	BO013	354	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +354-4b	BO013	354	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+354-5	BO013	354	5	mammà	mammà	mamma	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++354-5	BO013	354	5	mammà	mammà	mammà	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +354-6	BO013	354	6	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +354-7	BO013	354	7	amancavano	amancavano	_	VERB	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=mancare	_	_	_	_	_	_
 +354-8	BO013	354	8	du	du	_	NUM	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=due	_	_	_	_	_	_
@@ -7129,7 +7129,7 @@
 +436-4	BO013	436	4	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +436-5	BO013	436	5	susì	susì	_	VERB	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=alzare	_	_	_	_	_	_
 +436-6	BO013	436	6	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+436-7	BO013	436	7	dritta	dritta	dritta	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++436-7	BO013	436	7	dritta	dritta	dritto	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +436-8	BO013	436	8	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +436-9	BO013	436	9	sentì	sentì	sentire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +436-10	BO013	436	10	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7559,7 +7559,7 @@
 +452-9a	BO013	452	_	_	su	su	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +452-9b	BO013	452	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +452-10	BO013	452	10	povera	povera	povero	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+452-11	BO013	452	11	marietta	marietta	Marietta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++452-11	BO013	452	11	marietta	marietta	Marietta	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +452-12	BO013	452	12	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +452-13	BO013	452	13	la	la	la	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +452-14	BO013	452	14	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7795,7 +7795,7 @@
 +462-3	BO013	462	3	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +462-4	BO013	462	4	uno	uno	uno	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +462-5	BO013	462	5	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+462-6	BO013	462	6	devi	devi	devi	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++462-6	BO013	462	6	devi	devi	dovere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +462-7	BO013	462	7	ammazzari	ammazzari	_	ADJ	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
 +462-8	BO013	462	8	pirchì	pirchì	_	ADV	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
 +462-9	BO013	462	9	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7859,7 +7859,7 @@
 -468-5	BO013	468	5	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -468-6	BO013	468	6	parlò	parlò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +468-0	BO013	468	0	il	il	il	DET	_	_	_	linguistic	_	_	_	Begin=1953.673	_	_	_	_
-+468-1	BO013	468	1	quali,	quali	quali	DET	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++468-1	BO013	468	1	quali,	quali	quale	DET	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +468-2	BO013	468	2	fici	fici	_	VERB	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=fare	_	_	_	_	_	_
 +468-3	BO013	468	3	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +468-4	BO013	468	4	surriseggiu	surriseggiu	_	NOUN	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
@@ -9024,7 +9024,7 @@
 +510-8	BO013	510	8	consistessero	consistessero	consistere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +510-9	BO013	510	9	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +510-10	BO013	510	10	erano	erano	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+510-11	BO013	510	11	quelle	quelle	quelle	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++510-11	BO013	510	11	quelle	quelle	quello	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +510-12	BO013	510	12	co::se,	cose	cosa	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	1x2	_	_	_
 +510-13	BO013	510	13	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +510-14	BO013	510	14	u	u	u	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10760,7 +10760,7 @@
 +585-7	BO013	585	7	dinto	dinto	_	ADV	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
 +585-8	BO013	585	8	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +585-9	BO013	585	9	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+585-10	BO013	585	10	quali	quali	quali	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++585-10	BO013	585	10	quali	quali	quale	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +585-11	BO013	585	11	aveva	aveva	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +585-12	BO013	585	12	messo	messo	mettere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +585-13	BO013	585	13	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -11757,7 +11757,7 @@
 -630-15	BO013	630	15	attilio	attilio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -630-16	BO013	630	16	panze::ca	panzeca	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	4x2	_	_	_
 +630-0	BO013	630	0	la	la	il	DET	_	_	_	linguistic	_	_	_	Begin=2648.722	_	_	_	_
-+630-1	BO013	630	1	quali	quali	quali	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++630-1	BO013	630	1	quali	quali	quale	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +630-2	BO013	630	2	gli	gli	gli	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +630-3	BO013	630	3	aviva	aviva	_	AUX	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=avere	_	_	_	_	_	_
 +630-4	BO013	630	4	detto	detto	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -13054,7 +13054,7 @@
 +697-4b	BO013	697	_	_	i	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +697-5	BO013	697	5	due	due	due	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +697-6	BO013	697	6	ladroni	ladroni	ladrone	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+697-7	BO013	697	7	gesù	gesù	Gesù	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++697-7	BO013	697	7	gesù	gesù	Gesù	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +697-8	BO013	697	8	crocifisso	crocifisso	crocifiggere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +697-9	BO013	697	9	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +697-10	BO013	697	10	mezzo	mezzo	mezzo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -14083,7 +14083,7 @@
 +740-24	BO013	740	24	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +740-25	BO013	740	25	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +740-26	BO013	740	26	gente	gente	gente	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+740-27	BO013	740	27	cattiva	cattiva	cattiva	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++740-27	BO013	740	27	cattiva	cattiva	cattivo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +740-28	BO013	740	28	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +740-29	BO013	740	29	così	così	così	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +740-30	BO013	740	30	via	via	via	ADV	_	_	_	linguistic	_	_	_	End=3085.922	_	_	_	_
@@ -14510,7 +14510,7 @@
 -755-17	BO013	755	17	capisce	capisce	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +755-0	BO013	755	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=3156.29	_	_	_	_
 +755-1	BO013	755	1	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+755-2	BO013	755	2	conti	conti	conti	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++755-2	BO013	755	2	conti	conti	contare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +755-3	BO013	755	3	queste	queste	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +755-4	BO013	755	4	cose	cose	cosa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +755-5	BO013	755	5	al	al	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -14774,7 +14774,7 @@
 +764-6	BO013	764	6	insomma	insomma	insomma	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +764-7	BO013	764	7	le	le	le	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +764-8	BO013	764	8	ha	ha	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+764-9	BO013	764	9	tutte	tutte	tutte	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++764-9	BO013	764	9	tutte	tutte	tutto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +764-10	BO013	764	10	ha	ha	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +764-11	BO013	764	11	tutti	tutti	tutto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +764-12	BO013	764	12	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -15402,7 +15402,7 @@
 -796-4	BO013	796	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -796-5	BO013	796	5	coro	coro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +796-0	BO013	796	0	che	che	che	PRON	_	_	_	linguistic	_	_	_	Begin=3306.015	_	_	_	_
-+796-1	BO013	796	1	tutti	tutti	tutti	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++796-1	BO013	796	1	tutti	tutti	tutto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +796-2	BO013	796	2	dovivano	dovivano	_	AUX	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=dovere	_	_	_	_	_	_
 +796-3	BO013	796	3	cantare	cantare	cantare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +796-4	BO013	796	4	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -15548,7 +15548,7 @@
 +805-2	BO013	805	2	asta	asta	asta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +805-3	BO013	805	3	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +805-4	BO013	805	4	niscì,	niscì	_	VERB	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=uscire	Intonation=WeaklyRising	_	_	_	_	_
-+805-5	BO013	805	5	tutta	tutta	tutta	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++805-5	BO013	805	5	tutta	tutta	tutto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +805-6	BO013	805	6	calata	calata	calato	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
  805-7	BO013	805	7	((legge))	((legge))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=3330.951	_	_	_	_
 -806-0	BO013	806	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=3331.326	_	_	_	_
@@ -15572,7 +15572,7 @@
 -806-10	BO013	806	10	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -806-11	BO013	806	11	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -806-12	BO013	806	12	tutta	tutta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+806-9	BO013	806	9	dritta	dritta	dritta	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++806-9	BO013	806	9	dritta	dritta	dritto	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +806-10	BO013	806	10	la	la	la	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +806-11	BO013	806	11	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +806-12	BO013	806	12	tutta	tutta	tutto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -15628,7 +15628,7 @@
 +809-11	BO013	809	11	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +809-12	BO013	809	12	cui	cui	cui	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +809-13	BO013	809	13	gli	gli	gli	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+809-14	BO013	809	14	venne	venne	venere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++809-14	BO013	809	14	venne	venne	venire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +809-15	BO013	809	15	fori	fori	_	ADV	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=fuori	_	_	_	_	_	_
 +809-16	BO013	809	16	un'	un'	uno	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +809-17	BO013	809	17	asta	asta	asta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -16166,7 +16166,7 @@
 +826-2	BO013	826	2	giorna:le	giornale	giornale	NOUN	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
 +826-3	BO013	826	3	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +826-4	BO013	826	4	teneva	teneva	tenere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+826-5	BO013	826	5	piegato	piegato	piegare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++826-5	BO013	826	5	piegato	piegato	piegato	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +826-6	BO013	826	6	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +826-7	BO013	826	7	sacchetta	sacchetta	_	NOUN	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
  826-8	BO013	826	8	((legge))	((legge))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=3434.455	_	_	_	_
@@ -16242,7 +16242,7 @@
 +828-28	BO013	828	28	mai	mai	mai	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +828-29	BO013	828	29	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +828-30	BO013	828	30	maestro	maestro	maestro	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+828-31	BO013	828	31	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++828-31	BO013	828	31	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +828-32	BO013	828	32	era?	era	essere	AUX	_	_	_	linguistic	_	_	Intonation=Rising	_	_	_	_	_
 +828-33	BO013	828	33	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +828-34	BO013	828	34	giornale	giornale	giornale	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -17208,7 +17208,7 @@
 +872-5	BO013	872	5	tri	tri	tri	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +872-6	BO013	872	6	aste	aste	asta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +872-7	BO013	872	7	tanto	tanto	tanto	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+872-8	BO013	872	8	dritte,	dritte	dritta	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
++872-8	BO013	872	8	dritte,	dritte	dritto	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
  872-9	BO013	872	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -872-10	BO013	872	10	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -872-11	BO013	872	11	parevano	parevano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -17579,7 +17579,7 @@
 -887-6	BO013	887	6	tornò	tornò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -887-7	BO013	887	7	dalla	dalla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -887-8	BO013	887	8	cucina	cucina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--887-9	BO013	887	9	co	co	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-887-9	BO013	887	9	co(n)	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -887-10	BO013	887	10	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -887-11	BO013	887	11	minestra	minestra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -887-12	BO013	887	12	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -17603,7 +17603,7 @@
 +887-7a	BO013	887	_	_	da	da	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +887-7b	BO013	887	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +887-8	BO013	887	8	cucina	cucina	cucina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+887-9	BO013	887	9	co	co	co	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
++887-9	BO013	887	9	co(n)	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +887-10	BO013	887	10	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +887-11	BO013	887	11	minestra	minestra	minestra	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +887-12	BO013	887	12	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -18121,7 +18121,7 @@
 +911-13	BO013	911	13	istituto	istituto	istituto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +911-14	BO013	911	14	tecnico?	tecnico	tecnico	ADJ	_	_	_	linguistic	_	_	Intonation=Rising	_	_	_	_	_
  911-15	BO013	911	15	((legge))	((legge))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=3783.201	_	_	_	_
--912-0	BO013	912	0	si	si	_	_	_	_	_	linguistic	_	_	_	Begin=3783.713	_	_	_	_
+-912-0	BO013	912	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=3783.713	_	_	_	_
 -912-1	BO013	912	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -912-2	BO013	912	2	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -912-3	BO013	912	3	direttore	direttore	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -18133,7 +18133,7 @@
 -912-9	BO013	912	9	pozzo	pozzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -912-10	BO013	912	10	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -912-11	BO013	912	11	scienza	scienza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+912-0	BO013	912	0	si	si	sì	ADV	_	_	_	linguistic	_	_	_	Begin=3783.713	_	_	_	_
++912-0	BO013	912	0	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	Begin=3783.713	_	_	_	_
 +912-1	BO013	912	1	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +912-2	BO013	912	2	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +912-3	BO013	912	3	direttore	direttore	direttore	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -19454,7 +19454,7 @@
 -968-7	BO013	968	7	pure	pure	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -968-8	BO013	968	8	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +968-0	BO013	968	0	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	Begin=4017.474	_	_	_	_
-+968-1	BO013	968	1	giugiù	giugiù	Giuggiù	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++968-1	BO013	968	1	giugiù	giugiù	Giugiù	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +968-2	BO013	968	2	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +968-3	BO013	968	3	d'	d'	di	ADP	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +968-4	BO013	968	4	accordo	accordo	accordo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -19746,7 +19746,7 @@
 -981-7	BO013	981	7	ciddrizza	ciddrizza	_	_	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
 -981-8	BO013	981	8	so'?	so'	_	_	_	_	_	linguistic	_	Dialect=Yes	Intonation=Rising|Truncated=Yes	_	_	_	_	_
 +981-0	BO013	981	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=4065.737	_	_	_	_
-+981-1	BO013	981	1	po',	po'	po'	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++981-1	BO013	981	1	po',	po'	poco	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +981-2	BO013	981	2	pirchì	pirchì	_	SCONJ	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
 +981-3	BO013	981	3	tutti	tutti	tutto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +981-4	BO013	981	4	s'	s'	si	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -20524,7 +20524,7 @@
 -1016-2	BO013	1016	2	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1016-3	BO013	1016	3	taliandolo	taliandolo	_	_	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=guardare+lo	_	_	_	_	_	_
 -1016-4	BO013	1016	4	fisso	fisso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1016-5	BO013	1016	5	co	co	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1016-5	BO013	1016	5	co(n)	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1016-6	BO013	1016	6	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1016-7	BO013	1016	7	so'	so'	_	_	_	_	_	linguistic	_	Dialect=Yes	Truncated=Yes	_	_	_	_	_
 -1016-8	BO013	1016	8	occhi	occhi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -20536,7 +20536,7 @@
 +1016-3a	BO013	1016	_	_	taliando	_	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1016-3b	BO013	1016	_	_	lo	lo	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1016-4	BO013	1016	4	fisso	fisso	fisso	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1016-5	BO013	1016	5	co	co	co	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1016-5	BO013	1016	5	co(n)	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1016-6	BO013	1016	6	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1016-7	BO013	1016	7	so'	so'	_	ADJ	_	_	_	linguistic	_	Dialect=Yes	Truncated=Yes	_	_	_	_	_
 +1016-8	BO013	1016	8	occhi	occhi	occhio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -24865,7 +24865,7 @@
 +1189-6	BO013	1189	6	era	era	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1189-7	BO013	1189	7	eccitata	eccitata	eccitato	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1189-8	BO013	1189	8	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1189-9	BO013	1189	9	allegra	allegra	allegra	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1189-9	BO013	1189	9	allegra	allegra	allegro	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1189-10	BO013	1189	10	possiamo	possiamo	potere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1189-11	BO013	1189	11	andare	andare	andare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1189-12	BO013	1189	12	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -25079,7 +25079,7 @@
 -1199-1	BO013	1199	1	vestuta	vestuta	_	_	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
 -1199-2	BO013	1199	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1199-3	BO013	1199	3	nivuro	nivuro	_	_	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
-+1199-0	BO013	1199	0	tutta	tutta	tutta	DET	_	_	_	linguistic	_	_	_	Begin=5028.075	_	_	_	_
++1199-0	BO013	1199	0	tutta	tutta	tutto	DET	_	_	_	linguistic	_	_	_	Begin=5028.075	_	_	_	_
 +1199-1	BO013	1199	1	vestuta	vestuta	_	ADJ	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
 +1199-2	BO013	1199	2	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1199-3	BO013	1199	3	nivuro	nivuro	_	ADJ	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
@@ -26214,7 +26214,7 @@
 +1241-5	BO013	1241	5	passata	passata	passare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1241-6	BO013	1241	6	un'	un'	uno	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1241-7	BO013	1241	7	altra	altra	altro	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1241-8	BO013	1241	8	mezz'	mezz'	mezza	ADJ	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++1241-8	BO013	1241	8	mezz'	mezz'	mezzo	ADJ	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1241-9	BO013	1241	9	orata	orata	orata	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1241-10	BO013	1241	10	((legge))	((legge))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=5225.204	_	_	_	_
 -1242-0	BO013	1242	0	alla	alla	_	_	_	_	_	linguistic	_	_	_	Begin=5225.609	_	_	_	_
@@ -26286,7 +26286,7 @@
 +1244-6	BO013	1244	6	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1244-7	BO013	1244	7	curruta	curruta	_	NOUN	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
 +1244-8	BO013	1244	8	era	era	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1244-9	BO013	1244	9	russa	russa	russa	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1244-9	BO013	1244	9	russa	russa	russo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1244-10	BO013	1244	10	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1244-11	BO013	1244	11	faccia	faccia	faccia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1244-12	BO013	1244	12	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -26712,14 +26712,14 @@
 +1264-6	BO013	1264	6	pedi.	pedi	_	NOUN	_	_	_	linguistic	_	Dialect=Yes	Intonation=Falling	_	_	_	_	_
 +1264-7	BO013	1264	7	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1264-8	BO013	1264	8	san	san	santo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1264-9	BO013	1264	9	calorio	calorio	Caloriu	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1264-9	BO013	1264	9	calorio	calorio	Calorio	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1264-10	BO013	1264	10	così	così	così	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1264-11	BO013	1264	11	può	può	potere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1264-12	BO013	1264	12	pareggiare	pareggiare	pareggiare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1264-13	BO013	1264	13	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1264-14	BO013	1264	14	conto	conto	conto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1264-15	BO013	1264	15	((legge))	((legge))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=5306.515	_	_	_	_
--1265-0	BO013	1265	0	dei~	dei~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=5306.939	_	_	_	_
+-1265-0	BO013	1265	0	dei	dei	_	_	_	_	_	linguistic	_	_	_	Begin=5306.939	_	_	_	_
 -1265-1	BO013	1265	1	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1265-2	BO013	1265	2	piedi	piedi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1265-3	BO013	1265	3	bucati	bucati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -26748,7 +26748,7 @@
 -1269-1	BO013	1269	1	indomani	indomani	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1269-2	BO013	1269	2	u	u	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1269-3	BO013	1269	3	papà,	papà	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+1265-0	BO013	1265	0	dei~	dei~	di+il	ADP+DET	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=5306.939	_	_	_	_
++1265-0	BO013	1265	0	dei	dei	di+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=5306.939	_	_	_	_
 +1265-0a	BO013	1265	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1265-0b	BO013	1265	_	_	i	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1265-1	BO013	1265	1	dei	dei	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -26781,7 +26781,7 @@
 +1268-2	BO013	1268	2	nivuro	nivuro	_	NOUN	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
 +1268-3	BO013	1268	3	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1268-4	BO013	1268	4	san	san	santo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1268-5	BO013	1268	5	calorio	calorio	Caloriu	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1268-5	BO013	1268	5	calorio	calorio	Calorio	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1268-6	BO013	1268	6	eh?	eh	eh	INTJ	_	_	_	linguistic	_	_	Intonation=Rising	End=5315.672	_	_	_	_
 +1269-0	BO013	1269	0	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=5317.135	_	_	_	_
 +1269-1	BO013	1269	1	indomani	indomani	indomani	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -26822,7 +26822,7 @@
 +1270-8	BO013	1270	8	appizzò	appizzò	_	VERB	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
 +1270-9	BO013	1270	9	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1270-10	BO013	1270	10	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1270-11	BO013	1270	11	puntine	puntine	puntino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1270-11	BO013	1270	11	puntine	puntine	puntina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1270-12	BO013	1270	12	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1270-13	BO013	1270	13	disegno,	disegno	disegno	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +1270-14	BO013	1270	14	supra	supra	_	ADP	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=sopra	_	_	_	_	_	_
@@ -27178,7 +27178,7 @@
 +1286-17	BO013	1286	17	venivano	venivano	venire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1286-18	BO013	1286	18	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1286-19	BO013	1286	19	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1286-20	BO013	1286	20	ritrea,	ritrea	Eritrea	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++1286-20	BO013	1286	20	ritrea,	ritrea	Ritrea	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +1286-21	BO013	1286	21	avivano	avivano	_	AUX	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=avere	_	_	_	_	_	_
 +1286-22	BO013	1286	22	occupato	occupato	occupare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1286-23	BO013	1286	23	adua.	adua	Adua	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
@@ -27402,7 +27402,7 @@
 -1296-2	BO013	1296	2	tanticchia	tanticchia	_	_	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
 -1296-3	BO013	1296	3	supra	supra	_	_	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=sopra	_	_	_	_	_	_
 -1296-4	BO013	1296	4	pensero	pensero	_	_	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
-+1296-0	BO013	1296	0	gorgeri::no,	gorgerino	Gorgerino	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=5432.604	6x2	_	_	_
++1296-0	BO013	1296	0	gorgeri::no,	gorgerino	Gorgerino	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=5432.604	6x2	_	_	_
 +1296-1	BO013	1296	1	restò	restò	restare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1296-2	BO013	1296	2	tanticchia	tanticchia	_	ADV	_	_	_	linguistic	_	Dialect=Yes	_	_	_	_	_	_
 +1296-3	BO013	1296	3	supra	supra	_	ADP	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=sopra	_	_	_	_	_	_
@@ -27500,7 +27500,7 @@
 +1301-5	BO013	1301	5	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1301-6	BO013	1301	6	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1301-7	BO013	1301	7	sua	sua	suo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1301-8	BO013	1301	8	massa	massa	ma	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1301-8	BO013	1301	8	massa	massa	massa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1301-9	BO013	1301	9	impotente,	impotente	impotente	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
  1301-10	BO013	1301	10	((legge))	((legge))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=5449.688	_	_	_	_
 -1302-0	BO013	1302	0	i	i	_	_	_	_	_	linguistic	_	_	_	Begin=5451.183	_	_	_	_
@@ -28343,7 +28343,7 @@
 +1350-6	BO013	1350	4	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1350-7	BO013	1350	5	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1350-8	BO013	1350	6	ho	ho	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1350-9	BO013	1350	7	nessun	nessun	nessun	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1350-9	BO013	1350	7	nessun	nessun	nessuno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1350-10	BO013	1350	8	problema	problema	problema	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1350-11	BO013	1350	9	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1350-12	BO013	1350	10	darvi	darvi	dare+vi	VERB+PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -28528,7 +28528,7 @@
 -1384-0	BO013	1384	0	quella	quella	_	_	_	_	_	linguistic	_	_	_	Begin=5717.328	_	_	_	_
 -1384-1	BO013	1384	1	settimana	settimana	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1384-2	BO013	1384	2	lì	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1384-3	BO013	1384	3	dal~	dal~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
+-1384-3	BO013	1384	3	dal	dal	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1384-4	BO013	1384	4	dal	dal	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1384-5	BO013	1384	5	nove	nove	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1384-6	BO013	1384	6	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -28710,7 +28710,7 @@
 +1384-0	BO013	1384	0	quella	quella	quello	DET	_	_	_	linguistic	_	_	_	Begin=5717.328	_	_	_	_
 +1384-1	BO013	1384	1	settimana	settimana	settimana	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1384-2	BO013	1384	2	lì	lì	lì	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1384-3	BO013	1384	3	dal~	dal~	da+il	ADP+DET	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
++1384-3	BO013	1384	3	dal	dal	da+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1384-3a	BO013	1384	_	_	da	da	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1384-3b	BO013	1384	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1384-4	BO013	1384	4	dal	dal	da+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_

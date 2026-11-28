@@ -411,9 +411,9 @@
 +39-9	BO145	39	9	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +39-10	BO145	39	10	s'	s'	si	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +39-11	BO145	39	11	intreccia	intreccia	intrecciare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+39-12	BO145	39	12	blblbl	blblbl	blblbl	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
++39-12	BO145	39	12	blblbl	blblbl	blblbl	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +39-13	BO145	39	13	cos[ì]	così	così	ADV	_	_	_	linguistic	_	_	_	End=68.765	_	_	_	3-4(12)
-+40-0	BO139	40	0	[bl]blbl	blblbl	blblbl	X	_	_	_	linguistic	_	_	_	Begin=68.605|End=69.105	_	_	_	0-2(12)
++40-0	BO139	40	0	[bl]blbl	blblbl	blblbl	INTJ	_	_	_	linguistic	_	_	_	Begin=68.605|End=69.105	_	_	_	0-2(12)
 +41-0	BO145	41	0	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=69.29|End=69.73	_	_	_	_
 +42-0	BO145	42	0	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=70.385	_	Fast=0-4(0)	_	_
  42-1	BO145	42	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -891,7 +891,7 @@
 +77-0	BO139	77	0	è	è	essere	AUX	_	_	_	linguistic	_	_	_	Begin=149.26	_	_	_	_
 +77-1	BO139	77	1	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +77-2	BO139	77	2	vita	vita	vita	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+77-3	BO139	77	3	fa	fa	fare	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
++77-3	BO139	77	3	fa	fa	fa	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +77-4	BO139	77	4	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +77-5	BO139	77	5	nel	nel	in+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +77-5a	BO139	77	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -903,7 +903,7 @@
 +77-10	BO139	77	10	s~	s~	essere	VERB	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +77-11	BO139	77	11	già	già	già	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +77-12	BO139	77	12	state	state	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+77-13	BO139	77	13	settantasei	settantasei	sessantasei	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
++77-13	BO139	77	13	settantasei	settantasei	settantasei	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +77-14	BO139	77	14	[hit]	hit	hit	NOUN	_	_	_	linguistic	_	_	_	End=152.75	_	_	_	0-3(18)
 +78-0	BO145	78	0	[mh]	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=152.365	_	_	_	0-2(18)
 +78-1	BO145	78	1	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1566,9 +1566,9 @@
 +145-10	BO145	145	10	versace	versace	Versace	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
  145-11	BO145	145	11	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=294.751	_	_	_	_
  146-0	BO139	146	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=292.341|End=293.201	_	_	_	_
--147-0	BO139	147	0	[vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=295.296	_	_	_	0-2(33)
--147-1	BO145	147	1	>cioè<]	cioè	_	_	_	_	_	linguistic	_	_	_	End=295.996	_	_	_	_
--148-0	BO145	148	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=295.296|End=295.996	_	_	_	0-5(33)
+-147-0	BO139	147	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=295.296|End=295.996	_	_	_	0-2(33)
+-148-0	BO145	148	0	[vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=295.296	_	_	_	0-5(33)
+-148-1	BO145	148	1	>cioè<]	cioè	_	_	_	_	_	linguistic	_	_	_	End=295.996	_	Fast=0-4(0)	_	0-4(33)
 -149-0	BO145	149	0	no?	no	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=296.331	_	_	_	_
 -149-1	BO145	149	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -149-2	BO145	149	2	dice	dice	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1589,9 +1589,9 @@
 -152-2	BO145	152	2	aha	aha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -152-3	BO145	152	3	antonella	antonella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -152-4	BO145	152	4	versace	versace	_	_	_	_	_	linguistic	_	_	_	End=302.101	_	_	_	_
-+147-0	BO139	147	0	[vabbè	vabbè	vabbè	INTJ	_	_	_	linguistic	_	_	_	Begin=295.296	_	_	_	0-2(33)
-+147-1	BO145	147	1	>cioè<]	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	End=295.996	_	_	_	_
-+148-0	BO145	148	0	[mh]	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=295.296|End=295.996	_	_	_	0-5(33)
++147-0	BO139	147	0	[mh]	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=295.296|End=295.996	_	_	_	0-2(33)
++148-0	BO145	148	0	[vabbè	vabbè	vabbè	INTJ	_	_	_	linguistic	_	_	_	Begin=295.296	_	_	_	0-5(33)
++148-1	BO145	148	1	>cioè<]	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	End=295.996	_	Fast=0-4(0)	_	0-4(33)
 +149-0	BO145	149	0	no?	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Rising	Begin=296.331	_	_	_	_
 +149-1	BO145	149	1	si	si	si	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +149-2	BO145	149	2	dice	dice	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1974,7 +1974,8 @@
 -196-7	BO145	196	8	e:h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 -196-8	BO145	196	9	radical	radical	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -196-9	BO145	196	10	chic	chic	_	_	_	_	_	linguistic	_	_	_	End=414.246	_	_	_	_
--197-0	BO139	197	0	((ride))	((ride))	_	_	_	_	_	linguistic	_	_	_	Begin=414.506|End=415.006	_	_	_	_
+-197-0	BO139	197	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=414.506	_	_	_	_
+-197-1	BO139	197	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=415.006	_	_	_	_
 +174-4	BO145	174	4	rielaborazione	rielaborazione	rielaborazione	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +174-5	BO145	174	5	no	no	no	ADV	_	_	_	linguistic	_	_	_	End=363.161	_	_	_	_
 +175-0	BO145	175	0	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	Begin=363.226	_	Fast=0-4(0)	_	_
@@ -2142,16 +2143,15 @@
 +196-7	BO145	196	8	e:h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 +196-8	BO145	196	9	radical	radical	radical	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +196-9	BO145	196	10	chic	chic	chic	NOUN	_	_	_	linguistic	_	_	_	End=414.246	_	_	_	_
-+197-0	BO139	197	0	((ride))	((ride))	NVB	NVB	_	_	_	linguistic	_	_	_	Begin=414.506|End=415.006	_	_	_	_
- 198-0	BO145	198	0	mh	mh	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=414.506	_	_	_	_
--198-1	BO139	198	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=415.006	_	_	_	_
++197-0	BO139	197	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=414.506	_	_	_	_
++197-1	BO139	197	1	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=415.006	_	_	_	_
+ 198-0	BO145	198	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=414.506|End=415.006	_	_	_	_
 -199-0	BO145	199	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=415.101	_	Fast=0-4(0)	_	_
 -199-1	BO145	199	1	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -199-2	BO145	199	2	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -199-3	BO145	199	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -199-4	BO145	199	4	uscita	uscita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -199-5	BO145	199	5	questa:	questa	_	_	_	_	_	linguistic	_	_	_	End=417.021	5x1	_	_	_
-+198-1	BO139	198	1	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=415.006	_	_	_	_
 +199-0	BO145	199	0	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	Begin=415.101	_	Fast=0-4(0)	_	_
 +199-1	BO145	199	1	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +199-2	BO145	199	2	quando	quando	quando	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2459,7 +2459,7 @@
 +228-16	BO139	228	16	[moda]	moda	moda	NOUN	_	_	_	linguistic	_	_	_	End=469.305	_	_	_	0-4(54)
 +229-0	BO145	229	0	[s:]ì	sì	sì	ADV	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=468.93	0x1	_	_	0-1(54)
 +229-1	BO145	229	1	[mh]	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=469.81	_	_	_	0-2(55)
-+230-0	BO139	230	0	[non	non	non	INTJ	_	_	_	linguistic	_	_	_	Begin=469.545	_	_	_	0-3(55)
++230-0	BO139	230	0	[non	non	non	ADV	_	_	_	linguistic	_	_	_	Begin=469.545	_	_	_	0-3(55)
 +230-1	BO139	230	1	so	so	sapere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(55)
 +230-2	BO139	230	2	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(55)
 +230-3	BO139	230	3	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(55)
@@ -3905,7 +3905,7 @@
 +352-6	BO145	352	6	fatta	fatta	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +352-7	BO145	352	7	veni(re)	venire	venire	VERB	_	_	_	linguistic	_	_	_	_	_	_	4-6(0)	_
 +352-8	BO145	352	8	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+352-9	BO145	352	9	mente	mente	menta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++352-9	BO145	352	9	mente	mente	mente	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +352-10	BO145	352	10	te	te	te	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +352-11	BO145	352	11	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	End=708.726	_	_	_	_
 +353-0	BO145	353	0	>nel	nel	in+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=708.783	_	Fast=0-3(0)	_	_
@@ -4073,7 +4073,7 @@
 +369-1	BO145	369	1	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(97)
 +369-2	BO145	369	2	io]	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(97)
 +369-3	BO145	369	3	avevo	avevo	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+369-4	BO145	369	4	già:	già	già	VERB	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
++369-4	BO145	369	4	già:	già	già	ADV	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 +369-10	BO145	369	5	pensato	pensato	pensare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +369-5	BO145	369	6	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +369-6	BO145	369	7	tutto	tutto	tutto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5342,7 +5342,7 @@
 +462-8	BO145	462	8	periodi	periodi	periodo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +462-9	BO145	462	9	de:~	de~	di	ADP	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +462-10	BO145	462	10	delle	delle	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+462-10a	BO145	462	_	_	de	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
++462-10a	BO145	462	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +462-10b	BO145	462	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +462-11	BO145	462	11	guerre	guerre	guerra	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +462-12	BO145	462	12	oppure	oppure	oppure	CCONJ	_	_	_	linguistic	_	_	_	End=956.12	_	_	_	_
@@ -5420,7 +5420,7 @@
 +479-7	BO145	479	7	delle	delle	di+il	ADP+DET	_	_	_	linguistic	_	_	_	End=982.81	_	_	_	_
 +479-7a	BO145	479	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +479-7b	BO145	479	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+480-0	BO145	480	0	mura	mura	mura	NOUN	_	_	_	linguistic	_	_	_	Begin=983.54	_	_	_	_
++480-0	BO145	480	0	mura	mura	muro	NOUN	_	_	_	linguistic	_	_	_	Begin=983.54	_	_	_	_
 +480-1	BO145	480	1	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +480-2	BO145	480	2	alcune	alcune	alcuno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +480-3	BO145	480	3	case	case	casa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6806,8 +6806,8 @@
 -631-0	BO139	631	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1250.77	_	_	_	_
 -631-1	BO139	631	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=1251.24	_	_	_	_
 -632-0	BO145	632	0	fare	fare	_	_	_	_	_	linguistic	_	_	_	Begin=1251.61	_	_	_	_
--632-1	BO145	632	1	coming	coming	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--632-2	BO145	632	2	out	out	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-632-1	BO145	632	1	coming	coming	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
+-632-2	BO145	632	2	out	out	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 -632-3	BO145	632	3	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -632-4	BO145	632	4	(dire)	dire	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	_
 -632-5	BO145	632	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6905,8 +6905,8 @@
 +631-0	BO139	631	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=1250.77	_	_	_	_
 +631-1	BO139	631	1	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=1251.24	_	_	_	_
 +632-0	BO145	632	0	fare	fare	fare	VERB	_	_	_	linguistic	_	_	_	Begin=1251.61	_	_	_	_
-+632-1	BO145	632	1	coming	coming	coming	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+632-2	BO145	632	2	out	out	out	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
++632-1	BO145	632	1	coming	coming	coming	NOUN	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++632-2	BO145	632	2	out	out	out	ADV	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 +632-3	BO145	632	3	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +632-4	BO145	632	4	(dire)	dire	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	_
 +632-5	BO145	632	5	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7295,7 +7295,9 @@
 -683-3	BO139	683	3	chiamo	chiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -683-4	BO139	683	4	socs	socs	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -683-5	BO139	683	5	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	End=1363.65	_	_	_	_
--684-0	BO139	684	0	((ride))	((ride))	_	_	_	_	_	linguistic	_	_	_	Begin=1363.82|End=1365.33	_	_	_	_
+-684-0	BO139	684	0	stream	stream	_	_	_	_	_	linguistic	_	_	_	Begin=1363.82	_	_	_	_
+-684-1	BO139	684	1	of	of	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-684-2	BO139	684	2	consciousnes:::	consciousnes	_	_	_	_	_	linguistic	_	_	_	End=1365.33	11x3	_	_	_
 +669-10	BO145	669	10	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +669-11	BO145	669	11	sempre	sempre	sempre	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +669-12	BO145	669	12	normale	normale	normale	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7386,10 +7388,10 @@
 +683-3	BO139	683	3	chiamo	chiamo	chiamare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +683-4	BO139	683	4	socs	socs	Sacks	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +683-5	BO139	683	5	comunque	comunque	comunque	X	_	_	_	linguistic	_	_	_	End=1363.65	_	_	_	_
-+684-0	BO139	684	0	((ride))	((ride))	NVB	NVB	_	_	_	linguistic	_	_	_	Begin=1363.82|End=1365.33	_	_	_	_
- 685-0	BO145	685	0	stream	stream	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1363.82	_	_	_	_
--685-1	BO139	685	1	of	of	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--685-2	BO139	685	2	consciousnes:::	consciousnes	_	_	_	_	_	linguistic	_	_	_	End=1364.33	_	_	_	_
++684-0	BO139	684	0	stream	stream	stream	NOUN	_	_	_	linguistic	_	_	_	Begin=1363.82	_	_	_	_
++684-1	BO139	684	1	of	of	of	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
++684-2	BO139	684	2	consciousnes:::	consciousnes	consciousness	NOUN	_	_	_	linguistic	_	_	_	End=1365.33	11x3	_	_	_
+ 685-0	BO145	685	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1363.82|End=1364.33	_	_	_	_
 -686-0	BO145	686	0	oh	oh	_	_	_	_	_	linguistic	_	_	_	Begin=1365.64	_	_	_	_
 -686-1	BO145	686	1	scusa	scusa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -686-2	BO145	686	2	eh	eh	_	_	_	_	_	linguistic	_	_	_	End=1366.82	_	_	_	_
@@ -7404,8 +7406,6 @@
 -687-8	BO139	687	8	sacco	sacco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -687-9	BO139	687	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -687-10	BO139	687	10	materiale	materiale	_	_	_	_	_	linguistic	_	_	_	End=1369.7	_	_	_	_
-+685-1	BO139	685	1	of	of	of	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+685-2	BO139	685	2	consciousnes:::	consciousnes	consciousness	NOUN	_	_	_	linguistic	_	_	_	End=1364.33	_	_	_	_
 +686-0	BO145	686	0	oh	oh	oh	INTJ	_	_	_	linguistic	_	_	_	Begin=1365.64	_	_	_	_
 +686-1	BO145	686	1	scusa	scusa	scusare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +686-2	BO145	686	2	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	End=1366.82	_	_	_	_
@@ -7667,7 +7667,7 @@
 +700-4	BO139	700	4	esprimere	esprimere	esprimere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +700-5	BO139	700	5	q~	q~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +700-6	BO139	700	6	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-+700-7	BO139	700	7	qual	qual	quale	SCONJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
++700-7	BO139	700	7	qual	qual	qual	SCONJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
 +700-8	BO139	700	8	a	a	a	X	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
 +700-9	BO139	700	9	l	l	l	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +700-10	BO139	700	10	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8420,7 +8420,7 @@
 +751-2	BO139	751	2	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +751-3	BO139	751	3	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	End=1518.215	_	Fast=0-4(0)	_	_
 +752-0	BO139	752	0	a	a	a	ADP	_	_	_	linguistic	_	_	_	Begin=1518.665	_	_	_	_
-+752-1	BO139	752	1	volte	volte	volte	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++752-1	BO139	752	1	volte	volte	volta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +752-2	BO139	752	2	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +752-3	BO139	752	3	chiedo	chiedo	chiedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +752-4	BO139	752	4	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
