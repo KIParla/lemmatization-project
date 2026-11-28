@@ -22,7 +22,6 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 1.5 | Casi segnati «controllare» | 8 | 8 |
 | 1.6 | Nomi, aggettivi e altre parole con lemma o UPOS sbagliato | 4 | 4 |
 | 3.8 | Altro | 1 | 1 |
-| 4.5 | → ADV, ADJ o PRON | 13 | 13 |
 | 4.7 | Casi con condizioni o alternative | 14 | 14 |
 | 5.1 | Punteggiatura da togliere | 13 | 13 |
 | 6.1 | Forme di «essere» | 15 | 15 |
@@ -97,25 +96,6 @@ Da guardare uno per uno.
 | KPN014 524-1                        | 1   | `abba`     | `abbastanza` | VERB | controllare lemma e UPOS |            | eh [[abba]]                                                               |
 
 ## 4. UPOS probabilmente sbagliato
-
-### 4.5 → ADV, ADJ o PRON (13 righe)
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| KPN014 628-5 | 1 | `appunto` | `appuntare` | VERB | ADV |  | eh no quello grosso (.) [[appunto]] ti stavo dicendo che era mio |
-| PBC007 546-3 | 1 | `appunto` | `appunto` | ADJ | ADV |  | era un paese [[appunto]] di Romagna meldola forlì |
-| BOA3004 727-1 | 1 | `bello` | `bello` | PRON | ADJ |  | che [[bello]] non dover più partire per pisa |
-| BOA3021 962-7 | 1 | `comunque` | `comunque` | DET | ADV |  | se arrivi in serie ci guarda che [[comunque]] tipo gli anni che fai se rimani |
-| BOA3017 1060-0, 1148-1 | 2 | `cos'` | `cosa` | ADV | PRON |  | [[cos']] è che ha detto scusa |
-| BOD2009 163-14 | 1 | `magari` | `magari` | ADJ | ADV |  | la prima vol~ cioè le altre volte [[magari]] dormivo via però |
-| BOA3004 1446-3 | 1 | `non` | `non` | NOUN | ADV |  | non vede altro [[non]] è che xx |
-| BOA3018 230-0 | 1 | `non` | `non` | INTJ | ADV |  | [[non]] so se ci fosse prima non sono |
-| TOD1016 986-0 | 1 | `perché` | `perché` | ADJ | SCONJ o ADV |  | [[perché]] in realtà |
-| BOD1011 679-3 | 1 | `più` | `più` | ADP | ADV |  | chi può produrre [[più]] informazioni più più dati |
-| BOD1003 938-0 | 1 | `primo` | `primo` | ADP | ADJ o ADV |  | [[primo]] perché non muore nessuno (.) secondo perché |
-| BOA3004 1719-2 | 1 | `tu` | `tu` | ADP | PRON |  | è vero [[tu]] il kebab spesso lo lasci |
 
 ### 4.7 Casi con condizioni o alternative (14 righe)
 
