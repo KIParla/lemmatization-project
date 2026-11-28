@@ -1,4 +1,5 @@
 allora	allora	ADV
+i~	x	X
 iniziamo	iniziare	VERB
 alo~	x	X
 in	in	ADP
@@ -16,7 +17,7 @@ vissuto	vivere	VERB
 qua	qua	ADV
 no	no	ADV
 no	no	ADV
-okay	okay	INTJ
+okay	ok	INTJ
 prima	prima	ADV
 dove	dove	ADV
 abitavate	abitare	VERB
@@ -46,13 +47,13 @@ questa	questo	PRON
 la	il	DET
 dozza	Dozza	PROPN
 eh	eh	INTJ
-però	però	CCONJ
+però	però	ADV
 è	essere	AUX
 quartiere	quartiere	NOUN
 corticella	Corticella	PROPN
 no	no	ADV
 ah	ah	INTJ
-okay	okay	INTJ
+okay	ok	INTJ
 e	e	CCONJ
 (.)	PAUSE	NVB
 le	il	DET
@@ -73,10 +74,10 @@ quartieri	quartiere	NOUN
 altri	altro	ADJ
 quartieri	quartiere	NOUN
 ah	ah	INTJ
-okay	okay	INTJ
+okay	ok	INTJ
 e	e	CCONJ
 i	il	DET
-vostri	vostro	DET
+vostri	vostro	ADJ
 amici	amico	NOUN
 vivono	vivere	VERB
 ancora	ancora	ADV
@@ -146,7 +147,7 @@ e	e	CCONJ
 come	come	ADV
 migliorereste	migliorare	VERB
 la	il	DET
-vostra	vostro	DET
+vostra	vostro	ADJ
 zona	zona	NOUN
 ((ride))	NVB	NVB
 ah	ah	INTJ
@@ -208,7 +209,7 @@ eh	eh	INTJ
 no	no	ADV
 è	essere	AUX
 poco	poco	ADV
-servita	servire	ADJ
+servita	servito	ADJ
 ah	ah	INTJ
 anche	anche	ADV
 tipo	tipo	NOUN
@@ -240,10 +241,12 @@ in	in	ADP
 il	il	DET
 visto	vedere	VERB
 che	che	SCONJ
-comunque	comunque	CCONJ
-quindi	quindi	CCONJ
+comunque	comunque	ADV
+quindi	quindi	ADV
 devi	dovere	AUX
-spostarti	spostare	VERB
+spostarti	spostare+ti	VERB+PRON
+spostar	spostare	VERB
+ti	ti	PRON
 spesso	spesso	ADV
 per	per	ADP
 cercare	cercare	VERB
@@ -282,7 +285,7 @@ ma	ma	CCONJ
 necessita	necessitare	VERB
 l'	il	DET
 automobile	automobile	NOUN
-comunque	comunque	CCONJ
+comunque	comunque	ADV
 ah	ah	INTJ
 o	o	CCONJ
 la	il	DET
@@ -303,7 +306,7 @@ auto	auto	NOUN
 autobus	autobus	NOUN
 e	e	CCONJ
 qua	qua	ADV
-però	però	CCONJ
+però	però	ADV
 ne	ne	PRON
 passano	passare	VERB
 pochi	poco	DET
@@ -313,7 +316,7 @@ la	il	DET
 linea	linea	NOUN
 azzurra	azzurro	ADJ
 e	e	CCONJ
-quindi	quindi	CCONJ
+quindi	quindi	ADV
 (.)	PAUSE	NVB
 mh	mh	INTJ
 la	il	DET
@@ -330,7 +333,7 @@ fermata	fermata	NOUN
 è	essere	AUX
 vicina	vicino	ADJ
 (.)	PAUSE	NVB
-però	però	CCONJ
+però	però	ADV
 ci	ci	PRON
 sono	essere	VERB
 gli	il	DET
@@ -348,8 +351,8 @@ un'	uno	DET
 altra	altro	ADJ
 ora	ora	NOUN
 ah	ah	INTJ
-okay	okay	INTJ
-quindi	quindi	CCONJ
+okay	ok	INTJ
+quindi	quindi	ADV
 la	il	DET
 mobilità	mobilità	NOUN
 è	essere	AUX
@@ -447,7 +450,7 @@ che	che	DET
 cosa	cosa	NOUN
 intendi	intendere	VERB
 per	per	ADP
-cambiata	cambiare	ADJ
+cambiata	cambiato	ADJ
 cioè	cioè	CCONJ
 cambiata	cambiare	VERB
 che	che	SCONJ
@@ -455,7 +458,7 @@ era	essere	AUX
 più	più	ADV
 vivibile	vivibile	ADJ
 prima	prima	ADV
-quindi	quindi	CCONJ
+quindi	quindi	ADV
 per	per	ADP
 te	te	PRON
 è	essere	AUX
@@ -572,7 +575,6 @@ ah	ah	INTJ
 c'	ci	PRON
 entra	entrare	VERB
 (.)	PAUSE	NVB
-(.)	PAUSE	NVB
 c'	ci	PRON
 entra	entrare	VERB
 no	no	ADV
@@ -593,12 +595,12 @@ paura	paura	NOUN
 ah	ah	INTJ
 io	io	PRON
 tutta	tutto	DET
-sta	questa	DET
+sta	questo	DET
 paura	paura	NOUN
 non	non	ADV
 mh	mh	INTJ
 e	e	CCONJ
-quindi	quindi	CCONJ
+quindi	quindi	ADV
 tu	tu	PRON
 non	non	ADV
 lo	lo	PRON
@@ -627,7 +629,7 @@ più	più	ADV
 traffico	traffico	NOUN
 si	si	PRON
 nota	notare	VERB
-però	però	CCONJ
+però	però	ADV
 cioè	cioè	CCONJ
 mh	mh	INTJ
 la	il	DET
@@ -782,7 +784,7 @@ la	il	DET
 uh	uh	INTJ
 vuole	volere	AUX
 qualcosa	qualcosa	PRON
-signora	signore	NOUN
+signora	signora	NOUN
 ne	ne	PRON
 vuole	volere	VERB
 ma	ma	CCONJ
@@ -935,7 +937,7 @@ mh	mh	INTJ
 di	di	ADP
 persone	persona	NOUN
 che	che	PRON
-se	se	PRON
+se	si	PRON
 le	le	PRON
 danno	dare	VERB
 in	in	ADP
@@ -992,7 +994,7 @@ fa	fare	VERB
 i	il	DET
 fatti	fatto	NOUN
 loro	loro	PRON
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 tutti	tutto	DET
 sti	questo	DET
 spacciatori	spacciatore	NOUN
@@ -1001,7 +1003,7 @@ li	li	PRON
 noto	notare	VERB
 cioè	cioè	CCONJ
 non	non	ADV
-quindi	quindi	CCONJ
+quindi	quindi	ADV
 per	per	ADP
 te	te	PRON
 non	non	ADV
@@ -1043,7 +1045,7 @@ sì	sì	ADV
 sì	sì	ADV
 sì	sì	ADV
 sì	sì	ADV
-quindi	quindi	CCONJ
+quindi	quindi	ADV
 ecco	ecco	ADV
 nonostante	nonostante	ADP
 queste	questo	DET
@@ -1196,7 +1198,7 @@ abitato	abitare	VERB
 da	da	ADP
 altre	altro	DET
 parti	parte	NOUN
-quindi	quindi	CCONJ
+quindi	quindi	ADV
 mh	mh	INTJ
 vabbè	vabbè	INTJ
 tu	tu	PRON
@@ -1221,7 +1223,7 @@ e	e	CCONJ
 rispetto	rispetto	ADP
 (.)	PAUSE	NVB
 cioè	cioè	CCONJ
-quindi	quindi	CCONJ
+quindi	quindi	ADV
 prima	prima	ADV
 a	a	ADP
 pianoro	Pianoro	PROPN
@@ -1251,7 +1253,7 @@ so	sapere	VERB
 quarantacinque	quarantacinque	NUM
 cinquantamila	cinquantamila	NUM
 abitanti	abitante	NOUN
-però	però	CCONJ
+però	però	ADV
 beh	beh	INTJ
 sempre	sempre	ADV
 più	più	ADV
@@ -1318,7 +1320,7 @@ so	sapere	VERB
 non	non	ADV
 lo	lo	PRON
 so	sapere	VERB
-sai	sai	ADV
+sai	sapere	VERB
 i	il	DET
 giovani	giovane	NOUN
 io	io	PRON
@@ -1418,7 +1420,7 @@ dell'	di+il	ADP+DET
 di	di	ADP
 l'	il	DET
 anno	anno	NOUN
-te	te	PRON
+te	ti	PRON
 lo	lo	PRON
 facevi	fare	VERB
 in	in	ADP
@@ -1534,7 +1536,7 @@ in	in	ADP
 via	via	NOUN
 sant'	santo	ADJ
 isaia	Isaia	PROPN
-te	te	PRON
+te	ti	PRON
 lo	lo	PRON
 ricordi	ricordare	VERB
 no	no	ADV
@@ -1544,7 +1546,7 @@ macchina	macchina	NOUN
 che	che	PRON
 bruciava	bruciare	VERB
 non	non	ADV
-me	me	PRON
+me	mi	PRON
 la	la	PRON
 ricordo	ricordare	VERB
 ah	ah	INTJ
@@ -1777,7 +1779,7 @@ zone	zona	NOUN
 via	via	NOUN
 rizzoli	Rizzoli	PROPN
 ah	ah	INTJ
-okay	okay	INTJ
+okay	ok	INTJ
 nei	in+il	ADP+DET
 in	in	ADP
 i	il	DET
@@ -1893,7 +1895,7 @@ invece	invece	ADV
 (.)	PAUSE	NVB
 vi	vi	PRON
 ricordate	ricordare	VERB
-qual	quale	PRON
+qual	qual	PRON
 è	essere	AUX
 stata	essere	AUX
 la	il	DET
@@ -1915,7 +1917,7 @@ io	io	PRON
 sì	sì	ADV
 (.)	PAUSE	NVB
 con	con	ADP
-mio	mio	DET
+mio	mio	ADJ
 padre	padre	NOUN
 mh	mh	INTJ
 bambino	bambino	NOUN
@@ -1925,7 +1927,7 @@ da	da	ADP
 piccolo	piccolo	ADJ
 con	con	ADP
 i	il	DET
-miei	mio	DET
+miei	mio	ADJ
 genitori	genitore	NOUN
 era	essere	AUX
 la	il	DET
@@ -1951,7 +1953,7 @@ fatto	fare	VERB
 fare	fare	VERB
 a	a	ADP
 piedi	piede	NOUN
-mio	mio	DET
+mio	mio	ADJ
 padre	padre	NOUN
 ah	ah	INTJ
 però	però	ADV
@@ -1978,7 +1980,7 @@ bambino	bambino	NOUN
 coi	con+il	ADP+DET
 con	con	ADP
 i	il	DET
-miei	mio	DET
+miei	mio	ADJ
 genitori	genitore	NOUN
 cioè	cioè	CCONJ
 mhmh	mhmh	INTJ
@@ -2073,7 +2075,7 @@ quello	quello	PRON
 ma	ma	CCONJ
 questa	questo	DET
 funivia	funivia	NOUN
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 da	da	ADP
 mh	mh	INTJ
 da	da	ADP
@@ -2097,7 +2099,7 @@ dopo	dopo	ADV
 lo	il	DET
 stadio	stadio	NOUN
 no	no	ADV
-okay	okay	INTJ
+okay	ok	INTJ
 cioè	cioè	CCONJ
 proprio	proprio	ADV
 c'	ci	PRON
@@ -2204,7 +2206,7 @@ don	don	NOUN
 stefano	Stefano	PROPN
 io	io	PRON
 il	il	DET
-mio	mio	DET
+mio	mio	ADJ
 parroco	parroco	NOUN
 no	no	ADV
 io	io	PRON
@@ -2386,8 +2388,8 @@ che	che	SCONJ
 sto	stare	AUX
 sto	stare	AUX
 ridendo	ridere	VERB
-quindi	quindi	CCONJ
-quindi	quindi	CCONJ
+quindi	quindi	ADV
+quindi	quindi	ADV
 (.)	PAUSE	NVB
 cioè	cioè	CCONJ
 soprattutto	soprattutto	ADV
@@ -2497,7 +2499,7 @@ l'	il	DET
 osteria	osteria	NOUN
 lì	lì	ADV
 mhmh	mhmh	INTJ
-però	però	CCONJ
+però	però	ADV
 c'	ci	PRON
 era	essere	VERB
 un	uno	DET
@@ -2544,7 +2546,7 @@ il	il	DET
 piazzale	piazzale	NOUN
 praticamente	praticamente	ADV
 ah	ah	INTJ
-okay	okay	INTJ
+okay	ok	INTJ
 x	x	X
 non	non	ADV
 so	sapere	VERB
@@ -2823,9 +2825,9 @@ dicono	dire	VERB
 dopo	dopo	ADV
 quando	quando	SCONJ
 usciamo	uscire	VERB
-te	te	PRON
+te	ti	PRON
 lo	lo	PRON
-te	te	PRON
+te	ti	PRON
 lo	lo	PRON
 faccio	fare	VERB
 notare	notare	VERB
@@ -2889,7 +2891,7 @@ dietro	dietro	ADV
 insomma	insomma	ADV
 cioè	cioè	CCONJ
 ah	ah	INTJ
-quindi	quindi	CCONJ
+quindi	quindi	ADV
 (.)	PAUSE	NVB
 non	non	ADV
 troppo	troppo	ADV
@@ -3148,7 +3150,7 @@ pensandoci	pensare+ci	VERB+PRON
 pensando	pensare	VERB
 ci	ci	PRON
 a	a	ADP
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 a	a	ADP
 bologna	Bologna	PROPN
 (.)	PAUSE	NVB
@@ -3207,7 +3209,7 @@ li	li	PRON
 hanno	avere	VERB
 sì	sì	ADV
 beh	beh	INTJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 enr~	x	X
 siamo	essere	AUX
 andati	andare	VERB
@@ -3254,7 +3256,7 @@ portici	portico	NOUN
 ci	ci	PRON
 sono	essere	VERB
 (.)	PAUSE	NVB
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 non	non	ADV
 come	come	ADP
 qui	qui	ADV
@@ -3381,7 +3383,7 @@ per	per	ADP
 caso	caso	NOUN
 voi	voi	PRON
 sapete	sapere	VERB
-qual	quale	ADV
+qual	qual	ADV
 è	essere	AUX
 (.)	PAUSE	NVB
 l'	il	DET
@@ -3393,7 +3395,7 @@ portici	portico	NOUN
 qual	qual	ADV
 è	essere	AUX
 il	il	DET
-loro	loro	DET
+loro	loro	ADJ
 scopo	scopo	NOUN
 l'	il	DET
 origine	origine	NOUN
@@ -3499,7 +3501,6 @@ gente	gente	NOUN
 a	a	ADP
 piedi	piede	NOUN
 da	da	ADP
-da	da	ADP
 dal	da+il	ADP+DET
 da	da	ADP
 il	il	DET
@@ -3567,7 +3568,7 @@ sono	essere	AUX
 è	essere	AUX
 l'	il	DET
 unis~	x	X
-~versità	~versità	X
+~versità	x	X
 più	più	ADV
 più	più	ADV
 vecchia	vecchio	ADJ
@@ -3598,7 +3599,7 @@ nati	nascere	VERB
 con	con	ADP
 bologna	Bologna	PROPN
 sì	sì	ADV
-beh	beh	ADV
+beh	beh	INTJ
 è	essere	AUX
 nata	nascere	VERB
 che	che	SCONJ
@@ -3622,7 +3623,9 @@ di	di	ADP
 voi	voi	PRON
 così	così	ADV
 per	per	ADP
-conoscerci	conoscere	VERB
+conoscerci	conoscere+ci	VERB+PRON
+conoscer	conoscere	VERB
+ci	ci	PRON
 ((ride))	NVB	NVB
 che	che	DET
 lavoro	lavoro	NOUN
@@ -3674,7 +3677,7 @@ in	in	ADP
 cosa	cosa	PRON
 consiste	consistere	VERB
 il	il	DET
-vostro	vostro	DET
+vostro	vostro	ADJ
 lavoro	lavoro	NOUN
 p~	x	X
 ah	ah	INTJ
@@ -3740,7 +3743,7 @@ lì	lì	ADV
 invece	invece	ADV
 (.)	PAUSE	NVB
 il	il	DET
-tuo	tuo	DET
+tuo	tuo	ADJ
 lavoro	lavoro	NOUN
 gina	Gina	PROPN
 io	io	PRON
@@ -3782,7 +3785,7 @@ fare	fare	VERB
 questo	questo	DET
 lavoro	lavoro	NOUN
 se	se	SCONJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 se	se	SCONJ
 aveste	avere	VERB
 la	il	DET
@@ -3825,6 +3828,8 @@ giovani	giovane	NOUN
 ci	ci	PRON
 vuole	volere	VERB
 il	il	DET
+turn	turn	NOUN
+around	around	NOUN
 come	come	ADV
 lo	lo	PRON
 chiamano	chiamare	VERB
@@ -3835,7 +3840,7 @@ ma	ma	CCONJ
 (.)	PAUSE	NVB
 ma	ma	CCONJ
 il	il	DET
-mio	mio	DET
+mio	mio	ADJ
 lavoro	lavoro	NOUN
 dopo	dopo	ADP
 ci	ci	PRON
@@ -3876,7 +3881,7 @@ in	in	ADP
 il	il	DET
 fare	fare	VERB
 il	il	DET
-tuo	tuo	DET
+tuo	tuo	ADJ
 lavoro	lavoro	NOUN
 sì	sì	ADV
 si	si	PRON
@@ -3909,7 +3914,7 @@ l'	il	DET
 utenza	utenza	NOUN
 che	che	PRON
 entra	entrare	VERB
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 adesso	adesso	ADV
 entrano	entrare	VERB
 persone	persona	NOUN
@@ -4073,7 +4078,7 @@ patologie	patologia	NOUN
 in	in	ADP
 più	più	ADV
 mh	mh	INTJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 come	come	ADP
 dire	dire	VERB
 (.)	PAUSE	NVB
@@ -4137,7 +4142,7 @@ ma~	x	X
 ((ride))	NVB	NVB
 ((ride))	NVB	NVB
 non	non	ADV
-me	me	PRON
+me	mi	PRON
 li	li	PRON
 ricordo	ricordare	VERB
 più	più	ADV
@@ -4207,7 +4212,7 @@ per	per	ADP
 lavorare	lavorare	VERB
 oh	oh	INTJ
 dio	Dio	PROPN
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 non	non	ADV
 lo	lo	PRON
 so	sapere	VERB
@@ -4220,7 +4225,7 @@ non	non	ADV
 lo	lo	PRON
 so	sapere	VERB
 non	non	ADV
-te	te	PRON
+te	ti	PRON
 lo	lo	PRON
 so	sapere	VERB
 dire	dire	VERB
@@ -4339,7 +4344,7 @@ sicuro	sicuro	ADJ
 che	che	PRON
 giù	giù	ADV
 non	non	ADV
-ce	ce	PRON
+ce	ci	PRON
 l'	lo	PRON
 hanno	avere	VERB
 però	però	ADV
@@ -4383,7 +4388,7 @@ perché	perché	SCONJ
 c'	ci	PRON
 ha	avere	VERB
 il	il	DET
-mio	mio	DET
+mio	mio	ADJ
 contratto	contratto	NOUN
 nazionale	nazionale	ADJ
 ed	e	CCONJ
@@ -4489,7 +4494,7 @@ lavorare	lavorare	VERB
 ti	ti	PRON
 prendi	prendere	VERB
 i	il	DET
-tuoi	tuo	DET
+tuoi	tuo	ADJ
 (.)	PAUSE	NVB
 cinquecento	cinquecento	NUM
 euro	euro	NOUN
@@ -4509,7 +4514,7 @@ quello	quello	PRON
 che	che	PRON
 dicono	dire	VERB
 i	il	DET
-miei	mio	DET
+miei	mio	ADJ
 colleghi	collega	NOUN
 perché	perché	SCONJ
 allora	allora	ADV
@@ -4544,7 +4549,7 @@ c'	ci	PRON
 è	essere	VERB
 questa	questo	DET
 possibilità	possibilità	NOUN
-beh	beh	ADV
+beh	beh	INTJ
 vabbè	vabbè	INTJ
 però	però	ADV
 se	se	SCONJ
@@ -4617,7 +4622,7 @@ a	a	ADP
 l'	il	DET
 estero	estero	NOUN
 (.)	PAUSE	NVB
-perché	poiperché	SCONJ
+perché	perché	SCONJ
 gli	gli	PRON
 piace	piacere	VERB
 andare	andare	VERB
@@ -4643,11 +4648,10 @@ sono	essere	AUX
 più	più	ADV
 vicini	vicino	ADJ
 a	a	ADP
-a	a	ADP
 alla	a+il	ADP+DET
 a	a	ADP
 la	il	DET
-tua	tuo	DET
+tua	tuo	ADJ
 idea	idea	NOUN
 di	di	ADP
 di	di	ADP
@@ -4655,7 +4659,7 @@ lavoro	lavoro	NOUN
 e	e	CCONJ
 via	via	ADV
 discorrendo	discorrere	VERB
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 se	se	SCONJ
 mi	mi	PRON
 devo	dovere	AUX
@@ -4800,23 +4804,23 @@ sì	sì	ADV
 ma	ma	CCONJ
 non	non	ADV
 di	di	ADP
-tua	tuo	DET
+tua	tuo	ADJ
 sp~	x	X
 no	no	ADV
 non	non	ADV
 di	di	ADP
-tua	tuo	DET
+tua	tuo	ADJ
 volontà	volontà	NOUN
 no	no	ADV
 no	no	ADV
 no	no	ADV
 di	di	ADP
-mia	mio	DET
+mia	mio	ADJ
 volontà	volontà	NOUN
 no	no	ADV
 perché	perché	SCONJ
 eri	essere	AUX
-piccoli~	piccolina	ADJ
+piccoli~	piccolino	ADJ
 e	e	CCONJ
 in	in	ADP
 famiglia	famiglia	NOUN
@@ -4824,7 +4828,7 @@ no	no	ADV
 sì	sì	ADV
 perché	perché	SCONJ
 era	essere	AUX
-mio	mio	DET
+mio	mio	ADJ
 padre	padre	NOUN
 che	che	PRON
 è	essere	AUX
@@ -4832,7 +4836,7 @@ stato	essere	AUX
 trasferito	trasferire	VERB
 a	a	ADP
 bologna	Bologna	PROPN
-però	però	CCONJ
+però	però	ADV
 io	io	PRON
 (.)	PAUSE	NVB
 ho	avere	AUX
@@ -4865,7 +4869,7 @@ a	a	ADP
 trasferirmi	trasferire+mi	VERB+PRON
 trasferir	trasferire	VERB
 mi	mi	PRON
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 nel	in+il	ADP+DET
 in	in	ADP
 il	il	DET
@@ -4898,7 +4902,7 @@ mi	mi	PRON
 sarei	essere	AUX
 trasferito	trasferire	VERB
 (.)	PAUSE	NVB
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 invece	invece	ADV
 parlando	parlare	VERB
 un	uno	DET
@@ -4926,7 +4930,7 @@ libero	libero	ADJ
 voi	voi	PRON
 durante	durante	ADP
 mh	mh	INTJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 quando	quando	SCONJ
 non	non	ADV
 siete	essere	AUX
@@ -5047,12 +5051,12 @@ romagna	Romagna	PROPN
 perché	perché	SCONJ
 è	essere	AUX
 la	il	DET
-mia	mio	DET
+mia	mio	ADJ
 città	città	NOUN
 (.)	PAUSE	NVB
 è	essere	AUX
 la	il	DET
-nostra	nostro	DET
+nostra	nostro	ADJ
 regione	regione	NOUN
 guardo	guardare	VERB
 molto	molto	ADV
@@ -5112,7 +5116,7 @@ poi	poi	ADV
 vado	andare	VERB
 anche	anche	ADV
 da	da	ADP
-mia	mio	DET
+mia	mio	ADJ
 sorella	sorella	NOUN
 io	io	PRON
 eh	eh	INTJ
@@ -5150,7 +5154,7 @@ anziani	anziano	NOUN
 nelle	in+il	ADP+DET
 in	in	ADP
 le	il	DET
-orecchie	orecchia	NOUN
+orecchie	orecchio	NOUN
 tutte	tutto	DET
 le	il	DET
 mh	mh	INTJ
@@ -5188,7 +5192,7 @@ molto	molto	DET
 tempo	tempo	NOUN
 anche	anche	ADV
 a	a	ADP
-sua	suo	DET
+sua	suo	ADJ
 sorella	sorella	NOUN
 mh	mh	INTJ
 poi	poi	ADV
@@ -5248,7 +5252,7 @@ o	o	CCONJ
 ma	ma	CCONJ
 ehm	ehm	INTJ
 no	no	ADV
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 ci	ci	PRON
 son	essere	VERB
 dei	di+il	ADP+DET
@@ -5294,14 +5298,14 @@ no	no	ADV
 a	a	ADP
 me	me	PRON
 piace	piacere	VERB
-te	te	PRON
+te	ti	PRON
 l'	lo	PRON
 ho	avere	AUX
 detto	dire	VERB
 telenovela	telenovela	NOUN
 no	no	ADV
 no	no	ADV
-okay	okay	INTJ
+okay	ok	INTJ
 di	di	ADP
 sera	sera	NOUN
 no	no	ADV
@@ -5311,7 +5315,7 @@ ormai	ormai	ADV
 c'	ci	PRON
 ho	avere	VERB
 i	il	DET
-miei	mio	DET
+miei	mio	ADJ
 fissi	fisso	ADJ
 carta	carta	NOUN
 bianca	bianco	ADJ
@@ -5329,7 +5333,7 @@ perché	perché	SCONJ
 mi	mi	PRON
 interessa	interessare	VERB
 sa~	x	X
-te	te	PRON
+te	ti	PRON
 l'	lo	PRON
 ho	avere	AUX
 detto	dire	VERB
@@ -5368,7 +5372,7 @@ io	io	PRON
 c'	ci	PRON
 ho	avere	VERB
 i	il	DET
-miei	mio	DET
+miei	mio	ADJ
 martedì	martedì	NOUN
 ci	ci	PRON
 sei	essere	AUX
@@ -5468,7 +5472,7 @@ mi	mi	PRON
 ha	avere	VERB
 mai	mai	ADV
 mh	mh	INTJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 non	non	ADV
 mi	mi	PRON
 son	essere	AUX
@@ -5712,7 +5716,7 @@ tanti	tanto	DET
 (.)	PAUSE	NVB
 artisti	artista	NOUN
 (.)	PAUSE	NVB
-ce	ce	PRON
+ce	ci	PRON
 ne	ne	PRON
 sono	essere	AUX
 anche	anche	ADV
@@ -5799,16 +5803,16 @@ lo	lo	PRON
 conosco	conoscere	VERB
 è	essere	AUX
 un	uno	DET
-mio	mio	DET
+mio	mio	ADJ
 amico	amico	NOUN
 mhmh	mhmh	INTJ
 poi	poi	ADV
 altri	altro	PRON
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 michael	Michael	PROPN
 (.)	PAUSE	NVB
 brusha	Brusha	PROPN
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 tutta	tutto	DET
 la	il	DET
 balotta	balotta	NOUN
@@ -5867,7 +5871,7 @@ italiana	italiano	ADJ
 mh	mh	INTJ
 di	di	ADP
 mh	mh	INTJ
-qual	quale	PRON
+qual	qual	PRON
 mh	mh	INTJ
 cantautori	cantautore	NOUN
 pu~	x	X
@@ -5955,7 +5959,7 @@ piace	piacere	VERB
 i	il	DET
 vecchi	vecchio	NOUN
 mh	mh	INTJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 io	io	PRON
 devo	dovere	AUX
 capire	capire	VERB
@@ -5993,7 +5997,7 @@ canzoni	canzone	NOUN
 gina	Gina	PROPN
 eh	eh	INTJ
 ades~	x	X
-qual	quale	PRON
+qual	qual	PRON
 è	essere	AUX
 (.)	PAUSE	NVB
 lui	lui	PRON
@@ -6030,7 +6034,7 @@ ve~	x	X
 m'	mi	PRON
 innervosisce	innervosire	VERB
 eh	eh	INTJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 invece	invece	ADV
 a	a	ADP
 me	me	PRON
@@ -6055,7 +6059,7 @@ che	che	PRON
 canta	cantare	VERB
 orrore	orrore	NOUN
 mh	mh	INTJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 ma	ma	CCONJ
 non	non	ADV
 esi~	x	X
@@ -6155,13 +6159,13 @@ il	il	DET
 living	Living	PROPN
 e	e	CCONJ
 con	con	ADP
-mia	mio	DET
+mia	mio	ADJ
 cugina	cugina	NOUN
 carolina	Carolina	PROPN
 andavamo	andare	VERB
 a	a	ADP
 piacenza	Piacenza	PROPN
-tua	tuo	DET
+tua	tuo	ADJ
 madre	madre	NOUN
 pure	pure	ADV
 e	e	CCONJ
@@ -6253,7 +6257,7 @@ discoteche	discoteca	NOUN
 mh	mh	INTJ
 io	io	PRON
 che	che	SCONJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 anche	anche	ADV
 lì	lì	ADV
 che	che	SCONJ
@@ -6268,7 +6272,7 @@ non	non	ADV
 vado	andare	VERB
 in	in	ADP
 discoteca	discoteca	NOUN
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 che	che	SCONJ
 poi	poi	ADV
 a	a	ADP
@@ -6341,7 +6345,7 @@ mangiare	mangiare	VERB
 la	il	DET
 pizza	pizza	NOUN
 con	con	ADP
-mio	mio	DET
+mio	mio	ADJ
 cugino	cugino	NOUN
 andare	andare	VERB
 a	a	ADP
@@ -6356,7 +6360,7 @@ ihih	ihih	INTJ
 sì	sì	ADV
 con	con	ADP
 i	il	DET
-miei	mio	DET
+miei	mio	ADJ
 colleghi	collega	NOUN
 mh	mh	INTJ
 ma	ma	CCONJ

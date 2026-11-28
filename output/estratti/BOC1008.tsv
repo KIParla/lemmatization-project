@@ -41,7 +41,7 @@ alla	a+il	ADP+DET
 a	a	ADP
 la	il	DET
 cortesia	cortesia	NOUN
-okay	okay	INTJ
+okay	ok	INTJ
 allora	allora	ADV
 eh	eh	INTJ
 la	il	DET
@@ -108,11 +108,17 @@ come	come	SCONJ
 per	per	ADP
 esempio	esempio	NOUN
 i	il	DET
+playdowns	playdown	NOUN
 gli	il	DET
+understaters	understater	NOUN
 eh	eh	INTJ
 oppure	oppure	CCONJ
 gli	il	DET
+scope	scope	NOUN
+staters	stater	NOUN
 gli	il	DET
+agent	agent	NOUN
+devicers	devicer	NOUN
 che	che	PRON
 sono	essere	AUX
 comunque	comunque	ADV
@@ -212,6 +218,8 @@ per	per	ADP
 p~	per	ADP
 mh	mh	INTJ
 gli	il	DET
+address	address	NOUN
+honorifics	honorific	NOUN
 che	che	PRON
 sono	essere	AUX
 quelli	quello	PRON
@@ -225,7 +233,7 @@ abbiamo	avere	AUX
 visto	vedere	VERB
 i	il	DET
 pronomi	pronome	NOUN
-ragioniamo	ragionere	VERB
+ragioniamo	ragionare	VERB
 ancora	ancora	ADV
 un	uno	DET
 po'	poco	ADV
@@ -243,11 +251,11 @@ cortesia	cortesia	NOUN
 la	la	PRON
 la	la	PRON
 la	la	PRON
-utilizziamo	utilizzere	VERB
+utilizziamo	utilizzare	VERB
 molto	molto	ADV
 mol~	molto	ADV
 la	la	PRON
-utilizziamo	utilizzere	VERB
+utilizziamo	utilizzare	VERB
 molto	molto	ADV
 spesso	spesso	ADV
 per	per	ADP
@@ -289,7 +297,7 @@ ehm	ehm	INTJ
 è	essere	AUX
 è	essere	AUX
 è	essere	AUX
-fa	fare	ADV
+fa	fare	VERB
 ehm	ehm	INTJ
 è	essere	AUX
 quella	quello	DET
@@ -409,7 +417,7 @@ sì	sì	ADV
 di	di	ADP
 conseguenza	conseguenza	NOUN
 la	il	DET
-sua	suo	DET
+sua	suo	ADJ
 intenzione	intenzione	NOUN
 è	essere	AUX
 diversa	diverso	ADJ
@@ -539,6 +547,7 @@ la	il	DET
 della	di+il	ADP+DET
 di	di	ADP
 la	il	DET
+politeness	politeness	NOUN
 perché	perché	SCONJ
 principalmente	principalmente	ADV
 la	il	DET
@@ -708,6 +717,7 @@ scala	scala	NOUN
 per	per	ADP
 misurare	misurare	VERB
 la	il	DET
+politeness	politeness	NOUN
 attraverso	attraverso	ADP
 una	uno	DET
 scala	scala	NOUN
@@ -932,7 +942,7 @@ di	di	ADP
 il	il	DET
 gioco	gioco	NOUN
 di	di	ADP
-specchi	specco	NOUN
+specchi	specchio	NOUN
 tra	tra	ADP
 parlante	parlante	NOUN
 e	e	CCONJ
@@ -1014,7 +1024,7 @@ percezione	percezione	NOUN
 della	di+il	ADP+DET
 di	di	ADP
 la	il	DET
-mia	mio	DET
+mia	mio	ADJ
 faccia	faccia	NOUN
 in	in	ADP
 base	base	NOUN
@@ -1080,7 +1090,7 @@ rispetto	rispetto	NOUN
 al	a+il	ADP+DET
 a	a	ADP
 il	il	DET
-suo	suo	DET
+suo	suo	ADJ
 carattere	carattere	NOUN
 difensivo	difensivo	ADJ
 eh	eh	INTJ
@@ -1168,12 +1178,12 @@ a~	x	X
 al	a+il	ADP+DET
 a	a	ADP
 il	il	DET
-suo	suo	DET
+suo	suo	ADJ
 valore	valore	NOUN
 al	a+il	ADP+DET
 a	a	ADP
 il	il	DET
-suo	suo	DET
+suo	suo	ADJ
 valore	valore	NOUN
 dif~	difensivo	ADJ
 difensivo	difensivo	ADJ
@@ -1230,7 +1240,7 @@ ehm	ehm	INTJ
 porta	portare	VERB
 avanti	avanti	ADV
 eh	eh	INTJ
-nel~	in	ADP
+nel~	x	X
 nello	in+il	ADP+DET
 in	in	ADP
 lo	il	DET
@@ -1293,7 +1303,7 @@ voler~	volere	AUX
 al	a+il	ADP+DET
 a	a	ADP
 il	il	DET
-voler	voler	AUX
+voler	volere	AUX
 essere	essere	AUX
 apprezzati	apprezzare	VERB
 e	e	CCONJ
@@ -1313,6 +1323,7 @@ la	il	DET
 negative	negativo	ADJ
 la	il	DET
 negative	negativo	ADJ
+polite	polite	NOUN
 la	il	DET
 la	il	DET
 faccia	faccia	NOUN
@@ -1499,7 +1510,7 @@ parte	parte	NOUN
 della	di+il	ADP+DET
 di	di	ADP
 la	il	DET
-nostra	nostro	DET
+nostra	nostro	ADJ
 memoria	memoria	NOUN
 ehm	ehm	INTJ
 a	a	ADP
@@ -1653,7 +1664,7 @@ dalla	da+il	ADP+DET
 da	da	ADP
 la	il	DET
 situazione	situazione	NOUN
-qual	quale	PRON
+qual	qual	PRON
 è	essere	AUX
 il	il	DET
 rapporto	rapporto	NOUN
@@ -1700,7 +1711,7 @@ in	in	ADP
 i	il	DET
 costrutti	costrutto	NOUN
 presentativi	presentativo	ADJ
-ho	ho	ADJ
+ho	avere	VERB
 ics	ics	NOUN
 che	che	PRON
 c'	ci	PRON
@@ -1725,6 +1736,8 @@ abbiamo	avere	AUX
 visto	vedere	VERB
 come	come	ADP
 il	il	DET
+brand-new	brand-new	ADJ
+unanchored	unanchored	ADJ
 che	che	PRON
 è	essere	AUX
 quello	quello	PRON
@@ -1732,6 +1745,8 @@ quello	quello	PRON
 è	essere	AUX
 un	uno	DET
 elemento	elemento	NOUN
+ex	ex	ADP
+novo	novus	ADJ
 è	essere	AUX
 que~	quello	PRON
 è	essere	AUX
@@ -1789,9 +1804,9 @@ a	a	ADP
 topic	topic	NOUN
 va	andare	VERB
 bene	bene	ADV
-okay	okay	INTJ
+okay	ok	INTJ
 mh	mh	INTJ
-qual	quale	PRON
+qual	qual	PRON
 è	essere	AUX
 la	il	DET
 parte	parte	NOUN
@@ -1803,10 +1818,15 @@ di	di	ADP
 più	più	ADV
 eh	eh	INTJ
 i	il	DET
+post	post	PART
 eh	eh	INTJ
 è	essere	AUX
 la	il	DET
+relevance	relevance	NOUN
+theory	theory	NOUN
 la	il	DET
+relevance	relevance	NOUN
+theory	theory	NOUN
 come	come	ADP
 mai	mai	ADV
 perché	perché	SCONJ
@@ -1940,7 +1960,7 @@ quel~	x	X
 o	o	CCONJ
 almeno	almeno	ADV
 la	il	DET
-nostra	nostro	DET
+nostra	nostro	ADJ
 vita	vita	NOUN
 verte	vertere	VERB
 di	di	ADP
@@ -2025,6 +2045,7 @@ ama~	x	X
 del	di+il	ADP+DET
 di	di	ADP
 il	il	DET
+marketing	marketing	NOUN
 perché	perché	SCONJ
 in	in	ADP
 qualche	qualche	DET
@@ -2063,7 +2084,7 @@ un	uno	DET
 po'	poco	ADV
 s~	x	X
 sono	essere	AUX
-strategie	strategie	NOUN
+strategie	strategia	NOUN
 che	che	SCONJ
 ehm	ehm	INTJ
 che	che	PRON
@@ -2077,7 +2098,7 @@ le	le	PRON
 impari	imparare	VERB
 a	a	ADP
 riconoscere	riconoscere	VERB
-quindi	quindi	CCONJ
+quindi	quindi	ADV
 credo	credere	VERB
 sia	essere	AUX
 importante	importante	ADJ
@@ -2166,7 +2187,7 @@ da	da	ADP
 il	il	DET
 linguaggio	linguaggio	NOUN
 manipolatorio	manipolatorio	ADJ
-cos'	cos'	PRON
+cos'	cosa	PRON
 è	essere	AUX
 sì	sì	ADV
 sì	sì	ADV
@@ -2343,7 +2364,7 @@ ma	ma	CCONJ
 perché	perché	SCONJ
 maniopola~	x	X
 cioè	cioè	CCONJ
-qual	quale	PRON
+qual	qual	PRON
 è	essere	AUX
 (.)	PAUSE	NVB
 il	il	DET
@@ -2351,20 +2372,20 @@ meccanismo	meccanismo	NOUN
 insomma	insomma	ADV
 è	essere	AUX
 giusto	giusto	ADJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 si	si	PRON
 usano	usare	VERB
 gli	il	DET
 articoli	articolo	NOUN
 definiti	definito	ADJ
 abbiam	avere	AUX
-visto	visto	VERB
+visto	vedere	VERB
 tutta	tutto	DET
 una	uno	DET
 serie	serie	NOUN
 di	di	ADP
 altre	altro	ADJ
-strategie	strategie	NOUN
+strategie	strategia	NOUN
 ma	ma	CCONJ
 la	il	DET
 manipolazione	manipolazione	NOUN
@@ -2430,6 +2451,7 @@ attivano	attivare	VERB
 dei	di+il	ADP+DET
 di	di	ADP
 i	il	DET
+frames	frame	NOUN
 in	in	ADP
 qualche	qualche	DET
 modo	modo	NOUN
@@ -2587,6 +2609,7 @@ attivazione	attivazione	NOUN
 di	di	ADP
 di	di	ADP
 di	di	ADP
+frames	frame	NOUN
 o	o	CCONJ
 sulle	su+il	ADP+DET
 su	su	ADP

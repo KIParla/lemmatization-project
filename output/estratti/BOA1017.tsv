@@ -20,7 +20,7 @@ di	di	ADP
 la	il	DET
 tesi	tesi	NOUN
 ah	ah	INTJ
-quella	quello	ADJ
+quella	quello	DET
 mail	mail	NOUN
 del	di+il	ADP+DET
 di	di	ADP
@@ -47,10 +47,10 @@ chiama	chiamare	VERB
 miriam	Miriam	PROPN
 allora	allora	ADV
 cognome	cognome	NOUN
-rossi	rossi	PROPN
-okay	okay	INTJ
+rossi	Rossi	PROPN
+okay	ok	INTJ
 ah	ah	INTJ
-okay	okay	INTJ
+okay	ok	INTJ
 sì	sì	ADV
 perché	perché	SCONJ
 xx	x	X
@@ -82,7 +82,7 @@ tutti	tutto	DET
 gli	il	DET
 esami	esame	NOUN
 di	di	ADP
-quest'	questo	ADJ
+quest'	questo	DET
 anno	anno	NOUN
 giugno	giugno	NOUN
 luglio	luglio	NOUN
@@ -150,7 +150,7 @@ decima	decima	PRON
 quindi	quindi	ADV
 iniziamo	iniziare	VERB
 poi	poi	ADV
-vediamo	vedare	VERB
+vediamo	vedere	VERB
 strada	strada	NOUN
 facendo	fare	VERB
 insomma	insomma	ADV
@@ -337,7 +337,7 @@ la	il	DET
 cosa	cosa	NOUN
 che	che	PRON
 mi	mi	PRON
-interesserebbe	interessere	VERB
+interesserebbe	interessare	VERB
 di	di	ADP
 più	più	ADV
 ho	avere	AUX
@@ -414,7 +414,7 @@ differenze	differenza	NOUN
 di	di	ADP
 genere	genere	NOUN
 ah	ah	INTJ
-okay	okay	INTJ
+okay	ok	INTJ
 ma	ma	CCONJ
 sì	sì	ADV
 forse	forse	ADV
@@ -552,7 +552,7 @@ senso	senso	NOUN
 che	che	SCONJ
 una	uno	DET
 tesina	tesina	NOUN
-una	una	PRON
+una	uno	PRON
 è	essere	AUX
 intanto	intanto	ADV
 non	non	ADV
@@ -563,7 +563,7 @@ ma	ma	CCONJ
 un	uno	DET
 elaborato	elaborato	NOUN
 finale	finale	ADJ
-okay	okay	INTJ
+okay	ok	INTJ
 serve	servire	VERB
 la	la	PRON
 triennale	triennale	ADJ
@@ -630,7 +630,7 @@ questo	questo	DET
 aspetto	aspetto	NOUN
 allora	allora	ADV
 perfetto	perfetto	ADJ
-okay	okay	INTJ
+okay	ok	INTJ
 allora	allora	ADV
 e	e	CCONJ
 per	per	ADP
@@ -674,7 +674,7 @@ di	di	ADP
 il	il	DET
 mondo	mondo	NOUN
 sono	essere	AUX
-tante	tante	ADJ
+tante	tanto	ADJ
 e	e	CCONJ
 i	il	DET
 sistemi	sistema	NOUN
@@ -690,7 +690,7 @@ il	il	DET
 mondo	mondo	NOUN
 sono	essere	AUX
 tante	tanto	ADJ
-okay	okay	INTJ
+okay	ok	INTJ
 tanti	tanto	PRON
 non	non	ADV
 tutti	tutto	PRON
@@ -740,7 +740,7 @@ un	uno	DET
 po'	poco	ADV
 più	più	ADV
 tipologico	tipologico	ADJ
-okay	okay	INTJ
+okay	ok	INTJ
 allora	allora	ADV
 allora	allora	ADV
 quindi	quindi	ADV
@@ -792,7 +792,7 @@ luraghi	Luraghi	PROPN
 però	però	ADV
 se	se	SCONJ
 posso	potere	AUX
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 alla	a+il	ADP+DET
 a	a	ADP
 la	il	DET
@@ -830,7 +830,9 @@ sono	essere	AUX
 tante	tanto	ADJ
 io	io	PRON
 vorrei	volere	AUX
-focalizzarmi	focalizzare	ADJ
+focalizzarmi	focalizzare+mi	VERB+PRON
+focalizzar	focalizzare	VERB
+mi	mi	PRON
 magari	magari	ADV
 su	su	ADP
 inglese	inglese	NOUN
@@ -964,7 +966,7 @@ nel	in+il	ADP+DET
 in	in	ADP
 il	il	DET
 risorgimento	Risorgimento	PROPN
-inzia	inziare	VERB
+inzia	iniziare	VERB
 la	il	DET
 distinzione	distinzione	NOUN
 dei	di+il	ADP+DET
@@ -1019,7 +1021,7 @@ maschio	maschio	NOUN
 si	si	PRON
 usa	usare	VERB
 donna	donna	NOUN
-patria	patrio	NOUN
+patria	patria	NOUN
 la	il	DET
 patria	patria	NOUN
 la	il	DET
@@ -1047,7 +1049,7 @@ genere	genere	NOUN
 linguistico	linguistico	ADJ
 beh	beh	INTJ
 mh	mh	INTJ
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 nel	in+il	ADP+DET
 in	in	ADP
 il	il	DET
@@ -1100,7 +1102,7 @@ livello	livello	NOUN
 proprio	proprio	ADV
 lessicale	lessicale	ADJ
 m	m	X
-cioè	cioè	ADV
+cioè	cioè	CCONJ
 del	di+il	ADP+DET
 di	di	ADP
 il	il	DET
@@ -1110,7 +1112,7 @@ una	uno	DET
 cosa	cosa	NOUN
 diversa	diverso	ADJ
 sì	sì	ADV
-okay	okay	INTJ
+okay	ok	INTJ
 allora	allora	ADV
 lei	lei	PRON
 x	x	X
@@ -1141,9 +1143,9 @@ mi	mi	PRON
 butta	buttare	VERB
 giù	giù	ADV
 un	uno	DET
-progettino	progetto	NOUN
+progettino	progettino	NOUN
 scritto	scritto	ADJ
-okay	okay	INTJ
+okay	ok	INTJ
 ci	ci	PRON
 rivediamo	rivedere	VERB
 e	e	CCONJ
@@ -1162,7 +1164,7 @@ maniera	maniera	NOUN
 un	uno	DET
 po'	poco	ADV
 meno	meno	ADV
-caotica	caotica	ADJ
+caotica	caotico	ADJ
 mh	mh	INTJ
 perché	perché	SCONJ
 lei	lei	PRON
@@ -1369,7 +1371,7 @@ tema	tema	NOUN
 del	di+il	ADP+DET
 di	di	ADP
 il	il	DET
-suo	suo	DET
+suo	suo	ADJ
 lavoro	lavoro	NOUN
 mi	mi	PRON
 butta	buttare	VERB
@@ -1451,7 +1453,7 @@ sono	essere	VERB
 varie	vario	DET
 cose	cosa	NOUN
 insomma	insomma	ADV
-aspetti	aspettere	VERB
+aspetti	aspettare	VERB
 che	che	SCONJ
 le	le	PRON
 mando	mandare	VERB
@@ -1486,10 +1488,10 @@ in	in	ADP
 la	il	DET
 bibliografia	bibliografia	NOUN
 perché	perché	SCONJ
-eccola	ecco+lo	ADV+PRON
+eccola	ecco+la	ADV+PRON
 ecco	ecco	ADV
 la	la	PRON
-okay	okay	INTJ
+okay	ok	INTJ
 l'	lo	PRON
 ho	avere	AUX
 incollato	incollare	VERB
@@ -1534,7 +1536,7 @@ in	in	ADP
 un	uno	DET
 paio	paio	NOUN
 di	di	ADP
-pagine	pagine	NOUN
+pagine	pagina	NOUN
 anche	anche	ADV
 con	con	ADP
 riferimento	riferimento	NOUN
@@ -1595,7 +1597,7 @@ ripresa	ripresa	NOUN
 insomma	insomma	ADV
 se	se	SCONJ
 non	non	ADV
-ce	ce	PRON
+ce	ci	PRON
 la	la	PRON
 fa	fare	VERB
 prima	prima	ADV
@@ -1626,9 +1628,9 @@ o	o	CCONJ
 direttamente	direttamente	ADV
 a	a	ADP
 gennaio	gennaio	NOUN
-okay	okay	INTJ
+okay	ok	INTJ
 se	se	SCONJ
-ce	ce	PRON
+ce	ci	PRON
 la	la	PRON
 fa	fare	VERB
 entro	entro	ADP
@@ -1655,8 +1657,8 @@ sì	sì	ADV
 sì	sì	ADV
 va	andare	VERB
 bene	bene	ADV
-okay	okay	INTJ
-okay	okay	INTJ
+okay	ok	INTJ
+okay	ok	INTJ
 così	così	ADV
 cerchiamo	cercare	VERB
 di	di	ADP
@@ -1692,13 +1694,13 @@ al	a+il	ADP+DET
 a	a	ADP
 il	il	DET
 lavoro	lavoro	NOUN
-okay	okay	INTJ
+okay	ok	INTJ
 va	andare	VERB
 bene	bene	ADV
 va	andare	VERB
 bene	bene	ADV
 grazie	grazie	INTJ
-okay	okay	INTJ
+okay	ok	INTJ
 buona	buono	ADJ
 giornata	giornata	NOUN
 arrivederci	arrivederci	INTJ
