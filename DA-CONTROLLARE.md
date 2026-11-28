@@ -42,7 +42,6 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 10.7 | Frammenti e monosillabi | 26 | 26 |
 | 11.1 | Ambiguità probabilmente legittime | 15 | 15 |
 | 11.2 | Infinito contro forma flessa | 1 | 1 |
-| 11.3 | Grafie, accenti e nomi propri | 14 | 14 |
 | 11.4 | Altro | 8 | 8 |
 | 12.3 | L2 | 2 | 2 |
 | 12.4 | `English` come nome | 1 | 1 |
@@ -477,29 +476,6 @@ Si sovrappongono alla sezione 3.
 | Forma | UPOS | Lemmi (occorrenze) | Esempio del meno frequente | Correzione |
 |---|---|---|---|---|
 | `so` | AUX | `essere` 4, `sapere` 2 | BOA3004 1282-2: io lo [[so]] fare molto meglio |  |
-
-### 11.3 Grafie, accenti e nomi propri (14 coppie)
-
-Da uniformare a una sola grafia.
-
-**Correzione di gruppo:**
-
-| Forma | UPOS | Lemmi (occorrenze) | Esempio del meno frequente | Correzione |
-|---|---|---|---|---|
-| `si` | ADV | `si` 3, `sì` 3 | BOD1001 912-0: [[si]] ma il direttore dice che gorgerino |  |
-| `calorio` | PROPN | `Caloriu` 2, `Calorio` 1 | BOD1001 309-7: per san calogero il mio san [[calorio]] eh il santo protettore della mia |  |
-| `dintorni` | NOUN | `dintorno` 2, `dintorni` 1 | PBB004 491-3: quando arrivi nei [[dintorni]] di bologna san luca è la |  |
-| `francesca` | PROPN | `Francesco` 2, `Francesca` 1 | KPC001 165-5: o che chiedo anche a [[francesca]] |  |
-| `nietzsche` | PROPN | `Nietzsche` 2, `Nietzesche` 1 | TOD1002 1107-2: il vecchio [[nietzsche]] vedete che ce~ cominciamo a citare |  |
-| `noodles` | NOUN | `noodle` 2, `noodles` 1 | BOA3004 1111-8: sputato dentro al prossimo piatto di [[noodles]] senza verdure |  |
-| `russell` | PROPN | `Russel` 2, `Russell` 1 | TOA3008 958-16: affrontato l' ha risolto logicamente bertrand [[russell]] |  |
-| `ste` | PROPN | `Ste` 2, `Stefano` 1 | BOA3004 3-14: di due minuti con me e [[ste]] |  |
-| `vabbe` | INTJ | `vabbè` 2, `vabbe` 1 | BOD1005 659-0: [[vabbe]] è centrale ecco è centrale |  |
-| `ahh` | INTJ | `ah` 1, `ahh` 1 | BOA3001 320-0: [[ahh]] ((ride)) |  |
-| `esseoesse` | NOUN | `S.O.S.` 1, `SOS` 1 | BOA3021 612-6: mi sembrava di essere diventato l' [[esseoesse]] dislessici |  |
-| `et` | CCONJ | `e` 1, `et` 1 | BOA1005 111-1: e [[et]] al (.) e questo lo trova |  |
-| `menu` | NOUN | `menu` 1, `menù` 1 | BOA3010 471-2: chiediamo il [[menu]] |  |
-| `proteazoma` | NOUN | `proteasoma` 1, `proteazoma` 1 | BOD1004 260-15: di protezione delle proteine quindi al [[proteazoma]] soprattutto ma anche al lisosoma |  |
 
 ### 11.4 Altro (8 coppie)
 
