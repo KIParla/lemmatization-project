@@ -1,5 +1,5 @@
 # Patch recap — TOD1005bis.vert.tsv
-CSV `TOD1005bis.csv` · 2026-11-28 · 207 modifiche · 35 eliminazioni · 32 aggiunte · **36 da verificare** (0 conflitti)
+CSV `TOD1005bis.csv` · 2026-11-29 · 207 modifiche · 35 eliminazioni · 32 aggiunte · **35 da verificare** (0 conflitti)
 
 - [ ] `11-3` mod form `richierebbe` → `richiederebbe` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [ ] `17-3` mod form `ochhiata` → `occhiata` — ⚠️ forma non derivabile dallo span — verifica manuale
@@ -15,7 +15,7 @@ CSV `TOD1005bis.csv` · 2026-11-28 · 207 modifiche · 35 eliminazioni · 32 agg
 - [x] `127-0` mod span `okay,` → `okay` — jefferson_feats: `Intonation=WeaklyRising` → `_`
 - [x] `144-6` mod `reti` → `dialetti`
 - [x] `146-0` del `d` — speaker: `TO017` · type: `linguistic` · align: `Begin=320.77`
-- [x] `154-2` mod span `co:,` → `co~,` · form `co` → `co~` — jefferson_feats: `Intonation=WeaklyRising` → `Interrupted=Yes|Intonation=WeaklyRising`
+- [x] `154-2` mod span `co:,` → `co~,` · form `co` → `co~` — jefferson_feats: `Intonation=WeaklyRising` → `Intonation=WeaklyRising|Interrupted=Yes`
 - [x] `158-1` agg `dice` — speaker: `TO017` · type: `linguistic` · align: `Begin=351.62`
 - [x] `164-1` mod `xxx` → `najd` — type: `unknown` → `linguistic`
 - [x] `167-0` mod `xxx` → `najd` — type: `unknown` → `linguistic`
@@ -30,7 +30,7 @@ CSV `TOD1005bis.csv` · 2026-11-28 · 207 modifiche · 35 eliminazioni · 32 agg
 - [x] `212-3` mod `gli` → `degli`
 - [x] `223-5` mod span `tris` → `trisnonna,` · form `tris` → `trisnonna` — jefferson_feats: `_` → `Intonation=WeaklyRising` · align: `_` → `End=521.576`
 - [x] `223-6` del span `nonna,` · form `nonna` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=WeaklyRising` · align: `End=521.576`
-- [ ] `227-0` mod form `indo` → `indoeuropeo` — align: `Begin=527.711` → `Begin=527.711|End=529.782` · prolongations: `0x2` → `0x2,9x1` · ⚠️ forma non derivabile dallo span — verifica manuale
+- [x] `227-0` mod span `<i::ndo` → `<i::ndo>` · form `indo` → `indoeuropeo` — align: `Begin=527.711` → `Begin=527.711|End=529.782` · prolongations: `0x2` → `0x2,9x1`
 - [ ] `227-1` del span `e:uro>,` · form `euro` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=WeaklyRising` · align: `End=529.782` · prolongations: `0x1` · pace: `Slow=0-4(0)` · ⚠️ prolongations=`0x1` · ⚠️ pace=`Slow=0-4(0)` · nel CSV vicino a `227-0`
 - [x] `228-0` del span `pe:o.` · form `peo` — speaker: `TO017` · type: `linguistic` · jefferson_feats: `Intonation=Falling` · align: `Begin=530.532|End=531.111` · prolongations: `1x1` · ℹ️ unità 228 eliminata per intero: tempi Begin=530.532|End=531.111 non riportati
 - [ ] `233-7` mod form `meotodo` → `metodo` — ⚠️ forma non derivabile dallo span — verifica manuale
@@ -92,7 +92,7 @@ CSV `TOD1005bis.csv` · 2026-11-28 · 207 modifiche · 35 eliminazioni · 32 agg
 - [x] `416-8` del `ics` — speaker: `TO017` · type: `linguistic` · pace: `Fast=0-3(0)`
 - [x] `416-9` del `ics` — speaker: `TO017` · type: `linguistic` · pace: `Fast=0-3(0)`
 - [x] `416-11` agg `tvb` — speaker: `TO017` · type: `linguistic`
-- [x] `416-10` mod span `ics<` → `icsicsics` · form `ics` → `icsicsics`
+- [x] `416-10` mod span `ics<` → `icsicsics<` · form `ics` → `icsicsics`
 - [x] `423-0` mod `la~` → `la` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `423-1` mod `la~` → `la` — jefferson_feats: `Interrupted=Yes` → `_`
 - [x] `432-13` agg `non` — speaker: `TO017` · type: `linguistic`

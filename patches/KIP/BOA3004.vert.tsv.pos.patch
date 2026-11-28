@@ -4377,7 +4377,7 @@
 -265-16	BO021	265	16	cono~	cono~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 -265-17	BO021	265	17	[faccio	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(57)
 -265-18	BO021	265	18	co]noscenza.	conoscenza	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=785.1	_	_	_	0-2(57)
--266-0	??	266	0	[avoglia	avoglia	_	_	_	_	_	linguistic	_	_	_	Begin=783.916|End=784.646	_	_	_	0-7(57)
+-266-0	??	266	0	[avoglia]	avoglia	_	_	_	_	_	linguistic	_	_	_	Begin=783.916|End=784.646	_	_	_	0-7(57)
 -267-0	BO021	267	0	oh	oh	_	_	_	_	_	linguistic	_	_	_	Begin=785.648	_	_	_	_
 -267-1	BO021	267	1	sti	sti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -267-2	BO021	267	2	qua,	qua	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
@@ -4452,7 +4452,7 @@
 +265-16	BO021	265	16	cono~	cono~	conoscere	VERB	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +265-17	BO021	265	17	[faccio	faccio	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(57)
 +265-18	BO021	265	18	co]noscenza.	conoscenza	conoscenza	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=785.1	_	_	_	0-2(57)
-+266-0	??	266	0	[avoglia	avoglia	avoglia	ADV	_	_	_	linguistic	_	_	_	Begin=783.916|End=784.646	_	_	_	0-7(57)
++266-0	??	266	0	[avoglia]	avoglia	avoglia	ADV	_	_	_	linguistic	_	_	_	Begin=783.916|End=784.646	_	_	_	0-7(57)
 +267-0	BO021	267	0	oh	oh	oh	INTJ	_	_	_	linguistic	_	_	_	Begin=785.648	_	_	_	_
 +267-1	BO021	267	1	sti	sti	questo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +267-2	BO021	267	2	qua,	qua	qua	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
@@ -5357,7 +5357,7 @@
 -332-0	BO046	332	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=980.06	_	_	_	_
 -332-1	BO046	332	1	grazie,	grazie	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 -332-2	BO046	332	2	[niente].	niente	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=981.088	_	_	_	0-6(80)
--333-0	??	333	0	[don't	don't	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=980.747	_	_	_	0-5(80)
+-333-0	??	333	0	[don't]	don't	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=980.747	_	_	_	0-5(80)
 -333-2	??	333	1	worry.	worry	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling	_	_	_	_	_
 -333-3	??	333	2	be	be	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 -333-4	??	333	3	[happy]	happy	_	_	_	_	_	linguistic	_	Language=eng	_	End=982.651	_	_	_	0-5(233)
@@ -5374,7 +5374,7 @@
 +332-0	BO046	332	0	no	no	no	ADV	_	_	_	linguistic	_	_	_	Begin=980.06	_	_	_	_
 +332-1	BO046	332	1	grazie,	grazie	grazie	INTJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +332-2	BO046	332	2	[niente].	niente	niente	PRON	_	_	_	linguistic	_	_	Intonation=Falling	End=981.088	_	_	_	0-6(80)
-+333-0	??	333	0	[don't	don't	do+not	VERB+ADV	_	_	_	linguistic	_	Language=eng	_	Begin=980.747	_	_	_	0-5(80)
++333-0	??	333	0	[don't]	don't	do+not	VERB+ADV	_	_	_	linguistic	_	Language=eng	_	Begin=980.747	_	_	_	0-5(80)
 +333-0a	??	333	_	_	do	do	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +333-0b	??	333	_	_	n't	not	ADV	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +333-2	??	333	1	worry.	worry	worry	VERB	_	_	_	linguistic	_	Language=eng	Intonation=Falling	_	_	_	_	_
@@ -8164,7 +8164,7 @@
 -511-0	BO046	511	0	bene	bene	_	_	_	_	_	linguistic	_	_	_	Begin=1411.031|End=1411.642	_	_	_	_
 +511-0	BO046	511	0	bene	bene	bene	ADV	_	_	_	linguistic	_	_	_	Begin=1411.031|End=1411.642	_	_	_	_
  512-0	BO021	512	0	((sospira))	((sospira))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1414.016|End=1414.468	_	_	_	_
--513-0	BO046	513	0	mari',	mari'	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Truncated=Yes	Begin=1414.643	_	_	_	_
+-513-0	BO046	513	0	mari',	mari'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Intonation=WeaklyRising	Begin=1414.643	_	_	_	_
 -513-1	BO046	513	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -513-2	BO046	513	2	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -513-3	BO046	513	3	ruberò	ruberò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8251,7 +8251,7 @@
 -524-8	BO046	524	8	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -524-9	BO046	524	9	procedura	procedura	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -524-10	BO046	524	10	penale	penale	_	_	_	_	_	linguistic	_	_	_	End=1442.4	_	_	_	_
--525-0	BO047	525	0	((ride))	((ride))	_	_	_	_	_	linguistic	_	_	_	Begin=1440.689|End=1441.969	_	_	_	0-2(136)
+-525-0	BO047	525	0	[((ride))]	((ride))	_	_	_	_	_	linguistic	_	_	_	Begin=1440.689|End=1441.969	_	_	_	0-2(136)
 -526-0	BO046	526	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1442.494	_	_	_	_
 -526-1	BO046	526	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -526-2	BO046	526	2	devi	devi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8292,7 +8292,7 @@
 -530-2	BO047	530	2	chi	chi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(138)
 -530-3	BO047	530	3	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(138)
 -530-4	BO047	530	4	dato],	dato	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	0-4(138)
-+513-0	BO046	513	0	mari',	mari'	Maria	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Truncated=Yes	Begin=1414.643	_	_	_	_
++513-0	BO046	513	0	mari',	mari'	Maria	PROPN	_	_	_	linguistic	_	_	Truncated=Yes|Intonation=WeaklyRising	Begin=1414.643	_	_	_	_
 +513-1	BO046	513	1	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +513-2	BO046	513	2	ti	ti	ti	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +513-3	BO046	513	3	ruberò	ruberò	rubare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8383,7 +8383,7 @@
 +524-8	BO046	524	8	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +524-9	BO046	524	9	procedura	procedura	procedura	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +524-10	BO046	524	10	penale	penale	penale	ADJ	_	_	_	linguistic	_	_	_	End=1442.4	_	_	_	_
-+525-0	BO047	525	0	((ride))	((ride))	NVB	NVB	_	_	_	linguistic	_	_	_	Begin=1440.689|End=1441.969	_	_	_	0-2(136)
++525-0	BO047	525	0	[((ride))]	((ride))	NVB	NVB	_	_	_	linguistic	_	_	_	Begin=1440.689|End=1441.969	_	_	_	0-2(136)
 +526-0	BO046	526	0	non	non	non	ADV	_	_	_	linguistic	_	_	_	Begin=1442.494	_	_	_	_
 +526-1	BO046	526	1	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +526-2	BO046	526	2	devi	devi	dovere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -21745,7 +21745,7 @@
 +1511-0	BO021	1511	0	devo	devo	dovere	AUX	_	_	_	linguistic	_	_	_	Begin=3761.209	_	_	_	_
 +1511-1	BO021	1511	1	imparare	imparare	imparare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1511-2	BO021	1511	2	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	End=3762.354	_	_	_	_
--1512-0	BO048	1512	0	mari',	mari'	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Truncated=Yes	Begin=3762.354	_	_	_	_
+-1512-0	BO048	1512	0	mari',	mari'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Intonation=WeaklyRising	Begin=3762.354	_	_	_	_
 -1512-1	BO048	1512	1	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1512-2	BO048	1512	2	vuoi	vuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1512-3	BO048	1512	3	governare	governare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -21765,7 +21765,7 @@
 -1515-1	BO048	1515	1	is	is	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 -1515-2	BO048	1515	2	the	the	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 -1515-3	BO048	1515	3	way	way	_	_	_	_	_	linguistic	_	Language=eng	_	End=3770.8235	_	_	_	_
-+1512-0	BO048	1512	0	mari',	mari'	Maria	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Truncated=Yes	Begin=3762.354	_	_	_	_
++1512-0	BO048	1512	0	mari',	mari'	Maria	PROPN	_	_	_	linguistic	_	_	Truncated=Yes|Intonation=WeaklyRising	Begin=3762.354	_	_	_	_
 +1512-1	BO048	1512	1	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1512-2	BO048	1512	2	vuoi	vuoi	volere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1512-3	BO048	1512	3	governare	governare	governare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_

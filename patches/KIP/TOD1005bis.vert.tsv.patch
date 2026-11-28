@@ -119,7 +119,7 @@
  154-0	TO017	154	0	avete	avete	_	_	_	_	_	linguistic	_	_	_	Begin=342.037	_	_	_	_
  154-1	TO017	154	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -154-2	TO017	154	2	co:,	co	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=343.008	1x1	_	_	_
-+154-2	TO017	154	2	co~,	co~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|Intonation=WeaklyRising	End=343.008	1x1	_	_	_
++154-2	TO017	154	2	co~,	co~	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Interrupted=Yes	End=343.008	1x1	_	_	_
  155-0	TO017	155	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=343.024	_	_	_	_
  155-1	TO017	155	1	palmira,	palmira	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=343.811	_	_	_	_
  156-0	TO017	156	0	nella	nella	_	_	_	_	_	linguistic	_	_	_	Begin=343.912	_	_	_	_
@@ -231,7 +231,7 @@
 -227-0	TO017	227	0	<i::ndo	indo	_	_	_	_	_	linguistic	_	_	_	Begin=527.711	0x2	Slow=0-4(0)	_	_
 -227-1	TO017	227	1	e:uro>,	euro	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=529.782	0x1	Slow=0-4(0)	_	_
 -228-0	TO017	228	0	pe:o.	peo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=530.532|End=531.111	1x1	_	_	_
-+227-0	TO017	227	0	<i::ndo	indoeuropeo	_	_	_	_	_	linguistic	_	_	_	Begin=527.711|End=529.782	0x2,9x1	Slow=0-4(0)	_	_
++227-0	TO017	227	0	<i::ndo>	indoeuropeo	_	_	_	_	_	linguistic	_	_	_	Begin=527.711|End=529.782	0x2,9x1	Slow=0-4(0)	_	_
  229-0	TO017	229	0	okay,	okay	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=531.549|End=532.017	_	_	_	_
  230-0	TO017	230	0	ovviamente	ovviamente	_	_	_	_	_	linguistic	_	_	_	Begin=532.149	_	_	_	_
  230-1	TO017	230	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -598,7 +598,7 @@
 -416-9	TO017	416	9	ics	ics	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
 -416-10	TO017	416	10	ics<	ics	_	_	_	_	_	linguistic	_	_	_	End=1066.324	_	Fast=0-3(0)	_	_
 +416-11	TO017	416	5	tvb	tvb	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+416-10	TO017	416	6	icsicsics	icsicsics	_	_	_	_	_	linguistic	_	_	_	End=1066.324	_	Fast=0-3(0)	_	_
++416-10	TO017	416	6	icsicsics<	icsicsics	_	_	_	_	_	linguistic	_	_	_	End=1066.324	_	Fast=0-3(0)	_	_
  417-0	TO017	417	0	cose	cose	_	_	_	_	_	linguistic	_	_	_	Begin=1066.392	_	_	_	_
  417-1	TO017	417	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  417-2	TO017	417	2	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

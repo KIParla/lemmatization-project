@@ -247,7 +247,7 @@
 -24-3	BO026	24	3	quanti	quanti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -24-4	BO026	24	4	incontri	incontri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -24-5	BO026	24	5	quante	quante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--24-6	BO026	24	6	[lezioni	lezioni	_	_	_	_	_	linguistic	_	_	_	End=50.085	_	_	_	0-7(8)
+-24-6	BO026	24	6	[lezioni]	lezioni	_	_	_	_	_	linguistic	_	_	_	End=50.085	_	_	_	0-7(8)
 -25-0	BO045	25	0	[e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=49.015	0x2	_	_	0-2(8)
 -25-1	BO045	25	1	queste	queste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(8)
 -25-2	BO045	25	2	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(8)
@@ -292,7 +292,7 @@
 +24-3	BO026	24	3	quanti	quanti	quanto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +24-4	BO026	24	4	incontri	incontri	incontro	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +24-5	BO026	24	5	quante	quante	quanto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+24-6	BO026	24	6	[lezioni	lezioni	lezione	NOUN	_	_	_	linguistic	_	_	_	End=50.085	_	_	_	0-7(8)
++24-6	BO026	24	6	[lezioni]	lezioni	lezione	NOUN	_	_	_	linguistic	_	_	_	End=50.085	_	_	_	0-7(8)
 +25-0	BO045	25	0	[e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=49.015	0x2	_	_	0-2(8)
 +25-1	BO045	25	1	queste	queste	questo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(8)
 +25-2	BO045	25	2	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(8)
@@ -2075,7 +2075,7 @@
 -176-9	BO026	176	9	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -176-10	BO026	176	10	contesto	contesto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -176-11	BO026	176	11	al[la	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	2-4(84)
--176-12	BO026	176	12	comunicazione	comunicazione	_	_	_	_	_	linguistic	_	_	_	End=343.846	_	_	_	0-13(84)
+-176-12	BO026	176	12	comunicazione]	comunicazione	_	_	_	_	_	linguistic	_	_	_	End=343.846	_	_	_	0-13(84)
 -177-0	BO045	177	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=343.02	_	_	_	0-2(84)
 -177-1	BO045	177	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(84)
 -177-2	BO045	177	2	s]ì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(84)
@@ -2179,7 +2179,7 @@
 +176-11	BO026	176	11	al[la	alla	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	2-4(84)
 +176-11a	BO026	176	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +176-11b	BO026	176	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+176-12	BO026	176	12	comunicazione	comunicazione	comunicazione	NOUN	_	_	_	linguistic	_	_	_	End=343.846	_	_	_	0-13(84)
++176-12	BO026	176	12	comunicazione]	comunicazione	comunicazione	NOUN	_	_	_	linguistic	_	_	_	End=343.846	_	_	_	0-13(84)
 +177-0	BO045	177	0	[sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	Begin=343.02	_	_	_	0-2(84)
 +177-1	BO045	177	1	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(84)
 +177-2	BO045	177	2	s]ì	sì	sì	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(84)

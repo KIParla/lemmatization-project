@@ -149,15 +149,6 @@
  261-4	BO021	261	4	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  261-5	BO021	261	5	conto,	conto	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
  261-6	BO021	261	6	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2180,7 +2179,7 @@
- 265-16	BO021	265	16	cono~	cono~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 265-17	BO021	265	17	[faccio	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(57)
- 265-18	BO021	265	18	co]noscenza.	conoscenza	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=785.1	_	_	_	0-2(57)
--266-0	??	266	0	[avoglia]	avoglia	_	_	_	_	_	linguistic	_	_	_	Begin=783.916|End=784.646	_	_	_	0-7(57)
-+266-0	??	266	0	[avoglia	avoglia	_	_	_	_	_	linguistic	_	_	_	Begin=783.916|End=784.646	_	_	_	0-7(57)
- 267-0	BO021	267	0	oh	oh	_	_	_	_	_	linguistic	_	_	_	Begin=785.648	_	_	_	_
- 267-1	BO021	267	1	sti	sti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 267-2	BO021	267	2	qua,	qua	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 @@ -2216,11 +2215,10 @@
  268-16	BO021	268	16	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  268-17	BO021	268	17	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -209,7 +200,7 @@
 -333-2	??	333	2	worry.	worry	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 -333-3	??	333	3	be	be	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -333-4	??	333	4	[happy]	happy	_	_	_	_	_	linguistic	_	_	_	End=982.651	_	_	_	0-5(233)
-+333-0	??	333	0	[don't	don't	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=980.747	_	_	_	0-5(80)
++333-0	??	333	0	[don't]	don't	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=980.747	_	_	_	0-5(80)
 +333-2	??	333	1	worry.	worry	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling	_	_	_	_	_
 +333-3	??	333	2	be	be	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 +333-4	??	333	3	[happy]	happy	_	_	_	_	_	linguistic	_	Language=eng	_	End=982.651	_	_	_	0-5(233)
@@ -275,7 +266,7 @@
  511-0	BO046	511	0	bene	bene	_	_	_	_	_	linguistic	_	_	_	Begin=1411.031|End=1411.642	_	_	_	_
  512-0	BO021	512	0	((sospira))	((sospira))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1414.016|End=1414.468	_	_	_	_
 -513-0	BO046	513	0	marì,	marì	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=1414.643	_	_	_	_
-+513-0	BO046	513	0	mari',	mari'	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Truncated=Yes	Begin=1414.643	_	_	_	_
++513-0	BO046	513	0	mari',	mari'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Intonation=WeaklyRising	Begin=1414.643	_	_	_	_
  513-1	BO046	513	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  513-2	BO046	513	2	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  513-3	BO046	513	3	ruberò	ruberò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -287,7 +278,7 @@
 -525-1	BO047	525	1	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(136)
 -525-2	BO047	525	2	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(136)
 -525-3	BO047	525	3	ah]	ah	_	_	_	_	_	linguistic	_	_	_	End=1441.969	_	_	_	0-2(136)
-+525-0	BO047	525	0	((ride))	((ride))	_	_	_	_	_	linguistic	_	_	_	Begin=1440.689|End=1441.969	_	_	_	0-2(136)
++525-0	BO047	525	0	[((ride))]	((ride))	_	_	_	_	_	linguistic	_	_	_	Begin=1440.689|End=1441.969	_	_	_	0-2(136)
  526-0	BO046	526	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1442.494	_	_	_	_
  526-1	BO046	526	1	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  526-2	BO046	526	2	devi	devi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -962,7 +953,7 @@
  1511-1	BO021	1511	1	imparare	imparare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1511-2	BO021	1511	2	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	End=3762.354	_	_	_	_
 -1512-0	BO048	1512	0	marì,	marì	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=3762.354	_	_	_	_
-+1512-0	BO048	1512	0	mari',	mari'	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Truncated=Yes	Begin=3762.354	_	_	_	_
++1512-0	BO048	1512	0	mari',	mari'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Intonation=WeaklyRising	Begin=3762.354	_	_	_	_
  1512-1	BO048	1512	1	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1512-2	BO048	1512	2	vuoi	vuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1512-3	BO048	1512	3	governare	governare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

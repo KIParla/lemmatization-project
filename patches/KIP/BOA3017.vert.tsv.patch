@@ -372,15 +372,6 @@
  448-6	BO146	448	6	mandato	mandato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  448-7	BO146	448	7	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  448-8	BO146	448	8	oggi	oggi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1986,7 +1978,7 @@
- 474-0	BO145	474	0	(mangiato)	mangiato	_	_	_	_	_	linguistic	_	_	_	Begin=698.542	_	_	0-8(0)	_
- 474-1	BO145	474	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 474-2	BO145	474	2	bel	bel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--474-3	BO145	474	3	[po']	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(124)
-+474-3	BO145	474	3	[po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(124)
- 474-4	BO145	474	4	eh	eh	_	_	_	_	_	linguistic	_	_	_	End=699.642	_	_	_	_
- 475-0	BO146	475	0	[m:]:h	mh	_	_	_	_	_	linguistic	_	_	_	Begin=699.207	0x2	_	_	0-1(124)
- 475-1	BO146	475	1	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=700.437	_	_	_	_
 @@ -1998,7 +1990,7 @@
  478-2	BO146	478	2	(l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	0-2(0)	_
  478-3	BO146	478	3	uovo)	uovo	_	_	_	_	_	linguistic	_	_	_	End=702.792	_	_	0-4(0)	_
@@ -474,7 +465,7 @@
  577-0	BO145	577	0	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=837.668	_	_	_	_
 -577-1	BO145	577	1	x[x	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	1-2(152)
 -577-2	BO145	577	2	xx]?	xx	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=839.518	_	_	_	0-2(152)
-+577-1	BO145	577	1	x[x	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=839.518	_	_	_	1-2(152)
++577-1	BO145	577	1	x[x]	xx	_	_	_	_	_	linguistic	_	_	Syllables=2	End=839.518	_	_	_	1-2(152)
  578-0	BO147	578	0	[xx]	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=838.726|End=839.496	_	_	_	0-2(152)
  579-0	BO139	579	0	davvero	davvero	_	_	_	_	_	linguistic	_	_	_	Begin=842.323	_	_	_	_
 -579-1	BO139	579	1	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
@@ -608,7 +599,7 @@
 +669-0	BO147	669	0	(do')	do'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	Begin=1014.307	_	_	0-4(0)	_
  669-1	BO147	669	1	(vuoi)	vuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(1)	_
 -669-2	BO147	669	2	(pranzare)(?)	pranzare	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1015.007	_	_	0-8(2)	_
-+669-2	BO147	669	2	(pranza')(?)	pranza'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Intonation=Rising	End=1015.007	_	_	0-8(2)	_
++669-2	BO147	669	2	(pranza')(?)	pranza'	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Truncated=Yes	End=1015.007	_	_	0-8(2)	_
  670-0	BO145	670	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1015.622	_	_	_	_
  670-1	BO145	670	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  670-2	BO145	670	2	alle	alle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

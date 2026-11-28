@@ -3845,7 +3845,7 @@
 -474-0	BO145	474	0	(mangiato)	mangiato	_	_	_	_	_	linguistic	_	_	_	Begin=698.542	_	_	0-8(0)	_
 -474-1	BO145	474	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -474-2	BO145	474	2	bel	bel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--474-3	BO145	474	3	[po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(124)
+-474-3	BO145	474	3	[po']	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(124)
 -474-4	BO145	474	4	eh	eh	_	_	_	_	_	linguistic	_	_	_	End=699.642	_	_	_	_
 -475-0	BO146	475	0	[m:]:h	mh	_	_	_	_	_	linguistic	_	_	_	Begin=699.207	0x2	_	_	0-1(124)
 +470-0	BO147	470	0	(cosa	cosa	cosa	PRON	_	_	_	linguistic	_	_	_	Begin=692.285	_	_	0-4(0)	_
@@ -3864,7 +3864,7 @@
 +474-0	BO145	474	0	(mangiato)	mangiato	mangiare	VERB	_	_	_	linguistic	_	_	_	Begin=698.542	_	_	0-8(0)	_
 +474-1	BO145	474	1	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +474-2	BO145	474	2	bel	bel	bello	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+474-3	BO145	474	3	[po'	po'	poco	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(124)
++474-3	BO145	474	3	[po']	po'	poco	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(124)
 +474-4	BO145	474	4	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	End=699.642	_	_	_	_
 +475-0	BO146	475	0	[m:]:h	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=699.207	0x2	_	_	0-1(124)
  475-1	BO146	475	1	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=700.437	_	_	_	_
@@ -4472,7 +4472,8 @@
 +575-2	BO145	575	2	anna	anna	Anna	PROPN	_	_	_	linguistic	_	_	_	End=837.18	_	_	_	_
 +576-0	BO139	576	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=837.28|End=837.628	_	_	_	_
  577-0	BO145	577	0	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=837.668	_	_	_	_
- 577-1	BO145	577	1	x[x	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=839.518	_	_	_	1-2(152)
+-577-1	BO145	577	1	x[x]	xx	_	_	_	_	_	linguistic	_	_	Syllables=2	End=839.518	_	_	_	1-2(152)
++577-1	BO145	577	1	x[x]	xx	x	X	_	_	_	linguistic	_	_	Syllables=2	End=839.518	_	_	_	1-2(152)
  578-0	BO147	578	0	[xx]	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=838.726|End=839.496	_	_	_	0-2(152)
 -579-0	BO139	579	0	davvero	davvero	_	_	_	_	_	linguistic	_	_	_	Begin=842.323	_	_	_	_
 -579-1	BO139	579	1	@nomepersona	[PERSON_NAME]	_	_	_	_	_	linguistic	_	_	Syllables=2	_	_	_	_	_
@@ -5447,7 +5448,7 @@
 -668-1	BO147	668	1	(sì)	sì	_	_	_	_	_	linguistic	_	_	_	End=1013.962	_	_	0-2(0)	_
 -669-0	BO147	669	0	(do')	do'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	Begin=1014.307	_	_	0-4(0)	_
 -669-1	BO147	669	1	(vuoi)	vuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(1)	_
--669-2	BO147	669	2	(pranza')(?)	pranza'	_	_	_	_	_	linguistic	_	_	Truncated=Yes|Intonation=Rising	End=1015.007	_	_	0-8(2)	_
+-669-2	BO147	669	2	(pranza')(?)	pranza'	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Truncated=Yes	End=1015.007	_	_	0-8(2)	_
 -670-0	BO145	670	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1015.622	_	_	_	_
 -670-1	BO145	670	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -670-2	BO145	670	2	alle	alle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5479,7 +5480,7 @@
 +668-1	BO147	668	1	(sì)	sì	sì	ADV	_	_	_	linguistic	_	_	_	End=1013.962	_	_	0-2(0)	_
 +669-0	BO147	669	0	(do')	do'	dove	ADV	_	_	_	linguistic	_	_	Truncated=Yes	Begin=1014.307	_	_	0-4(0)	_
 +669-1	BO147	669	1	(vuoi)	vuoi	volere	AUX	_	_	_	linguistic	_	_	_	_	_	_	0-4(1)	_
-+669-2	BO147	669	2	(pranza')(?)	pranza'	pranzare	VERB	_	_	_	linguistic	_	_	Truncated=Yes|Intonation=Rising	End=1015.007	_	_	0-8(2)	_
++669-2	BO147	669	2	(pranza')(?)	pranza'	pranzare	VERB	_	_	_	linguistic	_	_	Intonation=Rising|Truncated=Yes	End=1015.007	_	_	0-8(2)	_
 +670-0	BO145	670	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=1015.622	_	_	_	_
 +670-1	BO145	670	1	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +670-2	BO145	670	2	alle	alle	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_

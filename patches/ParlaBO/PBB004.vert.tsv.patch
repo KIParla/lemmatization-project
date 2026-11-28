@@ -21,12 +21,9 @@
  64-5	BOR005	64	5	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  64-6	BOR005	64	6	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  64-7	BOR005	64	7	vi	vi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -405,12 +405,13 @@
- 84-1	BOI012	84	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 84-2	BOI012	84	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -407,10 +407,11 @@
  84-3	BOI012	84	3	so::	so	_	_	_	_	_	linguistic	_	_	_	End=159.97	1x2	_	_	_
--85-0	BOI013	85	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=158.91|End=159.2	_	_	_	0-2(44)
-+85-0	BOI013	85	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=158.91|End=159.2	_	_	_	0-2(44)
+ 85-0	BOI013	85	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=158.91|End=159.2	_	_	_	0-2(44)
  86-0	BOI013	86	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=159.985|End=160.405	_	_	_	_
 -87-0	BOI013	87	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=161.92	_	Fast=0-4(0)	_	_
 -87-1	BOI013	87	1	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -62,22 +59,13 @@
 -109-3	BOI012	109	3	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 -109-4	BOI012	109	4	entra	entra	_	_	_	_	_	linguistic	_	_	_	End=202.6	_	_	_	_
 +109-1	BOI012	109	1	c'	c'	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|SpaceAfter=No	_	_	_	_	0-6(53)
-+109-5	BOI012	109	2	entra	entra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++109-5	BOI012	109	2	entra]	entra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +109-2	BOI012	109	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 +109-3	BOI012	109	4	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +109-4	BOI012	109	5	entra	entra	_	_	_	_	_	linguistic	_	_	_	End=202.6	_	_	_	_
  110-0	BOI013	110	0	no:	no	_	_	_	_	_	linguistic	_	_	_	Begin=202.635	1x1	_	_	_
  110-1	BOI013	110	1	la:	la	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
  110-2	BOI013	110	2	gente	gente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -584,7 +587,7 @@
- 114-8	BOR005	114	8	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 114-9	BOR005	114	9	p[eggio]	peggio	_	_	_	_	_	linguistic	_	_	_	End=210.595	_	_	_	1-6(259)
- 115-0	BOI012	115	0	[no]	no	_	_	_	_	_	linguistic	_	_	_	Begin=209.415|End=209.795	_	_	_	0-2(57)
--116-0	BOI012	116	0	[no]	no	_	_	_	_	_	linguistic	_	_	_	Begin=210.135|End=210.575	_	_	_	0-2(259)
-+116-0	BOI012	116	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=210.135|End=210.575	_	_	_	0-2(259)
- 117-0	BOI013	117	0	[°ah°]	ah	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=210.315	_	_	_	0-2(259)
- 117-1	BOI013	117	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 117-2	BOI013	117	2	m:h	mh	_	_	_	_	_	linguistic	_	_	_	End=211.015	0x1	_	_	_
 @@ -666,10 +669,6 @@
  131-2	BOI013	131	2	la]	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(64)
  131-3	BOI013	131	3	bomba	bomba	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -112,7 +100,7 @@
 -143-8	BOI012	143	8	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -143-9	BOI012	143	9	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -143-10	BOI012	143	10	m:h	mh	_	_	_	_	_	linguistic	_	_	_	End=254.46	0x1	_	_	_
-+143-1	BOI012	143	1	va	vabbè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(72)
++143-1	BOI012	143	1	va]	vabbè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(72)
 +143-3	BOI012	143	2	oh	oh	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 +143-4	BOI012	143	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 +143-5	BOI012	143	4	punti	punti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -152,15 +140,6 @@
  151-11	BOI013	151	11	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  151-12	BOI013	151	12	macchina	macchina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  151-13	BOI013	151	13	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1072,7 +1070,7 @@
- 202-1	BOI013	202	1	n~	n~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 202-2	BOI013	202	2	proprio:::	proprio	_	_	_	_	_	linguistic	_	_	_	_	6x3	_	_	_
- 202-3	BOI013	202	3	in[contri]	incontri	_	_	_	_	_	linguistic	_	_	_	End=368.985	_	_	_	2-8(86)
--203-0	BOI012	203	0	[beh]	beh	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=368.59	_	_	_	0-3(86)
-+203-0	BOI012	203	0	[beh	beh	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=368.59	_	_	_	0-3(86)
- 203-1	BOI012	203	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 203-2	BOI012	203	2	ma:	ma	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
- 203-3	BOI012	203	3	[(è)	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-1(0)	0-1(87)
 @@ -1147,7 +1145,7 @@
  216-6	BOI012	216	6	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  216-7	BOI012	216	7	[magari]	magari	_	_	_	_	_	linguistic	_	_	_	End=389.33	_	_	_	0-6(91)
@@ -197,17 +176,15 @@
  373-0	BOR005	373	0	[mhmh]	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=695.565|End=695.965	_	_	_	0-4(122)
  374-0	BOI012	374	0	di:	di	_	_	_	_	_	linguistic	_	_	_	Begin=696.875	1x1	_	_	_
  374-1	BOI012	374	1	dopo	dopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2032,8 +2030,8 @@
+@@ -2032,7 +2030,7 @@
  381-2	BOR005	381	2	dell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Fast=0-5(0)	_	_
  381-3	BOR005	381	3	esistenza	esistenza	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-9(0)	_	_
  381-4	BOR005	381	4	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
 -381-5	BOR005	381	5	f[univia<]?	funivia	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=707.79	_	Fast=0-7(0)	_	1-7(125)
--382-0	BOI013	382	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=707.415	_	_	_	0-2(125)
 +381-5	BOR005	381	5	f[univia<?]	funivia	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=707.79	_	Fast=0-7(0)	_	1-7(125)
-+382-0	BOI013	382	0	[sì	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=707.415	_	_	_	0-2(125)
+ 382-0	BOI013	382	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=707.415	_	_	_	0-2(125)
  382-1	BOI013	382	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  382-2	BOI013	382	2	>sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
- 382-3	BOI013	382	3	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
 @@ -2260,17 +2258,17 @@
  426-0	BOI012	426	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=788.48|End=789.4	_	_	_	_
  427-0	BOI013	427	0	oh	oh	_	_	_	_	_	linguistic	_	_	_	Begin=794.16	_	_	_	_
@@ -227,20 +204,11 @@
 -431-1	BOI013	431	1	bo']<	bo'	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	Truncated=Yes	End=799.625	_	Fast=0-3(0)	_	0-3(136)
 +430-0	BOR005	430	0	che	che	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=798.61	_	_	_	_
 +430-1	BOR005	430	1	bo'	bo'	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=volere	Truncated=Yes	End=799.06	_	_	_	_
-+431-0	BOI013	431	0	che	che	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=799.185	_	Fast=0-3(0)	_	2-3(136)
-+431-1	BOI013	431	1	bo'	bo'	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=volere	Truncated=Yes	End=799.625	_	Fast=0-3(0)	_	0-3(136)
++431-0	BOI013	431	0	ch[e	che	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified	_	Begin=799.185	_	Fast=0-3(0)	_	2-3(136)
++431-1	BOI013	431	1	bo']	bo'	_	_	_	_	_	linguistic	_	ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=volere	Truncated=Yes	End=799.625	_	Fast=0-3(0)	_	0-3(136)
  432-0	BOI012	432	0	[>sto<]	sto	_	_	_	_	_	linguistic	_	_	_	Begin=799.345	_	Fast=0-3(0)	_	0-3(136)
  432-1	BOI012	432	1	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  432-2	BOI012	432	2	ridendo::	ridendo	_	_	_	_	_	linguistic	_	_	_	End=800.685	6x2	_	_	_
-@@ -2560,7 +2558,7 @@
- 478-0	BOI013	478	0	[>no	no	_	_	_	_	_	linguistic	_	_	_	Begin=890.115	_	Fast=0-2(0)	_	0-2(260)
- 478-1	BOI013	478	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	0-1(260)
- 478-2	BOI013	478	2	bella<]	bella	_	_	_	_	_	linguistic	_	_	_	End=890.975	_	Fast=0-5(0)	_	0-5(260)
--479-0	BOI012	479	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=890.86	_	_	_	0-2(260)
-+479-0	BOI012	479	0	[sì	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=890.86	_	_	_	0-2(260)
- 479-1	BOI012	479	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 479-2	BOI012	479	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 479-3	BOI012	479	3	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=891.67	_	_	_	_
 @@ -2569,7 +2567,7 @@
  480-2	BOR005	480	2	vede	vede	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
  480-3	BOR005	480	3	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
@@ -280,15 +248,6 @@
  559-2	BOI012	559	2	>comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
  559-3	BOI012	559	3	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
  559-4	BOI012	559	4	emilia	emilia	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-@@ -3078,7 +3077,7 @@
- 565-2	BOI012	565	2	parlando	parlando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 565-3	BOI012	565	3	d[ell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	1-5(165)
- 565-4	BOI012	565	4	emilia	emilia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(165)
--565-5	BOI012	565	5	romagna]	romagna	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-7(165)
-+565-5	BOI012	565	5	romagna	romagna	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-7(165)
- 565-6	BOI012	565	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 565-7	BOI012	565	7	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 565-8	BOI012	565	8	città	città	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3384,7 +3383,7 @@
  614-0	BOR005	614	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1166.277|End=1166.66	_	_	_	_
  615-0	BOI013	615	0	°>ma	ma	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=1167.059	_	Fast=0-2(0)	_	_
@@ -298,14 +257,7 @@
  615-3	BOI013	615	3	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No|Volume=Low	_	_	Fast=0-2(0)	_	_
  615-4	BOI013	615	4	ho	ho	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	Fast=0-2(0)	_	_
  615-5	BOI013	615	5	me~<°	me~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|Volume=Low	_	_	Fast=0-3(0)	_	_
-@@ -3569,13 +3568,13 @@
- 655-3	BOR005	655	3	tuo	tuo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 655-4	BOR005	655	4	lavoro	lavoro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 655-5	BOR005	655	5	[gina]?	gina	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1247.618	_	_	_	0-4(176)
--656-0	BOI013	656	0	[io]	io	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1247.333	_	_	_	0-2(176)
-+656-0	BOI013	656	0	[io	io	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1247.333	_	_	_	0-2(176)
- 656-1	BOI013	656	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 656-2	BOI013	656	2	aiuto	aiuto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -3575,7 +3574,7 @@
  656-3	BOI013	656	3	infermiera	infermiera	_	_	_	_	_	linguistic	_	_	_	End=1248.886	_	_	_	_
  657-0	BOI013	657	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=1249.771	_	_	_	_
  657-1	BOI013	657	1	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -353,15 +305,7 @@
  682-0	BOR005	682	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=1290.46	_	_	_	_
  682-1	BOR005	682	1	rispetto	rispetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  682-2	BOR005	682	2	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3814,14 +3813,14 @@
- 711-0	BOR005	711	0	[>e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1341.256	_	Fast=0-1(0)	_	0-1(193)
- 711-1	BOR005	711	1	quindi<]	quindi	_	_	_	_	_	linguistic	_	_	_	End=1341.777	_	Fast=0-6(0)	_	0-6(193)
- 712-0	BOI013	712	0	[>noi	noi	_	_	_	_	_	linguistic	_	_	_	Begin=1341.29	_	Fast=0-3(0)	_	0-3(193)
--712-1	BOI013	712	1	dobbiam<]	dobbiam	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-7(0)	_	0-7(193)
-+712-1	BOI013	712	1	dobbiam<	dobbiam	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-7(0)	_	0-7(193)
- 712-2	BOI013	712	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 712-3	BOI013	712	3	prendere	prendere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 712-4	BOI013	712	4	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	End=1342.673	_	_	_	_
+@@ -3821,7 +3820,7 @@
  713-0	BOI013	713	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=1343.595	_	_	_	_
  713-1	BOI013	713	1	essendo	essendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  713-2	BOI013	713	2	un'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -414,15 +358,6 @@
  742-0	BOI013	742	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1399.158	_	_	_	_
  742-1	BOI013	742	1	farsi	farsi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  742-2	BOI013	742	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3983,7 +3984,7 @@
- 744-10	BOR005	744	10	>come	come	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
- 744-11	BOR005	744	11	dice	dice	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
- 744-12	BOR005	744	12	lei<?	lei	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1406.906	_	Fast=0-3(0)	_	_
--745-0	BOI012	745	0	[avoglia]	avoglia	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1406.035	_	_	_	0-7(197)
-+745-0	BOI012	745	0	[avoglia	avoglia	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1406.035	_	_	_	0-7(197)
- 745-1	BOI012	745	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 745-2	BOI012	745	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 745-3	BOI012	745	3	eh	eh	_	_	_	_	_	linguistic	_	_	_	End=1407.375	_	_	_	_
 @@ -4084,7 +4085,7 @@
  765-2	BOR005	765	2	bologn~	bologn~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-7(0)	_	_
  765-3	BOR005	765	3	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
@@ -662,15 +597,6 @@
  1098-0	BOR005	1098	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=2066.696	_	_	_	_
  1098-1	BOR005	1098	1	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1098-2	BOR005	1098	2	andavi	andavi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -5937,7 +5924,7 @@
- 1114-0	BOI013	1114	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=2092.811	_	_	_	_
- 1114-1	BOI013	1114	1	[corticella]	corticella	_	_	_	_	_	linguistic	_	_	_	End=2093.554	_	_	_	0-10(45)
- 1115-0	BOI012	1115	0	[poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=2092.893	_	_	_	0-3(45)
--1115-1	BOI012	1115	1	dopo]	dopo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-4(45)
-+1115-1	BOI012	1115	1	dopo	dopo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-4(45)
- 1115-2	BOI012	1115	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 1115-3	BOI012	1115	3	credo	credo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1115-4	BOI012	1115	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -6079,14 +6066,10 @@
  1138-4	BOI013	1138	4	covid	covid	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1138-5	BOI013	1138	5	ancora	ancora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
