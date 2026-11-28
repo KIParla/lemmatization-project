@@ -15,33 +15,13 @@ Le sezioni 1–10 riguardano singole righe (ogni riga compare una volta). Nelle 
 
 I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazione di sezioni e gruppi non è cambiata, quindi può avere dei salti.
 
-## Indice
-
-| # | Sezione | Quantità |
-|---|---|---|
-| 1 | Lemmi con probabile refuso o parola inesistente | 12 righe |
-| 3 | VERB con un lemma che non è un infinito | 38 righe |
-| 4 | UPOS probabilmente sbagliato | 61 righe |
-| 5 | Punteggiatura rimasta in form o lemma | 13 righe |
-| 6 | Forma completata rispetto allo span | 43 righe |
-| 7 | Forma e span diversi per altre ragioni | 104 righe |
-| 9 | PROPN con lemma minuscolo | 5 righe |
-| 10 | Righe X da decidere | 112 righe |
-| 11 | Stessa forma e UPOS, lemmi diversi | 42 coppie |
-| 12 | Lemmi maiuscoli non PROPN | 3 coppie lemma+UPOS |
-| 14 | Fuori da `wip/` (moduli) | |
-
 ### Gruppi
 
 | Gruppo | Contenuto | Quantità | Senza correzione |
 |---|---|---|---|
 | 1.5 | Casi segnati «controllare» | 8 | 8 |
 | 1.6 | Nomi, aggettivi e altre parole con lemma o UPOS sbagliato | 4 | 4 |
-| 3.1 | Participi e aggettivi verbali | 20 | 20 |
-| 3.7 | Probabili nomi | 11 | 11 |
-| 3.8 | Altro | 7 | 7 |
-| 4.3 | → VERB o AUX | 18 | 18 |
-| 4.4 | → NOUN | 16 | 16 |
+| 3.8 | Altro | 1 | 1 |
 | 4.5 | → ADV, ADJ o PRON | 13 | 13 |
 | 4.7 | Casi con condizioni o alternative | 14 | 14 |
 | 5.1 | Punteggiatura da togliere | 13 | 13 |
@@ -62,7 +42,7 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 10.6 | Parole italiane intere | 12 | 12 |
 | 10.7 | Frammenti e monosillabi | 26 | 26 |
 | 11.1 | Ambiguità probabilmente legittime | 15 | 15 |
-| 11.2 | Infinito contro forma flessa | 5 | 5 |
+| 11.2 | Infinito contro forma flessa | 1 | 1 |
 | 11.3 | Grafie, accenti e nomi propri | 14 | 14 |
 | 11.4 | Altro | 8 | 8 |
 | 12.3 | L2 | 2 | 2 |
@@ -106,112 +86,17 @@ Suggerimento: seguire la colonna «Motivo o proposta».
 
 Spesso participi: va scelto l’infinito, oppure l’UPOS è ADJ o NOUN.
 
-### 3.1 Participi e aggettivi verbali (20 righe)
-
-Hanno una proposta di infinito. Per ciascuno: infinito / `VERB`, oppure `ADJ` con lemma participio.
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOA3004 1536-0 | 1 | `accusato` | `accusato` | VERB | accusare |  | [[accusato]] |
-| BOA1015 138-7 | 1 | `agguerrita` | `agguerrito` | VERB | agguerrire |  | esatto e lei poi è molto più [[agguerrita]] quindi per ogni cosa subito alza la |
-| TOA3008 449-11 | 1 | `agitato` | `agitato` | VERB | agitare |  | mi sono accorto dopo perché ero proprio [[agitato]] no |
-| TOC1006 75-25 | 1 | `animato` | `animato` | VERB | animare |  | che ha vita nel (.) che è [[animato]] dallo spirito del popolo e così via |
-| PBC007 1013-4 | 1 | `attraversato` | `attraversato` | VERB | attraversare |  | dopo sono arrivati hanno [[attraversato]] il fiume il ponte era stato |
-| BOA1025 31-0 | 1 | `basato` | `basato` | VERB | basare |  | [[basato]] sull' età genere (.) e |
-| BOA3013 305-1 | 1 | `comparsa` | `comparsa` | VERB | comparire |  | è [[comparsa]] |
-| BOA3013 134-5 | 1 | `complicato` | `complicato` | VERB | complicare |  | poi eh è un po' [[complicato]] da spiegare |
-| BOA1008 60-3 | 1 | `comunicato` | `comunicato` | VERB | comunicare |  | io ho già [[comunicato]] che |
-| TOA3010 455-9; TOD1005 964-3 | 2 | `concentrato` | `concentrato` | VERB | concentrare |  | cosa in più magari sei da solo [[concentrato]] |
-| BOA3001 992-9; BOD2018 48-7, 49-3 | 3 | `preferita` | `preferito` | VERB | preferire |  | un sacco (.) sai la mia scena [[preferita]] qual è |
-| BOA3001 1448-3, 1465-3 | 2 | `preferito` | `preferito` | VERB | preferire |  | è il film [[preferito]] dal mio ragazzo non so perché gli |
-| TOA3010 361-7 | 1 | `ricorrente` | `ricorrente` | VERB | ricorrere |  | però un sogno che facevo a volte [[ricorrente]] era io che guidavo |
-| BOA3021 1022-28 | 1 | `spinto` | `spinto` | VERB | spingere |  | lo tocca come a dire mi ha [[spinto]] lui x tipo |
-| TOD1002 1765-5 | 1 | `stampato` | `stampato` | VERB | stampare |  | è più vecchio del testo [[stampato]] in bastoncini |
-| BOD1001 323-4 | 1 | `stato` | `stato` | VERB | essere, stare |  | di certo c' era [[stato]] errori ((legge)) |
-
-### 3.7 Probabili nomi (11 righe)
-
-Suggerimento: `NOUN`, lemma al singolare.
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOA3021 1736-3 | 1 | `caldo` | `caldo` | VERB | controllare lemma e UPOS |  | dio po' che [[caldo]] |
-| BOA1015 290-5 | 1 | `computer` | `computer` | VERB | controllare lemma e UPOS |  | ce li ho già nel [[computer]] sì sì |
-| PBC007 645-2 | 1 | `passare,` | `passare,` | VERB | controllare lemma e UPOS |  | un lasciapassare [[passare,]] un nullaosta osta di |
-| BOA3001 1108-9 | 1 | `pirati` | `pirato` | VERB | controllare lemma e UPOS |  | cosa io (.) anche in ehm (.) [[pirati]] dei caraibi |
-| BOA3004 1416-2 | 1 | `prostituti` | `prostituto` | VERB | controllare lemma e UPOS |  | sui bambini [[prostituti]] però (.) che è un argomento che |
-| BOA1001 575-4 | 1 | `quesiti` | `quesito` | VERB | controllare lemma e UPOS |  | soprattutto tenendo conto che [[quesiti]] vanno assemblati per aree |
-| BOD1011 1390-4 | 1 | `ragazzi` | `ragazzo` | VERB | controllare lemma e UPOS |  | è questa la differenza [[ragazzi]] |
-| TOD1002 1766-1 | 1 | `sciocchezze` | `sciocchezze` | VERB | controllare lemma e UPOS |  | sono [[sciocchezze]] il punto è |
-| TOA3010 335-1 | 1 | `vacca` | `vacca` | VERB | controllare lemma e UPOS |  | porca [[vacca]] |
-| BOA3004 52-1; KPN014 264-2 | 2 | `vino` | `vino` | VERB | controllare lemma e UPOS |  | che [[vino]] |
-
-### 3.8 Altro (7 righe)
+### 3.8 Altro (1 riga)
 
 Da guardare uno per uno.
 
 **Correzione di gruppo:**
 
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| KPN014 524-1 | 1 | `abba` | `abbastanza` | VERB | controllare lemma e UPOS |  | eh [[abba]] |
-| TOD1002 873-1 | 1 | `che` | `che` | VERB | controllare lemma e UPOS |  | capite [[che]] razza che razza di attrezzature ha questa |
-| TOD1005 323-0 | 1 | `egiziano` | `egiziano` | VERB | controllare lemma e UPOS |  | [[egiziano]] |
-| BOA3018 369-4 | 1 | `già` | `già` | VERB | controllare lemma e UPOS |  | vabbè ma io avevo [[già]] pensato a tutto non ti preoccupare |
-| BOA3015 115-7 | 1 | `molte` | `molto` | VERB | controllare lemma e UPOS |  | ma è stata molto utile perché avrei [[molte]] critiche da da fare |
-| BOD1003 467-3 | 1 | `perché` | `perché` | VERB | controllare lemma e UPOS |  | si ferma semplicemente [[perché]] siamo arrivati a zero quattro nove nove |
-| KPN014 306-6 | 1 | `tanto` | `tanto` | VERB | controllare lemma e UPOS |  | io in più con lui è [[tanto]] che non lo vedo non c' è |
+| Occorrenze (conversazione token_id) | N   | Forma      | Lemma        | UPOS | Motivo o proposta        | Correzione | Contesto (primo caso)                                                     |
+| ----------------------------------- | --- | ---------- | ------------ | ---- | ------------------------ | ---------- | ------------------------------------------------------------------------- |
+| KPN014 524-1                        | 1   | `abba`     | `abbastanza` | VERB | controllare lemma e UPOS |            | eh [[abba]]                                                               |
 
 ## 4. UPOS probabilmente sbagliato
-
-### 4.3 → VERB o AUX (18 righe)
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOA3017 1056-2 | 1 | `era` | `essere` | INTJ | AUX o VERB |  | no (.) [[era]] |
-| PBC007 1264-3 | 1 | `era` | `era` | ADV | AUX o VERB |  | quindi c' è [[era]] come un villaggio |
-| BOA3015 289-1 | 1 | `faccio` | `faccio` | NOUN | VERB |  | gli [[faccio]] oddio ma è di è di fronte |
-| BOD2009 218-8; TOA3006 300-14 | 2 | `guarda` | `guarda` | NOUN | VERB |  | che cosa vogliam farne io ho detto [[guarda]] |
-| TOD1005 264-8 | 1 | `guarda` | `guardo` | ADJ | VERB o INTJ |  | ti prende per mano e ti dice [[guarda]] |
-| BOC1008 137-12 | 1 | `ho` | `ho` | ADJ | AUX o VERB |  | per esempio essevio oppure nei costrutti presentativi [[ho]] ics che c' è ics che |
-| BOA3013 122-11; TOA3006 176-14 | 2 | `penso` | `penso` | NOUN | VERB |  | è il nostro o quello di agrigento [[penso]] sia il nostro |
-| BOA3021 1303-6 | 1 | `puoi` | `puo` | DET | AUX |  | poi (.) è anche vero che [[puoi]] s~ cioè (.) in realtà cioè nel |
-| PBB004 243-3; TOA3006 224-53 | 2 | `sai` | `sai` | ADV | VERB |  | non lo so [[sai]] i giovani io coi giovani non ho |
-| BOA3017 691-0 | 1 | `so` | `sapere` | ADV | VERB |  | [[so]] che la proclamazione è alle due fino |
-| BOA3010 397-14 | 1 | `sono` | `essere` | CCONJ | AUX o VERB |  | questi sono razzisti da fare schifo però [[sono]] anche gentili io non capisco |
-| TOA3006 293-38 | 1 | `vado` | `vado` | NOUN | VERB |  | tornare cioè io non vorrei mai dire [[vado]] e non torno più |
-| TOA3006 287-27 | 1 | `vai` | `vai` | ADV | VERB |  | tanto rispetto ad altri posti perché minchia [[vai]] una settimana mi spenno tutto quello che |
-| BOA3021 730-2 | 1 | `voglio` | `voglio` | NOUN | VERB o AUX |  | eh dai [[voglio]] dire gli devi |
-| BOA3010 836-8 | 1 | `volevo` | `volevo` | NOUN | VERB o AUX |  | mi piaceva il caffè e siccome lo [[volevo]] |
-
-### 4.4 → NOUN (16 righe)
-
-Suggerimento: `NOUN`.
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOA3010 375-4 | 1 | `amore` | `amore` | ADJ | NOUN |  | eh cioè gli danno [[amore]] li coccolano eccetera eccetera però comunque sei |
-| BOC1005 237-8 | 1 | `base` | `base` | ADP | NOUN |  | ehm l' insegnamento (.) mh varia in [[base]] (.) all' età |
-| BOC1005 260-2 | 1 | `base` | `base` | ADV | NOUN |  | ehm in [[base]] a questa diciamo che l' insegnante può |
-| TOD1002 264-0 | 1 | `base` | `base` | ADJ | NOUN |  | [[base]] della comunicazione umana |
-| BOD1005 317-5 | 1 | `esempio` | `esempio` | ADJ | NOUN |  | i~ aggiungere altri operatori ad [[esempio]] operatore iota |
-| TOA3008 1644-21 | 1 | `genere` | `genere` | VERB | NOUN |  | su facebook la dice lunga su che [[genere]] (.) cioè non per (.) bistrattare facebook |
-| TOA3008 1493-2 | 1 | `libro` | `libro` | ADP | NOUN |  | come oggetto [[libro]] (.) i due che ho visto da |
-| PTA002 12-1, 14-1 | 2 | `lingue` | `lingue` | NUM | NOUN |  | che [[lingue]] conosci |
-| BOD2009 133-5 | 1 | `mamma` | `mamma` | ADJ | NOUN |  | mia anche mia mamma mia [[mamma]] luce e televisione |
-| BOD1011 818-14 | 1 | `matrimonio` | `matrimonio` | ADJ | NOUN |  | di vista giuridico tra matrimonio combinato e [[matrimonio]] forzato perché quello forzato uno dei due |
-| BOA3004 1328-13 | 1 | `mondo` | `mondo` | ADJ | NOUN |  | pagina e venti minuti di radio tre [[mondo]] |
-| BOD2009 87-2; TOA3006 69-2 | 2 | `musica` | `musica` | ADJ | NOUN |  | ma almeno [[musica]] bella |
-| TOA3006 64-8 | 1 | `musica` | `musicare` | VERB | NOUN |  | vero però come faccio cioè allora io [[musica]] eh per prendere eh più a parte |
-| BOD1011 1003-3 | 1 | `punto` | `punto` | PRON | NOUN |  | prima di tutto [[punto]] di vista emico |
 
 ### 4.5 → ADV, ADJ o PRON (13 righe)
 
@@ -603,7 +488,7 @@ Lemmi diversi che possono essere entrambi giusti. Suggerimento: `OK`, controllan
 | `paghi` | NOUN | `paga` 1, `pago` 1 | BOA3021 1480-3: mi sa però [[paghi]] di meno anche tipo se lo |  |
 | `puntine` | NOUN | `puntina` 1, `puntino` 1 | BOD1001 1270-11: abissinia e l' appizzò con le [[puntine]] da disegno supra la porta della |  |
 
-### 11.2 Infinito contro forma flessa (5 coppie)
+### 11.2 Infinito contro forma flessa (1 coppie)
 
 Si sovrappongono alla sezione 3.
 
@@ -612,10 +497,6 @@ Si sovrappongono alla sezione 3.
 | Forma | UPOS | Lemmi (occorrenze) | Esempio del meno frequente | Correzione |
 |---|---|---|---|---|
 | `so` | AUX | `essere` 4, `sapere` 2 | BOA3004 1282-2: io lo [[so]] fare molto meglio |  |
-| `basato` | VERB | `basare` 2, `basato` 1 | BOA1025 31-0: [[basato]] sull' età genere (.) e |  |
-| `spinto` | VERB | `spingere` 2, `spinto` 1 | BOA3021 1022-28: tocca come a dire mi ha [[spinto]] lui x tipo |  |
-| `stampato` | VERB | `stampare` 2, `stampato` 1 | TOD1002 1765-5: è più vecchio del testo [[stampato]] in bastoncini |  |
-| `attraversato` | VERB | `attraversare` 1, `attraversato` 1 | PBC007 1013-4: dopo sono arrivati hanno [[attraversato]] il fiume il ponte era stato |  |
 
 ### 11.3 Grafie, accenti e nomi propri (14 coppie)
 
