@@ -20,15 +20,15 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | # | Sezione | Quantità |
 |---|---|---|
 | 1 | Lemmi con probabile refuso o parola inesistente | 61 righe |
-| 3 | VERB con un lemma che non è un infinito | 53 righe |
-| 4 | UPOS probabilmente sbagliato | 69 righe |
+| 3 | VERB con un lemma che non è un infinito | 50 righe |
+| 4 | UPOS probabilmente sbagliato | 61 righe |
 | 5 | Punteggiatura rimasta in form o lemma | 13 righe |
 | 6 | Forma completata rispetto allo span | 43 righe |
 | 7 | Forma e span diversi per altre ragioni | 104 righe |
 | 9 | PROPN con lemma minuscolo | 5 righe |
 | 10 | Righe X da decidere | 112 righe |
 | 11 | Stessa forma e UPOS, lemmi diversi | 46 coppie |
-| 12 | Lemmi maiuscoli non PROPN | 17 coppie lemma+UPOS |
+| 12 | Lemmi maiuscoli non PROPN | 3 coppie lemma+UPOS |
 | 14 | Fuori da `wip/` (moduli) | |
 
 ### Gruppi
@@ -39,11 +39,9 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 1.5 | Casi segnati «controllare» | 15 | 15 |
 | 1.6 | Nomi, aggettivi e altre parole con lemma o UPOS sbagliato | 28 | 28 |
 | 3.1 | Participi e aggettivi verbali | 20 | 20 |
-| 3.5 | Parole inglesi o straniere | 3 | 3 |
 | 3.6 | Probabili aggettivi | 12 | 12 |
 | 3.7 | Probabili nomi | 11 | 11 |
 | 3.8 | Altro | 7 | 7 |
-| 4.2 | → DET (o PRON) | 8 | 8 |
 | 4.3 | → VERB o AUX | 18 | 18 |
 | 4.4 | → NOUN | 16 | 16 |
 | 4.5 | → ADV, ADJ o PRON | 13 | 13 |
@@ -70,7 +68,7 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 11.3 | Grafie, accenti e nomi propri | 14 | 14 |
 | 11.4 | Altro | 8 | 8 |
 | 12.3 | L2 | 2 | 2 |
-| 12.4 | Titoli di opere e parole straniere | 15 | 15 |
+| 12.4 | `English` come nome | 1 | 1 |
 
 ## 1. Lemmi con probabile refuso o parola inesistente
 
@@ -190,18 +188,6 @@ Hanno una proposta di infinito. Per ciascuno: infinito / `VERB`, oppure `ADJ` co
 | TOD1002 1765-5 | 1 | `stampato` | `stampato` | VERB | stampare |  | è più vecchio del testo [[stampato]] in bastoncini |
 | BOD1001 323-4 | 1 | `stato` | `stato` | VERB | essere, stare |  | di certo c' era [[stato]] errori ((legge)) |
 
-### 3.5 Parole inglesi o straniere (3 righe)
-
-Da decidere secondo le linee guida sul code-switching.
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOA3018 632-1 | 1 | `coming` | `coming` | VERB | controllare lemma e UPOS |  | fare [[coming]] out quindi dire la propria vera |
-| BOA3021 1089-5 | 1 | `imagine` | `imagine` | VERB | controllare lemma e UPOS |  | e gli hanno fatto cantare [[imagine]] (.) di john lennon |
-| BOA3010 1100-0 | 1 | `win` | `win` | VERB | controllare lemma e UPOS |  | [[win]] |
-
 ### 3.6 Probabili aggettivi (12 righe)
 
 Suggerimento: `ADJ`, lemma al maschile singolare.
@@ -257,18 +243,6 @@ Da guardare uno per uno.
 | KPN014 306-6 | 1 | `tanto` | `tanto` | VERB | controllare lemma e UPOS |  | io in più con lui è [[tanto]] che non lo vedo non c' è |
 
 ## 4. UPOS probabilmente sbagliato
-
-### 4.2 → DET (o PRON) (8 righe)
-
-**Correzione di gruppo:**
-
-| Occorrenze (conversazione token_id) | N | Forma | Lemma | UPOS | Motivo o proposta | Correzione | Contesto (primo caso) |
-|---|---|---|---|---|---|---|---|
-| BOC1005 418-7 | 1 | `altri` | `altri` | CCONJ | DET o PRON |  | perché sono perché sono a~ allego anche [[altri]] materiali e quindi sì è sempre bene |
-| PBC007 383-3, 521-6 | 2 | `quel` | `quello` | ADJ | DET |  | da da da [[quel]] periodo al periodo medievale |
-| BOA1017 6-1; PBC007 671-1 | 2 | `quella` | `quello` | ADJ | DET |  | ah [[quella]] mail |
-| BOA1010 64-5; PBC007 519-1 | 2 | `quelle` | `quello` | ADJ | DET |  | mh cioè è solo per [[quelle]] discipline lì |
-| BOA1017 18-8 | 1 | `quest'` | `questo` | ADJ | DET |  | se vanno bene tutti gli esami di [[quest']] anno giugno luglio |
 
 ### 4.3 → VERB o AUX (18 righe)
 
@@ -828,29 +802,15 @@ Da uniformare a una sola grafia.
 | `L2` | NOUN | 19 | BOA1001, BOA1002, BOA1003, BOA1004, BOA1005, BOA1007, BOA1009, BOA1012 |  |
 | `L2` | ADJ | 17 | BOA1001 |  |
 
-### 12.4 Titoli di opere e parole straniere (15 coppie)
+### 12.4 `English` come nome (1 coppia)
 
-Per i titoli di opere la convenzione decisa è `PROPN`.
+Non è un titolo: «interlinear englishes», «intelligibility of englishes», «english for specific purpose». Da decidere se resta `NOUN` o diventa `PROPN`.
 
 **Correzione di gruppo:**
 
 | Lemma | UPOS | Righe | Conversazioni | Correzione |
 |---|---|---|---|---|
-| `Dark` | ADJ | 10 | BOA3010 |  |
-| `Fragmenta` | NOUN | 9 | TOD1008 |  |
-| `Canzoniere` | NOUN | 8 | TOD1008 |  |
-| `Commedia` | NOUN | 4 | TOD1002, TOD1008 |  |
 | `English` | NOUN | 3 | BOA1010 |  |
-| `De` | ADP | 1 | TOD1008 |  |
-| `Divina` | PRON | 1 | BOA3021 |  |
-| `English` | ADJ | 1 | BOA1010 |  |
-| `Fragmenta` | VERB | 1 | TOD1008 |  |
-| `German` | ADJ | 1 | BOA1010 |  |
-| `God` | NOUN | 1 | BOA3004 |  |
-| `Italian` | ADJ | 1 | BOA1010 |  |
-| `Kurkh` | NOUN | 1 | TOD1005bis |  |
-| `Souls` | NOUN | 1 | BOA3010 |  |
-| `Spanish` | ADJ | 1 | BOA1010 |  |
 
 ## 14. Fuori da `wip/` (moduli)
 

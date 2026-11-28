@@ -1520,7 +1520,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 232-0,TO004,232,c',c',ci,PRON,_,_,_,SpaceAfter=No
 232-1,TO004,232,era,era,essere,VERB,_,_,_,_
 232-2,TO004,232,una,una,uno,DET,_,_,_,_
-232-3,TO004,232,comm:edia,commedia,Commedia,NOUN,_,_,_,_
+232-3,TO004,232,comm:edia,commedia,commedia,NOUN,_,_,_,_
 232-4,TO004,232,di,di,di,ADP,_,_,_,_
 232-5,TO004,232,molière,molière,molière,NOUN,_,_,_,_
 232-6,TO004,232,nel,nel,in+il,ADP+DET,_,_,_,_
@@ -7971,7 +7971,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1318-4,TO004,1318,vabbè,vabbè,vabbè,INTJ,_,_,_,_
 1318-5,TO004,1318,sì.,sì,sì,ADV,_,_,_,_
 1319-0,TO004,1319,give,give,give,VERB,_,Language=eng,_,_
-1319-1,TO004,1319,a,a,a,ADP,_,Language=eng,_,_
+1319-1,TO004,1319,a,a,a,DET,_,Language=eng,_,_
 1319-2,TO004,1319,bit,bit,bit,NOUN,_,Language=eng,_,_
 1319-3,TO004,1319,of,of,of,ADP,_,Language=eng,_,_
 1319-4,TO004,1319,tea.,tea,tea,NOUN,_,_,_,_
@@ -8176,7 +8176,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1352-0,TO004,1352,"binary,",binary,binary,NOUN,_,Language=eng,_,_
 1353-0,TO004,1353,"binario,",binario,binario,NOUN,_,_,_,_
 1354-0,TO004,1354,"information,",information,information,NOUN,_,Language=eng,_,_
-1355-0,TO004,1355,"units,",units,units,NOUN,_,Language=eng,_,_
+1355-0,TO004,1355,"units,",units,unit,NOUN,_,Language=eng,_,_
 1355-1,TO004,1355,(.),(.),PAUSE,NVB,_,_,_,_
 1355-2,TO004,1355,"perché,",perché,perché,SCONJ,_,_,_,_
 1356-0,TO004,1356,i,i,il,DET,_,_,_,_
@@ -8194,7 +8194,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1358-1,TO004,1358,(.),(.),PAUSE,NVB,_,_,_,_
 1358-2,TO004,1358,information,information,information,NOUN,_,Language=eng,_,_
 1358-3,TO004,1358,(.),(.),PAUSE,NVB,_,_,_,_
-1358-4,TO004,1358,unit.,unit,unit,ADJ,_,Language=eng,_,_
+1358-4,TO004,1358,unit.,unit,unit,NOUN,_,Language=eng,_,_
 1359-0,TO004,1359,con,con,con,ADP,_,_,_,_
 1359-1,TO004,1359,la,la,il,DET,_,_,_,_
 1359-2,TO004,1359,teoria,teoria,teoria,NOUN,_,_,_,_
@@ -8862,8 +8862,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1487-0,TO004,1487,a,a,a,ADP,_,_,_,_
 1487-1,TO004,1487,leggere,leggere,leggere,VERB,_,_,_,_
 1487-2,TO004,1487,la,la,il,DET,_,_,_,_
-1487-3,TO004,1487,divina,divina,divina,ADJ,_,_,_,_
-1487-4,TO004,1487,commedia.,commedia,Commedia,NOUN,_,_,_,_
+1487-3,TO004,1487,divina,divina,Divina,PROPN,_,_,_,_
+1487-4,TO004,1487,commedia.,commedia,Commedia,PROPN,_,_,_,_
 1488-0,TO004,1488,dal,dal,da+il,ADP+DET,_,_,_,_
 1488-0a,_,_,_,da,da,ADP,_,_,_,_
 1488-0b,_,_,_,il,il,DET,_,_,_,_
@@ -8908,8 +8908,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1492-4,TO004,1492,meno,meno,meno,ADV,_,_,_,_
 1492-5,TO004,1492,"giga,",giga,giga,NOUN,_,_,_,_
 1492-6,TO004,1492,la,la,il,DET,_,_,_,_
-1492-7,TO004,1492,divina,divina,divina,NOUN,_,_,_,_
-1492-8,TO004,1492,commedia,commedia,Commedia,NOUN,_,_,_,_
+1492-7,TO004,1492,divina,divina,Divina,PROPN,_,_,_,_
+1492-8,TO004,1492,commedia,commedia,Commedia,PROPN,_,_,_,_
 1492-9,TO004,1492,ne,ne,ne,PRON,_,_,_,_
 1492-10,TO004,1492,occupa,occupa,occupare,VERB,_,_,_,_
 1492-11,TO004,1492,pochissimi.,pochissimi,poco,DET,_,_,_,_
