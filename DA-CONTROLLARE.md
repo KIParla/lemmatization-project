@@ -11,8 +11,6 @@ Unico file di lavoro, generato il 2026-11-27 dai dati di `wip/` e aggiornato dop
 
 Ogni sezione è divisa in gruppi. Quello che scrivi in **«Correzione di gruppo»** vale per tutte le righe del gruppo con la cella vuota; una cella compilata ha la precedenza. Nelle sezioni 1–10 i casi identici sono uniti in una riga (colonna «Occorrenze», conteggio in «N»), con il contesto del primo caso. I «Suggerimento» non sono applicati: valgono solo se li riporti. Le righe già compilate sono in fondo a ogni tabella.
 
-Le sezioni 1–10 riguardano singole righe (ogni riga compare una volta). Nelle sezioni 11 e 12 la correzione vale per **tutte** le occorrenze della coppia; una riga può quindi comparire anche in una sezione precedente.
-
 I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazione di sezioni e gruppi non è cambiata, quindi può avere dei salti.
 
 ### Gruppi
@@ -23,28 +21,19 @@ I gruppi e le righe risolti sono stati tolti (lo storico è in Git). La numerazi
 | 1.6 | Nomi, aggettivi e altre parole con lemma o UPOS sbagliato | 4 | 4 |
 | 3.8 | Altro | 1 | 1 |
 | 4.7 | Casi con condizioni o alternative | 14 | 14 |
-| 5.1 | Punteggiatura da togliere | 13 | 13 |
 | 6.1 | Forme di «essere» | 15 | 15 |
 | 6.2 | Dimostrativi | 6 | 6 |
 | 6.3 | Altri verbi | 7 | 7 |
 | 6.4 | Altre parole | 15 | 15 |
-| 7.1 | Segmenti «x» | 5 | 5 |
 | 7.3 | Forme ridotte o regionali, con span tra parentesi | 11 | 11 |
 | 7.4 | Grafie molto simili: probabile refuso nello span | 55 | 55 |
 | 7.5 | Parole diverse, troncate o molto brevi | 33 | 33 |
-| 9.1 | Parti di nomi propri | 5 | 5 |
 | 10.1 | Già conformi per la lingua (`Language=`) | 10 | 10 |
-| 10.2 | Parole o pezzi mascherati con «xx» | 5 | 5 |
 | 10.3 | Lettere singole | 25 | 25 |
 | 10.4 | Nomi propri, parole straniere e termini tecnici | 21 | 21 |
 | 10.5 | Parola intera ripetuta o ripresa | 13 | 13 |
 | 10.6 | Parole italiane intere | 12 | 12 |
 | 10.7 | Frammenti e monosillabi | 26 | 26 |
-| 11.1 | Ambiguità probabilmente legittime | 15 | 15 |
-| 11.2 | Infinito contro forma flessa | 1 | 1 |
-| 11.4 | Altro | 8 | 8 |
-| 12.3 | L2 | 2 | 2 |
-| 12.4 | `English` come nome | 1 | 1 |
 
 ## 1. Lemmi con probabile refuso o parola inesistente
 
@@ -438,72 +427,6 @@ Selezione automatica: la stessa parola compare subito prima o dopo.
 | TOD1005 1358-0 | 1 | `ti` | `ti` | X | X con lemma diverso da x |  | [[ti]] avete scritto la mail |
 | KPC008 696-4 | 1 | `tà` | `tà` | X | X con lemma diverso da x |  | so con la natu~ [[tà]] e con la natura |
 | KPC008 628-8 | 1 | `ve` | `vo` | X | X con lemma diverso da x |  | è carino però è una cosa molto [[ve]] beh secondo me parecchio utopica |
-
-## 11. Stessa forma e UPOS, lemmi diversi
-
-Molte sono ambiguità legittime (`OK`). Il contesto mostra un esempio del lemma meno frequente.
-
-### 11.1 Ambiguità probabilmente legittime (15 coppie)
-
-Lemmi diversi che possono essere entrambi giusti. Suggerimento: `OK`, controllando l’esempio.
-
-**Correzione di gruppo:**
-
-| Forma | UPOS | Lemmi (occorrenze) | Esempio del meno frequente | Correzione |
-|---|---|---|---|---|
-| `parti` | NOUN | `parte` 31, `parto` 2 | BOD1011 1619-5: permetta di eh avere dei [[parti]] migliori ecco noi vi facciam vedere |  |
-| `fame` | NOUN | `fame` 10, `fama` 1 | BOA3004 9-5: mh ma io non ho [[fame]] |  |
-| `file` | NOUN | `file` 9, `fila` 1 | BOD1001 689-11: testa vascia in mezzo alle du [[file]] di banchi ((legge)) |  |
-| `morti` | NOUN | `morto` 6, `morte` 2 | BOD1004 392-9: diciamo un continuum di tipi di [[morti]] avendo come estremi l' apoptosi e |  |
-| `sale` | NOUN | `sale` 7, `sala` 1 | TOD1016 722-9: poi in altri (.) in altre [[sale]] si ballavano |  |
-| `doppia` | NOUN | `doppia` 4, `doppio` 1 | BOD2018 115-7: ci ho vissuto quattro anni in [[doppia]] |  |
-| `mezza` | NOUN | `mezza` 2, `mezzo` 2 | BOA1010 553-14: è qui fino alle cinque e [[mezza]] se voi andate giù |  |
-| `botta` | NOUN | `botta` 2, `botto` 1 | TOD1016 1464-2: unisce vari [[botta]] e risposta nella musicalità del verso |  |
-| `fin` | ADP | `fino` 2, `fin` 1 | BOD2018 37-8: diciamo che io ho sempre vissuto [[fin]] da piccola con loro perché fan |  |
-| `massima` | NOUN | `massima` 2, `massimo` 1 | KPC003 240-1: la [[massima]] a novanta la minima a sessantadue |  |
-| `monti` | NOUN | `monti` 2, `monte` 1 | BOA3015 199-3: in mezzo ai [[monti]] o no |  |
-| `mura` | NOUN | `mura` 2, `muro` 1 | PBB004 597-4: eh c' eran le [[mura]] attorno |  |
-| `lancia` | NOUN | `lancia` 1, `lancio` 1 | BOA3001 1041-6: eh mh mh e la mia [[lancia]] perché ha tipo legola~ no e |  |
-| `paghi` | NOUN | `paga` 1, `pago` 1 | BOA3021 1480-3: mi sa però [[paghi]] di meno anche tipo se lo |  |
-| `puntine` | NOUN | `puntina` 1, `puntino` 1 | BOD1001 1270-11: abissinia e l' appizzò con le [[puntine]] da disegno supra la porta della |  |
-
-### 11.2 Infinito contro forma flessa (1 coppie)
-
-Si sovrappongono alla sezione 3.
-
-**Correzione di gruppo:**
-
-| Forma | UPOS | Lemmi (occorrenze) | Esempio del meno frequente | Correzione |
-|---|---|---|---|---|
-| `so` | AUX | `essere` 4, `sapere` 2 | BOA3004 1282-2: io lo [[so]] fare molto meglio |  |
-
-### 11.4 Altro (8 coppie)
-
-**Correzione di gruppo:**
-
-| Forma | UPOS | Lemmi (occorrenze) | Esempio del meno frequente | Correzione |
-|---|---|---|---|---|
-| `mo` | NOUN | `mo` 3, `modo` 1 | KPC004 286-0: [[mo]] t' ho detto mo deve de~ |  |
-| `celeste` | ADJ | `celeste` 2, `celesto` 1 | TOD1016 1481-10: canta non si pasce di cibo [[celeste]] chi si pasce di cibo mortale |  |
-| `della` | DET | `del` 2, `della` 1 | BOD2007 460-26: e poi c' è c' è [[della]] gente che insomma |  |
-| `sai` | NOUN | `saio` 2, `sai` 1 | PBC007 780-2: siccome mh [[sai]] nelle nostre case non è che |  |
-| `sole` | ADJ | `solo` 2, `sole` 1 | BOA3021 1212-7: magari son due cose che da [[sole]] non voglion dir niente (.) no |  |
-| `vie` | NOUN | `via` 2, `vie` 1 | BOD2018 135-2: cioè le [[vie]] storiche sono |  |
-| `esperta` | NOUN | `esperta` 1, `esperto` 1 | BOA3013 20-10: perché non è che sia questa [[esperta]] |  |
-| `pe` | NOUN | `pa` 1, `pe` 1 | BOA3001 725-6: no comunque io glielo chiedo tanto [[pe]] sta' tranquilla |  |
-
-## 12. Lemmi maiuscoli non PROPN
-
-
-### 12.4 `English` come nome (1 coppia)
-
-Non è un titolo: «interlinear englishes», «intelligibility of englishes», «english for specific purpose». Da decidere se resta `NOUN` o diventa `PROPN`.
-
-**Correzione di gruppo:**
-
-| Lemma | UPOS | Righe | Conversazioni | Correzione |
-|---|---|---|---|---|
-| `English` | NOUN | 3 | BOA1010 |  |
 
 ## 14. Fuori da `wip/` (moduli)
 
