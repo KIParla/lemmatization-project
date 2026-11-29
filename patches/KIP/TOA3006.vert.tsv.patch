@@ -1,174 +1,185 @@
 --- a/tsv/TOA3006.vert.tsv
 +++ b/tsv/TOA3006.vert.tsv
 @@ -34,7 +34,7 @@
- 5-1	TO054	5	1	sono:::	sono	_	_	_	_	_	linguistic	_	_	_	_	3x3	_	_	_
- 5-2	TO054	5	2	altre	altre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 5-3	TO054	5	3	scuole	scuole	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
--5-4	TO054	5	4	che,	che	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+5-4	TO054	5	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 5-5	TO054	5	5	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 5-6	TO054	5	6	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 5-7	TO054	5	7	teatri	teatri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 5-1	TO054	5	_	_	1	sono:::	sono	_	_	_	_	_	linguistic	_	_	_	_	3x3	_	_	_
+ 5-2	TO054	5	_	_	2	altre	altre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 5-3	TO054	5	_	_	3	scuole	scuole	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	_	_	_	_
+-5-4	TO054	5	_	_	4	che,	che	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
++5-4	TO054	5	_	_	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 5-5	TO054	5	_	_	5	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 5-6	TO054	5	_	_	6	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 5-7	TO054	5	_	_	7	teatri	teatri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -120,8 +120,8 @@
+ 15-1	TO054	15	_	_	1	posti].	posti	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=35.422	_	_	_	0-5(7)
+ 16-0	TO030	16	_	_	0	[no.	no	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=34.777	_	_	_	0-2(7)
+ 16-1	TO030	16	_	_	1	xx].	xx	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=35.423	_	_	_	0-2(7)
+-17-0	TO054	17	_	_	0	(cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=36.019	_	_	0-4(0)	_
+-17-1	TO054	17	_	_	1	cioè)	cioè	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	0-4(0)	_
++17-0	TO054	17	_	_	0	(cioé	cioé	_	_	_	_	_	linguistic	_	_	_	Begin=36.019	_	_	0-4(0)	_
++17-1	TO054	17	_	_	1	cioé)	cioé	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	0-4(0)	_
+ 17-2	TO054	17	_	_	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+ 17-3	TO054	17	_	_	3	manco	manco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 17-4	TO054	17	_	_	4	in	in	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	_	_	_	_
 @@ -179,7 +179,7 @@
- 20-16	TO030	20	16	cioè],	cioè	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=56.43	_	_	_	_
- 21-0	TO054	21	0	[così].	così	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=50.26|End=50.82	_	_	_	0-4(8)
- 22-0	TO054	22	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=51.127|End=54.793	_	_	_	_
--23-0	TO054	23	0	[xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=54.872	_	_	_	0-2(10)
-+23-0	TO054	23	0	[xx	x	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=54.872	_	_	_	0-2(10)
- 23-1	TO054	23	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(10)
- 23-2	TO054	23	2	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(10)
- 23-3	TO054	23	3	giovinez]za	giovinezza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(10)
+ 20-16	TO030	20	_	_	16	cioè],	cioè	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=56.43	_	_	_	_
+ 21-0	TO054	21	_	_	0	[così].	così	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=50.26|End=50.82	_	_	_	0-4(8)
+ 22-0	TO054	22	_	_	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=51.127|End=54.793	_	_	_	_
+-23-0	TO054	23	_	_	0	[xx	xx	_	_	_	_	_	unknown	_	Syllables=2	_	Begin=54.872	_	_	_	0-2(10)
++23-0	TO054	23	_	_	0	[xx	x	_	_	_	_	_	unknown	_	Syllables=2	_	Begin=54.872	_	_	_	0-2(10)
+ 23-1	TO054	23	_	_	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(10)
+ 23-2	TO054	23	_	_	2	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(10)
+ 23-3	TO054	23	_	_	3	giovinez]za	giovinezza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(10)
 @@ -269,7 +269,7 @@
- 29-9	TO030	29	9	prendono	prendono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 29-10	TO030	29	10	sicuro	sicuro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 29-11	TO030	29	11	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--29-12	TO030	29	12	[extra~],	extra~	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Interrupted=Yes	End=85.704	_	_	_	0-6(14)
-+29-12	TO030	29	12	[extra:],	extra	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=85.704	_	_	_	0-6(14)
- 30-0	TO054	30	0	[(uno.)]	uno	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=85.238|End=85.639	_	_	0-3(0)	0-3(14)
- 31-0	TO030	31	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=85.849	_	_	_	_
- 31-1	TO030	31	1	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 29-9	TO030	29	_	_	9	prendono	prendono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 29-10	TO030	29	_	_	10	sicuro	sicuro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 29-11	TO030	29	_	_	11	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-29-12	TO030	29	_	_	12	[extra~],	extra~	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|Interrupted=Yes	_	End=85.704	_	_	_	0-6(14)
++29-12	TO030	29	_	_	12	[extra:],	extra	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=85.704	_	_	_	0-6(14)
+ 30-0	TO054	30	_	_	0	[(uno.)]	uno	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=85.238|End=85.639	_	_	0-3(0)	0-3(14)
+ 31-0	TO030	31	_	_	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=85.849	_	_	_	_
+ 31-1	TO030	31	_	_	1	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -527,7 +527,7 @@
- 60-4	TO030	60	4	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 60-5	TO030	60	5	dams.	dams	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=161.222	_	_	_	_
- 61-0	TO054	61	0	politicamen[te	politicamente	_	_	_	_	_	linguistic	_	_	_	Begin=161.594	_	_	_	11-13(35)
--61-1	TO054	61	1	xxx]	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	End=163.11	_	_	_	0-3(35)
-+61-1	TO054	61	1	xxx]	x	_	_	_	_	_	unknown	_	_	Syllables=3	End=163.11	_	_	_	0-3(35)
- 62-0	TO030	62	0	[come	come	_	_	_	_	_	linguistic	_	_	_	Begin=162.199	_	_	_	0-4(35)
- 62-1	TO030	62	1	faccio],	faccio	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=163.125	_	_	_	0-6(35)
- 63-0	TO054	63	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=163.16	_	_	_	_
+ 60-4	TO030	60	_	_	4	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 60-5	TO030	60	_	_	5	dams.	dams	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=161.222	_	_	_	_
+ 61-0	TO054	61	_	_	0	politicamen[te	politicamente	_	_	_	_	_	linguistic	_	_	_	Begin=161.594	_	_	_	11-13(35)
+-61-1	TO054	61	_	_	1	xxx]	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	End=163.11	_	_	_	0-3(35)
++61-1	TO054	61	_	_	1	xxx]	x	_	_	_	_	_	unknown	_	Syllables=3	_	End=163.11	_	_	_	0-3(35)
+ 62-0	TO030	62	_	_	0	[come	come	_	_	_	_	_	linguistic	_	_	_	Begin=162.199	_	_	_	0-4(35)
+ 62-1	TO030	62	_	_	1	faccio],	faccio	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=163.125	_	_	_	0-6(35)
+ 63-0	TO054	63	_	_	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=163.16	_	_	_	_
 @@ -738,7 +738,7 @@
- 76-27	TO030	76	27	messa	messa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 76-28	TO030	76	28	sot[to].	sotto	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=218.504	_	_	_	3-5(44)
- 77-0	TO054	77	0	[uh].	uh	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=216.077|End=216.461	_	_	_	0-2(43)
--78-0	TO054	78	0	[pur'	pur'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	Begin=218.284	_	_	_	0-4(44)
-+78-0	TO054	78	0	[pur'	pur'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=218.284	_	_	_	0-4(44)
- 78-1	TO054	78	1	i:]o.	io	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=218.956	0x1	_	_	0-1(44)
- 79-0	TO030	79	0	cioè,	cioè	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	Begin=218.965	_	_	_	_
- 79-1	TO030	79	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+ 76-27	TO030	76	_	_	27	messa	messa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 76-28	TO030	76	_	_	28	sot[to].	sotto	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=218.504	_	_	_	3-5(44)
+ 77-0	TO054	77	_	_	0	[uh].	uh	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=216.077|End=216.461	_	_	_	0-2(43)
+-78-0	TO054	78	_	_	0	[pur'	pur'	_	_	_	_	_	linguistic	_	Truncated=Yes	_	Begin=218.284	_	_	_	0-4(44)
++78-0	TO054	78	_	_	0	[pur'	pur'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=218.284	_	_	_	0-4(44)
+ 78-1	TO054	78	_	_	1	i:]o.	io	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=218.956	0x1	_	_	0-1(44)
+ 79-0	TO030	79	_	_	0	cioè,	cioè	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	Begin=218.965	_	_	_	_
+ 79-1	TO030	79	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 @@ -793,7 +793,7 @@
- 82-7	TO030	82	7	mu:]sica::	musica	_	_	_	_	_	linguistic	_	_	_	_	1x1,5x2	_	_	0-2(46)
- 82-8	TO030	82	8	e::::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x4	_	_	_
- 82-9	TO030	82	9	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--82-10	TO030	82	10	haii:	haii	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
-+82-10	TO030	82	10	haii:	hai	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
- 82-11	TO030	82	11	quei	quei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 82-12	TO030	82	12	votini	votini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 82-13	TO030	82	13	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 82-7	TO030	82	_	_	7	mu:]sica::	musica	_	_	_	_	_	linguistic	_	_	_	_	1x1,5x2	_	_	0-2(46)
+ 82-8	TO030	82	_	_	8	e::::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x4	_	_	_
+ 82-9	TO030	82	_	_	9	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-82-10	TO030	82	_	_	10	haii:	haii	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
++82-10	TO030	82	_	_	10	haii:	hai	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
+ 82-11	TO030	82	_	_	11	quei	quei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 82-12	TO030	82	_	_	12	votini	votini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 82-13	TO030	82	_	_	13	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -854,7 +854,7 @@
- 86-27	TO030	86	27	media	media	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(48)
- 86-28	TO030	86	28	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(48)
- 86-29	TO030	86	29	ven]titré.	ventitré	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=255.296	_	_	_	0-3(48)
--87-0	TO054	87	0	[xxxx]	xxxx	_	_	_	_	_	unknown	_	_	Syllables=4	Begin=245.785|End=246.843	_	_	_	0-4(49)
-+87-0	TO054	87	0	[xxxx]	x	_	_	_	_	_	unknown	_	_	Syllables=4	Begin=245.785|End=246.843	_	_	_	0-4(49)
- 88-0	TO054	88	0	[e	e	_	_	_	_	_	linguistic	_	_	_	Begin=253.784	_	_	_	0-1(48)
- 88-1	TO054	88	1	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(48)
- 88-2	TO054	88	2	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(48)
+ 86-27	TO030	86	_	_	27	media	media	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(48)
+ 86-28	TO030	86	_	_	28	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(48)
+ 86-29	TO030	86	_	_	29	ven]titré.	ventitré	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=255.296	_	_	_	0-3(48)
+-87-0	TO054	87	_	_	0	[xxxx]	xxxx	_	_	_	_	_	unknown	_	Syllables=4	_	Begin=245.785|End=246.843	_	_	_	0-4(49)
++87-0	TO054	87	_	_	0	[xxxx]	x	_	_	_	_	_	unknown	_	Syllables=4	_	Begin=245.785|End=246.843	_	_	_	0-4(49)
+ 88-0	TO054	88	_	_	0	[e	e	_	_	_	_	_	linguistic	_	_	_	Begin=253.784	_	_	_	0-1(48)
+ 88-1	TO054	88	_	_	1	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(48)
+ 88-2	TO054	88	_	_	2	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(48)
 @@ -989,8 +989,8 @@
- 100-0	TO054	100	0	[per	per	_	_	_	_	_	linguistic	_	_	_	Begin=291.704	_	_	_	0-3(56)
- 100-1	TO054	100	1	quanto	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(56)
- 100-2	TO054	100	2	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(56)
--100-3	TO054	100	3	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	0-2(56)
--100-4	TO054	100	4	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	0-2(56)
-+100-3	TO054	100	3	xx	x	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	0-2(56)
-+100-4	TO054	100	4	xx	x	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	0-2(56)
- 100-5	TO054	100	5	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	_	_	_	_	0-1(56)
- 100-6	TO054	100	6	(fisso)],	fisso	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=293.971	_	_	0-5(0)	0-5(56)
- 101-0	TO030	101	0	[io,	io	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=292.551	_	_	_	0-2(57)
+ 100-0	TO054	100	_	_	0	[per	per	_	_	_	_	_	linguistic	_	_	_	Begin=291.704	_	_	_	0-3(56)
+ 100-1	TO054	100	_	_	1	quanto	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(56)
+ 100-2	TO054	100	_	_	2	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(56)
+-100-3	TO054	100	_	_	3	xx	xx	_	_	_	_	_	unknown	_	Syllables=2	_	_	_	_	_	0-2(56)
+-100-4	TO054	100	_	_	4	xx	xx	_	_	_	_	_	unknown	_	Syllables=2	_	_	_	_	_	0-2(56)
++100-3	TO054	100	_	_	3	xx	x	_	_	_	_	_	unknown	_	Syllables=2	_	_	_	_	_	0-2(56)
++100-4	TO054	100	_	_	4	xx	x	_	_	_	_	_	unknown	_	Syllables=2	_	_	_	_	_	0-2(56)
+ 100-5	TO054	100	_	_	5	x	x	_	_	_	_	_	unknown	_	Syllables=1	_	_	_	_	_	0-1(56)
+ 100-6	TO054	100	_	_	6	(fisso)],	fisso	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=293.971	_	_	0-5(0)	0-5(56)
+ 101-0	TO030	101	_	_	0	[io,	io	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	Begin=292.551	_	_	_	0-2(57)
 @@ -1098,7 +1098,7 @@
- 106-12	TO030	106	12	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(60)
- 106-13	TO030	106	13	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(60)
- 106-14	TO030	106	14	dica].	dica	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=326.068	_	_	_	0-4(60)
--107-0	TO054	107	0	[xx]	xx	_	_	_	_	_	unknown	_	_	PauseAfter=Yes|Syllables=2	Begin=325.233	_	_	_	0-2(60)
-+107-0	TO054	107	0	[xx]	x	_	_	_	_	_	unknown	_	_	PauseAfter=Yes|Syllables=2	Begin=325.233	_	_	_	0-2(60)
- 107-1	TO054	107	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 107-2	TO054	107	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 107-3	TO054	107	3	impossibile.	impossibile	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
+ 106-12	TO030	106	_	_	12	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(60)
+ 106-13	TO030	106	_	_	13	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(60)
+ 106-14	TO030	106	_	_	14	dica].	dica	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=326.068	_	_	_	0-4(60)
+-107-0	TO054	107	_	_	0	[xx]	xx	_	_	_	_	_	unknown	_	PauseAfter=Yes|Syllables=2	_	Begin=325.233	_	_	_	0-2(60)
++107-0	TO054	107	_	_	0	[xx]	x	_	_	_	_	_	unknown	_	PauseAfter=Yes|Syllables=2	_	Begin=325.233	_	_	_	0-2(60)
+ 107-1	TO054	107	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+ 107-2	TO054	107	_	_	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 107-3	TO054	107	_	_	3	impossibile.	impossibile	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	_	_	_
 @@ -1587,7 +1587,7 @@
- 139-35	TO030	139	35	scorso.°	scorso	_	_	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	End=458.986	_	_	_	_
- 140-0	TO054	140	0	[certo.	certo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=452.04	_	_	_	0-5(77)
- 140-1	TO054	140	1	brava	brava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(77)
--140-2	TO054	140	2	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	_	_	_	_	0-3(77)
-+140-2	TO054	140	2	xxx	x	_	_	_	_	_	unknown	_	_	Syllables=3	_	_	_	_	0-3(77)
- 140-3	TO054	140	3	contest	contest	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	0-7(77)
- 140-4	TO054	140	4	eh].	eh	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=454.708	_	_	_	0-2(77)
- 141-0	TO030	141	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=459.382	_	_	_	_
+ 139-35	TO030	139	_	_	35	scorso.°	scorso	_	_	_	_	_	linguistic	_	Intonation=Falling|Volume=Low	_	End=458.986	_	_	_	_
+ 140-0	TO054	140	_	_	0	[certo.	certo	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=452.04	_	_	_	0-5(77)
+ 140-1	TO054	140	_	_	1	brava	brava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(77)
+-140-2	TO054	140	_	_	2	xxx	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	_	_	_	_	0-3(77)
++140-2	TO054	140	_	_	2	xxx	x	_	_	_	_	_	unknown	_	Syllables=3	_	_	_	_	_	0-3(77)
+ 140-3	TO054	140	_	_	3	contest	contest	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	_	_	_	0-7(77)
+ 140-4	TO054	140	_	_	4	eh].	eh	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=454.708	_	_	_	0-2(77)
+ 141-0	TO030	141	_	_	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=459.382	_	_	_	_
 @@ -2232,7 +2232,7 @@
- 188-5	TO030	188	5	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(95)
- 188-6	TO030	188	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(95)
- 188-7	TO030	188	7	magi~],	magi~	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Interrupted=Yes	End=649.795	_	_	_	0-5(95)
--189-0	TO054	189	0	[xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=648.89	_	_	_	0-3(95)
-+189-0	TO054	189	0	[xxx	x	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=648.89	_	_	_	0-3(95)
- 189-1	TO054	189	1	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(95)
- 189-2	TO054	189	2	dam]s	dams	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(95)
- 189-3	TO054	189	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 188-5	TO030	188	_	_	5	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(95)
+ 188-6	TO030	188	_	_	6	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(95)
+ 188-7	TO030	188	_	_	7	magi~],	magi~	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|Interrupted=Yes	_	End=649.795	_	_	_	0-5(95)
+-189-0	TO054	189	_	_	0	[xxx	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	Begin=648.89	_	_	_	0-3(95)
++189-0	TO054	189	_	_	0	[xxx	x	_	_	_	_	_	unknown	_	Syllables=3	_	Begin=648.89	_	_	_	0-3(95)
+ 189-1	TO054	189	_	_	1	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(95)
+ 189-2	TO054	189	_	_	2	dam]s	dams	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(95)
+ 189-3	TO054	189	_	_	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2465,7 +2465,7 @@
- 204-1	TO054	204	1	po'::	po'	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	1x2	_	_	_
- 204-2	TO054	204	2	mh	mh	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
- 204-3	TO054	204	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
--204-4	TO054	204	4	[xxxxx	xxxxx	_	_	_	_	_	unknown	_	_	Syllables=5	_	_	_	_	0-5(102)
-+204-4	TO054	204	4	[xxxxx	x	_	_	_	_	_	unknown	_	_	Syllables=5	_	_	_	_	0-5(102)
- 204-5	TO054	204	5	pezzo	pezzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(102)
- 204-6	TO054	204	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(102)
- 204-7	TO054	204	7	carta].	carta	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=715.09	_	_	_	0-5(102)
+ 204-1	TO054	204	_	_	1	po'::	po'	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	1x2	_	_	_
+ 204-2	TO054	204	_	_	2	mh	mh	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
+ 204-3	TO054	204	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+-204-4	TO054	204	_	_	4	[xxxxx	xxxxx	_	_	_	_	_	unknown	_	Syllables=5	_	_	_	_	_	0-5(102)
++204-4	TO054	204	_	_	4	[xxxxx	x	_	_	_	_	_	unknown	_	Syllables=5	_	_	_	_	_	0-5(102)
+ 204-5	TO054	204	_	_	5	pezzo	pezzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(102)
+ 204-6	TO054	204	_	_	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(102)
+ 204-7	TO054	204	_	_	7	carta].	carta	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=715.09	_	_	_	0-5(102)
 @@ -3304,7 +3304,7 @@
- 267-18	TO030	267	18	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 267-19	TO030	267	19	probabilm~	probabilm~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 267-20	TO030	267	20	probabilmente	probabilmente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--267-21	TO030	267	21	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=963.38	_	_	_	_
-+267-21	TO030	267	21	xx	x	_	_	_	_	_	unknown	_	_	Syllables=2	End=963.38	_	_	_	_
- 268-0	TO030	268	0	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=963.519	_	_	_	_
- 268-1	TO030	268	1	è	è	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
- 268-2	TO030	268	2	una:::	una	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	2x3	_	_	_
+ 267-18	TO030	267	_	_	18	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 267-19	TO030	267	_	_	19	probabilm~	probabilm~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+ 267-20	TO030	267	_	_	20	probabilmente	probabilmente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-267-21	TO030	267	_	_	21	xx	xx	_	_	_	_	_	unknown	_	Syllables=2	_	End=963.38	_	_	_	_
++267-21	TO030	267	_	_	21	xx	x	_	_	_	_	_	unknown	_	Syllables=2	_	End=963.38	_	_	_	_
+ 268-0	TO030	268	_	_	0	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=963.519	_	_	_	_
+ 268-1	TO030	268	_	_	1	è	è	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	_	_	_	_
+ 268-2	TO030	268	_	_	2	una:::	una	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	2x3	_	_	_
 @@ -3373,11 +3373,11 @@
- 273-10	TO054	273	10	corso	corso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 273-11	TO054	273	11	di::	di	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	1x2	_	_	_
- 273-12	TO054	273	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
--273-13	TO054	273	13	[make	make	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(135)
--273-14	TO054	273	14	up	up	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
--273-15	TO054	273	15	artist].	artist	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=980.65	_	_	_	0-6(135)
--274-0	TO030	274	0	[make	make	_	_	_	_	_	linguistic	_	_	_	Begin=979.437	_	_	_	0-4(135)
--274-1	TO030	274	1	up.	up	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	0-2(135)
-+273-13	TO054	273	13	[make	make	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-4(135)
-+273-14	TO054	273	14	up	up	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-2(135)
-+273-15	TO054	273	15	artist].	artist	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling	End=980.65	_	_	_	0-6(135)
-+274-0	TO030	274	0	[make	make	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=979.437	_	_	_	0-4(135)
-+274-1	TO030	274	1	up.	up	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling	_	_	_	_	0-2(135)
- 274-2	TO030	274	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
- 274-3	TO030	274	3	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
- 274-4	TO030	274	4	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(135)
+ 273-10	TO054	273	_	_	10	corso	corso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 273-11	TO054	273	_	_	11	di::	di	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	1x2	_	_	_
+ 273-12	TO054	273	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+-273-13	TO054	273	_	_	13	[make	make	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(135)
+-273-14	TO054	273	_	_	14	up	up	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
+-273-15	TO054	273	_	_	15	artist].	artist	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=980.65	_	_	_	0-6(135)
+-274-0	TO030	274	_	_	0	[make	make	_	_	_	_	_	linguistic	_	_	_	Begin=979.437	_	_	_	0-4(135)
+-274-1	TO030	274	_	_	1	up.	up	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	_	_	0-2(135)
++273-13	TO054	273	_	_	13	[make	make	_	_	_	_	_	linguistic	Language=eng	_	_	_	_	_	_	0-4(135)
++273-14	TO054	273	_	_	14	up	up	_	_	_	_	_	linguistic	Language=eng	_	_	_	_	_	_	0-2(135)
++273-15	TO054	273	_	_	15	artist].	artist	_	_	_	_	_	linguistic	Language=eng	Intonation=Falling	_	End=980.65	_	_	_	0-6(135)
++274-0	TO030	274	_	_	0	[make	make	_	_	_	_	_	linguistic	Language=eng	_	_	Begin=979.437	_	_	_	0-4(135)
++274-1	TO030	274	_	_	1	up.	up	_	_	_	_	_	linguistic	Language=eng	Intonation=Falling	_	_	_	_	_	0-2(135)
+ 274-2	TO030	274	_	_	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
+ 274-3	TO030	274	_	_	3	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(135)
+ 274-4	TO030	274	_	_	4	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(135)
 @@ -3690,7 +3690,7 @@
- 293-5	TO030	293	5	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 293-6	TO030	293	6	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 293-7	TO030	293	7	semp~	semp~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
--293-8	TO030	293	8	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
-+293-8	TO030	293	8	xx	x	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
- 293-9	TO030	293	9	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 293-10	TO030	293	10	donatella	donatella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 293-11	TO030	293	11	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 293-5	TO030	293	_	_	5	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 293-6	TO030	293	_	_	6	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 293-7	TO030	293	_	_	7	semp~	semp~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+-293-8	TO030	293	_	_	8	xx	xx	_	_	_	_	_	unknown	_	Syllables=2	_	_	_	_	_	_
++293-8	TO030	293	_	_	8	xx	x	_	_	_	_	_	unknown	_	Syllables=2	_	_	_	_	_	_
+ 293-9	TO030	293	_	_	9	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 293-10	TO030	293	_	_	10	donatella	donatella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 293-11	TO030	293	_	_	11	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3753,7 +3753,7 @@
- 295-24	TO030	295	24	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 295-25	TO030	295	25	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 295-26	TO030	295	26	poi,	poi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1084.036	_	_	_	_
--296-0	TO054	296	0	xxxx	xxxx	_	_	_	_	_	unknown	_	_	Syllables=4	Begin=1084.036|End=1085.004	_	_	_	_
-+296-0	TO054	296	0	xxxx	x	_	_	_	_	_	unknown	_	_	Syllables=4	Begin=1084.036|End=1085.004	_	_	_	_
- 297-0	TO030	297	0	eh.	eh	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=1085.428|End=1085.698	_	_	_	_
- 298-0	TO030	298	0	eh.	eh	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=1086.257|End=1086.556	_	_	_	_
- 299-0	TO054	299	0	ad	ad	_	_	_	_	_	linguistic	_	_	_	Begin=1086.782	_	_	_	_
+ 295-24	TO030	295	_	_	24	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 295-25	TO030	295	_	_	25	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 295-26	TO030	295	_	_	26	poi,	poi	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1084.036	_	_	_	_
+-296-0	TO054	296	_	_	0	xxxx	xxxx	_	_	_	_	_	unknown	_	Syllables=4	_	Begin=1084.036|End=1085.004	_	_	_	_
++296-0	TO054	296	_	_	0	xxxx	x	_	_	_	_	_	unknown	_	Syllables=4	_	Begin=1084.036|End=1085.004	_	_	_	_
+ 297-0	TO030	297	_	_	0	eh.	eh	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=1085.428|End=1085.698	_	_	_	_
+ 298-0	TO030	298	_	_	0	eh.	eh	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=1086.257|End=1086.556	_	_	_	_
+ 299-0	TO054	299	_	_	0	ad	ad	_	_	_	_	_	linguistic	_	_	_	Begin=1086.782	_	_	_	_
 @@ -3913,7 +3913,7 @@
- 315-18	TO030	315	18	scartato,	scartato	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
- 315-19	TO030	315	19	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 315-20	TO030	315	20	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--315-21	TO030	315	21	(ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+315-21	TO030	315	21	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 315-22	TO030	315	22	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 315-23	TO030	315	23	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 315-24	TO030	315	24	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 315-18	TO030	315	_	_	18	scartato,	scartato	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
+ 315-19	TO030	315	_	_	19	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 315-20	TO030	315	_	_	20	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-315-21	TO030	315	_	_	21	(ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++315-21	TO030	315	_	_	21	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 315-22	TO030	315	_	_	22	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 315-23	TO030	315	_	_	23	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 315-24	TO030	315	_	_	24	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 @@ -4122,7 +4122,7 @@
- 332-2	TO054	332	2	qual[cosa.	qualcosa	_	_	_	_	_	linguistic	_	_	Intonation=Falling|PauseAfter=Yes	_	_	_	_	4-8(157)
- 332-3	TO054	332	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(157)
- 332-4	TO054	332	4	magari	magari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(157)
--332-5	TO054	332	5	xxx]	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	End=1195.503	_	_	_	0-3(157)
-+332-5	TO054	332	5	xxx]	x	_	_	_	_	_	unknown	_	_	Syllables=3	End=1195.503	_	_	_	0-3(157)
- 333-0	TO030	333	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=1194.028	_	_	_	0-1(157)
- 333-1	TO030	333	1	già	già	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(157)
- 333-2	TO030	333	2	qualcosa.	qualcosa	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	0-8(157)
+ 332-2	TO054	332	_	_	2	qual[cosa.	qualcosa	_	_	_	_	_	linguistic	_	Intonation=Falling|PauseAfter=Yes	_	_	_	_	_	4-8(157)
+ 332-3	TO054	332	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(157)
+ 332-4	TO054	332	_	_	4	magari	magari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(157)
+-332-5	TO054	332	_	_	5	xxx]	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	End=1195.503	_	_	_	0-3(157)
++332-5	TO054	332	_	_	5	xxx]	x	_	_	_	_	_	unknown	_	Syllables=3	_	End=1195.503	_	_	_	0-3(157)
+ 333-0	TO030	333	_	_	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=1194.028	_	_	_	0-1(157)
+ 333-1	TO030	333	_	_	1	già	già	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(157)
+ 333-2	TO030	333	_	_	2	qualcosa.	qualcosa	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	_	_	0-8(157)

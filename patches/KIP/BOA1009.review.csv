@@ -158,7 +158,7 @@ _,_,17-3,BO037,17,lingua,lingua,lingua,NOUN,_,_,_,_
 _,_,17-4,BO037,17,dei,dei,di+il,ADP+DET,_,_,_,_
 _,_,17-4a,_,_,_,di,di,ADP,_,_,_,_
 _,_,17-4b,_,_,_,i,il,DET,_,_,_,_
-WARN,del 18-0: prolongations=1x1 | del 18-0: overlaps=0-3(6) | del 18-0: ℹ️ unità 18 eliminata per intero: tempi Begin=51.92|End=52.366 non riportati,17-5,BO037,17,segni.,segni,segno,NOUN,_,_,_,_
+FAIL,del 18-0: End conflict: End=52.366 but 17-5 already has End=54.483 | del 18-0: prolongations=1x1 | del 18-0: overlaps=0-3(6) | del 18-0: Begin=51.92 conflict: 19-0 already has Begin=52.898,17-5,BO037,17,segni.,segni,segno,NOUN,_,_,_,_
 _,_,19-0,BO026,19,[mh].,mh,mh,INTJ,_,_,_,_
 _,_,20-0,BO026,20,oddio,oddio,oddio,INTJ,_,_,_,_
 _,_,20-1,BO026,20,ma,ma,ma,CCONJ,_,_,_,_

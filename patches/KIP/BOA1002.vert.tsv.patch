@@ -1,70 +1,70 @@
 --- a/tsv/BOA1002.vert.tsv
 +++ b/tsv/BOA1002.vert.tsv
 @@ -37,8 +37,7 @@
- 8-1	BO030	8	1	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
- 8-2	BO030	8	2	italiano	italiano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 8-3	BO030	8	3	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--8-4	BO030	8	4	elle	elle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--8-5	BO030	8	5	due.	due	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=49.308	_	_	_	_
-+8-4	BO030	8	4	elledue.	elledue	_	_	_	_	_	linguistic	NormForm=L2	_	Intonation=Falling	End=49.308	_	_	_	_
- 9-0	BO030	9	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=49.617	_	_	_	_
- 9-1	BO030	9	1	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 9-2	BO030	9	2	praticamente	praticamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 8-1	BO030	8	_	_	1	sì.	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	_	_	_
+ 8-2	BO030	8	_	_	2	italiano	italiano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 8-3	BO030	8	_	_	3	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-8-4	BO030	8	_	_	4	elle	elle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-8-5	BO030	8	_	_	5	due.	due	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=49.308	_	_	_	_
++8-4	BO030	8	_	_	4	elledue.	elledue	_	_	_	_	_	linguistic	_	Intonation=Falling|NormForm=L2	_	End=49.308	_	_	_	_
+ 9-0	BO030	9	_	_	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=49.617	_	_	_	_
+ 9-1	BO030	9	_	_	1	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 9-2	BO030	9	_	_	2	praticamente	praticamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -430,7 +429,7 @@
- 57-0	BO032	57	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=168.915	0x1	_	_	_
- 57-1	BO032	57	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 57-2	BO032	57	2	venezia	venezia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--57-3	BO032	57	3	ca	ca	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+57-3	BO032	57	3	ca'	ca'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
- 57-4	BO032	57	4	[foscari].	foscari	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=170.413	_	_	_	0-7(26)
- 58-0	BO026	58	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=169.944	_	_	_	0-2(26)
- 58-1	BO026	58	1	mh]	mh	_	_	_	_	_	linguistic	_	_	_	End=170.436	_	_	_	0-2(26)
+ 57-0	BO032	57	_	_	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=168.915	0x1	_	_	_
+ 57-1	BO032	57	_	_	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 57-2	BO032	57	_	_	2	venezia	venezia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-57-3	BO032	57	_	_	3	ca	ca	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++57-3	BO032	57	_	_	3	ca'	ca'	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+ 57-4	BO032	57	_	_	4	[foscari].	foscari	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=170.413	_	_	_	0-7(26)
+ 58-0	BO026	58	_	_	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=169.944	_	_	_	0-2(26)
+ 58-1	BO026	58	_	_	1	mh]	mh	_	_	_	_	_	linguistic	_	_	_	End=170.436	_	_	_	0-2(26)
 @@ -501,7 +500,7 @@
- 65-4	BO032	65	4	qualche:°	qualche	_	_	_	_	_	linguistic	_	_	Volume=Low	End=188.172	6x1	_	_	_
- 66-0	BO032	66	0	°esame	esame	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=188.97	_	_	_	_
- 66-1	BO032	66	1	che	che	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
--66-2	BO032	66	2	vabbé	vabbé	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
-+66-2	BO032	66	2	vabbè	vabbè	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
- 66-3	BO032	66	3	però	però	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
- 66-4	BO032	66	4	cioè	cioè	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
- 66-5	BO032	66	5	n[on	non	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	1-3(32)
+ 65-4	BO032	65	_	_	4	qualche:°	qualche	_	_	_	_	_	linguistic	_	Volume=Low	_	End=188.172	6x1	_	_	_
+ 66-0	BO032	66	_	_	0	°esame	esame	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=188.97	_	_	_	_
+ 66-1	BO032	66	_	_	1	che	che	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
+-66-2	BO032	66	_	_	2	vabbé	vabbé	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
++66-2	BO032	66	_	_	2	vabbè	vabbè	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
+ 66-3	BO032	66	_	_	3	però	però	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
+ 66-4	BO032	66	_	_	4	cioè	cioè	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
+ 66-5	BO032	66	_	_	5	n[on	non	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	1-3(32)
 @@ -964,12 +963,12 @@
- 159-6	BO026	159	6	tutti.	tutti	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
- 159-7	BO026	159	7	cioè,	cioè	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=373.206	_	_	_	_
- 160-0	BO030	160	0	[noi	noi	_	_	_	_	_	linguistic	_	_	_	Begin=370.854	_	_	_	0-3(54)
--160-1	BO030	160	1	cerchermo	cerchermo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(54)
-+160-1	BO030	160	1	cercheremo	cercheremo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(54)
- 160-2	BO030	160	2	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(54)
- 160-3	BO030	160	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(54)
- 160-4	BO030	160	4	iscriver~]	iscriver~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=372.165	_	_	_	0-9(54)
- 161-0	BO030	161	0	noi	noi	_	_	_	_	_	linguistic	_	_	_	Begin=373.198	_	_	_	_
--161-1	BO030	161	1	cerchermo	cerchermo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+161-1	BO030	161	1	cercheremo	cercheremo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 161-2	BO030	161	2	[comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(56)
- 161-3	BO030	161	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(56)
- 161-4	BO030	161	4	iscriverci],	iscriverci	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=374.768	_	_	_	0-10(56)
+ 159-6	BO026	159	_	_	6	tutti.	tutti	_	_	_	_	_	linguistic	_	Intonation=Falling	_	_	_	_	_	_
+ 159-7	BO026	159	_	_	7	cioè,	cioè	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=373.206	_	_	_	_
+ 160-0	BO030	160	_	_	0	[noi	noi	_	_	_	_	_	linguistic	_	_	_	Begin=370.854	_	_	_	0-3(54)
+-160-1	BO030	160	_	_	1	cerchermo	cerchermo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(54)
++160-1	BO030	160	_	_	1	cercheremo	cercheremo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(54)
+ 160-2	BO030	160	_	_	2	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(54)
+ 160-3	BO030	160	_	_	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(54)
+ 160-4	BO030	160	_	_	4	iscriver~]	iscriver~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=372.165	_	_	_	0-9(54)
+ 161-0	BO030	161	_	_	0	noi	noi	_	_	_	_	_	linguistic	_	_	_	Begin=373.198	_	_	_	_
+-161-1	BO030	161	_	_	1	cerchermo	cerchermo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++161-1	BO030	161	_	_	1	cercheremo	cercheremo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 161-2	BO030	161	_	_	2	[comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(56)
+ 161-3	BO030	161	_	_	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(56)
+ 161-4	BO030	161	_	_	4	iscriverci],	iscriverci	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=374.768	_	_	_	0-10(56)
 @@ -1104,11 +1103,10 @@
- 185-1	BO026	185	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=465.208	_	_	_	_
- 186-0	BO030	186	0	beh	beh	_	_	_	_	_	linguistic	_	_	_	Begin=466.135	_	_	_	_
- 186-1	BO030	186	1	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--186-2	BO030	186	2	caso	caso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--186-3	BO030	186	3	mai	mai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--186-4	BO030	186	4	andiamo	andiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--186-5	BO030	186	5	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--186-6	BO030	186	6	ch[e:]	che	_	_	_	_	_	linguistic	_	_	_	End=467.785	2x1	_	_	2-3(67)
-+186-2	BO030	186	2	casomai	casomai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+186-4	BO030	186	3	andiamo	andiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+186-5	BO030	186	4	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+186-6	BO030	186	5	ch[e:]	che	_	_	_	_	_	linguistic	_	_	_	End=467.785	2x1	_	_	2-3(67)
- 187-0	BO026	187	0	[s]ì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=467.684	_	_	_	0-1(67)
- 187-1	BO026	187	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 187-2	BO026	187	2	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 185-1	BO026	185	_	_	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=465.208	_	_	_	_
+ 186-0	BO030	186	_	_	0	beh	beh	_	_	_	_	_	linguistic	_	_	_	Begin=466.135	_	_	_	_
+ 186-1	BO030	186	_	_	1	noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-186-2	BO030	186	_	_	2	caso	caso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-186-3	BO030	186	_	_	3	mai	mai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-186-4	BO030	186	_	_	4	andiamo	andiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-186-5	BO030	186	_	_	5	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-186-6	BO030	186	_	_	6	ch[e:]	che	_	_	_	_	_	linguistic	_	_	_	End=467.785	2x1	_	_	2-3(67)
++186-2	BO030	186	_	_	2	casomai	casomai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++186-4	BO030	186	_	_	3	andiamo	andiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++186-5	BO030	186	_	_	4	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++186-6	BO030	186	_	_	5	ch[e:]	che	_	_	_	_	_	linguistic	_	_	_	End=467.785	2x1	_	_	2-3(67)
+ 187-0	BO026	187	_	_	0	[s]ì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=467.684	_	_	_	0-1(67)
+ 187-1	BO026	187	_	_	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 187-2	BO026	187	_	_	2	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1160,7 +1158,7 @@
- 193-17	BO026	193	17	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 193-18	BO026	193	18	iscritti	iscritti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 193-19	BO026	193	19	ch~	ch~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=485.478	_	_	_	_
--194-0	BO026	194	0	del~	del~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=485.8	_	_	_	_
-+194-0	BO026	194	0	del	del	_	_	_	_	_	linguistic	_	_	_	Begin=485.8	_	_	_	_
- 194-1	BO026	194	1	de~	de~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 194-2	BO026	194	2	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 194-3	BO026	194	3	studenti	studenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 193-17	BO026	193	_	_	17	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 193-18	BO026	193	_	_	18	iscritti	iscritti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 193-19	BO026	193	_	_	19	ch~	ch~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=485.478	_	_	_	_
+-194-0	BO026	194	_	_	0	del~	del~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=485.8	_	_	_	_
++194-0	BO026	194	_	_	0	del	del	_	_	_	_	_	linguistic	_	_	_	Begin=485.8	_	_	_	_
+ 194-1	BO026	194	_	_	1	de~	de~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+ 194-2	BO026	194	_	_	2	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 194-3	BO026	194	_	_	3	studenti	studenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

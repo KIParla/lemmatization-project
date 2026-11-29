@@ -1,11 +1,11 @@
 --- a/tsv/BOA3012.vert.tsv
 +++ b/tsv/BOA3012.vert.tsv
 @@ -68,7 +68,7 @@
- 13-8	BO097	13	8	leggere::	leggere	_	_	_	_	_	linguistic	_	_	_	End=46.569	6x2	_	_	_
- 14-0	BO095	14	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=46.595|End=46.984	_	_	_	_
- 15-0	BO095	15	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=64.611	_	_	_	_
--15-1	BO095	15	1	fin'	fin'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+15-1	BO095	15	1	fin'	fin'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 15-2	BO095	15	2	ora	ora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 15-3	BO095	15	3	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 15-4	BO095	15	4	libri	libri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 13-8	BO097	13	_	_	8	leggere::	leggere	_	_	_	_	_	linguistic	_	_	_	End=46.569	6x2	_	_	_
+ 14-0	BO095	14	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=46.595|End=46.984	_	_	_	_
+ 15-0	BO095	15	_	_	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=64.611	_	_	_	_
+-15-1	BO095	15	_	_	1	fin'	fin'	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
++15-1	BO095	15	_	_	1	fin'	fin'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 15-2	BO095	15	_	_	2	ora	ora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 15-3	BO095	15	_	_	3	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 15-4	BO095	15	_	_	4	libri	libri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

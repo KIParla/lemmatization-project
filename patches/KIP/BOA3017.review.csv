@@ -31,7 +31,7 @@ _,_,6-3,BO146,6,sono),sono,essere,AUX,_,_,_,_
 _,_,6-4,BO146,6,emozio[nato],emozionato,emozionare,VERB,_,_,_,_
 _,_,7-0,BO145,7,[ma,ma,ma,CCONJ,_,_,_,_
 _,_,7-1,BO145,7,già],già,già,ADV,_,_,_,_
-OK,_,7-2,BO145,7,quattro,quattro,quattro,X,_,_,_,_
+OK,_,7-2,BO145,7,quattro,quattro,quattro,NUM,_,_,_,_
 _,_,7-3,BO145,7,>cioè<,cioè,cioè,CCONJ,_,_,_,_
 _,_,7-4,BO145,7,quattro,quattro,quattro,NUM,_,_,_,_
 _,_,7-5,BO145,7,[poi,poi,poi,ADV,_,_,_,_
@@ -1440,7 +1440,7 @@ _,_,298-3,BO147,298,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,299-0,BO145,299,eh?,eh,eh,INTJ,_,_,_,_
 _,_,300-0,BO147,300,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,301-0,BO145,301,((ride)),((ride)),NVB,NVB,_,_,_,_
-OK,del 303-0: ℹ️ unità 303 eliminata per intero: tempi Begin=463.479|End=464.389 non riportati,302-0,BO139,302,((ride)),((ride)),NVB,NVB,_,_,_,_
+FAIL,del 303-0: End conflict: End=464.389 but 302-0 already has End=460.659 | del 303-0: Begin=463.479 conflict: 304-0 already has Begin=467.349,302-0,BO139,302,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,304-0,BO139,304,m:h,mh,mh,INTJ,_,_,_,_
 _,_,305-0,BO145,305,facciamo,facciamo,fare,VERB,_,_,_,_
 _,_,305-1,BO145,305,pubblicità:,pubblicità,pubblicità,NOUN,_,_,_,_
@@ -5107,7 +5107,7 @@ _,_,1165-8,BO139,1165,il,il,il,DET,_,_,_,_
 _,_,1165-9,BO139,1165,telefono,telefono,telefono,NOUN,_,_,_,_
 _,_,1165-10,BO139,1165,quindi,quindi,quindi,ADV,_,_,_,_
 _,_,1165-11,BO139,1165,in[terrom]po,interrompo,interrompere,VERB,_,_,_,_
-WARN,del 1166-0: overlaps=0-2(322) | del 1166-0: ℹ️ unità 1166 eliminata per intero: tempi Begin=1814.296|End=1814.646 non riportati | del 1167-0: ℹ️ unità 1167 eliminata per intero: tempi Begin=1815.404|End=1815.621 non riportati,1165-12,BO139,1165,qua,qua,qua,ADV,_,_,_,_
+FAIL,del 1166-0: End conflict: End=1814.646 but 1165-12 already has End=1815.021 | del 1166-0: overlaps=0-2(322) | del 1167-0: End conflict: End=1815.621 but 1165-12 already has End=1815.021 | del 1167-0: Begin conflict: pending Begin=1814.296 overwritten by Begin=1815.404 | del 1167-0: Begin=1815.404 conflict: 1168-0 already has Begin=1815.8,1165-12,BO139,1165,qua,qua,qua,ADV,_,_,_,_
 _,_,1168-0,BO139,1168,le,le,il,DET,_,_,_,_
 _,_,1168-1,BO139,1168,comunicazion[i],comunicazioni,comunicazione,NOUN,_,_,_,_
 _,_,1169-0,BO145,1169,a,a,a,ADP,_,_,_,_

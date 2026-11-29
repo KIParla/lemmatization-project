@@ -209,7 +209,7 @@ _,_,38-6,TO017,38,"arabo,",arabo,arabo,ADJ,_,_,_,_
 _,_,39-0,TO017,39,in,in,in,ADP,_,_,_,_
 _,_,39-1,TO017,39,cui,cui,cui,PRON,_,_,_,_
 _,_,39-2,TO017,39,si,si,si,PRON,_,_,_,_
-OK,_,39-3,TO017,39,dice,dice,dice,X,_,_,_,_
+OK,_,39-3,TO017,39,dice,dice,dire,VERB,_,_,_,_
 _,_,39-4,TO017,39,si,si,si,PRON,_,_,_,_
 _,_,39-5,TO017,39,dice,dice,dire,VERB,_,_,_,_
 _,_,39-6,TO017,39,sempre,sempre,sempre,ADV,_,_,_,_
@@ -982,7 +982,7 @@ _,_,157-5,TO017,157,che,che,che,PRON,_,_,_,_
 _,_,157-6,TO017,157,invece,invece,invece,ADV,_,_,_,_
 _,_,157-7,TO017,157,di,di,di,ADP,_,_,_,_
 _,_,157-8,TO017,157,xx,xx,x,X,_,_,_,_
-OK,_,158-1,TO017,158,dice,dice,dire,X,_,_,_,_
+OK,_,158-1,TO017,158,dice,dice,dire,VERB,_,_,_,_
 _,_,158-0,TO017,158,xx,xx,x,X,_,_,_,_
 _,_,159-0,TO017,159,e,e,e,CCONJ,_,_,_,_
 _,_,159-1,TO017,159,"xx,",xx,x,X,_,_,_,_
@@ -1430,7 +1430,7 @@ _,_,224-6,TO017,224,si,si,si,PRON,_,_,_,_
 _,_,224-7,TO017,224,"chiamerebbe,",chiamerebbe,chiamare,VERB,_,_,_,_
 _,_,225-0,TO017,225,"proto,",proto,proto,PART,_,_,_,_
 _,_,226-0,TO017,226,indoeuropeo.,indoeuropeo,indoeuropeo,NOUN,_,_,_,_
-WARN,del 227-1: prolongations=0x1 | del 227-1: pace=Slow=0-4(0) | del 228-0: ℹ️ unità 228 eliminata per intero: tempi Begin=530.532|End=531.111 non riportati,227-0,TO017,227,<i::ndo>,indoeuropeo,indoeuropeo,NOUN,_,_,_,_
+FAIL,del 227-1: prolongations=0x1 | del 227-1: pace=Slow=0-4 | del 228-0: End conflict: End=531.111 but 227-0 already has End=529.782 | del 228-0: Begin=530.532 conflict: 229-0 already has Begin=531.549,227-0,TO017,227,<i::ndo>,indoeuropeo,indoeuropeo,NOUN,_,_,_,_
 _,_,229-0,TO017,229,"okay,",okay,ok,INTJ,_,_,_,_
 _,_,230-0,TO017,230,ovviamente,ovviamente,ovviamente,ADV,_,_,_,_
 _,_,230-1,TO017,230,la,la,il,DET,_,_,_,_
@@ -1977,7 +1977,7 @@ _,_,313-2,TO017,313,noi,noi,noi,PRON,_,_,_,_
 _,_,313-3,TO017,313,affrontiamo,affrontiamo,affrontare,VERB,_,_,_,_
 _,_,313-4,TO017,313,anche,anche,anche,ADV,_,_,_,_
 _,_,313-5,TO017,313,que:sta:,questa,questo,PRON,_,_,_,_
-OK,_,314-0,TO017,314,la,la,la,X,_,_,_,_
+OK,_,314-0,TO017,314,la,la,il,DET,_,_,_,_
 _,_,314-1,TO017,314,la,la,il,DET,_,_,_,_
 _,_,314-2,TO017,314,questione,questione,questione,NOUN,_,_,_,_
 OK,_,314-3,TO017,314,da,da,da,ADP,_,_,_,_
@@ -2110,10 +2110,10 @@ _,_,330-1,TO017,330,esattamente.,esattamente,esattamente,ADV,_,_,_,_
 _,_,330-2,TO017,330,quindi?,quindi,quindi,ADV,_,_,_,_
 _,_,331-0,??,331,e::h,eh,eh,INTJ,_,_,_,_
 _,_,331-1,??,331,(.),(.),PAUSE,NVB,_,_,_,_
-OK,del 332-0: ℹ️ unità 332 eliminata per intero: tempi Begin=812.187|End=813.329 non riportati,331-2,??,331,seicentonovantadue,seicentonovantadue,seicentonovantadue,X,_,_,_,_
+FAIL,del 332-0: End conflict: End=813.329 but 331-2 already has End=812.072 | del 332-0: Begin=812.187 conflict: 333-0 already has Begin=813.329,331-2,??,331,seicentonovantadue,seicentonovantadue,seicentonovantadue,NUM,_,_,_,_
 _,_,333-0,TO017,333,prima,prima,primo,ADJ,_,_,_,_
 _,_,333-1,TO017,333,"sura,",sura,sura,NOUN,_,_,_,_
-WARN,forma non derivabile dallo span — verifica manuale | del 334-0: ℹ️ unità 334 eliminata per intero: tempi Begin=816.48|End=816.91 non riportati,333-2,TO017,333,"seicento,",seicentodieci,seicentodieci,NUM,_,_,_,_
+FAIL,forma non derivabile dallo span — verifica manuale | del 334-0: End conflict: End=816.91 but 333-2 already has End=814.721 | del 334-0: Begin=816.48 conflict: 335-0 already has Begin=816.974,333-2,TO017,333,"seicento,",seicentodieci,seicentodieci,NUM,_,_,_,_
 _,_,335-0,??,335,dieci.,dieci,dieci,NUM,_,_,_,_
 _,_,336-0,TO017,336,dopo,dopo,dopo,ADV,_,_,_,_
 _,_,336-1,TO017,336,cristo,cristo,Cristo,PROPN,_,_,_,_
@@ -2857,7 +2857,7 @@ _,_,432-2,TO017,432,abbiamo,abbiamo,avere,VERB,_,_,_,_
 _,_,432-3,TO017,432,proprio,proprio,proprio,ADV,_,_,_,_
 _,_,432-4,TO017,432,fortuna,fortuna,fortuna,NOUN,_,_,_,_
 _,_,432-5,TO017,432,ma,ma,ma,CCONJ,_,_,_,_
-OK,_,432-13,TO017,432,non,non,non,X,_,_,_,_
+OK,_,432-13,TO017,432,non,non,non,ADV,_,_,_,_
 _,_,432-6,TO017,432,non,non,non,ADV,_,_,_,_
 _,_,432-7,TO017,432,(insomma),insomma,insomma,ADV,_,_,_,_
 _,_,432-8,TO017,432,non,non,non,ADV,_,_,_,_
@@ -2875,7 +2875,7 @@ _,_,434-6,TO017,434,possiamo,possiamo,potere,AUX,_,_,_,_
 _,_,434-7,TO017,434,"usare,",usare,usare,VERB,_,_,_,_
 _,_,435-0,TO017,435,a,a,a,ADP,_,_,_,_
 _,_,435-1,TO017,435,qualcuno,qualcuno,qualcuno,PRON,_,_,_,_
-OK,_,435-2,TO017,435,viene,viene,viene,X,_,_,_,_
+OK,_,435-2,TO017,435,viene,viene,venire,VERB,_,_,_,_
 _,_,435-3,TO017,435,viene,viene,venire,VERB,_,_,_,_
 _,_,435-4,TO017,435,un',un',uno,DET,_,_,_,SpaceAfter=No
 _,_,435-5,TO017,435,altra,altra,altro,ADJ,_,_,_,_
@@ -5245,7 +5245,7 @@ OK,_,797-17,TO017,797,è,è,essere,AUX,_,_,_,_
 _,_,797-6,TO017,797,un,un,uno,DET,_,_,_,_
 WARN,forma non derivabile dallo span — verifica manuale,797-7,TO017,797,discen,discendente,discendente,NOUN,_,_,_,_
 OK,_,797-8,TO017,797,antico,antico,antico,ADJ,_,_,_,_
-OK,_,797-9,TO017,797,discendente,discendente,discendente,X,_,_,_,_
+OK,_,797-9,TO017,797,discendente,discendente,discendente,NOUN,_,_,_,_
 _,_,797-10,TO017,797,discendente,discendente,discendente,NOUN,_,_,_,_
 OK,_,797-11,TO017,797,di,di,di,ADP,_,_,_,_
 OK,_,797-12,TO017,797,di,di,di,ADP,_,_,_,_
@@ -5477,7 +5477,7 @@ _,_,833-0,TO017,833,"okay,",okay,ok,INTJ,_,_,_,_
 _,_,834-0,TO017,834,quindi,quindi,quindi,ADV,_,_,_,_
 _,_,834-1,TO017,834,non,non,non,ADV,_,_,_,_
 _,_,834-2,TO017,834,è,è,essere,AUX,_,_,_,_
-OK,_,834-3,TO017,834,una,una,una,X,_,_,_,_
+OK,_,834-3,TO017,834,una,una,uno,DET,_,_,_,_
 _,_,834-4,TO017,834,una,una,uno,DET,_,_,_,_
 _,_,834-5,TO017,834,definizione,definizione,definizione,NOUN,_,_,_,_
 _,_,834-6,TO017,834,di,di,di,ADP,_,_,_,_
@@ -5730,7 +5730,7 @@ _,_,874-3,TO017,874,a,a,a,ADP,_,_,_,_
 _,_,874-4,TO017,874,scrivere,scrivere,scrivere,VERB,_,_,_,_
 _,_,874-5,TO017,874,questi?,questi,questo,PRON,_,_,_,_
 _,_,875-0,TO017,875,(allora),allora,allora,ADV,_,_,_,_
-OK,_,875-1,TO017,875,la,la,la,X,_,_,_,_
+OK,_,875-1,TO017,875,la,la,il,DET,_,_,_,_
 _,_,875-2,TO017,875,l(a),la,il,DET,_,_,_,_
 _,_,875-3,TO017,875,spiegazione,spiegazione,spiegazione,NOUN,_,_,_,_
 _,_,875-4,TO017,875,migliore,migliore,migliore,ADJ,_,_,_,_
@@ -5740,7 +5740,7 @@ _,_,875-7,TO017,875,stata,stata,essere,AUX,_,_,_,_
 _,_,875-8,TO017,875,trovata,trovata,trovare,VERB,_,_,_,_
 _,_,875-9,TO017,875,finora,finora,finora,ADV,_,_,_,_
 _,_,875-10,TO017,875,"è,",è,essere,VERB,_,_,_,_
-OK,_,876-0,TO017,876,si,si,si,X,_,_,_,_
+OK,_,876-0,TO017,876,si,si,si,PRON,_,_,_,_
 _,_,876-1,TO017,876,si,si,si,PRON,_,_,_,_
 _,_,876-2,TO017,876,<tramandava>,tramandava,tramandare,VERB,_,_,_,_
 _,_,876-3,TO017,876,come,come,come,ADP,_,_,_,_
@@ -6560,7 +6560,7 @@ _,_,987-2,TO017,987,ho,ho,avere,VERB,_,_,_,_
 _,_,987-3,TO017,987,la,la,il,DET,_,_,_,_
 _,_,987-4,TO017,987,slide°,slide,slide,NOUN,_,_,_,_
 _,_,988-0,TO017,988,<°di,di,di,ADP,_,_,_,_
-WARN,forma non derivabile dallo span — verifica manuale | del 989-0: ℹ️ unità 989 eliminata per intero: tempi Begin=2527.556|End=2527.962 non riportati,988-1,TO017,988,ques:::°>,questa,questo,PRON,_,_,_,_
+FAIL,forma non derivabile dallo span — verifica manuale | del 989-0: End conflict: End=2527.962 but 988-1 already has End=2526.559 | del 989-0: Begin=2527.556 conflict: 990-0 already has Begin=2529.397,988-1,TO017,988,ques:::°>,questa,questo,PRON,_,_,_,_
 _,_,990-0,TO017,990,questo,questo,questo,PRON,_,_,_,_
 _,_,991-0,TO017,991,questa,questa,questo,PRON,_,_,_,_
 _,_,991-1,TO017,991,è,è,essere,AUX,_,_,_,_

@@ -1,203 +1,203 @@
 --- a/tsv/BOC1001.vert.tsv
 +++ b/tsv/BOC1001.vert.tsv
 @@ -17,10 +17,10 @@
- 3-0	BO088	3	0	no,	no	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=9.756	_	_	_	_
- 3-1	BO088	3	1	storia	storia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 3-2	BO088	3	2	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--3-3	BO088	3	3	[bibliotreche].	bibliotreche	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=11.3	_	_	_	0-12(1)
-+3-3	BO088	3	3	[biblioteche].	biblioteche	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=11.3	_	_	_	0-12(1)
- 4-0	BO087	4	0	[ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=10.546	_	_	_	0-2(1)
- 4-1	BO087	4	1	>storia	storia	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	0-6(1)
--4-2	BO087	4	2	dele	dele	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	0-4(1)
-+4-2	BO087	4	2	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	0-4(1)
- 4-3	BO087	4	3	biblioteche<],	biblioteche	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	Fast=0-11(0)	_	0-11(1)
- 4-4	BO087	4	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 4-5	BO087	4	5	dunque	dunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 3-0	BO088	3	_	_	0	no,	no	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	Begin=9.756	_	_	_	_
+ 3-1	BO088	3	_	_	1	storia	storia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 3-2	BO088	3	_	_	2	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-3-3	BO088	3	_	_	3	[bibliotreche].	bibliotreche	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=11.3	_	_	_	0-12(1)
++3-3	BO088	3	_	_	3	[biblioteche].	biblioteche	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=11.3	_	_	_	0-12(1)
+ 4-0	BO087	4	_	_	0	[ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=10.546	_	_	_	0-2(1)
+ 4-1	BO087	4	_	_	1	>storia	storia	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6	_	0-6(1)
+-4-2	BO087	4	_	_	2	dele	dele	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	0-4(1)
++4-2	BO087	4	_	_	2	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4	_	0-4(1)
+ 4-3	BO087	4	_	_	3	biblioteche<],	biblioteche	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	Fast=0-11	_	0-11(1)
+ 4-4	BO087	4	_	_	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+ 4-5	BO087	4	_	_	5	dunque	dunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -40,7 +40,7 @@
- 4-19	BO087	4	19	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 4-20	BO087	4	20	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 4-21	BO087	4	21	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--4-22	BO087	4	22	abazia	abazia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+4-22	BO087	4	22	abbazia	abbazia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 4-23	BO087	4	23	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 4-24	BO087	4	24	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	_	_	_	_	_
- 4-25	BO087	4	25	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 4-19	BO087	4	_	_	19	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+ 4-20	BO087	4	_	_	20	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 4-21	BO087	4	_	_	21	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-4-22	BO087	4	_	_	22	abazia	abazia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++4-22	BO087	4	_	_	22	abbazia	abbazia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 4-23	BO087	4	_	_	23	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 4-24	BO087	4	_	_	24	xxx	xxx	_	_	_	_	_	unknown	_	Syllables=3	_	_	_	_	_	_
+ 4-25	BO087	4	_	_	25	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -111,7 +111,7 @@
- 14-2	BO087	14	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 14-3	BO087	14	3	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 14-4	BO087	14	4	biblioteca	biblioteca	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--14-5	BO087	14	5	abaziale,	abaziale	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+14-5	BO087	14	5	abbaziale,	abbaziale	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
- 14-6	BO087	14	6	°xxx	xxx	_	_	_	_	_	unknown	_	_	Volume=Low|Syllables=3	_	_	_	_	_
- 14-7	BO087	14	7	religiosa	religiosa	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
- 14-8	BO087	14	8	xx,°	xx	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Volume=Low	_	_	_	_	_
+ 14-2	BO087	14	_	_	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 14-3	BO087	14	_	_	3	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 14-4	BO087	14	_	_	4	biblioteca	biblioteca	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-14-5	BO087	14	_	_	5	abaziale,	abaziale	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
++14-5	BO087	14	_	_	5	abbaziale,	abbaziale	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
+ 14-6	BO087	14	_	_	6	°xxx	xxx	_	_	_	_	_	unknown	_	Volume=Low|Syllables=3	_	_	_	_	_	_
+ 14-7	BO087	14	_	_	7	religiosa	religiosa	_	_	_	_	_	linguistic	_	Volume=Low	_	_	_	_	_	_
+ 14-8	BO087	14	_	_	8	xx,°	xx	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|Volume=Low	_	_	_	_	_	_
 @@ -163,7 +163,7 @@
- 20-3	BO088	20	3	appunto:	appunto	_	_	_	_	_	linguistic	_	_	_	_	6x1	_	_	_
- 20-4	BO088	20	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 20-5	BO088	20	5	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--20-6	BO088	20	6	abazia	abazia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+20-6	BO088	20	6	abbazia	abbazia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 20-7	BO088	20	7	crebbe	crebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 20-8	BO088	20	8	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 20-9	BO088	20	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 20-3	BO088	20	_	_	3	appunto:	appunto	_	_	_	_	_	linguistic	_	_	_	_	6x1	_	_	_
+ 20-4	BO088	20	_	_	4	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 20-5	BO088	20	_	_	5	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-20-6	BO088	20	_	_	6	abazia	abazia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++20-6	BO088	20	_	_	6	abbazia	abbazia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 20-7	BO088	20	_	_	7	crebbe	crebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 20-8	BO088	20	_	_	8	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 20-9	BO088	20	_	_	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -206,7 +206,7 @@
- 24-3	BO088	24	3	abbazia	abbazia	_	_	_	_	_	linguistic	_	_	_	End=86.783	_	_	_	_
- 25-0	BO088	25	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=87.088	_	_	_	_
- 25-1	BO088	25	1	dall'	dall'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--25-2	BO088	25	2	abazia,	abazia	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
-+25-2	BO088	25	2	abbazia,	abbazia	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Intonation=WeaklyRising	_	_	_	_	_
- 25-3	BO088	25	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 25-4	BO088	25	4	ehm	ehm	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 25-5	BO088	25	5	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 24-3	BO088	24	_	_	3	abbazia	abbazia	_	_	_	_	_	linguistic	_	_	_	End=86.783	_	_	_	_
+ 25-0	BO088	25	_	_	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=87.088	_	_	_	_
+ 25-1	BO088	25	_	_	1	dall'	dall'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-25-2	BO088	25	_	_	2	abazia,	abazia	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
++25-2	BO088	25	_	_	2	abbazia,	abbazia	_	_	_	_	_	linguistic	_	PauseAfter=Yes|Intonation=WeaklyRising	_	_	_	_	_	_
+ 25-3	BO088	25	_	_	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+ 25-4	BO088	25	_	_	4	ehm	ehm	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 25-5	BO088	25	_	_	5	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -288,7 +288,7 @@
- 34-20	BO088	34	20	mantova,	mantova	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=118.256	_	_	_	_
- 35-0	BO088	35	0	nel	nel	_	_	_	_	_	linguistic	_	_	_	Begin=119.708	_	_	_	_
- 35-1	BO088	35	1	settecentosettantaquattro,	settecentosettantaquattro	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=121.436	_	_	_	_
--36-0	BO088	36	0	e::hm::e	ehme	_	_	_	_	_	linguistic	_	_	_	Begin=122.095	0x2,2x2	_	_	_
-+36-0	BO088	36	0	e::hm::e	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=122.095	0x2,2x2	_	_	_
- 36-1	BO088	36	1	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 36-2	BO088	36	2	po~	po~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 36-3	BO088	36	3	poté	poté	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 34-20	BO088	34	_	_	20	mantova,	mantova	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=118.256	_	_	_	_
+ 35-0	BO088	35	_	_	0	nel	nel	_	_	_	_	_	linguistic	_	_	_	Begin=119.708	_	_	_	_
+ 35-1	BO088	35	_	_	1	settecentosettantaquattro,	settecentosettantaquattro	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=121.436	_	_	_	_
+-36-0	BO088	36	_	_	0	e::hm::e	ehme	_	_	_	_	_	linguistic	_	_	_	Begin=122.095	0x2,2x2	_	_	_
++36-0	BO088	36	_	_	0	e::hm::e	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=122.095	0x2,2x2	_	_	_
+ 36-1	BO088	36	_	_	1	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 36-2	BO088	36	_	_	2	po~	po~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+ 36-3	BO088	36	_	_	3	poté	poté	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -341,7 +341,7 @@
- 39-20	BO088	39	20	ai	ai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 39-21	BO088	39	21	creò	creò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 39-22	BO088	39	22	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--39-23	BO088	39	23	scriptorium,	scriptorium	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=146.476	_	_	_	_
-+39-23	BO088	39	23	scriptorium,	scriptorium	_	_	_	_	_	linguistic	_	Language=lat	Intonation=WeaklyRising	End=146.476	_	_	_	_
- 40-0	BO088	40	0	e:hm	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=147.74	0x1	_	_	_
- 40-1	BO088	40	1	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 40-2	BO088	40	2	quanto	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 39-20	BO088	39	_	_	20	ai	ai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 39-21	BO088	39	_	_	21	creò	creò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 39-22	BO088	39	_	_	22	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-39-23	BO088	39	_	_	23	scriptorium,	scriptorium	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=146.476	_	_	_	_
++39-23	BO088	39	_	_	23	scriptorium,	scriptorium	_	_	_	_	_	linguistic	Language=lat	Intonation=WeaklyRising	_	End=146.476	_	_	_	_
+ 40-0	BO088	40	_	_	0	e:hm	ehm	_	_	_	_	_	linguistic	_	_	_	Begin=147.74	0x1	_	_	_
+ 40-1	BO088	40	_	_	1	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 40-2	BO088	40	_	_	2	quanto	quanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -424,7 +424,7 @@
- 52-7	BO088	52	7	attestata	attestata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 52-8	BO088	52	8	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 52-9	BO088	52	9	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--52-10	BO088	52	10	usus,	usus	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+52-10	BO088	52	10	usus,	usus	_	_	_	_	_	linguistic	_	Language=lat	Intonation=WeaklyRising	_	_	_	_	_
- 52-11	BO088	52	11	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 52-12	BO088	52	12	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 52-13	BO088	52	13	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 52-7	BO088	52	_	_	7	attestata	attestata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 52-8	BO088	52	_	_	8	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 52-9	BO088	52	_	_	9	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-52-10	BO088	52	_	_	10	usus,	usus	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
++52-10	BO088	52	_	_	10	usus,	usus	_	_	_	_	_	linguistic	Language=lat	Intonation=WeaklyRising	_	_	_	_	_	_
+ 52-11	BO088	52	_	_	11	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 52-12	BO088	52	_	_	12	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 52-13	BO088	52	_	_	13	questa	questa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -434,7 +434,7 @@
- 53-2	BO088	53	2	attività	attività	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 53-3	BO088	53	3	invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 53-4	BO088	53	4	dello	dello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--53-5	BO088	53	5	scriptorium,	scriptorium	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+53-5	BO088	53	5	scriptorium,	scriptorium	_	_	_	_	_	linguistic	_	Language=lat	Intonation=WeaklyRising	_	_	_	_	_
- 53-6	BO088	53	6	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 53-7	BO088	53	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 53-8	BO088	53	8	documentata	documentata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 53-2	BO088	53	_	_	2	attività	attività	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 53-3	BO088	53	_	_	3	invece	invece	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 53-4	BO088	53	_	_	4	dello	dello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-53-5	BO088	53	_	_	5	scriptorium,	scriptorium	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
++53-5	BO088	53	_	_	5	scriptorium,	scriptorium	_	_	_	_	_	linguistic	Language=lat	Intonation=WeaklyRising	_	_	_	_	_	_
+ 53-6	BO088	53	_	_	6	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 53-7	BO088	53	_	_	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 53-8	BO088	53	_	_	8	documentata	documentata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -454,7 +454,8 @@
- 55-5	BO088	55	5	partire	partire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 55-6	BO088	55	6	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 55-7	BO088	55	7	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--55-8	BO088	55	8	periodoe:hm,	periodoehm	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=208.703	7x1	_	_	_
-+55-8	BO088	55	8	periodo,	periodo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	7x1	_	_	_
-+55-9	BO088	55	9	e:hm	ehm	_	_	_	_	_	linguistic	_	_	_	End=208.703	_	_	_	_
- 56-0	BO088	56	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=209.775	_	_	_	_
- 56-1	BO088	56	1	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 56-2	BO088	56	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 55-5	BO088	55	_	_	5	partire	partire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 55-6	BO088	55	_	_	6	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 55-7	BO088	55	_	_	7	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-55-8	BO088	55	_	_	8	periodoe:hm,	periodoehm	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=208.703	7x1	_	_	_
++55-8	BO088	55	_	_	8	periodo,	periodo	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	7x1	_	_	_
++55-9	BO088	55	_	_	9	e:hm	ehm	_	_	_	_	_	linguistic	_	_	_	End=208.703	_	_	_	_
+ 56-0	BO088	56	_	_	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=209.775	_	_	_	_
+ 56-1	BO088	56	_	_	1	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 56-2	BO088	56	_	_	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -474,9 +475,8 @@
- 56-16	BO088	56	16	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 56-17	BO088	56	17	scrittura	scrittura	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 56-18	BO088	56	18	appunto	appunto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--56-19	BO088	56	19	pre	pre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--56-20	BO088	56	20	carolina	carolina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--56-21	BO088	56	21	che	che	_	_	_	_	_	linguistic	_	_	_	End=219.121	_	_	_	_
-+56-19	BO088	56	19	precarolina	precarolina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+56-21	BO088	56	20	che	che	_	_	_	_	_	linguistic	_	_	_	End=219.121	_	_	_	_
- 57-0	BO088	57	0	appunto	appunto	_	_	_	_	_	linguistic	_	_	_	Begin=219.468	_	_	_	_
- 57-1	BO088	57	1	viene	viene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 57-2	BO088	57	2	chiamata	chiamata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 56-16	BO088	56	_	_	16	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 56-17	BO088	56	_	_	17	scrittura	scrittura	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 56-18	BO088	56	_	_	18	appunto	appunto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-56-19	BO088	56	_	_	19	pre	pre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-56-20	BO088	56	_	_	20	carolina	carolina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-56-21	BO088	56	_	_	21	che	che	_	_	_	_	_	linguistic	_	_	_	End=219.121	_	_	_	_
++56-19	BO088	56	_	_	19	precarolina	precarolina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++56-21	BO088	56	_	_	20	che	che	_	_	_	_	_	linguistic	_	_	_	End=219.121	_	_	_	_
+ 57-0	BO088	57	_	_	0	appunto	appunto	_	_	_	_	_	linguistic	_	_	_	Begin=219.468	_	_	_	_
+ 57-1	BO088	57	_	_	1	viene	viene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 57-2	BO088	57	_	_	2	chiamata	chiamata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -707,7 +707,7 @@
- 90-1	BO088	90	1	bri~	bri~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 90-2	BO088	90	2	no.	no	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=318.752	_	_	_	_
- 91-0	BO087	91	0	<evangeliario>	evangeliario	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=320.961	_	Slow=0-12(0)	_	_
--91-1	BO087	91	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-+91-1	BO087	91	1	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	Intonation=Falling	_	_	_	_	_
- 91-2	BO087	91	2	evangeliario.	evangeliario	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=324.053	_	_	_	_
- 92-0	BO088	92	0	[ah].	ah	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=322.568|End=322.944	_	_	_	0-2(17)
- 93-0	BO087	93	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=325.702	_	_	_	_
+ 90-1	BO088	90	_	_	1	bri~	bri~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
+ 90-2	BO088	90	_	_	2	no.	no	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=318.752	_	_	_	_
+ 91-0	BO087	91	_	_	0	<evangeliario>	evangeliario	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	Begin=320.961	_	Slow=0-12	_	_
+-91-1	BO087	91	_	_	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
++91-1	BO087	91	_	_	1	[(.)]	(.)	_	_	_	_	_	shortpause	_	Intonation=Falling	_	_	_	_	_	_
+ 91-2	BO087	91	_	_	2	evangeliario.	evangeliario	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=324.053	_	_	_	_
+ 92-0	BO088	92	_	_	0	[ah].	ah	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=322.568|End=322.944	_	_	_	0-2(17)
+ 93-0	BO087	93	_	_	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=325.702	_	_	_	_
 @@ -936,7 +936,7 @@
- 125-8	BO088	125	8	ordine	ordine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 125-9	BO088	125	9	religioso	religioso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 125-10	BO088	125	10	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--125-11	BO088	125	11	im	im	_	_	_	_	_	linguistic	_	_	_	End=467.918	_	_	_	_
-+125-11	BO088	125	11	in	in	_	_	_	_	_	linguistic	_	_	_	End=467.918	_	_	_	_
- 126-0	BO088	126	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=468.071	_	_	_	_
- 126-1	BO088	126	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 126-2	BO088	126	2	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 125-8	BO088	125	_	_	8	ordine	ordine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 125-9	BO088	125	_	_	9	religioso	religioso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 125-10	BO088	125	_	_	10	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-125-11	BO088	125	_	_	11	im	im	_	_	_	_	_	linguistic	_	_	_	End=467.918	_	_	_	_
++125-11	BO088	125	_	_	11	in	in	_	_	_	_	_	linguistic	_	_	_	End=467.918	_	_	_	_
+ 126-0	BO088	126	_	_	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=468.071	_	_	_	_
+ 126-1	BO088	126	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 126-2	BO088	126	_	_	2	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1061,9 +1061,9 @@
- 137-1	BO088	137	1	contenute	contenute	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 137-2	BO088	137	2	appunto	appunto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 137-3	BO088	137	3	nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--137-4	BO088	137	4	ratio::	ratio	_	_	_	_	_	linguistic	_	_	_	_	4x2	_	_	_
--137-5	BO088	137	5	istitutio	istitutio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--137-6	BO088	137	6	studiorum,	studiorum	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+137-4	BO088	137	4	ratio::	ratio	_	_	_	_	_	linguistic	_	Language=lat	_	_	4x2	_	_	_
-+137-5	BO088	137	5	istitutio	istitutio	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
-+137-6	BO088	137	6	studiorum,	studiorum	_	_	_	_	_	linguistic	_	Language=lat	Intonation=WeaklyRising	_	_	_	_	_
- 137-7	BO088	137	7	e::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
- 137-8	BO088	137	8	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 137-9	BO088	137	9	appunto	appunto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 137-1	BO088	137	_	_	1	contenute	contenute	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 137-2	BO088	137	_	_	2	appunto	appunto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 137-3	BO088	137	_	_	3	nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-137-4	BO088	137	_	_	4	ratio::	ratio	_	_	_	_	_	linguistic	_	_	_	_	4x2	_	_	_
+-137-5	BO088	137	_	_	5	istitutio	istitutio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-137-6	BO088	137	_	_	6	studiorum,	studiorum	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
++137-4	BO088	137	_	_	4	ratio::	ratio	_	_	_	_	_	linguistic	Language=lat	_	_	_	4x2	_	_	_
++137-5	BO088	137	_	_	5	istitutio	istitutio	_	_	_	_	_	linguistic	Language=lat	_	_	_	_	_	_	_
++137-6	BO088	137	_	_	6	studiorum,	studiorum	_	_	_	_	_	linguistic	Language=lat	Intonation=WeaklyRising	_	_	_	_	_	_
+ 137-7	BO088	137	_	_	7	e::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
+ 137-8	BO088	137	_	_	8	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 137-9	BO088	137	_	_	9	appunto	appunto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1163,7 +1163,7 @@
- 148-7	BO087	148	7	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 148-8	BO087	148	8	titoli	titoli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 148-9	BO087	148	9	rispetto	rispetto	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
--148-10	BO087	148	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-+148-10	BO087	148	10	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	Intonation=Falling	_	_	_	_	_
- 148-11	BO087	148	11	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 148-12	BO087	148	12	età	età	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 148-13	BO087	148	13	nonantolana	nonantolana	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 148-7	BO087	148	_	_	7	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 148-8	BO087	148	_	_	8	titoli	titoli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 148-9	BO087	148	_	_	9	rispetto	rispetto	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
+-148-10	BO087	148	_	_	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
++148-10	BO087	148	_	_	10	[(.)]	(.)	_	_	_	_	_	shortpause	_	Intonation=Falling	_	_	_	_	_	_
+ 148-11	BO087	148	_	_	11	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 148-12	BO087	148	_	_	12	età	età	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 148-13	BO087	148	_	_	13	nonantolana	nonantolana	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1176,7 +1176,7 @@
- 150-4	BO087	150	4	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 150-5	BO087	150	5	presto	presto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 150-6	BO087	150	6	a,	a	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
--150-7	BO087	150	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-+150-7	BO087	150	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	Intonation=Falling	_	_	_	_	_
- 150-8	BO087	150	8	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 150-9	BO087	150	9	raggiungere	raggiungere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 150-10	BO087	150	10	dimensioni	dimensioni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 150-4	BO087	150	_	_	4	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 150-5	BO087	150	_	_	5	presto	presto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 150-6	BO087	150	_	_	6	a,	a	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_	_
+-150-7	BO087	150	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
++150-7	BO087	150	_	_	7	[(.)]	(.)	_	_	_	_	_	shortpause	_	Intonation=Falling	_	_	_	_	_	_
+ 150-8	BO087	150	_	_	8	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 150-9	BO087	150	_	_	9	raggiungere	raggiungere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 150-10	BO087	150	_	_	10	dimensioni	dimensioni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1253,7 +1253,7 @@
- 164-3	BO088	164	3	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 164-4	BO088	164	4	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 164-5	BO088	164	5	eh:	eh	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
--164-6	BO088	164	6	usus,	usus	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+164-6	BO088	164	6	usus,	usus	_	_	_	_	_	linguistic	_	Language=lat	Intonation=WeaklyRising	_	_	_	_	_
- 164-7	BO088	164	7	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 164-8	BO088	164	8	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 164-9	BO088	164	9	pratica	pratica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 164-3	BO088	164	_	_	3	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 164-4	BO088	164	_	_	4	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 164-5	BO088	164	_	_	5	eh:	eh	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
+-164-6	BO088	164	_	_	6	usus,	usus	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
++164-6	BO088	164	_	_	6	usus,	usus	_	_	_	_	_	linguistic	Language=lat	Intonation=WeaklyRising	_	_	_	_	_	_
+ 164-7	BO088	164	_	_	7	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 164-8	BO088	164	_	_	8	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 164-9	BO088	164	_	_	9	pratica	pratica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1305,7 +1305,7 @@
- 170-4	BO087	170	4	questi	questi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 170-5	BO087	170	5	cataloghi	cataloghi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 170-6	BO087	170	6	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--170-7	BO087	170	7	esisevano,	esisevano	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+170-7	BO087	170	7	esistevano,	esistevano	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
- 170-8	BO087	170	8	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 170-9	BO087	170	9	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 170-10	BO087	170	10	esistevano	esistevano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 170-4	BO087	170	_	_	4	questi	questi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 170-5	BO087	170	_	_	5	cataloghi	cataloghi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 170-6	BO087	170	_	_	6	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-170-7	BO087	170	_	_	7	esisevano,	esisevano	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
++170-7	BO087	170	_	_	7	esistevano,	esistevano	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
+ 170-8	BO087	170	_	_	8	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 170-9	BO087	170	_	_	9	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 170-10	BO087	170	_	_	10	esistevano	esistevano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1343,7 +1343,7 @@
- 176-9	BO087	176	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 176-10	BO087	176	10	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 176-11	BO087	176	11	la	la	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
--176-12	BO087	176	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-+176-12	BO087	176	12	[(.)]	(.)	_	_	_	_	_	shortpause	_	_	Intonation=Falling	_	_	_	_	_
- 176-13	BO087	176	13	compilazione	compilazione	_	_	_	_	_	linguistic	_	_	_	End=668.581	_	_	_	_
- 177-0	BO088	177	0	[la	la	_	_	_	_	_	linguistic	_	_	_	Begin=666.859	_	_	_	0-2(34)
- 177-1	BO088	177	1	stesura	stesura	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(34)
+ 176-9	BO087	176	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+ 176-10	BO087	176	_	_	10	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 176-11	BO087	176	_	_	11	la	la	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
+-176-12	BO087	176	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
++176-12	BO087	176	_	_	12	[(.)]	(.)	_	_	_	_	_	shortpause	_	Intonation=Falling	_	_	_	_	_	_
+ 176-13	BO087	176	_	_	13	compilazione	compilazione	_	_	_	_	_	linguistic	_	_	_	End=668.581	_	_	_	_
+ 177-0	BO088	177	_	_	0	[la	la	_	_	_	_	_	linguistic	_	_	_	Begin=666.859	_	_	_	0-2(34)
+ 177-1	BO088	177	_	_	1	stesura	stesura	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(34)
 @@ -1668,7 +1668,7 @@
- 220-0	BO087	220	0	[e	e	_	_	_	_	_	linguistic	_	_	_	Begin=805.891	_	_	_	0-1(44)
- 220-1	BO087	220	1	non]	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(44)
- 220-2	BO087	220	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--220-3	BO087	220	3	applico	applico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+220-3	BO087	220	3	applicò	applicò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 220-4	BO087	220	4	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 220-5	BO087	220	5	volontà,	volontà	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=808.18	_	_	_	_
- 221-0	BO088	221	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=808.641	_	_	_	_
+ 220-0	BO087	220	_	_	0	[e	e	_	_	_	_	_	linguistic	_	_	_	Begin=805.891	_	_	_	0-1(44)
+ 220-1	BO087	220	_	_	1	non]	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(44)
+ 220-2	BO087	220	_	_	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-220-3	BO087	220	_	_	3	applico	applico	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++220-3	BO087	220	_	_	3	applicò	applicò	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 220-4	BO087	220	_	_	4	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 220-5	BO087	220	_	_	5	volontà,	volontà	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=808.18	_	_	_	_
+ 221-0	BO088	221	_	_	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=808.641	_	_	_	_
 @@ -1698,7 +1698,7 @@
- 226-12	BO087	226	12	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 226-13	BO087	226	13	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 226-14	BO087	226	14	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--226-15	BO087	226	15	prefectis.	prefectis	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=827.729	_	_	_	_
-+226-15	BO087	226	15	prefectis.	prefectis	_	_	_	_	_	linguistic	_	Language=lat	Intonation=Falling	End=827.729	_	_	_	_
- 227-0	BO087	227	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=839.342	_	_	_	_
- 227-1	BO087	227	1	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 227-2	BO087	227	2	potrà	potrà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 226-12	BO087	226	_	_	12	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 226-13	BO087	226	_	_	13	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 226-14	BO087	226	_	_	14	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-226-15	BO087	226	_	_	15	prefectis.	prefectis	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=827.729	_	_	_	_
++226-15	BO087	226	_	_	15	prefectis.	prefectis	_	_	_	_	_	linguistic	Language=lat	Intonation=Falling	_	End=827.729	_	_	_	_
+ 227-0	BO087	227	_	_	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=839.342	_	_	_	_
+ 227-1	BO087	227	_	_	1	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 227-2	BO087	227	_	_	2	potrà	potrà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

@@ -1,33 +1,33 @@
 --- a/tsv/PTA002.vert.tsv
 +++ b/tsv/PTA002.vert.tsv
 @@ -295,7 +295,7 @@
- 81-8	TOI003	81	8	noi	noi	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
- 81-9	TOI003	81	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 81-10	TOI003	81	10	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--81-11	TOI003	81	11	prudono	prudono	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-+81-11	TOI003	81	11	producono	producono	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
- 81-12	TOI003	81	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 81-13	TOI003	81	13	le:	le	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
- 81-14	TOI003	81	14	bulloneria	bulloneria	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 81-8	TOI003	81	_	_	8	noi	noi	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
+ 81-9	TOI003	81	_	_	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+ 81-10	TOI003	81	_	_	10	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-81-11	TOI003	81	_	_	11	prudono	prudono	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
++81-11	TOI003	81	_	_	11	producono	producono	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
+ 81-12	TOI003	81	_	_	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+ 81-13	TOI003	81	_	_	13	le:	le	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
+ 81-14	TOI003	81	_	_	14	bulloneria	bulloneria	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -414,8 +414,8 @@
- 106-4	TOI002	106	4	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 106-5	TOI002	106	5	sui	sui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 106-6	TOI002	106	6	cantieri	cantieri	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
--106-7	TOI002	106	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
--106-8	TOI002	106	8	[noi]	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(18)
-+106-7	TOI002	106	7	[(.)	(.)	_	_	_	_	_	shortpause	_	_	Intonation=Falling	_	_	_	_	_
-+106-8	TOI002	106	8	noi]	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(18)
- 106-9	TOI002	106	9	siamo:	siamo	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
- 106-10	TOI002	106	10	un'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 106-11	TOI002	106	11	azienda	azienda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 106-4	TOI002	106	_	_	4	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 106-5	TOI002	106	_	_	5	sui	sui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 106-6	TOI002	106	_	_	6	cantieri	cantieri	_	_	_	_	_	linguistic	_	PauseAfter=Yes	_	_	_	_	_	_
+-106-7	TOI002	106	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+-106-8	TOI002	106	_	_	8	[noi]	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(18)
++106-7	TOI002	106	_	_	7	[(.)	(.)	_	_	_	_	_	shortpause	_	Intonation=Falling	_	_	_	_	_	_
++106-8	TOI002	106	_	_	8	noi]	noi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(18)
+ 106-9	TOI002	106	_	_	9	siamo:	siamo	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
+ 106-10	TOI002	106	_	_	10	un'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 106-11	TOI002	106	_	_	11	azienda	azienda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -617,8 +617,8 @@
- 143-3	TOI003	143	3	delibera	delibera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 143-4	TOI003	143	4	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 143-5	TOI003	143	5	autocircolazione	autocircolazione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--143-6	TOI003	143	6	[O]	o	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Volume=High	_	_	_	_	0-1(29)
--143-7	TOI003	143	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-+143-6	TOI003	143	6	[O	o	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Volume=High	_	_	_	_	0-1(29)
-+143-7	TOI003	143	7	(.)]	(.)	_	_	_	_	_	shortpause	_	_	Intonation=Falling	_	_	_	_	_
- 143-8	TOI003	143	8	bocciarla	bocciarla	_	_	_	_	_	linguistic	_	_	_	End=242.02	_	_	_	_
- 144-0	TOR001	144	0	[okay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=240.435|End=241.27	_	_	_	0-4(29)
- 145-0	TOR001	145	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=242.03	_	_	_	_
+ 143-3	TOI003	143	_	_	3	delibera	delibera	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 143-4	TOI003	143	_	_	4	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 143-5	TOI003	143	_	_	5	autocircolazione	autocircolazione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-143-6	TOI003	143	_	_	6	[O]	o	_	_	_	_	_	linguistic	_	PauseAfter=Yes|Volume=High	_	_	_	_	_	0-1(29)
+-143-7	TOI003	143	_	_	7	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
++143-6	TOI003	143	_	_	6	[O	o	_	_	_	_	_	linguistic	_	PauseAfter=Yes|Volume=High	_	_	_	_	_	0-1(29)
++143-7	TOI003	143	_	_	7	(.)]	(.)	_	_	_	_	_	shortpause	_	Intonation=Falling	_	_	_	_	_	_
+ 143-8	TOI003	143	_	_	8	bocciarla	bocciarla	_	_	_	_	_	linguistic	_	_	_	End=242.02	_	_	_	_
+ 144-0	TOR001	144	_	_	0	[okay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=240.435|End=241.27	_	_	_	0-4(29)
+ 145-0	TOR001	145	_	_	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=242.03	_	_	_	_

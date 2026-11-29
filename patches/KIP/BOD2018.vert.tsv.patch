@@ -1,558 +1,558 @@
 --- a/tsv/BOD2018.vert.tsv
 +++ b/tsv/BOD2018.vert.tsv
 @@ -131,7 +131,7 @@
- 20-0	BO140	20	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=57.735	_	_	_	_
- 20-1	BO140	20	1	abito	abito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 20-2	BO140	20	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--20-3	BO140	20	3	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+20-3	BO140	20	3	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 20-4	BO140	20	4	e::	e	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
- 20-5	BO140	20	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 20-6	BO140	20	6	piedi:	piedi	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
+ 20-0	BO140	20	_	_	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=57.735	_	_	_	_
+ 20-1	BO140	20	_	_	1	abito	abito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 20-2	BO140	20	_	_	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-20-3	BO140	20	_	_	3	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++20-3	BO140	20	_	_	3	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 20-4	BO140	20	_	_	4	e::	e	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
+ 20-5	BO140	20	_	_	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 20-6	BO140	20	_	_	6	piedi:	piedi	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 @@ -165,7 +165,7 @@
- 23-10	BO140	23	10	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 23-11	BO140	23	11	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 23-12	BO140	23	12	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--23-13	BO140	23	13	dalle	dalle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+23-13	BO140	23	13	dalle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 23-14	BO140	23	14	foto,	foto	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=73.03	_	_	_	_
- 24-0	BO140	24	0	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=73.436	_	_	_	_
- 24-1	BO140	24	1	e:ra:	era	_	_	_	_	_	linguistic	_	_	_	_	0x1,2x1	_	_	_
+ 23-10	BO140	23	_	_	10	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 23-11	BO140	23	_	_	11	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 23-12	BO140	23	_	_	12	visto	visto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-23-13	BO140	23	_	_	13	dalle	dalle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++23-13	BO140	23	_	_	13	dalle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 23-14	BO140	23	_	_	14	foto,	foto	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=73.03	_	_	_	_
+ 24-0	BO140	24	_	_	0	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=73.436	_	_	_	_
+ 24-1	BO140	24	_	_	1	e:ra:	era	_	_	_	_	_	linguistic	_	_	_	_	0x1,2x1	_	_	_
 @@ -203,7 +203,7 @@
- 25-1	BO140	25	1	nazionale::	nazionale	_	_	_	_	_	linguistic	_	_	_	_	8x2	_	_	_
- 25-2	BO140	25	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 25-3	BO140	25	3	collega	collega	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--25-4	BO140	25	4	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+25-4	BO140	25	4	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 25-5	BO140	25	5	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 25-6	BO140	25	6	altre:	altre	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
- 25-7	BO140	25	7	altri	altri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 25-1	BO140	25	_	_	1	nazionale::	nazionale	_	_	_	_	_	linguistic	_	_	_	_	8x2	_	_	_
+ 25-2	BO140	25	_	_	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 25-3	BO140	25	_	_	3	collega	collega	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-25-4	BO140	25	_	_	4	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++25-4	BO140	25	_	_	4	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 25-5	BO140	25	_	_	5	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 25-6	BO140	25	_	_	6	altre:	altre	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
+ 25-7	BO140	25	_	_	7	altri	altri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -317,7 +317,7 @@
- 36-7	BO118	36	7	li	li	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 36-8	BO118	36	8	conoscete	conoscete	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 36-9	BO118	36	9	bene?	bene	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=132.94	_	_	_	_
--37-0	BO140	37	0	si.	si	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=133.008	_	_	_	_
-+37-0	BO140	37	0	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=133.008	_	_	_	_
- 37-1	BO140	37	1	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 37-2	BO140	37	2	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 37-3	BO140	37	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 36-7	BO118	36	_	_	7	li	li	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 36-8	BO118	36	_	_	8	conoscete	conoscete	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 36-9	BO118	36	_	_	9	bene?	bene	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=132.94	_	_	_	_
+-37-0	BO140	37	_	_	0	si.	si	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=133.008	_	_	_	_
++37-0	BO140	37	_	_	0	sì.	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=133.008	_	_	_	_
+ 37-1	BO140	37	_	_	1	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 37-2	BO140	37	_	_	2	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 37-3	BO140	37	_	_	3	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -437,7 +437,7 @@
- 45-1	BO140	45	1	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 45-2	BO140	45	2	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 45-3	BO140	45	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--45-4	BO140	45	4	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+45-4	BO140	45	4	un=	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 45-5	BO140	45	5	rapporto:	rapporto	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	7x1	_	_	_
- 45-6	BO140	45	6	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
- 45-7	BO140	45	7	amichevole.	amichevole	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=184.63	_	_	_	_
+ 45-1	BO140	45	_	_	1	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 45-2	BO140	45	_	_	2	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 45-3	BO140	45	_	_	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-45-4	BO140	45	_	_	4	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++45-4	BO140	45	_	_	4	un=	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 45-5	BO140	45	_	_	5	rapporto:	rapporto	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	7x1	_	_	_
+ 45-6	BO140	45	_	_	6	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
+ 45-7	BO140	45	_	_	7	amichevole.	amichevole	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=184.63	_	_	_	_
 @@ -461,7 +461,7 @@
- 48-10	BO118	48	10	casa?	casa	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=194.0	_	_	_	_
- 49-0	BO140	49	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=195.163	_	_	_	_
- 49-1	BO140	49	1	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--49-2	BO140	49	2	stanza	stanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+49-2	BO140	49	2	stanza=	stanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 49-3	BO140	49	3	preferi:ta:	preferita	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	6x1,8x1	_	_	_
- 49-4	BO140	49	4	a::h	ah	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
- 49-5	BO140	49	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 48-10	BO118	48	_	_	10	casa?	casa	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=194.0	_	_	_	_
+ 49-0	BO140	49	_	_	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=195.163	_	_	_	_
+ 49-1	BO140	49	_	_	1	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-49-2	BO140	49	_	_	2	stanza	stanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++49-2	BO140	49	_	_	2	stanza=	stanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 49-3	BO140	49	_	_	3	preferi:ta:	preferita	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	6x1,8x1	_	_	_
+ 49-4	BO140	49	_	_	4	a::h	ah	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
+ 49-5	BO140	49	_	_	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -664,7 +664,7 @@
- 68-5	BO140	68	5	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 68-6	BO140	68	6	periferia	periferia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 68-7	BO140	68	7	(cioè)	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	_
--68-8	BO140	68	8	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+68-8	BO140	68	8	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 68-9	BO140	68	9	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 68-10	BO140	68	10	piccola.	piccola	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=271.13	_	_	_	_
- 69-0	BO140	69	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=271.485	_	_	_	_
+ 68-5	BO140	68	_	_	5	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 68-6	BO140	68	_	_	6	periferia	periferia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 68-7	BO140	68	_	_	7	(cioè)	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	_
+-68-8	BO140	68	_	_	8	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++68-8	BO140	68	_	_	8	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 68-9	BO140	68	_	_	9	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 68-10	BO140	68	_	_	10	piccola.	piccola	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=271.13	_	_	_	_
+ 69-0	BO140	69	_	_	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=271.485	_	_	_	_
 @@ -761,7 +761,7 @@
- 75-17	BO140	75	17	andare	andare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 75-18	BO140	75	18	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 75-19	BO140	75	19	piedi	piedi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--75-20	BO140	75	20	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+75-20	BO140	75	20	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 75-21	BO140	75	21	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 75-22	BO140	75	22	durante	durante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 75-23	BO140	75	23	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 75-17	BO140	75	_	_	17	andare	andare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 75-18	BO140	75	_	_	18	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 75-19	BO140	75	_	_	19	piedi	piedi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-75-20	BO140	75	_	_	20	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++75-20	BO140	75	_	_	20	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 75-21	BO140	75	_	_	21	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 75-22	BO140	75	_	_	22	durante	durante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 75-23	BO140	75	_	_	23	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -823,7 +823,7 @@
- 81-6	BO140	81	6	passano	passano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 81-7	BO140	81	7	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 81-8	BO140	81	8	ogni	ogni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--81-9	BO140	81	9	quaranti	quaranti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+81-9	BO140	81	9	quaranti	quaranta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 81-10	BO140	81	10	minuti,	minuti	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
- 81-11	BO140	81	11	ogni	ogni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 81-12	BO140	81	12	mezz'	mezz'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 81-6	BO140	81	_	_	6	passano	passano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 81-7	BO140	81	_	_	7	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 81-8	BO140	81	_	_	8	ogni	ogni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-81-9	BO140	81	_	_	9	quaranti	quaranti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++81-9	BO140	81	_	_	9	quaranti	quaranta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 81-10	BO140	81	_	_	10	minuti,	minuti	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	_	_	_	_	_
+ 81-11	BO140	81	_	_	11	ogni	ogni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 81-12	BO140	81	_	_	12	mezz'	mezz'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 @@ -905,7 +905,7 @@
- 84-10	BO140	84	10	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 84-11	BO140	84	11	[macchina]	macchina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(13)
- 84-12	BO140	84	12	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=351.067	_	_	_	_
--85-0	BO118	85	0	[si:	si	_	_	_	_	_	linguistic	_	_	_	Begin=350.42	1x1	_	_	0-2(13)
-+85-0	BO118	85	0	[sì:	sì	_	_	_	_	_	linguistic	_	_	_	Begin=350.42	1x1	_	_	0-2(13)
- 85-1	BO118	85	1	anch'	anch'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-5(13)
- 85-2	BO118	85	2	io]	io	_	_	_	_	_	linguistic	_	_	_	End=351.07	_	_	_	0-2(13)
- 86-0	BO118	86	0	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	Begin=351.93	_	_	_	_
+ 84-10	BO140	84	_	_	10	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 84-11	BO140	84	_	_	11	[macchina]	macchina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(13)
+ 84-12	BO140	84	_	_	12	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=351.067	_	_	_	_
+-85-0	BO118	85	_	_	0	[si:	si	_	_	_	_	_	linguistic	_	_	_	Begin=350.42	1x1	_	_	0-2(13)
++85-0	BO118	85	_	_	0	[sì:	sì	_	_	_	_	_	linguistic	_	_	_	Begin=350.42	1x1	_	_	0-2(13)
+ 85-1	BO118	85	_	_	1	anch'	anch'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-5(13)
+ 85-2	BO118	85	_	_	2	io]	io	_	_	_	_	_	linguistic	_	_	_	End=351.07	_	_	_	0-2(13)
+ 86-0	BO118	86	_	_	0	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	Begin=351.93	_	_	_	_
 @@ -1040,7 +1040,7 @@
- 97-1	BO118	97	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=391.03	_	_	_	_
- 98-0	BO118	98	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=391.902	_	_	_	_
- 98-1	BO118	98	1	po:i	poi	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
--98-2	BO118	98	2	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+98-2	BO118	98	2	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 98-3	BO118	98	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 98-4	BO118	98	4	fatta	fatta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 98-5	BO118	98	5	tut~	tut~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
+ 97-1	BO118	97	_	_	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=391.03	_	_	_	_
+ 98-0	BO118	98	_	_	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=391.902	_	_	_	_
+ 98-1	BO118	98	_	_	1	po:i	poi	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
+-98-2	BO118	98	_	_	2	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++98-2	BO118	98	_	_	2	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 98-3	BO118	98	_	_	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 98-4	BO118	98	_	_	4	fatta	fatta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 98-5	BO118	98	_	_	5	tut~	tut~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 @@ -1142,7 +1142,7 @@
- 112-4	BO140	112	4	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 112-5	BO140	112	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 112-6	BO140	112	6	via	via	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--112-7	BO140	112	7	@nomeluogo,	@nomeluogo	_	_	_	_	_	anonymized	_	_	Intonation=WeaklyRising|Anonymized=Yes	End=432.04	_	_	_	_
-+112-7	BO140	112	7	@nomeluogo,	[PLACE_NAME]	_	_	_	_	_	anonymized	_	_	Intonation=WeaklyRising|Anonymized=Yes	End=432.04	_	_	_	_
- 113-0	BO118	113	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=432.06|End=432.745	_	_	_	_
- 114-0	BO140	114	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=432.745	0x1	_	_	_
- 114-1	BO140	114	1	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 112-4	BO140	112	_	_	4	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 112-5	BO140	112	_	_	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 112-6	BO140	112	_	_	6	via	via	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-112-7	BO140	112	_	_	7	@nomeluogo,	@nomeluogo	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|Anonymized=Yes	_	End=432.04	_	_	_	_
++112-7	BO140	112	_	_	7	@nomeluogo,	[PLACE_NAME]	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising|Anonymized=Yes	_	End=432.04	_	_	_	_
+ 113-0	BO118	113	_	_	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=432.06|End=432.745	_	_	_	_
+ 114-0	BO140	114	_	_	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=432.745	0x1	_	_	_
+ 114-1	BO140	114	_	_	1	proprio	proprio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1361,10 +1361,10 @@
- 134-2	BO140	134	2	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 134-3	BO140	134	3	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 134-4	BO140	134	4	via	via	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--134-5	BO140	134	5	@nomeluogo	@nomeluogo	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+134-5	BO140	134	5	@nomeluogo	[PLACE_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 134-6	BO140	134	6	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 134-7	BO140	134	7	via	via	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--134-8	BO140	134	8	@nomeluogo	@nomeluogo	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+134-8	BO140	134	8	@nomeluogo	[PLACE_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 134-9	BO140	134	9	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 134-10	BO140	134	10	una:::	una	_	_	_	_	_	linguistic	_	_	_	_	2x3	_	_	_
- 134-11	BO140	134	11	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 134-2	BO140	134	_	_	2	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 134-3	BO140	134	_	_	3	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 134-4	BO140	134	_	_	4	via	via	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-134-5	BO140	134	_	_	5	@nomeluogo	@nomeluogo	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++134-5	BO140	134	_	_	5	@nomeluogo	[PLACE_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 134-6	BO140	134	_	_	6	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 134-7	BO140	134	_	_	7	via	via	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-134-8	BO140	134	_	_	8	@nomeluogo	@nomeluogo	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++134-8	BO140	134	_	_	8	@nomeluogo	[PLACE_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 134-9	BO140	134	_	_	9	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 134-10	BO140	134	_	_	10	una:::	una	_	_	_	_	_	linguistic	_	_	_	_	2x3	_	_	_
+ 134-11	BO140	134	_	_	11	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1417,7 +1417,7 @@
- 138-15	BO140	138	15	così:	così	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
- 138-16	BO140	138	16	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 138-17	BO140	138	17	più::	più	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
--138-18	BO140	138	18	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+138-18	BO140	138	18	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 138-19	BO140	138	19	anni	anni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 138-20	BO140	138	20	cinquanta	cinquanta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 138-21	BO140	138	21	credo.	credo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=539.39	_	_	_	_
+ 138-15	BO140	138	_	_	15	così:	così	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
+ 138-16	BO140	138	_	_	16	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 138-17	BO140	138	_	_	17	più::	più	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
+-138-18	BO140	138	_	_	18	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++138-18	BO140	138	_	_	18	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 138-19	BO140	138	_	_	19	anni	anni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 138-20	BO140	138	_	_	20	cinquanta	cinquanta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 138-21	BO140	138	_	_	21	credo.	credo	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=539.39	_	_	_	_
 @@ -1517,7 +1517,7 @@
- 148-23	BO140	148	23	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 148-24	BO140	148	24	diversi	diversi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 148-25	BO140	148	25	imbarazzi	imbarazzi	_	_	_	_	_	linguistic	_	_	_	End=579.39	_	_	_	_
--149-0	BO118	149	0	si.	si	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=579.39|End=579.94	_	_	_	_
-+149-0	BO118	149	0	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=579.39|End=579.94	_	_	_	_
- 150-0	BO118	150	0	e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=581.04	0x2	_	_	_
- 150-1	BO118	150	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 150-2	BO118	150	2	rispetto	rispetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 148-23	BO140	148	_	_	23	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 148-24	BO140	148	_	_	24	diversi	diversi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 148-25	BO140	148	_	_	25	imbarazzi	imbarazzi	_	_	_	_	_	linguistic	_	_	_	End=579.39	_	_	_	_
+-149-0	BO118	149	_	_	0	si.	si	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=579.39|End=579.94	_	_	_	_
++149-0	BO118	149	_	_	0	sì.	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=579.39|End=579.94	_	_	_	_
+ 150-0	BO118	150	_	_	0	e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=581.04	0x2	_	_	_
+ 150-1	BO118	150	_	_	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 150-2	BO118	150	_	_	2	rispetto	rispetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1572,7 +1572,7 @@
- 154-3	BO140	154	3	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 154-4	BO140	154	4	essendo	essendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 154-5	BO140	154	5	zona	zona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--154-6	BO140	154	6	@nomeluogo	@nomeluogo	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+154-6	BO140	154	6	@nomeluogo	[PLACE_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 154-7	BO140	154	7	e::	e	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
- 154-8	BO140	154	8	pe:r	per	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
- 154-9	BO140	154	9	andare	andare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 154-3	BO140	154	_	_	3	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 154-4	BO140	154	_	_	4	essendo	essendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 154-5	BO140	154	_	_	5	zona	zona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-154-6	BO140	154	_	_	6	@nomeluogo	@nomeluogo	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++154-6	BO140	154	_	_	6	@nomeluogo	[PLACE_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 154-7	BO140	154	_	_	7	e::	e	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
+ 154-8	BO140	154	_	_	8	pe:r	per	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
+ 154-9	BO140	154	_	_	9	andare	andare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1753,8 +1753,7 @@
- 164-4	BO140	164	4	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 164-5	BO140	164	5	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 164-6	BO140	164	6	ovviamente.	ovviamente	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=675.62	_	_	_	_
--165-0	BO118	165	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=675.62	_	_	_	_
--165-1	BO118	165	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=676.15	_	_	_	_
-+165-0	BO118	165	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=675.62|End=676.15	_	_	_	_
- 166-0	BO118	166	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=676.54	_	_	_	_
- 166-1	BO118	166	1	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 166-2	BO118	166	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 164-4	BO140	164	_	_	4	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 164-5	BO140	164	_	_	5	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 164-6	BO140	164	_	_	6	ovviamente.	ovviamente	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=675.62	_	_	_	_
+-165-0	BO118	165	_	_	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=675.62	_	_	_	_
+-165-1	BO118	165	_	_	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=676.15	_	_	_	_
++165-0	BO118	165	_	_	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=675.62|End=676.15	_	_	_	_
+ 166-0	BO118	166	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=676.54	_	_	_	_
+ 166-1	BO118	166	_	_	1	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 166-2	BO118	166	_	_	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1775,7 +1774,7 @@
- 168-2	BO118	168	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 168-3	BO118	168	3	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 168-4	BO118	168	4	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--168-5	BO118	168	5	(ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+168-5	BO118	168	5	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 168-6	BO118	168	6	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 168-7	BO118	168	7	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 168-8	BO118	168	8	sacco	sacco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 168-2	BO118	168	_	_	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 168-3	BO118	168	_	_	3	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 168-4	BO118	168	_	_	4	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-168-5	BO118	168	_	_	5	(ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++168-5	BO118	168	_	_	5	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 168-6	BO118	168	_	_	6	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 168-7	BO118	168	_	_	7	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 168-8	BO118	168	_	_	8	sacco	sacco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -1942,7 +1941,7 @@
- 178-13	BO140	178	13	nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 178-14	BO140	178	14	fase	fase	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 178-15	BO140	178	15	del,	del	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=738.77	_	_	_	_
--179-0	BO118	179	0	[si].	si	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=736.83|End=737.34	_	_	_	0-2(25)
-+179-0	BO118	179	0	[sì].	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=736.83|End=737.34	_	_	_	0-2(25)
- 180-0	BO140	180	0	siamo	siamo	_	_	_	_	_	linguistic	_	_	_	Begin=739.211	_	_	_	_
- 180-1	BO140	180	1	tutti	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 180-2	BO140	180	2	am[ici:],	amici	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=740.89	4x1	_	_	2-5(26)
+ 178-13	BO140	178	_	_	13	nella	nella	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 178-14	BO140	178	_	_	14	fase	fase	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 178-15	BO140	178	_	_	15	del,	del	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=738.77	_	_	_	_
+-179-0	BO118	179	_	_	0	[si].	si	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=736.83|End=737.34	_	_	_	0-2(25)
++179-0	BO118	179	_	_	0	[sì].	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=736.83|End=737.34	_	_	_	0-2(25)
+ 180-0	BO140	180	_	_	0	siamo	siamo	_	_	_	_	_	linguistic	_	_	_	Begin=739.211	_	_	_	_
+ 180-1	BO140	180	_	_	1	tutti	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 180-2	BO140	180	_	_	2	am[ici:],	amici	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=740.89	4x1	_	_	2-5(26)
 @@ -2116,7 +2115,7 @@
- 194-9	BO118	194	9	esigenza	esigenza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 194-10	BO118	194	10	[de	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(31)
- 194-11	BO118	194	11	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(31)
--194-12	BO118	194	12	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(31)
-+194-12	BO118	194	12	da	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(31)
- 194-13	BO118	194	13	sola	sola	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(31)
- 194-14	BO118	194	14	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(31)
- 194-15	BO118	194	15	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(31)
+ 194-9	BO118	194	_	_	9	esigenza	esigenza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 194-10	BO118	194	_	_	10	[de	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(31)
+ 194-11	BO118	194	_	_	11	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(31)
+-194-12	BO118	194	_	_	12	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(31)
++194-12	BO118	194	_	_	12	da	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(31)
+ 194-13	BO118	194	_	_	13	sola	sola	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(31)
+ 194-14	BO118	194	_	_	14	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(31)
+ 194-15	BO118	194	_	_	15	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(31)
 @@ -2150,7 +2149,7 @@
- 198-5	BO140	198	5	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=801.72	_	_	_	0-2(33)
- 199-0	BO118	199	0	[che	che	_	_	_	_	_	linguistic	_	_	_	Begin=801.544	_	_	_	0-3(33)
- 199-1	BO118	199	1	poi]	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(33)
--199-2	BO118	199	2	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+199-2	BO118	199	2	'sta	'sta	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
- 199-3	BO118	199	3	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 199-4	BO118	199	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 199-5	BO118	199	5	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 198-5	BO140	198	_	_	5	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=801.72	_	_	_	0-2(33)
+ 199-0	BO118	199	_	_	0	[che	che	_	_	_	_	_	linguistic	_	_	_	Begin=801.544	_	_	_	0-3(33)
+ 199-1	BO118	199	_	_	1	poi]	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(33)
+-199-2	BO118	199	_	_	2	sta	sta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++199-2	BO118	199	_	_	2	'sta	'sta	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+ 199-3	BO118	199	_	_	3	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 199-4	BO118	199	_	_	4	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 199-5	BO118	199	_	_	5	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2197,7 +2196,7 @@
- 202-1	BO118	202	1	tipo::	tipo	_	_	_	_	_	linguistic	_	_	_	End=815.98	3x2	_	_	_
- 203-0	BO140	203	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=815.99	_	_	_	_
- 203-1	BO140	203	1	spazi	spazi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--203-2	BO140	203	2	pubblici?	pubblici	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=817.159	_	_	_	_
-+203-2	BO140	203	2	pubblici	pubblici	_	_	_	_	_	linguistic	_	_	_	End=817.159	_	_	_	_
- 204-0	BO118	204	0	sì:.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=817.164|End=817.684	1x1	_	_	_
- 205-0	BO118	205	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=817.82	_	_	_	_
- 205-1	BO118	205	1	stai	stai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 202-1	BO118	202	_	_	1	tipo::	tipo	_	_	_	_	_	linguistic	_	_	_	End=815.98	3x2	_	_	_
+ 203-0	BO140	203	_	_	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=815.99	_	_	_	_
+ 203-1	BO140	203	_	_	1	spazi	spazi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-203-2	BO140	203	_	_	2	pubblici?	pubblici	_	_	_	_	_	linguistic	_	Intonation=Rising	_	End=817.159	_	_	_	_
++203-2	BO140	203	_	_	2	pubblici	pubblici	_	_	_	_	_	linguistic	_	_	_	End=817.159	_	_	_	_
+ 204-0	BO118	204	_	_	0	sì:.	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=817.164|End=817.684	1x1	_	_	_
+ 205-0	BO118	205	_	_	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=817.82	_	_	_	_
+ 205-1	BO118	205	_	_	1	stai	stai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2216,8 +2215,8 @@
- 205-14	BO118	205	14	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 205-15	BO118	205	15	tu.	tu	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=821.41	_	_	_	_
- 206-0	BO140	206	0	[ce:rto]	certo	_	_	_	_	_	linguistic	_	_	_	Begin=818.89|End=819.654	1x1	_	_	0-5(34)
--207-0	BO140	207	0	sì	sì	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=821.49	_	_	_	_
--207-1	BO140	207	1	sì	sì	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
-+207-0	BO140	207	0	sì=	sì	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=821.49	_	_	_	_
-+207-1	BO140	207	1	sì=	sì	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
- 207-2	BO140	207	2	sì	sì	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
- 207-3	BO140	207	3	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 207-4	BO140	207	4	assolutamente	assolutamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 205-14	BO118	205	_	_	14	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 205-15	BO118	205	_	_	15	tu.	tu	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=821.41	_	_	_	_
+ 206-0	BO140	206	_	_	0	[ce:rto]	certo	_	_	_	_	_	linguistic	_	_	_	Begin=818.89|End=819.654	1x1	_	_	0-5(34)
+-207-0	BO140	207	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	Begin=821.49	_	_	_	_
+-207-1	BO140	207	_	_	1	sì	sì	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	_	_	_	_
++207-0	BO140	207	_	_	0	sì=	sì	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	Begin=821.49	_	_	_	_
++207-1	BO140	207	_	_	1	sì=	sì	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	_	_	_	_
+ 207-2	BO140	207	_	_	2	sì	sì	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	_	_	_	_
+ 207-3	BO140	207	_	_	3	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 207-4	BO140	207	_	_	4	assolutamente	assolutamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2225,7 +2224,7 @@
- 207-6	BO140	207	6	quello	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 207-7	BO140	207	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 207-8	BO140	207	8	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--207-9	BO140	207	9	po':	po'	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
-+207-9	BO140	207	9	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
- 207-10	BO140	207	10	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 207-11	BO140	207	11	centro::	centro	_	_	_	_	_	linguistic	_	_	_	_	5x2	_	_	_
- 207-12	BO140	207	12	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 207-6	BO140	207	_	_	6	quello	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 207-7	BO140	207	_	_	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 207-8	BO140	207	_	_	8	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-207-9	BO140	207	_	_	9	po':	po'	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
++207-9	BO140	207	_	_	9	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
+ 207-10	BO140	207	_	_	10	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 207-11	BO140	207	_	_	11	centro::	centro	_	_	_	_	_	linguistic	_	_	_	_	5x2	_	_	_
+ 207-12	BO140	207	_	_	12	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2406,7 +2405,7 @@
- 228-14	BO140	228	14	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 228-15	BO140	228	15	studenti	studenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 228-16	BO140	228	16	quindi::,	quindi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=888.22	5x2	_	_	_
--229-0	BO118	229	0	[si].	si	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=883.51|End=884.14	_	_	_	0-2(42)
-+229-0	BO118	229	0	[sì].	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=883.51|End=884.14	_	_	_	0-2(42)
- 230-0	BO140	230	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=888.612	_	_	_	_
- 230-1	BO140	230	1	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 230-2	BO140	230	2	vuoi	vuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 228-14	BO140	228	_	_	14	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 228-15	BO140	228	_	_	15	studenti	studenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 228-16	BO140	228	_	_	16	quindi::,	quindi	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=888.22	5x2	_	_	_
+-229-0	BO118	229	_	_	0	[si].	si	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=883.51|End=884.14	_	_	_	0-2(42)
++229-0	BO118	229	_	_	0	[sì].	sì	_	_	_	_	_	linguistic	_	Intonation=Falling	_	Begin=883.51|End=884.14	_	_	_	0-2(42)
+ 230-0	BO140	230	_	_	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=888.612	_	_	_	_
+ 230-1	BO140	230	_	_	1	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 230-2	BO140	230	_	_	2	vuoi	vuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2657,7 +2656,7 @@
- 255-11	BO118	255	11	dove::,	dove	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=987.04	3x2	_	_	_
- 256-0	BO118	256	0	dove	dove	_	_	_	_	_	linguistic	_	_	_	Begin=987.385	_	_	_	_
- 256-1	BO118	256	1	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--256-2	BO118	256	2	(hanno	hanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+256-2	BO118	256	2	hanno	hanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 256-3	BO118	256	3	ospitato	ospitato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 256-4	BO118	256	4	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 256-5	BO118	256	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 255-11	BO118	255	_	_	11	dove::,	dove	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=987.04	3x2	_	_	_
+ 256-0	BO118	256	_	_	0	dove	dove	_	_	_	_	_	linguistic	_	_	_	Begin=987.385	_	_	_	_
+ 256-1	BO118	256	_	_	1	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-256-2	BO118	256	_	_	2	(hanno	hanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++256-2	BO118	256	_	_	2	hanno	hanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 256-3	BO118	256	_	_	3	ospitato	ospitato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 256-4	BO118	256	_	_	4	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 256-5	BO118	256	_	_	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2700,7 +2699,7 @@
- 258-8	BO118	258	8	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 258-9	BO118	258	9	vuole	vuole	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 258-10	BO118	258	10	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--258-11	BO118	258	11	po':	po'	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
-+258-11	BO118	258	11	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
- 258-12	BO118	258	12	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 258-13	BO118	258	13	se:	se	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
- 258-14	BO118	258	14	mh::	mh	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	_	_
+ 258-8	BO118	258	_	_	8	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 258-9	BO118	258	_	_	9	vuole	vuole	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 258-10	BO118	258	_	_	10	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-258-11	BO118	258	_	_	11	po':	po'	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
++258-11	BO118	258	_	_	11	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
+ 258-12	BO118	258	_	_	12	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 258-13	BO118	258	_	_	13	se:	se	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
+ 258-14	BO118	258	_	_	14	mh::	mh	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	_	_
 @@ -2727,13 +2726,13 @@
- 261-6	BO118	261	6	ok::ay	okay	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	_	_
- 261-7	BO118	261	7	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 261-8	BO118	261	8	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--261-9	BO118	261	9	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+261-9	BO118	261	9	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 261-10	BO118	261	10	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 261-11	BO118	261	11	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 261-12	BO118	261	12	pistoia	pistoia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 261-13	BO118	261	13	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 261-14	BO118	261	14	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--261-15	BO118	261	15	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+261-15	BO118	261	15	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 261-16	BO118	261	16	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 261-17	BO118	261	17	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 261-18	BO118	261	18	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 261-6	BO118	261	_	_	6	ok::ay	okay	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	_	_
+ 261-7	BO118	261	_	_	7	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 261-8	BO118	261	_	_	8	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-261-9	BO118	261	_	_	9	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++261-9	BO118	261	_	_	9	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 261-10	BO118	261	_	_	10	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 261-11	BO118	261	_	_	11	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 261-12	BO118	261	_	_	12	pistoia	pistoia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 261-13	BO118	261	_	_	13	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 261-14	BO118	261	_	_	14	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-261-15	BO118	261	_	_	15	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++261-15	BO118	261	_	_	15	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 261-16	BO118	261	_	_	16	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 261-17	BO118	261	_	_	17	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 261-18	BO118	261	_	_	18	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2753,7 +2752,7 @@
- 262-11	BO118	262	11	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 262-12	BO118	262	12	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 262-13	BO118	262	13	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--262-14	BO118	262	14	gra:nde,	grande	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1021.01	2x1	_	_	_
-+262-14	BO118	262	14	gra:nde.	grande	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1021.01	2x1	_	_	_
- 263-0	BO118	263	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=1021.408	_	_	_	_
- 263-1	BO118	263	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 263-2	BO118	263	2	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 262-11	BO118	262	_	_	11	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 262-12	BO118	262	_	_	12	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 262-13	BO118	262	_	_	13	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-262-14	BO118	262	_	_	14	gra:nde,	grande	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1021.01	2x1	_	_	_
++262-14	BO118	262	_	_	14	gra:nde.	grande	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1021.01	2x1	_	_	_
+ 263-0	BO118	263	_	_	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=1021.408	_	_	_	_
+ 263-1	BO118	263	_	_	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 263-2	BO118	263	_	_	2	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2903,7 +2902,7 @@
- 273-8	BO118	273	8	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 273-9	BO118	273	9	città	città	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 273-10	BO118	273	10	universita[ria:]	universitaria	_	_	_	_	_	linguistic	_	_	_	End=1073.55	12x1	_	_	10-13(52)
--274-0	BO140	274	0	[si]	si	_	_	_	_	_	linguistic	_	_	_	Begin=1073.36|End=1073.59	_	_	_	0-2(52)
-+274-0	BO140	274	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1073.36|End=1073.59	_	_	_	0-2(52)
- 275-0	BO118	275	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1074.185	_	_	_	_
- 275-1	BO118	275	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 275-2	BO118	275	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 273-8	BO118	273	_	_	8	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 273-9	BO118	273	_	_	9	città	città	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 273-10	BO118	273	_	_	10	universita[ria:]	universitaria	_	_	_	_	_	linguistic	_	_	_	End=1073.55	12x1	_	_	10-13(52)
+-274-0	BO140	274	_	_	0	[si]	si	_	_	_	_	_	linguistic	_	_	_	Begin=1073.36|End=1073.59	_	_	_	0-2(52)
++274-0	BO140	274	_	_	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1073.36|End=1073.59	_	_	_	0-2(52)
+ 275-0	BO118	275	_	_	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1074.185	_	_	_	_
+ 275-1	BO118	275	_	_	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 275-2	BO118	275	_	_	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3000,7 +2999,7 @@
- 281-21	BO140	281	21	centro	centro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 281-22	BO140	281	22	piccolo	piccolo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 281-23	BO140	281	23	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--281-24	BO140	281	24	@nomepaese.	@nomepaese	_	_	_	_	_	anonymized	_	_	Intonation=Falling|Anonymized=Yes	End=1101.42	_	_	_	_
-+281-24	BO140	281	24	@nomepaese.	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Intonation=Falling|Anonymized=Yes	End=1101.42	_	_	_	_
- 282-0	BO118	282	0	°okay°	okay	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=1101.67|End=1102.179	_	_	_	_
- 283-0	BO140	283	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1102.216	_	_	_	_
- 283-1	BO140	283	1	non::	non	_	_	_	_	_	linguistic	_	_	_	End=1103.523	2x2	_	_	_
+ 281-21	BO140	281	_	_	21	centro	centro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 281-22	BO140	281	_	_	22	piccolo	piccolo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 281-23	BO140	281	_	_	23	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-281-24	BO140	281	_	_	24	@nomepaese.	@nomepaese	_	_	_	_	_	linguistic	_	Intonation=Falling|Anonymized=Yes	_	End=1101.42	_	_	_	_
++281-24	BO140	281	_	_	24	@nomepaese.	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Intonation=Falling|Anonymized=Yes	_	End=1101.42	_	_	_	_
+ 282-0	BO118	282	_	_	0	°okay°	okay	_	_	_	_	_	linguistic	_	Volume=Low	_	Begin=1101.67|End=1102.179	_	_	_	_
+ 283-0	BO140	283	_	_	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1102.216	_	_	_	_
+ 283-1	BO140	283	_	_	1	non::	non	_	_	_	_	_	linguistic	_	_	_	End=1103.523	2x2	_	_	_
 @@ -3011,7 +3010,7 @@
- 284-4	BO140	284	4	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 284-5	BO140	284	5	offre	offre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 284-6	BO140	284	6	niente	niente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--284-7	BO140	284	7	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+284-7	BO140	284	7	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 284-8	BO140	284	8	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 284-9	BO140	284	9	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 284-10	BO140	284	10	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 284-4	BO140	284	_	_	4	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 284-5	BO140	284	_	_	5	offre	offre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 284-6	BO140	284	_	_	6	niente	niente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-284-7	BO140	284	_	_	7	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++284-7	BO140	284	_	_	7	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 284-8	BO140	284	_	_	8	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 284-9	BO140	284	_	_	9	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 284-10	BO140	284	_	_	10	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3091,7 +3090,7 @@
- 287-5	BO140	287	5	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 287-6	BO140	287	6	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 287-7	BO140	287	7	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--287-8	BO140	287	8	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+287-8	BO140	287	8	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 287-9	BO140	287	9	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 287-10	BO140	287	10	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 287-11	BO140	287	11	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 287-5	BO140	287	_	_	5	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 287-6	BO140	287	_	_	6	vita	vita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 287-7	BO140	287	_	_	7	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-287-8	BO140	287	_	_	8	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++287-8	BO140	287	_	_	8	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 287-9	BO140	287	_	_	9	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 287-10	BO140	287	_	_	10	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 287-11	BO140	287	_	_	11	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3137,7 +3136,7 @@
- 289-14	BO140	289	14	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 289-15	BO140	289	15	centro	centro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 289-16	BO140	289	16	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--289-17	BO140	289	17	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	End=1152.7	_	_	_	_
-+289-17	BO140	289	17	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	End=1152.7	_	_	_	_
- 290-0	BO118	290	0	n[o:]?	no	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=1153.116|End=1153.49	1x1	_	_	1-2(56)
- 291-0	BO140	291	0	[pe]rché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1153.345	_	_	_	0-2(56)
- 291-1	BO140	291	1	non:	non	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
+ 289-14	BO140	289	_	_	14	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 289-15	BO140	289	_	_	15	centro	centro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 289-16	BO140	289	_	_	16	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-289-17	BO140	289	_	_	17	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	End=1152.7	_	_	_	_
++289-17	BO140	289	_	_	17	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	End=1152.7	_	_	_	_
+ 290-0	BO118	290	_	_	0	n[o:]?	no	_	_	_	_	_	linguistic	_	Intonation=Rising	_	Begin=1153.116|End=1153.49	1x1	_	_	1-2(56)
+ 291-0	BO140	291	_	_	0	[pe]rché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1153.345	_	_	_	0-2(56)
+ 291-1	BO140	291	_	_	1	non:	non	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
 @@ -3151,7 +3150,7 @@
- 292-3	BO118	292	3	anch'	anch'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 292-4	BO118	292	4	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 292-5	BO118	292	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--292-6	BO118	292	6	@nomepaese.	@nomepaese	_	_	_	_	_	anonymized	_	_	Intonation=Falling|Anonymized=Yes	End=1158.01	_	_	_	_
-+292-6	BO118	292	6	@nomepaese.	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Intonation=Falling|Anonymized=Yes	End=1158.01	_	_	_	_
- 293-0	BO118	293	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1158.17	_	_	_	_
- 293-1	BO118	293	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 293-2	BO118	293	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 292-3	BO118	292	_	_	3	anch'	anch'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 292-4	BO118	292	_	_	4	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 292-5	BO118	292	_	_	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-292-6	BO118	292	_	_	6	@nomepaese.	@nomepaese	_	_	_	_	_	linguistic	_	Intonation=Falling|Anonymized=Yes	_	End=1158.01	_	_	_	_
++292-6	BO118	292	_	_	6	@nomepaese.	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Intonation=Falling|Anonymized=Yes	_	End=1158.01	_	_	_	_
+ 293-0	BO118	293	_	_	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1158.17	_	_	_	_
+ 293-1	BO118	293	_	_	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 293-2	BO118	293	_	_	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3159,10 +3158,10 @@
- 293-4	BO118	293	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 293-5	BO118	293	5	uscissi	uscissi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 293-6	BO118	293	6	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--293-7	BO118	293	7	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+293-7	BO118	293	7	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 293-8	BO118	293	8	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 293-9	BO118	293	9	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--293-10	BO118	293	10	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+293-10	BO118	293	10	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 293-11	BO118	293	11	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 293-12	BO118	293	12	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 293-13	BO118	293	13	miei	miei	_	_	_	_	_	linguistic	_	_	_	End=1161.713	_	_	_	_
+ 293-4	BO118	293	_	_	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 293-5	BO118	293	_	_	5	uscissi	uscissi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 293-6	BO118	293	_	_	6	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-293-7	BO118	293	_	_	7	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++293-7	BO118	293	_	_	7	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 293-8	BO118	293	_	_	8	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 293-9	BO118	293	_	_	9	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-293-10	BO118	293	_	_	10	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++293-10	BO118	293	_	_	10	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 293-11	BO118	293	_	_	11	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 293-12	BO118	293	_	_	12	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 293-13	BO118	293	_	_	13	miei	miei	_	_	_	_	_	linguistic	_	_	_	End=1161.713	_	_	_	_
 @@ -3222,7 +3221,7 @@
- 296-40	BO140	296	40	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 296-41	BO140	296	41	buona	buona	_	_	_	_	_	linguistic	_	_	_	End=1186.39	_	_	_	_
- 297-0	BO140	297	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=1186.912	_	_	_	_
--297-1	BO140	297	1	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+297-1	BO140	297	1	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 297-2	BO140	297	2	secondo	secondo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 297-3	BO140	297	3	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 297-4	BO140	297	4	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 296-40	BO140	296	_	_	40	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 296-41	BO140	296	_	_	41	buona	buona	_	_	_	_	_	linguistic	_	_	_	End=1186.39	_	_	_	_
+ 297-0	BO140	297	_	_	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=1186.912	_	_	_	_
+-297-1	BO140	297	_	_	1	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++297-1	BO140	297	_	_	1	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 297-2	BO140	297	_	_	2	secondo	secondo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 297-3	BO140	297	_	_	3	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 297-4	BO140	297	_	_	4	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3394,7 +3393,7 @@
- 312-8	BO118	312	8	fa'	fa'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
- 312-9	BO118	312	9	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 312-10	BO118	312	10	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--312-11	BO118	312	11	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+312-11	BO118	312	11	'sto	'sto	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
- 312-12	BO118	312	12	lavoro.	lavoro	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1249.39	_	_	_	_
- 313-0	BO140	313	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1249.615	_	_	_	_
- 313-1	BO140	313	1	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 312-8	BO118	312	_	_	8	fa'	fa'	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+ 312-9	BO118	312	_	_	9	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 312-10	BO118	312	_	_	10	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-312-11	BO118	312	_	_	11	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++312-11	BO118	312	_	_	11	'sto	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
+ 312-12	BO118	312	_	_	12	lavoro.	lavoro	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1249.39	_	_	_	_
+ 313-0	BO140	313	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1249.615	_	_	_	_
+ 313-1	BO140	313	_	_	1	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3421,7 +3420,7 @@
- 314-4	BO140	314	4	piccolo	piccolo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 314-5	BO140	314	5	centro	centro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 314-6	BO140	314	6	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--314-7	BO140	314	7	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+314-7	BO140	314	7	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 314-8	BO140	314	8	dove	dove	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 314-9	BO140	314	9	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 314-10	BO140	314	10	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 314-4	BO140	314	_	_	4	piccolo	piccolo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 314-5	BO140	314	_	_	5	centro	centro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 314-6	BO140	314	_	_	6	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-314-7	BO140	314	_	_	7	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++314-7	BO140	314	_	_	7	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 314-8	BO140	314	_	_	8	dove	dove	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 314-9	BO140	314	_	_	9	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 314-10	BO140	314	_	_	10	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3532,7 +3531,7 @@
- 321-5	BO140	321	5	chilometri	chilometri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 321-6	BO140	321	6	ma:	ma	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
- 321-7	BO140	321	7	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--321-8	BO140	321	8	strada:	strada	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
-+321-8	BO140	321	8	strada:=	strada	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
- 321-9	BO140	321	9	è::	è	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	0x2	_	_	_
- 321-10	BO140	321	10	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 321-11	BO140	321	11	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 321-5	BO140	321	_	_	5	chilometri	chilometri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 321-6	BO140	321	_	_	6	ma:	ma	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
+ 321-7	BO140	321	_	_	7	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-321-8	BO140	321	_	_	8	strada:	strada	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
++321-8	BO140	321	_	_	8	strada:=	strada	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
+ 321-9	BO140	321	_	_	9	è::	è	_	_	_	_	_	linguistic	_	ProsodicLink=Yes	_	_	0x2	_	_	_
+ 321-10	BO140	321	_	_	10	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 321-11	BO140	321	_	_	11	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3553,7 +3552,7 @@
- 322-12	BO140	322	12	collega:	collega	_	_	_	_	_	linguistic	_	_	_	_	6x1	_	_	_
- 322-13	BO140	322	13	pesaro	pesaro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 322-14	BO140	322	14	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--322-15	BO140	322	15	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+322-15	BO140	322	15	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 322-16	BO140	322	16	e:::	e	_	_	_	_	_	linguistic	_	_	_	End=1302.94	0x3	_	_	_
- 323-0	BO140	323	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1303.33	_	_	_	_
- 323-1	BO140	323	1	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 322-12	BO140	322	_	_	12	collega:	collega	_	_	_	_	_	linguistic	_	_	_	_	6x1	_	_	_
+ 322-13	BO140	322	_	_	13	pesaro	pesaro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 322-14	BO140	322	_	_	14	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-322-15	BO140	322	_	_	15	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++322-15	BO140	322	_	_	15	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 322-16	BO140	322	_	_	16	e:::	e	_	_	_	_	_	linguistic	_	_	_	End=1302.94	0x3	_	_	_
+ 323-0	BO140	323	_	_	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1303.33	_	_	_	_
+ 323-1	BO140	323	_	_	1	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 @@ -3626,10 +3625,9 @@
- 331-3	BO140	331	3	comune	comune	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 331-4	BO140	331	4	ricco:	ricco	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
- 331-5	BO140	331	5	pesaro.	pesaro	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1328.35	_	_	_	_
--332-0	BO118	332	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1328.36	_	_	_	_
--332-1	BO118	332	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=1328.92	_	_	_	_
-+332-0	BO118	332	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=1328.36|End=1328.92	_	_	_	_
- 333-0	BO140	333	0	quindi:	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=1328.927	5x1	_	_	_
--333-1	BO140	333	1	mh:	mh	_	_	_	_	_	linguistic	_	_	_	End=1331.15	1x1	_	_	_
-+333-1	BO140	333	1	mh:|	mh	_	_	_	_	_	linguistic	_	_	_	End=1331.15	1x1	_	_	_
- 334-0	BO140	334	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1331.477	_	_	_	_
- 334-1	BO140	334	1	investono	investono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 334-2	BO140	334	2	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 331-3	BO140	331	_	_	3	comune	comune	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 331-4	BO140	331	_	_	4	ricco:	ricco	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
+ 331-5	BO140	331	_	_	5	pesaro.	pesaro	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1328.35	_	_	_	_
+-332-0	BO118	332	_	_	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1328.36	_	_	_	_
+-332-1	BO118	332	_	_	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=1328.92	_	_	_	_
++332-0	BO118	332	_	_	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=1328.36|End=1328.92	_	_	_	_
+ 333-0	BO140	333	_	_	0	quindi:	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=1328.927	5x1	_	_	_
+-333-1	BO140	333	_	_	1	mh:	mh	_	_	_	_	_	linguistic	_	_	_	End=1331.15	1x1	_	_	_
++333-1	BO140	333	_	_	1	mh:|	mh	_	_	_	_	_	linguistic	_	_	_	End=1331.15	1x1	_	_	_
+ 334-0	BO140	334	_	_	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1331.477	_	_	_	_
+ 334-1	BO140	334	_	_	1	investono	investono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 334-2	BO140	334	_	_	2	tanto	tanto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3692,8 +3690,7 @@
- 337-22	BO140	337	22	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 337-23	BO140	337	23	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 337-24	BO140	337	24	urbino.	urbino	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1354.18	_	_	_	_
--338-0	BO118	338	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1354.213	_	_	_	_
--338-1	BO118	338	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=1354.697	_	_	_	_
-+338-0	BO118	338	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=1354.213|End=1354.697	_	_	_	_
- 339-0	BO140	339	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1354.697	_	_	_	_
- 339-1	BO140	339	1	pesaro:	pesaro	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
- 339-2	BO140	339	2	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 337-22	BO140	337	_	_	22	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 337-23	BO140	337	_	_	23	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 337-24	BO140	337	_	_	24	urbino.	urbino	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1354.18	_	_	_	_
+-338-0	BO118	338	_	_	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1354.213	_	_	_	_
+-338-1	BO118	338	_	_	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=1354.697	_	_	_	_
++338-0	BO118	338	_	_	0	mhmh	mhmh	_	_	_	_	_	linguistic	_	_	_	Begin=1354.213|End=1354.697	_	_	_	_
+ 339-0	BO140	339	_	_	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1354.697	_	_	_	_
+ 339-1	BO140	339	_	_	1	pesaro:	pesaro	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
+ 339-2	BO140	339	_	_	2	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3758,7 +3755,7 @@
- 349-12	BO140	349	12	piacerebbe	piacerebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 349-13	BO140	349	13	vivere	vivere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 349-14	BO140	349	14	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--349-15	BO140	349	15	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+349-15	BO140	349	15	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 349-16	BO140	349	16	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 349-17	BO140	349	17	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 349-18	BO140	349	18	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 349-12	BO140	349	_	_	12	piacerebbe	piacerebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 349-13	BO140	349	_	_	13	vivere	vivere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 349-14	BO140	349	_	_	14	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-349-15	BO140	349	_	_	15	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++349-15	BO140	349	_	_	15	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 349-16	BO140	349	_	_	16	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 349-17	BO140	349	_	_	17	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 349-18	BO140	349	_	_	18	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3776,7 +3773,7 @@
- 351-8	BO140	351	8	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(67)
- 351-9	BO140	351	9	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(67)
- 351-10	BO140	351	10	la]	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(67)
--351-11	BO140	351	11	sìùÁ	sìùá	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	_
-+351-11	BO140	351	11	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 351-12	BO140	351	12	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 351-13	BO140	351	13	compromesso	compromesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 351-14	BO140	351	14	giusto:	giusto	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
+ 351-8	BO140	351	_	_	8	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(67)
+ 351-9	BO140	351	_	_	9	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(67)
+ 351-10	BO140	351	_	_	10	la]	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(67)
+-351-11	BO140	351	_	_	11	sìùÁ	sìùá	_	_	_	_	_	linguistic	_	Volume=High	_	_	_	_	_	_
++351-11	BO140	351	_	_	11	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 351-12	BO140	351	_	_	12	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 351-13	BO140	351	_	_	13	compromesso	compromesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 351-14	BO140	351	_	_	14	giusto:	giusto	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
 @@ -3830,7 +3827,7 @@
- 355-8	BO118	355	8	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 355-9	BO118	355	9	grande	grande	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 355-10	BO118	355	10	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--355-11	BO118	355	11	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	End=1403.57	_	_	_	_
-+355-11	BO118	355	11	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	End=1403.57	_	_	_	_
- 356-0	BO140	356	0	[centomi:la	centomila	_	_	_	_	_	linguistic	_	_	_	Begin=1401.315	6x1	_	_	0-9(68)
- 356-1	BO140	356	1	perlom~]	perlom~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1402.57	_	_	_	0-7(68)
- 357-0	BO118	357	0	poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=1403.91	_	_	_	_
+ 355-8	BO118	355	_	_	8	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 355-9	BO118	355	_	_	9	grande	grande	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 355-10	BO118	355	_	_	10	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-355-11	BO118	355	_	_	11	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	End=1403.57	_	_	_	_
++355-11	BO118	355	_	_	11	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	End=1403.57	_	_	_	_
+ 356-0	BO140	356	_	_	0	[centomi:la	centomila	_	_	_	_	_	linguistic	_	_	_	Begin=1401.315	6x1	_	_	0-9(68)
+ 356-1	BO140	356	_	_	1	perlom~]	perlom~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=1402.57	_	_	_	0-7(68)
+ 357-0	BO118	357	_	_	0	poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=1403.91	_	_	_	_
 @@ -3842,8 +3839,8 @@
- 357-6	BO118	357	6	né	né	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 357-7	BO118	357	7	pesaro	pesaro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 357-8	BO118	357	8	né	né	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--357-9	BO118	357	9	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	End=1406.387	_	_	_	_
--358-0	BO140	358	0	[si:]	si	_	_	_	_	_	linguistic	_	_	_	Begin=1404.2|End=1404.79	1x1	_	_	0-2(69)
-+357-9	BO118	357	9	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	End=1406.387	_	_	_	_
-+358-0	BO140	358	0	[sì:]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1404.2|End=1404.79	1x1	_	_	0-2(69)
- 359-0	BO140	359	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1406.61	_	_	_	_
- 359-1	BO140	359	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 359-2	BO140	359	2	[livel~]	livel~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=1407.3	_	_	_	0-6(70)
+ 357-6	BO118	357	_	_	6	né	né	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 357-7	BO118	357	_	_	7	pesaro	pesaro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 357-8	BO118	357	_	_	8	né	né	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-357-9	BO118	357	_	_	9	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	End=1406.387	_	_	_	_
+-358-0	BO140	358	_	_	0	[si:]	si	_	_	_	_	_	linguistic	_	_	_	Begin=1404.2|End=1404.79	1x1	_	_	0-2(69)
++357-9	BO118	357	_	_	9	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	End=1406.387	_	_	_	_
++358-0	BO140	358	_	_	0	[sì:]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1404.2|End=1404.79	1x1	_	_	0-2(69)
+ 359-0	BO140	359	_	_	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1406.61	_	_	_	_
+ 359-1	BO140	359	_	_	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 359-2	BO140	359	_	_	2	[livel~]	livel~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	End=1407.3	_	_	_	0-6(70)
 @@ -3857,7 +3854,7 @@
- 361-1	BO140	361	1	che:::	che	_	_	_	_	_	linguistic	_	_	_	_	2x3	_	_	_
- 361-2	BO140	361	2	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 361-3	BO140	361	3	beh	beh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--361-4	BO140	361	4	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+361-4	BO140	361	4	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 361-5	BO140	361	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 361-6	BO140	361	6	realtà	realtà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 361-7	BO140	361	7	conta:	conta	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
+ 361-1	BO140	361	_	_	1	che:::	che	_	_	_	_	_	linguistic	_	_	_	_	2x3	_	_	_
+ 361-2	BO140	361	_	_	2	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 361-3	BO140	361	_	_	3	beh	beh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-361-4	BO140	361	_	_	4	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++361-4	BO140	361	_	_	4	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 361-5	BO140	361	_	_	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 361-6	BO140	361	_	_	6	realtà	realtà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 361-7	BO140	361	_	_	7	conta:	conta	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 @@ -3899,7 +3896,7 @@
- 365-20	BO140	365	20	scappan	scappan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 365-21	BO140	365	21	tutti	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 365-22	BO140	365	22	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--365-23	BO140	365	23	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+365-23	BO140	365	23	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 365-24	BO140	365	24	perché:	perché	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
- 365-25	BO140	365	25	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 365-26	BO140	365	26	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 365-20	BO140	365	_	_	20	scappan	scappan	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 365-21	BO140	365	_	_	21	tutti	tutti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 365-22	BO140	365	_	_	22	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-365-23	BO140	365	_	_	23	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++365-23	BO140	365	_	_	23	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 365-24	BO140	365	_	_	24	perché:	perché	_	_	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
+ 365-25	BO140	365	_	_	25	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 365-26	BO140	365	_	_	26	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3949,7 +3946,7 @@
- 371-12	BO118	371	12	pesaro,	pesaro	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1444.38	_	_	_	_
- 372-0	BO118	372	0	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	Begin=1444.53	_	_	_	_
- 372-1	BO118	372	1	vicino	vicino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--372-2	BO118	372	2	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-+372-2	BO118	372	2	@nomepaese	[TOWN_NAME]	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
- 372-3	BO118	372	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 372-4	BO118	372	4	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 372-5	BO118	372	5	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 371-12	BO118	371	_	_	12	pesaro,	pesaro	_	_	_	_	_	linguistic	_	Intonation=WeaklyRising	_	End=1444.38	_	_	_	_
+ 372-0	BO118	372	_	_	0	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	Begin=1444.53	_	_	_	_
+ 372-1	BO118	372	_	_	1	vicino	vicino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-372-2	BO118	372	_	_	2	@nomepaese	@nomepaese	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
++372-2	BO118	372	_	_	2	@nomepaese	[TOWN_NAME]	_	_	_	_	_	linguistic	_	Anonymized=Yes	_	_	_	_	_	_
+ 372-3	BO118	372	_	_	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 372-4	BO118	372	_	_	4	so	so	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 372-5	BO118	372	_	_	5	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -4125,7 +4122,7 @@
- 390-2	BO140	390	2	fermo	fermo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(76)
- 390-3	BO140	390	3	dovrebbe	dovrebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(76)
- 390-4	BO140	390	4	esser~	esser~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-6(76)
--390-5	BO140	390	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(76)
-+390-5	BO140	390	5	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(76)
- 390-6	BO140	390	6	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(76)
- 390-7	BO140	390	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(76)
- 390-8	BO140	390	8	cameri]no	camerino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(76)
+ 390-2	BO140	390	_	_	2	fermo	fermo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(76)
+ 390-3	BO140	390	_	_	3	dovrebbe	dovrebbe	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(76)
+ 390-4	BO140	390	_	_	4	esser~	esser~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	0-6(76)
+-390-5	BO140	390	_	_	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(76)
++390-5	BO140	390	_	_	5	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(76)
+ 390-6	BO140	390	_	_	6	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(76)
+ 390-7	BO140	390	_	_	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(76)
+ 390-8	BO140	390	_	_	8	cameri]no	camerino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(76)
 @@ -4201,7 +4198,7 @@
- 401-0	BO140	401	0	[ingegn~	ingegn~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=1532.135	_	_	_	0-7(77)
- 401-1	BO140	401	1	ingegn]eria:	ingegneria	_	_	_	_	_	linguistic	_	_	_	_	9x1	_	_	0-6(77)
- 401-2	BO140	401	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=1533.6	_	_	_	_
--402-0	BO118	402	0	si	si	_	_	_	_	_	linguistic	_	_	_	Begin=1533.602	_	_	_	_
-+402-0	BO118	402	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1533.602	_	_	_	_
- 402-1	BO118	402	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 402-2	BO118	402	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 402-3	BO118	402	3	[molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(78)
+ 401-0	BO140	401	_	_	0	[ingegn~	ingegn~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	Begin=1532.135	_	_	_	0-7(77)
+ 401-1	BO140	401	_	_	1	ingegn]eria:	ingegneria	_	_	_	_	_	linguistic	_	_	_	_	9x1	_	_	0-6(77)
+ 401-2	BO140	401	_	_	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=1533.6	_	_	_	_
+-402-0	BO118	402	_	_	0	si	si	_	_	_	_	_	linguistic	_	_	_	Begin=1533.602	_	_	_	_
++402-0	BO118	402	_	_	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1533.602	_	_	_	_
+ 402-1	BO118	402	_	_	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 402-2	BO118	402	_	_	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 402-3	BO118	402	_	_	3	[molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(78)
 @@ -4285,7 +4282,7 @@
- 410-3	BO118	410	3	dicevano	dicevano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 410-4	BO118	410	4	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 410-5	BO118	410	5	devi	devi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--410-6	BO118	410	6	sceglie'	sceglie'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
-+410-6	BO118	410	6	sceglie	sceglie	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 410-7	BO118	410	7	tra	tra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 410-8	BO118	410	8	ancona	ancona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 410-9	BO118	410	9	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 410-3	BO118	410	_	_	3	dicevano	dicevano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 410-4	BO118	410	_	_	4	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 410-5	BO118	410	_	_	5	devi	devi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-410-6	BO118	410	_	_	6	sceglie'	sceglie'	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
++410-6	BO118	410	_	_	6	sceglie	sceglie	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 410-7	BO118	410	_	_	7	tra	tra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 410-8	BO118	410	_	_	8	ancona	ancona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 410-9	BO118	410	_	_	9	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -4330,7 +4327,7 @@
- 412-3	BO118	412	3	volta::	volta	_	_	_	_	_	linguistic	_	_	_	_	4x2	_	_	_
- 412-4	BO118	412	4	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 412-5	BO118	412	5	dovevamo	dovevamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--412-6	BO118	412	6	anda:'	anda'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	3x1	_	_	_
-+412-6	BO118	412	6	anda'	anda'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	3x1	_	_	_
- 412-7	BO118	412	7	vincenzo	vincenzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 412-8	BO118	412	8	doveva	doveva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 412-9	BO118	412	9	anda'	anda'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
+ 412-3	BO118	412	_	_	3	volta::	volta	_	_	_	_	_	linguistic	_	_	_	_	4x2	_	_	_
+ 412-4	BO118	412	_	_	4	così	così	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 412-5	BO118	412	_	_	5	dovevamo	dovevamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-412-6	BO118	412	_	_	6	anda:'	anda'	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	3x1	_	_	_
++412-6	BO118	412	_	_	6	anda'	anda'	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	3x1	_	_	_
+ 412-7	BO118	412	_	_	7	vincenzo	vincenzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 412-8	BO118	412	_	_	8	doveva	doveva	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 412-9	BO118	412	_	_	9	anda'	anda'	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	_	_	_	_
 @@ -4352,7 +4349,7 @@
- 413-11	BO118	413	11	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 413-12	BO118	413	12	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 413-13	BO118	413	13	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--413-14	BO118	413	14	(è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+413-14	BO118	413	14	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 413-15	BO118	413	15	piaciuta.	piaciuta	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1576.5	_	_	_	_
- 414-0	BO118	414	0	certo	certo	_	_	_	_	_	linguistic	_	_	_	Begin=1577.141	_	_	_	_
- 414-1	BO118	414	1	no~	no~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
+ 413-11	BO118	413	_	_	11	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 413-12	BO118	413	_	_	12	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 413-13	BO118	413	_	_	13	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-413-14	BO118	413	_	_	14	(è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++413-14	BO118	413	_	_	14	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 413-15	BO118	413	_	_	15	piaciuta.	piaciuta	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1576.5	_	_	_	_
+ 414-0	BO118	414	_	_	0	certo	certo	_	_	_	_	_	linguistic	_	_	_	Begin=1577.141	_	_	_	_
+ 414-1	BO118	414	_	_	1	no~	no~	_	_	_	_	_	linguistic	_	Interrupted=Yes	_	_	_	_	_	_
 @@ -4367,7 +4364,7 @@
- 414-10	BO118	414	10	là	là	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 414-11	BO118	414	11	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 414-12	BO118	414	12	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--414-13	BO118	414	13	po':	po'	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
-+414-13	BO118	414	13	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
- 414-14	BO118	414	14	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 414-15	BO118	414	15	mortorio.	mortorio	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1581.82	_	_	_	_
- 415-0	BO118	415	0	pe:rò	però	_	_	_	_	_	linguistic	_	_	_	Begin=1582.495	1x1	_	_	_
+ 414-10	BO118	414	_	_	10	là	là	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 414-11	BO118	414	_	_	11	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 414-12	BO118	414	_	_	12	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-414-13	BO118	414	_	_	13	po':	po'	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
++414-13	BO118	414	_	_	13	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
+ 414-14	BO118	414	_	_	14	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 414-15	BO118	414	_	_	15	mortorio.	mortorio	_	_	_	_	_	linguistic	_	Intonation=Falling	_	End=1581.82	_	_	_	_
+ 415-0	BO118	415	_	_	0	pe:rò	però	_	_	_	_	_	linguistic	_	_	_	Begin=1582.495	1x1	_	_	_
 @@ -4485,7 +4482,7 @@
- 426-0	BO118	426	0	[cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1611.6	_	_	_	0-4(85)
- 426-1	BO118	426	1	xx]	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=1612.555	_	_	_	0-2(85)
- 427-0	BO118	427	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1616.01	_	_	_	0-2(86)
--427-1	BO118	427	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(86)
-+427-1	BO118	427	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(86)
- 427-2	BO118	427	2	effettivamente]	effettivamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-14(86)
- 427-3	BO118	427	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 427-4	BO118	427	4	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 426-0	BO118	426	_	_	0	[cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1611.6	_	_	_	0-4(85)
+ 426-1	BO118	426	_	_	1	xx]	xx	_	_	_	_	_	unknown	_	Syllables=2	_	End=1612.555	_	_	_	0-2(85)
+ 427-0	BO118	427	_	_	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1616.01	_	_	_	0-2(86)
+-427-1	BO118	427	_	_	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(86)
++427-1	BO118	427	_	_	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(86)
+ 427-2	BO118	427	_	_	2	effettivamente]	effettivamente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-14(86)
+ 427-3	BO118	427	_	_	3	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 427-4	BO118	427	_	_	4	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -4493,7 +4490,7 @@
- 427-6	BO118	427	6	edifici	edifici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 427-7	BO118	427	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 427-8	BO118	427	8	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--427-9	BO118	427	9	(hanno	hanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+427-9	BO118	427	9	hanno	hanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 427-10	BO118	427	10	lasciato	lasciato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 427-11	BO118	427	11	oddio	oddio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 427-12	BO118	427	12	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 427-6	BO118	427	_	_	6	edifici	edifici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 427-7	BO118	427	_	_	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 427-8	BO118	427	_	_	8	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-427-9	BO118	427	_	_	9	(hanno	hanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++427-9	BO118	427	_	_	9	hanno	hanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 427-10	BO118	427	_	_	10	lasciato	lasciato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 427-11	BO118	427	_	_	11	oddio	oddio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 427-12	BO118	427	_	_	12	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -4544,7 +4541,7 @@
- 432-8	BO118	432	8	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 432-9	BO118	432	9	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 432-10	BO118	432	10	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--432-11	BO118	432	11	sto::	sto	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
-+432-11	BO118	432	11	'sto::	'sto	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	2x2	_	_	_
- 432-12	BO118	432	12	prato	prato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 432-13	BO118	432	13	enorme	enorme	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 432-14	BO118	432	14	dava:nti	davanti	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
+ 432-8	BO118	432	_	_	8	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 432-9	BO118	432	_	_	9	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+ 432-10	BO118	432	_	_	10	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-432-11	BO118	432	_	_	11	sto::	sto	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
++432-11	BO118	432	_	_	11	'sto::	'sto	_	_	_	_	_	linguistic	_	Truncated=Yes	_	_	2x2	_	_	_
+ 432-12	BO118	432	_	_	12	prato	prato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 432-13	BO118	432	_	_	13	enorme	enorme	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 432-14	BO118	432	_	_	14	dava:nti	davanti	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
