@@ -1,6 +1,6 @@
 --- a/tsv/BOA3021.vert.tsv
 +++ b/tsv/BOA3021.vert.tsv
-@@ -1,12150 +1,12976 @@
+@@ -1,12151 +1,12977 @@
  token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
 -0-0	BO156	0	0	dicevi	dicevi	_	_	_	_	_	linguistic	_	_	_	Begin=50.003	_	_	_	_
 -0-1	BO156	0	1	all'	all'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -6519,7 +6519,8 @@
 -585-1	BO158	585	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(159)
 -585-2	BO158	585	2	tuoi	tuoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(159)
 -585-3	BO158	585	3	sembra]no	sembrano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(159)
--585-4	BO158	585	4	geroglifici	geroglifici	_	_	_	_	_	linguistic	_	_	_	End=1238.137	_	_	_	_
+-585-4	BO158	585	4	geroglifici	geroglifici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-585-5	BO158	585	5	filo	filo	_	_	_	_	_	linguistic	_	_	_	End=1238.137	_	_	_	_
 -586-0	BO157	586	0	sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1238.137	_	_	_	_
 -586-1	BO157	586	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -586-2	BO157	586	2	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6546,7 +6547,8 @@
 +585-1	BO158	585	1	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(159)
 +585-2	BO158	585	2	tuoi	tuoi	tuo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(159)
 +585-3	BO158	585	3	sembra]no	sembrano	sembrare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(159)
-+585-4	BO158	585	4	geroglifici	geroglifici	geroglifico	NOUN	_	_	_	linguistic	_	_	_	End=1238.137	_	_	_	_
++585-4	BO158	585	4	geroglifici	geroglifici	geroglifico	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++585-5	BO158	585	5	filo	filo	filo	NOUN	_	_	_	linguistic	_	_	_	End=1238.137	_	_	_	_
 +586-0	BO157	586	0	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	Begin=1238.137	_	_	_	_
 +586-1	BO157	586	1	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +586-2	BO157	586	2	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_

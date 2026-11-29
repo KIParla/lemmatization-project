@@ -1,6 +1,6 @@
 --- a/tsv/TOD1005bis.vert.tsv
 +++ b/tsv/TOD1005bis.vert.tsv
-@@ -1,6971 +1,7567 @@
+@@ -1,6972 +1,7568 @@
  token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
 -0-0	TO017	0	0	li	li	_	_	_	_	_	linguistic	_	_	_	Begin=0.01	_	_	_	_
 -0-1	TO017	0	1	confrontiamo	confrontiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1567,12 +1567,13 @@
 -145-4	TO017	145	4	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 -145-5	TO017	145	5	hanno	hanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -145-6	TO017	145	6	ancora,	ancora	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=320.67	_	_	_	_
--146-1	TO017	146	0	s:i	si	_	_	_	_	_	linguistic	_	_	_	Begin=320.77	0x1	_	_	_
--146-2	TO017	146	1	parla	parla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--146-3	TO017	146	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--146-4	TO017	146	3	molti	molti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--146-5	TO017	146	4	posti	posti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--146-6	TO017	146	5	diversi,	diversi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=323.2	_	_	_	_
+-146-0	TO017	146	0	d	d	_	_	_	_	_	linguistic	_	_	_	Begin=320.77	_	_	_	_
+-146-1	TO017	146	1	s:i	si	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
+-146-2	TO017	146	2	parla	parla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-146-3	TO017	146	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-146-4	TO017	146	4	molti	molti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-146-5	TO017	146	5	posti	posti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-146-6	TO017	146	6	diversi,	diversi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=323.2	_	_	_	_
 -147-0	TO017	147	0	nel	nel	_	_	_	_	_	linguistic	_	_	_	Begin=323.467	_	_	_	_
 -147-1	TO017	147	1	mondo	mondo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -147-2	TO017	147	2	arabo	arabo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1728,12 +1729,13 @@
 +145-4	TO017	145	4	l'	l'	lo	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +145-5	TO017	145	5	hanno	hanno	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +145-6	TO017	145	6	ancora,	ancora	ancora	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=320.67	_	_	_	_
-+146-1	TO017	146	0	s:i	si	si	PRON	_	_	_	linguistic	_	_	_	Begin=320.77	0x1	_	_	_
-+146-2	TO017	146	1	parla	parla	parlare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+146-3	TO017	146	2	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+146-4	TO017	146	3	molti	molti	molto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+146-5	TO017	146	4	posti	posti	posto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+146-6	TO017	146	5	diversi,	diversi	diverso	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=323.2	_	_	_	_
++146-0	TO017	146	0	d	d	x	X	_	_	_	linguistic	_	_	_	Begin=320.77	_	_	_	_
++146-1	TO017	146	1	s:i	si	si	PRON	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
++146-2	TO017	146	2	parla	parla	parlare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++146-3	TO017	146	3	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
++146-4	TO017	146	4	molti	molti	molto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++146-5	TO017	146	5	posti	posti	posto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++146-6	TO017	146	6	diversi,	diversi	diverso	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=323.2	_	_	_	_
 +147-0	TO017	147	0	nel	nel	in+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=323.467	_	_	_	_
 +147-0a	TO017	147	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +147-0b	TO017	147	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -1795,7 +1797,7 @@
 -153-5	TO017	153	5	xx,	xx	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=341.211	_	_	_	_
 -154-0	TO017	154	0	avete	avete	_	_	_	_	_	linguistic	_	_	_	Begin=342.037	_	_	_	_
 -154-1	TO017	154	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--154-2	TO017	154	2	co~,	co~	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Interrupted=Yes	End=343.008	1x1	_	_	_
+-154-2	TO017	154	2	co~,	co~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|Intonation=WeaklyRising	End=343.008	1x1	_	_	_
 -155-0	TO017	155	0	a	a	_	_	_	_	_	linguistic	_	_	_	Begin=343.024	_	_	_	_
 -155-1	TO017	155	1	palmira,	palmira	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=343.811	_	_	_	_
 -156-0	TO017	156	0	nella	nella	_	_	_	_	_	linguistic	_	_	_	Begin=343.912	_	_	_	_
@@ -1825,7 +1827,7 @@
 +153-5	TO017	153	5	xx,	xx	x	X	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=341.211	_	_	_	_
 +154-0	TO017	154	0	avete	avete	avere	VERB	_	_	_	linguistic	_	_	_	Begin=342.037	_	_	_	_
 +154-1	TO017	154	1	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+154-2	TO017	154	2	co~,	co~	x	X	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Interrupted=Yes	End=343.008	1x1	_	_	_
++154-2	TO017	154	2	co~,	co~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes|Intonation=WeaklyRising	End=343.008	1x1	_	_	_
 +155-0	TO017	155	0	a	a	a	ADP	_	_	_	linguistic	_	_	_	Begin=343.024	_	_	_	_
 +155-1	TO017	155	1	palmira,	palmira	Palmira	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=343.811	_	_	_	_
 +156-0	TO017	156	0	nella	nella	in+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=343.912	_	_	_	_

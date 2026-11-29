@@ -1,5 +1,5 @@
 # Patch recap — TOD1005bis.vert.tsv
-CSV `TOD1005bis.csv` · 2026-11-29 · 207 modifiche · 35 eliminazioni · 32 aggiunte · **35 da verificare** (0 conflitti)
+CSV `TOD1005bis.csv` · 2026-11-29 · 207 modifiche · 34 eliminazioni · 32 aggiunte · **35 da verificare** (0 conflitti)
 
 - [ ] `11-3` mod form `richierebbe` → `richiederebbe` — ⚠️ forma non derivabile dallo span — verifica manuale
 - [ ] `17-3` mod form `ochhiata` → `occhiata` — ⚠️ forma non derivabile dallo span — verifica manuale
@@ -14,8 +14,7 @@ CSV `TOD1005bis.csv` · 2026-11-29 · 207 modifiche · 35 eliminazioni · 32 agg
 - [x] `122-3` mod span `tutti` → `tutti=`
 - [x] `127-0` mod span `okay,` → `okay` — jefferson_feats: `Intonation=WeaklyRising` → `_`
 - [x] `144-6` mod `reti` → `dialetti`
-- [x] `146-0` del `d` — speaker: `TO017` · type: `linguistic` · align: `Begin=320.77`
-- [x] `154-2` mod span `co:,` → `co~,` · form `co` → `co~` — jefferson_feats: `Intonation=WeaklyRising` → `Intonation=WeaklyRising|Interrupted=Yes`
+- [x] `154-2` mod span `co:,` → `co~,` · form `co` → `co~` — jefferson_feats: `Intonation=WeaklyRising` → `Interrupted=Yes|Intonation=WeaklyRising`
 - [x] `158-1` agg `dice` — speaker: `TO017` · type: `linguistic` · align: `Begin=351.62`
 - [x] `164-1` mod `xxx` → `najd` — type: `unknown` → `linguistic`
 - [x] `167-0` mod `xxx` → `najd` — type: `unknown` → `linguistic`
@@ -280,7 +279,7 @@ CSV `TOD1005bis.csv` · 2026-11-29 · 207 modifiche · 35 eliminazioni · 32 agg
 
 Patch separata: `TOD1005bis.vert.tsv.pos.patch`, da applicare **dopo** la patch di trascrizione.
 
-- 6775 token annotati per la prima volta
+- 6776 token annotati per la prima volta
 - 0 token con lemma/upos modificati
 - 596 righe sintattiche aggiunte, 0 tolte (parti dei token composti)
 

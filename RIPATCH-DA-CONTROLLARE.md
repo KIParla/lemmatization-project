@@ -1,43 +1,85 @@
-# Patch rifatte: cosa resta da decidere
+# Patch rifatte: cosa resta da controllare
 
 Le patch sono rigenerate da `main`. Le posizioni (`prolongations`, `pace`, `guesses`, `overlaps`) sono calcolate dagli `span` di tutti i token delle unità modificate.
-Parentesi e segni di chiusura che il CSV aveva perso sono stati ripristinati (commit `fix(wip)`), tranne dove mancano anche le parole.
+Parentesi e segni di chiusura che il CSV aveva perso sono ripristinati (commit `fix(wip)`).
 
-**Prima di sostituire `dev` va deciso cosa fare delle parole della sezione 1.** Per ogni caso si può ascoltare l'audio ai tempi indicati; il testo precedente è anche su `https://search.corpuskiparla.it/corpus/conversations/<codice>_jefferson.html`.
+## 0. Parole ripristinate da `main` (57 token, 24 unità)
 
-## 1. Parole presenti su `main` e assenti nel risultato
+Non erano in nessuna versione dei CSV, quindi le patch le cancellavano. Le righe sono copiate da `main`; **lemma e UPOS sono nuovi, assegnati dal contesto senza ascoltare l'audio**. Da ricontrollare i casi con una nota (si correggono nel CSV).
+
+### Annotazioni dubbie (10)
+
+| Conversazione | token_id | `span` | lemma | UPOS | Nota |
+|---|---|---|---|---|---|
+| BOA1009 | 101-13 | `blu,` | Blu | PROPN | cognome o colore? nel corpus «la professoressa blu» è PROPN |
+| BOA3017 | 733-2 | `che]` | che | SCONJ | funzione di «che» non ricostruibile (seguito da parola incomprensibile) |
+| BOA3017 | 734-1 | `(cazzo)` | cazzo | INTJ | INTJ o NOUN: dipende da quello che precede (incomprensibile) |
+| BOA3017 | 1036-2 | `tpo` | tipo | NOUN | «tpo» come ripetizione di «tipo» |
+| BOA3017 | 1102-1 | `uno` | uno | PRON | frase interrotta |
+| BOA3017 | 1104-7 | `prima` | prima | ADV | contesto in gran parte incomprensibile |
+| BOA3017 | 1104-10 | `prima` | prima | ADV | contesto in gran parte incomprensibile |
+| BOA3021 | 585-5 | `filo` | filo | NOUN | parola isolata a fine unità: significato non chiaro |
+| TOD1002 | 1554-0 | `ti` | ti | PRON | forse un frammento di parola: in quel caso x/X |
+| PBB004 | 1079-0 | `che` | che | SCONJ | «che poi»: unità isolata |
+
+### Le altre
+
+| Conversazione | token_id | `span` | lemma | UPOS |
+|---|---|---|---|---|
+| BOA1015 | 24-7 | `xx]?` | x | X |
+| BOA3017 | 304-0 | `m:h` | mh | INTJ |
+| BOA3017 | 554-0 | `oh` | oh | INTJ |
+| BOA3017 | 577-2 | `xx]?` | x | X |
+| BOA3017 | 684-0 | `xxxxxxx?` | x | X |
+| BOA3017 | 712-0 | `m:h` | mh | INTJ |
+| BOA3017 | 733-0 | `([eh` | eh | INTJ |
+| BOA3017 | 733-1 | `no` | no | ADV |
+| BOA3017 | 855-0 | `almeno` | almeno | ADV |
+| BOA3017 | 855-1 | `è` | essere | AUX |
+| BOA3017 | 855-2 | `gratis` | gratis | ADV |
+| BOA3017 | 932-0 | `eh` | eh | INTJ |
+| BOA3017 | 982-0 | `mh` | mh | INTJ |
+| BOA3017 | 1102-0 | `è` | essere | AUX |
+| BOA3017 | 1104-0 | `[uno` | uno | PRON |
+| BOA3017 | 1104-1 | `che` | che | PRON |
+| BOA3017 | 1104-2 | `m'` | mi | PRON |
+| BOA3017 | 1104-3 | `(ha` | avere | AUX |
+| BOA3017 | 1104-4 | `s]critto` | scrivere | VERB |
+| BOA3017 | 1104-13 | `pri]mo` | primo | ADJ |
+| BOA3017 | 1104-14 | `anno` | anno | NOUN |
+| TOD1005bis | 146-0 | `d` | x | X |
+| KPC003 | 320-7 | `mi` | mi | PRON |
+| PBB004 | 132-0 | `>prima` | prima | ADV |
+| PBB004 | 132-1 | `si` | si | PRON |
+| PBB004 | 132-2 | `u~` | x | X |
+| PBB004 | 132-3 | `si<` | si | PRON |
+| PBB004 | 1079-1 | `poi` | poi | ADV |
+| PBB004 | 1081-0 | `[parlan]do` | parlare | VERB |
+| PBB004 | 1081-1 | `di` | di | ADP |
+| PBB004 | 1081-2 | `musica` | musica | NOUN |
+| PBB004 | 1081-4 | `quando` | quando | SCONJ |
+| PBB004 | 1081-5 | `eravate` | essere | AUX |
+| PBB004 | 1081-6 | `giovani` | giovane | ADJ |
+| PBB004 | 1081-7 | `vi` | vi | PRON |
+| PBB004 | 1081-8 | `capitava` | capitare | VERB |
+| PBB004 | 1081-9 | `di` | di | ADP |
+| PBB004 | 1081-10 | `andare` | andare | VERB |
+| PBB004 | 1081-11 | `a` | a | ADP |
+| PBB004 | 1081-12 | `ballare` | ballare | VERB |
+| PBB004 | 1081-13 | `in` | in | ADP |
+| PBB004 | 1081-14 | `discoteca?` | discoteca | NOUN |
+| PBB004 | 1140-0 | `evitare` | evitare | VERB |
+| PBB004 | 1140-1 | `è` | essere | AUX |
+| PBB004 | 1140-2 | `meglio` | meglio | ADV |
+| PBB004 | 1140-3 | `che::` | che | SCONJ |
+| PBB004 | 1141-1 | `curare` | curare | VERB |
+
+## 1. Altre parole di `main` assenti nel risultato (non ripristinate)
 
 `make_patch.py` considera cancellata ogni parola la cui riga manca nel CSV. L'elenco è ottenuto con un confronto automatico: non garantisce di trovare tutto (per esempio una parola ripetuta può risultare ancora presente).
+Il testo precedente è anche su `https://search.corpuskiparla.it/corpus/conversations/<codice>_jefferson.html`.
 
-### 1a. Righe che non sono in nessuna versione del CSV, senza una riscrittura evidente (21 unità, 52 parole)
-
-Probabile perdita avvenuta prima del primo CSV: **da controllare per prime**.
-
-| Conversazione | Unità | Parole assenti | Testo su `main` | Testo nuovo | Tempi su `main` |
-|---|---|---|---|---|---|
-| BOA1009 | 101 | `blu,` | `[i:l servi]zio dis~ studenti disabili e:: la: professoressa che adesso è in pensione blu,` | `[i:l servi]zio dis~ studenti disabili e:: la: professoressa che adesso è in pensione` | 234.616–241.401 |
-| BOA1015 | 24 | `xx]?` | `quindi in totale quanti incontri quante [lezioni xx]?` | `quindi in totale quanti incontri quante [lezioni` | 46.636–50.085 |
-| BOA3017 | 304 | `m:h` | `m:h` | **unità eliminata** | 467.349–468.149 |
-| BOA3017 | 554 | `oh` | `oh` | **unità eliminata** | 806.834–807.904 |
-| BOA3017 | 684 | `xxxxxxx?` | `xxxxxxx?` | **unità eliminata** | 1053.033–1054.503 |
-| BOA3017 | 712 | `m:h` | `m:h` | **unità eliminata** | 1131.819–1132.555 |
-| BOA3017 | 733 | `([eh no` | `([eh no che] xx)` | `xx)` | 1152.843–1153.725 |
-| BOA3017 | 734 | `(cazzo)` | `x (cazzo)` | `x` | 1154.607–1155.234 |
-| BOA3017 | 855 | `almeno è gratis` | `almeno è gratis` | **unità eliminata** | 1324.499–1325.457 |
-| BOA3017 | 932 | `eh` | `eh` | **unità eliminata** | 1443.439–1443.981 |
-| BOA3017 | 982 | `mh` | `mh` | **unità eliminata** | 1559.152–1559.81 |
-| BOA3017 | 1102 | `è uno` | `è uno` | **unità eliminata** | 1718.327–1718.968 |
-| BOA3017 | 1104 | `[uno che m' (ha s]critto prima prima pri]mo anno` | `[uno che m'(ha s]critto xx xxx prima xxx xx prima [xxxxxxxxxx xx pri]mo anno` | `xx xxx xxx xx [xxxxxxxxxx xx` | 1720.564–1725.699 |
-| BOA3021 | 585 | `filo` | `[c(io)è i tuoi sembra]no geroglifici filo` | `[c(io)è i tuoi sembra]no geroglifici` | 1235.938–1238.137 |
-| TOD1005bis | 146 | `d` | `d s:i parla di molti posti diversi,` | `s:i parla di molti posti diversi,` | 320.77–323.2 |
-| KPC003 | 320 | `mi` | `tirò una boccata: (.) in terra madonna mi` | `tirò una boccata: (.) in terra madonna` | 1051.673–1054.493 |
-| PBB004 | 132 | `>prima si u~ si<` | `>prima si u~ si<` | **unità eliminata** | 237.255–238.145 |
-| PBB004 | 1079 | `che poi` | `che poi` | **unità eliminata** | 2041.443–2041.805 |
-| PBB004 | 1081 | `[parlan]do di musica quando eravate giovani capitava di andare a ballare in discoteca?` | `[parlan]do di musica (.) quando eravate giovani vi capitava di andare a ballare in discoteca?` | `(.)` | 2041.961–2046.132 |
-| PBB004 | 1140 | `evitare è meglio che::` | `evitare è meglio che::` | **unità eliminata** | 2137.366–2139.037 |
-| PBB004 | 1141 | `curare` | `((ride)) curare ((ride))` | `((ride)) ((ride))` | 2139.07–2140.432 |
-
-### 1b. Righe tolte da un commit di lemmatizzazione (19 unità, 21 parole)
+### 1a. Righe tolte da un commit di lemmatizzazione (19 unità, 21 parole)
 
 Possono essere correzioni volute; la cronologia da sola non lo dimostra.
 
@@ -65,7 +107,7 @@ Possono essere correzioni volute; la cronologia da sola non lo dimostra.
 
 Commit che le ha tolte: BOA1010 u298: `eec9f05 2026-11-10 formattazione file`; BOA1014 u86: `517fa2c 2026-04-09 feat: fixed lemmatization inconsistencies`; BOA1015 u176: `eec9f05 2026-11-10 formattazione file`; BOA3017 u31: `eec9f05 2026-11-10 formattazione file`; BOA3017 u1167: `8883707 2026-10-26 update from treebank`; BOA3021 u1007: `27a3a50 2026-11-10 fixed anomalies`; BOD2007 u160: `eec9f05 2026-11-10 formattazione file`; BOD2007 u465: `146a5c7 2026-11-12 fix errors`; TOD1005bis u102: `8883707 2026-10-26 update from treebank`; TOD1005bis u432: `0581b29 2026-10-30 BOA1009 patch and review, wip updates, pipeline guide (work in the review), TODO`; TOD1005bis u433: `8883707 2026-10-26 update from treebank`; TOD1005bis u485: `8883707 2026-10-26 update from treebank`; TOD1005bis u486: `8883707 2026-10-26 update from treebank`; TOD1005bis u502: `eec9f05 2026-11-10 formattazione file`; TOD1005bis u1005: `eec9f05 2026-11-10 formattazione file`; TOD1005bis u1135: `8883707 2026-10-26 update from treebank`; PBB004 u143: `eec9f05 2026-11-10 formattazione file`; PBB004 u1045: `8883707 2026-10-26 update from treebank`; PBC007 u65: `784eb21 2026-11-14 fix errors and uniform columns`.
 
-### 1c. Parole riscritte o unite (10 unità)
+### 1b. Parole riscritte o unite (10 unità)
 
 Sembrano correzioni (per esempio `se no` → `sennò`).
 
@@ -82,23 +124,22 @@ Sembrano correzioni (per esempio `se no` → `sennò`).
 | TOD1002 | 1407 | `emme` | `<assolutamente evidente perché è quella che ci permette di mandare gli esse emme esse>,` | `<assolutamente evidente perché è quella che ci permette di mandare gli essemmesse` | 4199.673–4205.139 |
 | KPC003 | 219 | `no` | `se no scusa eh` | `sennò scusa eh` | 720.384–721.128 |
 
-### 1d. Altre unità eliminate (9)
+### 1c. Altre unità eliminate (8)
 
-Il contenuto è un comportamento non verbale, oppure compare nelle unità vicine (unione). I loro tempi si perdono.
+Alcune sono comportamenti non verbali o sono unite a un'unità vicina (per esempio in TOD1005bis); per parole molto brevi, come `[ah]`, `m::h` o `[pe:r]`, il confronto automatico **non** permette di dire se il contenuto sia rimasto altrove. In tutti i casi si perdono i tempi.
 
 | Conversazione | Unità | Testo su `main` | Tempi |
 |---|---|---|---|
 | BOA1009 | 18 | `[pe:r],` | 51.92–52.366 |
 | BOA3017 | 303 | `((ride))` | 463.479–464.389 |
 | BOA3017 | 1166 | `[ah]` | 1814.296–1814.646 |
-| TOD1002 | 1554 | `ti` | 4691.238–4691.668 |
 | TOD1005bis | 228 | `pe:o.` | 530.532–531.111 |
 | TOD1005bis | 332 | `~ntonovantadue` | 812.187–813.329 |
 | TOD1005bis | 334 | `dieci,` | 816.48–816.91 |
 | TOD1005bis | 989 | `°ta::°` | 2527.556–2527.962 |
 | PBB004 | 681 | `m::h` | 1288.995–1289.814 |
 
-## 2. Segni da guardare (18 unità)
+## 2. Segni da guardare (15 unità)
 
 Dove le parentesi sono in numero diverso da `main`, i numeri sono assegnati in base alla posizione; una sovrapposizione senza corrispondente ha `?`.
 
@@ -109,8 +150,6 @@ Dove le parentesi sono in numero diverso da `main`, i numeri sono assegnati in b
 | BOA3001 | 743 | 4 sovrapposizioni nel testo, 3 numeri su `main` | `[in bi]blioteca ci son tutti=in biblioteca. in bi[blioteca possiamo beccare] (.) [tu~ tutti]. (.) andrea. (.) matteo [(.)] la marta` |
 | BOA3004 | 100 | 0 sovrapposizioni nel testo, 1 numeri su `main` | `in belmeloro otto` |
 | BOA3017 | 623 | `[ ]` non bilanciate: `overlaps` non ricalcolata | `[s~ sai che se l'è (mangiat]o)] intero quello grosso gliel'ho portato manzo un [pezzetto me n'ha lasciato]` |
-| BOA3017 | 733 | `( )` non bilanciate: `guesses` non ricalcolata; 0 sovrapposizioni nel testo, 1 numeri su `main` | `xx)` |
-| BOA3017 | 1104 | `[ ]` non bilanciate: `overlaps` non ricalcolata | `xx xxx xxx xx [xxxxxxxxxx xx` |
 | BOA3021 | 978 | `< >` non bilanciate: `pace` non ricalcolata | `c'è (.) ronaldinho quando a un certo punto c'era un arbitro che doveva ammonirlo< si sbagl~ sbaglia cartellino prende il rosso` |
 | BOC1001 | 91 | 1 sovrapposizioni nel testo, 0 numeri su `main` | `<evangeliario> [(.)] evangeliario.` |
 | BOC1001 | 148 | 1 sovrapposizioni nel testo, 0 numeri su `main` | `avviamento delle tirature e anche del numero dei titoli rispetto [(.)] all'età nonantolana no?` |
@@ -121,7 +160,6 @@ Dove le parentesi sono in numero diverso da `main`, i numeri sono assegnati in b
 | TOD1005 | 607 | `< >` non bilanciate: `pace` non ricalcolata | `la >popolazione> di malta è` |
 | KPC004 | 68 | `< >` non bilanciate: `pace` non ricalcolata | `però< parlando lei >con dei suo(i) ami[ci]<,` |
 | KPC004 | 128 | `< >` non bilanciate: `pace` non ricalcolata | `però< con l'idea che lei >in qualche modo poi< torni e vivono >questa cosa insieme<` |
-| PBB004 | 1081 | 0 sovrapposizioni nel testo, 1 numeri su `main` | `(.)` |
 
 ## 3. Annotazioni di posizione incoerenti
 

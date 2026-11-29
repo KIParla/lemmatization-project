@@ -1,6 +1,6 @@
 --- a/tsv/TOD1002.vert.tsv
 +++ b/tsv/TOD1002.vert.tsv
-@@ -1,9729 +1,10606 @@
+@@ -1,9730 +1,10607 @@
  token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
 -0-0	TO004	0	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=1.34|End=1.93	_	_	_	_
 -1-0	TO004	1	0	visto	visto	_	_	_	_	_	linguistic	_	_	_	Begin=5.62	_	_	_	_
@@ -17515,6 +17515,7 @@
 -1552-16	TO004	1552	16	altro	altro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1552-17	TO004	1552	17	linguaggio.	linguaggio	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=4688.463	_	_	_	_
 -1553-0	TO004	1553	0	<mol>	mol	_	_	_	_	_	linguistic	_	_	_	Begin=4690.333|End=4690.903	_	Slow=0-3(0)	_	_
+-1554-0	TO004	1554	0	ti	ti	_	_	_	_	_	linguistic	_	_	_	Begin=4691.238|End=4691.668	_	_	_	_
 -1555-0	TO004	1555	0	molto	molto	_	_	_	_	_	linguistic	_	_	_	Begin=4691.743	_	_	_	_
 -1555-1	TO004	1555	1	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1555-2	TO004	1555	2	significato	significato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -17547,6 +17548,7 @@
 +1552-16	TO004	1552	16	altro	altro	altro	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1552-17	TO004	1552	17	linguaggio.	linguaggio	linguaggio	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=4688.463	_	_	_	_
 +1553-0	TO004	1553	0	<mol>	mol	molto	ADV	_	_	_	linguistic	_	_	_	Begin=4690.333|End=4690.903	_	Slow=0-3(0)	_	_
++1554-0	TO004	1554	0	ti	ti	ti	PRON	_	_	_	linguistic	_	_	_	Begin=4691.238|End=4691.668	_	_	_	_
 +1555-0	TO004	1555	0	molto	molto	molto	ADV	_	_	_	linguistic	_	_	_	Begin=4691.743	_	_	_	_
 +1555-1	TO004	1555	1	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1555-1a	TO004	1555	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_

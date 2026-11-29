@@ -23,7 +23,7 @@
  14-0	BO045	14	0	[porta~]	porta~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=28.246|End=28.591	_	_	_	0-6(7)
  15-0	BO045	15	0	blu	blu	_	_	_	_	_	linguistic	_	_	_	Begin=28.78	_	_	_	_
  15-1	BO045	15	1	giuliana.	giuliana	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=29.803	_	_	_	_
-@@ -113,18 +114,16 @@
+@@ -113,10 +114,9 @@
  22-13	BO045	22	13	fatta	fatta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  22-14	BO045	22	14	praticamente,	praticamente	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=43.564	_	_	_	_
  23-0	BO045	23	0	i:l	il	_	_	_	_	_	linguistic	_	_	_	Begin=43.936	0x1	_	_	_
@@ -36,16 +36,7 @@
  24-0	BO026	24	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=46.636	_	_	_	_
  24-1	BO026	24	1	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  24-2	BO026	24	2	totale	totale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 24-3	BO026	24	3	quanti	quanti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 24-4	BO026	24	4	incontri	incontri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 24-5	BO026	24	5	quante	quante	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--24-6	BO026	24	6	[lezioni	lezioni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(8)
--24-7	BO026	24	7	xx]?	xx	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=50.085	_	_	_	0-2(8)
-+24-6	BO026	24	6	[lezioni]	lezioni	_	_	_	_	_	linguistic	_	_	_	End=50.085	_	_	_	0-7(8)
- 25-0	BO045	25	0	[e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=49.015	0x2	_	_	0-2(8)
- 25-1	BO045	25	1	queste	queste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(8)
- 25-2	BO045	25	2	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(8)
-@@ -177,7 +176,7 @@
+@@ -177,7 +177,7 @@
  32-2	BO045	32	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  32-3	BO045	32	3	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  32-4	BO045	32	4	stancano	stancano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -54,7 +45,7 @@
  32-6	BO045	32	6	no:	no	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
  32-7	BO045	32	7	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  32-8	BO045	32	8	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -190,7 +189,7 @@
+@@ -190,7 +190,7 @@
  32-15	BO045	32	15	abbiamo	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  32-16	BO045	32	16	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  32-17	BO045	32	17	nient~	nient~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
@@ -63,7 +54,7 @@
  32-19	BO045	32	19	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  32-20	BO045	32	20	quindi,	quindi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=71.595	_	_	_	_
  33-0	BO045	33	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=72.035	0x2	_	_	_
-@@ -317,7 +316,7 @@
+@@ -317,7 +317,7 @@
  52-2	BO026	52	2	tempo	tempo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
  52-3	BO026	52	3	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
  52-4	BO026	52	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
@@ -72,7 +63,7 @@
  52-6	BO026	52	6	loro<]?	loro	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=111.846	_	Fast=0-4(0)	_	0-4(21)
  53-0	BO045	53	0	[e:h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=111.451	0x1	_	_	0-2(21)
  53-1	BO045	53	1	ge]nnaio.	gennaio	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=112.235	_	_	_	0-2(21)
-@@ -719,11 +718,12 @@
+@@ -719,11 +719,12 @@
  125-1	BO026	125	1	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  125-2	BO026	125	2	fl[uenti],	fluenti	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=238.378	_	_	_	2-7(61)
  126-0	BO045	126	0	[molto	molto	_	_	_	_	_	linguistic	_	_	_	Begin=237.93	_	_	_	0-5(61)
@@ -90,7 +81,7 @@
  127-0	BO045	127	0	soprat[tutto	soprattutto	_	_	_	_	_	linguistic	_	_	_	Begin=241.313	_	_	_	6-11(62)
  127-1	BO045	127	1	<lei>].	lei	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=242.503	_	Slow=0-3(0)	_	0-3(62)
  128-0	BO026	128	0	[ha	ha	_	_	_	_	_	linguistic	_	_	_	Begin=241.71	_	_	_	0-2(62)
-@@ -810,7 +810,7 @@
+@@ -810,7 +811,7 @@
  138-21	BO045	138	21	dice	dice	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
  138-22	BO045	138	22	così<	così	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
  138-23	BO045	138	23	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -99,7 +90,7 @@
  139-0	BO026	139	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=268.67	_	_	_	_
  139-1	BO026	139	1	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  139-2	BO026	139	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -870,7 +870,7 @@
+@@ -870,7 +871,7 @@
  146-10	BO045	146	10	qualcosa	qualcosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  146-11	BO045	146	11	dall'	dall'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  146-12	BO045	146	12	inglese.	inglese	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=288.22	_	_	_	_
@@ -108,7 +99,7 @@
  147-1	BO045	147	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  147-2	BO045	147	2	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  147-3	BO045	147	3	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -968,7 +968,7 @@
+@@ -968,7 +969,7 @@
  162-11	BO026	162	11	interazioni]	interazioni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-11(79)
  162-12	BO026	162	12	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  162-13	BO026	162	13	an~	an~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
@@ -117,7 +108,7 @@
  162-15	BO026	162	15	queste	queste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  162-16	BO026	162	16	qui.	qui	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=322.511	_	_	_	_
  163-0	BO045	163	0	[mh	mh	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=316.21	_	_	_	0-2(77)
-@@ -1043,8 +1043,7 @@
+@@ -1043,8 +1044,7 @@
  176-9	BO026	176	9	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  176-10	BO026	176	10	contesto	contesto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  176-11	BO026	176	11	al[la	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	2-4(84)
@@ -127,7 +118,7 @@
  177-0	BO045	177	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=343.02	_	_	_	0-2(84)
  177-1	BO045	177	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(84)
  177-2	BO045	177	2	s]ì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(84)
-@@ -1652,7 +1651,7 @@
+@@ -1652,7 +1652,7 @@
  285-16	BO026	285	16	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  285-17	BO026	285	17	breve	breve	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  285-18	BO026	285	18	b[rano	brano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	1-5(145)

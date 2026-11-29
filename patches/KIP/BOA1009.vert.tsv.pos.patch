@@ -1,6 +1,6 @@
 --- a/tsv/BOA1009.vert.tsv
 +++ b/tsv/BOA1009.vert.tsv
-@@ -1,1322 +1,1476 @@
+@@ -1,1323 +1,1477 @@
  token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
 -0-0	BO026	0	0	ha	ha	_	_	_	_	_	linguistic	_	_	_	Begin=3.17	_	_	_	_
 -0-1	BO026	0	1	dimentica~	dimentica~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
@@ -1531,7 +1531,8 @@
 -101-9	BO026	101	9	adesso	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -101-10	BO026	101	10	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -101-11	BO026	101	11	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--101-12	BO026	101	12	pensione	pensione	_	_	_	_	_	linguistic	_	_	_	End=241.401	_	_	_	_
+-101-12	BO026	101	12	pensione	pensione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-101-13	BO026	101	13	blu,	blu	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=241.401	_	_	_	_
 -102-0	BO037	102	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=241.438|End=241.636	_	_	_	_
 -103-0	BO026	103	0	e:h	eh	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=241.931	0x1	_	_	_
 -103-1	BO026	103	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=243.161	_	_	_	_
@@ -1711,7 +1712,8 @@
 +101-9	BO026	101	9	adesso	adesso	adesso	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +101-10	BO026	101	10	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +101-11	BO026	101	11	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+101-12	BO026	101	12	pensione	pensione	pensione	NOUN	_	_	_	linguistic	_	_	_	End=241.401	_	_	_	_
++101-12	BO026	101	12	pensione	pensione	pensione	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++101-13	BO026	101	13	blu,	blu	Blu	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=241.401	_	_	_	_
 +102-0	BO037	102	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=241.438|End=241.636	_	_	_	_
 +103-0	BO026	103	0	e:h	eh	eh	INTJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=241.931	0x1	_	_	_
 +103-1	BO026	103	1	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=243.161	_	_	_	_

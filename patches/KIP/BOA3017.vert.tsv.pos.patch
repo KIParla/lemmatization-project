@@ -1,6 +1,6 @@
 --- a/tsv/BOA3017.vert.tsv
 +++ b/tsv/BOA3017.vert.tsv
-@@ -1,3077 +1,3230 @@
+@@ -1,3086 +1,3239 @@
  token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
 -0-0	BO139	0	0	eccoci	eccoci	_	_	_	_	_	linguistic	_	_	_	Begin=0.4	_	_	_	_
 -0-1	BO139	0	1	qua.	qua	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
@@ -2696,8 +2696,10 @@
  300-0	BO147	300	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=458.829|End=462.22	_	_	_	_
  301-0	BO145	301	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=458.829|End=459.439	_	_	_	_
  302-0	BO139	302	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=460.169|End=460.659	_	_	_	_
+-304-0	BO139	304	0	m:h	mh	_	_	_	_	_	linguistic	_	_	_	Begin=467.349|End=468.149	0x1	_	_	_
 -305-0	BO145	305	0	facciamo	facciamo	_	_	_	_	_	linguistic	_	_	_	Begin=473.254	_	_	_	_
 -305-1	BO145	305	1	pubblicità:	pubblicità	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	9x1	_	_	_
++304-0	BO139	304	0	m:h	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=467.349|End=468.149	0x1	_	_	_
 +305-0	BO145	305	0	facciamo	facciamo	fare	VERB	_	_	_	linguistic	_	_	_	Begin=473.254	_	_	_	_
 +305-1	BO145	305	1	pubblicità:	pubblicità	pubblicità	NOUN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	9x1	_	_	_
  305-2	BO145	305	2	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -4394,6 +4396,8 @@
 +551-2	BO145	551	2	conosciuto:	conosciuto	conoscere	VERB	_	_	_	linguistic	_	_	_	End=805.304	9x1	_	_	_
  552-0	BO147	552	0	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=805.763|End=806.553	_	_	_	_
  553-0	BO145	553	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=806.833|End=807.903	_	_	_	_
+-554-0	BO147	554	0	oh	oh	_	_	_	_	_	linguistic	_	_	_	Begin=806.834|End=807.904	_	_	_	_
++554-0	BO147	554	0	oh	oh	oh	INTJ	_	_	_	linguistic	_	_	_	Begin=806.834|End=807.904	_	_	_	_
  555-0	BO139	555	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=808.124|End=808.504	_	_	_	_
  556-0	BO146	556	0	xx[xx]	xxxx	_	_	_	_	_	unknown	_	_	Syllables=4	Begin=808.868|End=809.698	_	_	_	2-4(345)
  557-0	BO147	557	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=808.913|End=809.53	_	_	_	_
@@ -4472,8 +4476,9 @@
 +575-2	BO145	575	2	anna	anna	Anna	PROPN	_	_	_	linguistic	_	_	_	End=837.18	_	_	_	_
 +576-0	BO139	576	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=837.28|End=837.628	_	_	_	_
  577-0	BO145	577	0	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=837.668	_	_	_	_
--577-1	BO145	577	1	x[x]	xx	_	_	_	_	_	linguistic	_	_	Syllables=2	End=839.518	_	_	_	1-2(152)
-+577-1	BO145	577	1	x[x]	xx	x	X	_	_	_	linguistic	_	_	Syllables=2	End=839.518	_	_	_	1-2(152)
+ 577-1	BO145	577	1	x[x	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	1-2(152)
+-577-2	BO145	577	2	xx]?	xx	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=839.518	_	_	_	0-2(152)
++577-2	BO145	577	2	xx]?	xx	x	X	_	_	_	linguistic	_	_	Intonation=Rising	End=839.518	_	_	_	0-2(152)
  578-0	BO147	578	0	[xx]	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=838.726|End=839.496	_	_	_	0-2(152)
 -579-0	BO139	579	0	davvero	davvero	_	_	_	_	_	linguistic	_	_	_	Begin=842.323	_	_	_	_
 -579-1	BO139	579	1	@nomepersona	[PERSON_NAME]	_	_	_	_	_	linguistic	_	_	Syllables=2	_	_	_	_	_
@@ -5560,6 +5565,7 @@
 -683-5	BO145	683	5	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -683-6	BO145	683	6	biglietto	biglietto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -683-7	BO145	683	7	però	però	_	_	_	_	_	linguistic	_	_	_	End=1050.528	_	_	_	_
+-684-0	BO139	684	0	xxxxxxx?	xxxxxxx	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=1053.033|End=1054.503	_	_	_	_
 -685-0	BO145	685	0	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	Begin=1057.75	_	_	_	_
 -685-1	BO145	685	1	pensavo	pensavo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -685-2	BO145	685	2	(di)	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
@@ -5603,6 +5609,7 @@
 +683-5	BO145	683	5	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +683-6	BO145	683	6	biglietto	biglietto	biglietto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +683-7	BO145	683	7	però	però	però	ADV	_	_	_	linguistic	_	_	_	End=1050.528	_	_	_	_
++684-0	BO139	684	0	xxxxxxx?	xxxxxxx	x	X	_	_	_	linguistic	_	_	Intonation=Rising	Begin=1053.033|End=1054.503	_	_	_	_
 +685-0	BO145	685	0	comunque	comunque	comunque	ADV	_	_	_	linguistic	_	_	_	Begin=1057.75	_	_	_	_
 +685-1	BO145	685	1	pensavo	pensavo	pensare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +685-2	BO145	685	2	(di)	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
@@ -5819,6 +5826,7 @@
 +710-0	BO139	710	0	vabbè	vabbè	vabbè	INTJ	_	_	_	linguistic	_	_	_	Begin=1121.335	_	_	_	_
 +710-1	BO139	710	1	comunque	comunque	comunque	ADV	_	_	_	linguistic	_	_	_	End=1122.399	_	_	_	_
  711-0	BO147	711	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1122.399|End=1123.009	_	_	_	_
+-712-0	BO147	712	0	m:h	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1131.819|End=1132.555	0x1	_	_	_
 -713-0	BO139	713	0	vuoi?	vuoi	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=1135.619|End=1136.046	_	_	_	_
 -714-0	BO145	714	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1136.246	_	_	_	_
 -714-1	BO145	714	1	no	no	_	_	_	_	_	linguistic	_	_	_	End=1136.791	_	_	_	_
@@ -5835,6 +5843,7 @@
 -716-7	BO139	716	7	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -716-8	BO139	716	8	pas[qua]	pasqua	_	_	_	_	_	linguistic	_	_	_	End=1140.278	_	_	_	3-6(189)
 -717-0	BO145	717	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=1139.914|End=1140.278	_	_	_	0-2(189)
++712-0	BO147	712	0	m:h	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=1131.819|End=1132.555	0x1	_	_	_
 +713-0	BO139	713	0	vuoi?	vuoi	volere	VERB	_	_	_	linguistic	_	_	Intonation=Rising	Begin=1135.619|End=1136.046	_	_	_	_
 +714-0	BO145	714	0	no	no	no	ADV	_	_	_	linguistic	_	_	_	Begin=1136.246	_	_	_	_
 +714-1	BO145	714	1	no	no	no	ADV	_	_	_	linguistic	_	_	_	End=1136.791	_	_	_	_
@@ -5932,8 +5941,15 @@
  730-0	BO139	730	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1149.894|End=1150.458	_	_	_	_
  731-0	BO145	731	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1149.98|End=1150.508	_	_	_	_
  732-0	BO139	732	0	xxxxxxxx[xxxx]	xxxxxxxxxxxx	_	_	_	_	_	unknown	_	_	Syllables=12	Begin=1151.83|End=1153.43	_	_	_	8-12(193)
- 733-3	BO145	733	0	xx)	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1152.843|End=1153.725	_	_	0-2(0)	_
- 734-0	BO145	734	0	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	Begin=1154.607|End=1155.234	_	_	_	_
+-733-0	BO145	733	0	([eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1152.843	_	_	0-2(0)	0-2(193)
+-733-1	BO145	733	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	0-2(193)
+-733-2	BO145	733	2	che]	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	0-3(193)
++733-0	BO145	733	0	([eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=1152.843	_	_	0-2(0)	0-2(193)
++733-1	BO145	733	1	no	no	no	ADV	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	0-2(193)
++733-2	BO145	733	2	che]	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	0-3(193)
+ 733-3	BO145	733	3	xx)	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=1153.725	_	_	0-2(0)	_
+ 734-0	BO145	734	0	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	Begin=1154.607	_	_	_	_
+-734-1	BO145	734	1	(cazzo)	cazzo	_	_	_	_	_	linguistic	_	_	_	End=1155.234	_	_	0-5(0)	_
 -735-0	BO139	735	0	[non	non	_	_	_	_	_	linguistic	_	_	_	Begin=1155.318	_	_	_	0-3(194)
 -735-1	BO139	735	1	>cioè<=	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	0-4(194)
 -735-2	BO139	735	2	n~	n~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes|ProsodicLink=Yes	_	_	_	_	0-2(194)
@@ -5948,6 +5964,7 @@
 -736-3	BO146	736	3	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(194)
 -736-4	BO146	736	4	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(194)
 -736-5	BO146	736	5	prendi]	prendi	_	_	_	_	_	linguistic	_	_	_	End=1156.761	_	_	_	0-6(194)
++734-1	BO145	734	1	(cazzo)	cazzo	cazzo	INTJ	_	_	_	linguistic	_	_	_	End=1155.234	_	_	0-5(0)	_
 +735-0	BO139	735	0	[non	non	non	ADV	_	_	_	linguistic	_	_	_	Begin=1155.318	_	_	_	0-3(194)
 +735-1	BO139	735	1	>cioè<=	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	0-4(194)
 +735-2	BO139	735	2	n~	n~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes|ProsodicLink=Yes	_	_	_	_	0-2(194)
@@ -6005,7 +6022,7 @@
  743-4	BO147	743	4	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1163.159	_	_	_	_
  744-0	BO139	744	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1163.177|End=1163.4545	_	_	_	_
  745-0	BO145	745	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1163.4545|End=1164.178	_	_	_	_
-@@ -3079,1037 +3232,1081 @@
+@@ -3088,1042 +3241,1086 @@
  747-0	BO139	747	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1166.315|End=1167.39	_	_	_	_
  748-0	BO147	748	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1166.831|End=1167.723	_	_	_	_
  749-0	BO145	749	0	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=1167.731	_	_	_	_
@@ -6779,6 +6796,12 @@
 +853-4	BO145	853	4	(ti)	ti	ti	PRON	_	_	_	linguistic	_	_	_	_	_	_	0-2(1)	_
 +853-5	BO145	853	5	(cago)	cago	cagare	VERB	_	_	_	linguistic	_	_	_	End=1324.495	_	_	0-4(2)	_
  854-0	BO147	854	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1323.816|End=1325.524	_	_	_	_
+-855-0	BO139	855	0	almeno	almeno	_	_	_	_	_	linguistic	_	_	_	Begin=1324.499	_	_	_	_
+-855-1	BO139	855	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-855-2	BO139	855	2	gratis	gratis	_	_	_	_	_	linguistic	_	_	_	End=1325.457	_	_	_	_
++855-0	BO139	855	0	almeno	almeno	almeno	ADV	_	_	_	linguistic	_	_	_	Begin=1324.499	_	_	_	_
++855-1	BO139	855	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++855-2	BO139	855	2	gratis	gratis	gratis	ADV	_	_	_	linguistic	_	_	_	End=1325.457	_	_	_	_
  856-0	BO145	856	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1326.099|End=1328.049	_	_	_	_
  857-0	BO139	857	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1326.378|End=1328.053	_	_	_	_
 -858-0	BO145	858	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1328.153|End=1328.653	_	_	_	_
@@ -7334,6 +7357,7 @@
 -931-2	BO145	931	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(262)
 -931-3	BO145	931	3	hai	hai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(262)
 -931-4	BO145	931	4	raccontato]	raccontato	_	_	_	_	_	linguistic	_	_	_	End=1443.298	_	_	_	0-10(262)
+-932-0	BO139	932	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1443.439|End=1443.981	_	_	_	_
 -933-0	BO139	933	0	uno	uno	_	_	_	_	_	linguistic	_	_	_	Begin=1444.014	_	_	_	_
 -933-1	BO139	933	1	studio	studio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -933-2	BO139	933	2	sui	sui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7402,6 +7426,7 @@
 +931-2	BO145	931	2	l'	l'	lo	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(262)
 +931-3	BO145	931	3	hai	hai	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(262)
 +931-4	BO145	931	4	raccontato]	raccontato	raccontare	VERB	_	_	_	linguistic	_	_	_	End=1443.298	_	_	_	0-10(262)
++932-0	BO139	932	0	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=1443.439|End=1443.981	_	_	_	_
 +933-0	BO139	933	0	uno	uno	uno	DET	_	_	_	linguistic	_	_	_	Begin=1444.014	_	_	_	_
 +933-1	BO139	933	1	studio	studio	studio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +933-2	BO139	933	2	sui	sui	su+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7965,6 +7990,7 @@
 +980-4	BO139	980	4	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +980-5	BO139	980	5	carne	carne	carne	NOUN	_	_	_	linguistic	_	_	_	End=1548.746	_	_	_	_
  981-0	BO139	981	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1553.802|End=1554.41	_	_	_	_
+-982-0	BO145	982	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1559.152|End=1559.81	_	_	_	_
 -983-0	BO145	983	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1563.852	_	_	_	_
 -983-1	BO145	983	1	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -983-2	BO145	983	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7988,6 +8014,7 @@
 -985-5	BO139	985	5	senti	senti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -985-6	BO139	985	6	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -985-7	BO139	985	7	pezzo	pezzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++982-0	BO145	982	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=1559.152|End=1559.81	_	_	_	_
 +983-0	BO145	983	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=1563.852	_	_	_	_
 +983-1	BO145	983	1	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +983-2	BO145	983	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8014,7 +8041,7 @@
  985-8	BO139	985	8	[xxxxxx]	xxxxxx	_	_	_	_	_	unknown	_	_	Syllables=6	_	_	_	_	0-6(351)
  985-9	BO139	985	9	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1570.305	_	_	_	_
  986-0	BO146	986	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1569.046|End=1569.266	_	_	_	_
-@@ -4118,770 +4315,790 @@
+@@ -4132,782 +4329,802 @@
  989-0	BO147	989	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1570.258|End=1571.749	_	_	_	_
  990-0	BO146	990	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1570.279|End=1572.112	_	_	_	_
  991-0	BO139	991	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1570.888|End=1572.721	_	_	_	_
@@ -8338,12 +8365,13 @@
 -1035-0	BO139	1035	0	wund[erbar]	wunderbar	_	_	_	_	_	linguistic	_	Language=deu	_	Begin=1629.537|End=1630.145	_	_	_	4-9(293)
 -1036-0	BO145	1036	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1629.787	_	_	_	0-2(293)
 -1036-1	BO145	1036	1	ti]po	tipo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(293)
--1036-3	BO145	1036	2	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--1036-4	BO145	1036	3	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1036-5	BO145	1036	4	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1036-6	BO145	1036	5	e::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
--1036-7	BO145	1036	6	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1036-8	BO145	1036	7	strano	strano	_	_	_	_	_	linguistic	_	_	_	End=1632.687	_	_	_	_
+-1036-2	BO145	1036	2	tpo	tpo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1036-3	BO145	1036	3	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-1036-4	BO145	1036	4	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1036-5	BO145	1036	5	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1036-6	BO145	1036	6	e::h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
+-1036-7	BO145	1036	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1036-8	BO145	1036	8	strano	strano	_	_	_	_	_	linguistic	_	_	_	End=1632.687	_	_	_	_
 -1037-0	BO146	1037	0	co~	co~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=1632.766	_	_	_	_
 +1031-0	BO147	1031	0	aveva	aveva	avere	VERB	_	_	_	linguistic	_	_	_	Begin=1623.238	_	_	_	_
 +1031-1	BO147	1031	1	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8375,12 +8403,13 @@
 +1035-0	BO139	1035	0	wund[erbar]	wunderbar	wunderbar	X	_	_	_	linguistic	_	Language=deu	_	Begin=1629.537|End=1630.145	_	_	_	4-9(293)
 +1036-0	BO145	1036	0	[no	no	no	ADV	_	_	_	linguistic	_	_	_	Begin=1629.787	_	_	_	0-2(293)
 +1036-1	BO145	1036	1	ti]po	tipo	tipo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(293)
-+1036-3	BO145	1036	2	m'	m'	mi	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+1036-4	BO145	1036	3	ha	ha	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1036-5	BO145	1036	4	detto	detto	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1036-6	BO145	1036	5	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
-+1036-7	BO145	1036	6	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1036-8	BO145	1036	7	strano	strano	strano	ADJ	_	_	_	linguistic	_	_	_	End=1632.687	_	_	_	_
++1036-2	BO145	1036	2	tpo	tpo	tipo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1036-3	BO145	1036	3	m'	m'	mi	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++1036-4	BO145	1036	4	ha	ha	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1036-5	BO145	1036	5	detto	detto	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1036-6	BO145	1036	6	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
++1036-7	BO145	1036	7	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1036-8	BO145	1036	8	strano	strano	strano	ADJ	_	_	_	linguistic	_	_	_	End=1632.687	_	_	_	_
 +1037-0	BO146	1037	0	co~	co~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=1632.766	_	_	_	_
  1037-1	BO146	1037	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1634.416	_	_	_	_
  1038-0	BO147	1038	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1633.508|End=1634.666	_	_	_	_
@@ -8940,10 +8969,17 @@
 -1101-4	BO147	1101	4	santo	santo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1101-5	BO147	1101	5	è	è	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
 -1101-6	BO147	1101	6	m:h	mh	_	_	_	_	_	linguistic	_	_	_	End=1718.308	0x1	_	_	_
+-1102-0	BO146	1102	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=1718.327	_	_	_	_
+-1102-1	BO146	1102	1	uno	uno	_	_	_	_	_	linguistic	_	_	_	End=1718.968	_	_	_	_
 -1103-0	BO145	1103	0	CHI	chi	_	_	_	_	_	linguistic	_	_	Volume=High	Begin=1719.693	_	_	_	_
 -1103-1	BO145	1103	1	È:?	è	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Volume=High	_	0x1	_	_	_
 -1103-2	BO145	1103	2	voglio	voglio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1103-3	BO145	1103	3	s[ape:(re)]	sapere	_	_	_	_	_	linguistic	_	_	_	End=1721.21	3x1	_	4-6(0)	1-6(311)
+-1104-0	BO146	1104	0	[uno	uno	_	_	_	_	_	linguistic	_	_	_	Begin=1720.564	_	_	_	0-3(311)
+-1104-1	BO146	1104	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(311)
+-1104-2	BO146	1104	2	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(311)
+-1104-3	BO146	1104	3	(ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(311)
+-1104-4	BO146	1104	4	s]critto	scritto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(311)
 +1100-0	BO147	1100	0	cosa?	cosa	cosa	ADV	_	_	_	linguistic	_	_	Intonation=Rising	Begin=1714.781|End=1715.331	_	_	_	_
 +1101-0	BO147	1101	0	chi	chi	chi	PRON	_	_	_	linguistic	_	_	_	Begin=1715.969	_	_	_	_
 +1101-1	BO147	1101	1	è?	è	essere	AUX	_	_	_	linguistic	_	_	Intonation=Rising	_	_	_	_	_
@@ -8952,16 +8988,29 @@
 +1101-4	BO147	1101	4	santo	santo	santo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1101-5	BO147	1101	5	è	è	essere	AUX	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
 +1101-6	BO147	1101	6	m:h	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=1718.308	0x1	_	_	_
++1102-0	BO146	1102	0	è	è	essere	AUX	_	_	_	linguistic	_	_	_	Begin=1718.327	_	_	_	_
++1102-1	BO146	1102	1	uno	uno	uno	PRON	_	_	_	linguistic	_	_	_	End=1718.968	_	_	_	_
 +1103-0	BO145	1103	0	CHI	chi	chi	PRON	_	_	_	linguistic	_	_	Volume=High	Begin=1719.693	_	_	_	_
 +1103-1	BO145	1103	1	È:?	è	essere	VERB	_	_	_	linguistic	_	_	Intonation=Rising|Volume=High	_	0x1	_	_	_
 +1103-2	BO145	1103	2	voglio	voglio	volere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1103-3	BO145	1103	3	s[ape:(re)]	sapere	sapere	VERB	_	_	_	linguistic	_	_	_	End=1721.21	3x1	_	4-6(0)	1-6(311)
- 1104-5	BO146	1104	0	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1720.564	_	_	_	_
- 1104-6	BO146	1104	1	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	_	_	_	_	_
- 1104-8	BO146	1104	2	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	_	_	_	_	_
- 1104-9	BO146	1104	3	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
- 1104-11	BO146	1104	4	[xxxxxxxxxx	xxxxxxxxxx	_	_	_	_	_	unknown	_	_	Syllables=10	_	_	_	_	0-10(359)
- 1104-12	BO146	1104	5	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	End=1725.699	_	_	_	0-2(359)
++1104-0	BO146	1104	0	[uno	uno	uno	PRON	_	_	_	linguistic	_	_	_	Begin=1720.564	_	_	_	0-3(311)
++1104-1	BO146	1104	1	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(311)
++1104-2	BO146	1104	2	m'	m'	mi	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(311)
++1104-3	BO146	1104	3	(ha	ha	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(311)
++1104-4	BO146	1104	4	s]critto	scritto	scrivere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(311)
+ 1104-5	BO146	1104	5	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
+ 1104-6	BO146	1104	6	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	_	_	_	_	_
+-1104-7	BO146	1104	7	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1104-7	BO146	1104	7	prima	prima	prima	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1104-8	BO146	1104	8	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	_	_	_	_	_
+ 1104-9	BO146	1104	9	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
+-1104-10	BO146	1104	10	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1104-10	BO146	1104	10	prima	prima	prima	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1104-11	BO146	1104	11	[xxxxxxxxxx	xxxxxxxxxx	_	_	_	_	_	unknown	_	_	Syllables=10	_	_	_	_	0-10(359)
+ 1104-12	BO146	1104	12	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	0-2(359)
+-1104-13	BO146	1104	13	pri]mo	primo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(359)
+-1104-14	BO146	1104	14	anno	anno	_	_	_	_	_	linguistic	_	_	_	End=1725.699	_	_	_	_
 -1105-0	BO145	1105	0	[quando]?	quando	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=1723.135|End=1723.91	_	_	_	0-6(359)
 -1106-0	BO147	1106	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=1723.493	_	_	_	0-1(359)
 -1106-1	BO147	1106	1	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(359)
@@ -8981,6 +9030,8 @@
 -1108-7	BO147	1108	7	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1108-8	BO147	1108	8	passato	passato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1108-9	BO147	1108	9	ovvia[mente]	ovviamente	_	_	_	_	_	linguistic	_	_	_	End=1730.893	_	_	_	5-10(312)
++1104-13	BO146	1104	13	pri]mo	primo	primo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(359)
++1104-14	BO146	1104	14	anno	anno	anno	NOUN	_	_	_	linguistic	_	_	_	End=1725.699	_	_	_	_
 +1105-0	BO145	1105	0	[quando]?	quando	quando	SCONJ	_	_	_	linguistic	_	_	Intonation=Rising	Begin=1723.135|End=1723.91	_	_	_	0-6(359)
 +1106-0	BO147	1106	0	[è	è	essere	AUX	_	_	_	linguistic	_	_	_	Begin=1723.493	_	_	_	0-1(359)
 +1106-1	BO147	1106	1	uno	uno	uno	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(359)

@@ -1486,7 +1486,7 @@
 -78-0	BO105	78	0	inoltre	inoltre	_	_	_	_	_	linguistic	_	_	_	Begin=323.94	_	_	_	_
 -78-1	BO105	78	1	porcelli,	porcelli	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=325.608	_	_	_	_
 -79-0	BO105	79	0	°sto	sto	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=326.24	_	_	_	_
--79-1	BO105	79	1	pensando,°	pensando	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Volume=Low	End=327.19	_	_	_	_
+-79-1	BO105	79	1	pensando,°	pensando	_	_	_	_	_	linguistic	_	_	Volume=Low|Intonation=WeaklyRising	End=327.19	_	_	_	_
 -80-0	BO104	80	0	ti	ti	_	_	_	_	_	linguistic	_	_	_	Begin=327.89	_	_	_	_
 -80-1	BO104	80	1	ricordi	ricordi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -80-2	BO104	80	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -1532,7 +1532,7 @@
 +78-0	BO105	78	0	inoltre	inoltre	inoltre	ADV	_	_	_	linguistic	_	_	_	Begin=323.94	_	_	_	_
 +78-1	BO105	78	1	porcelli,	porcelli	Porcelli	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=325.608	_	_	_	_
 +79-0	BO105	79	0	°sto	sto	stare	AUX	_	_	_	linguistic	_	_	Volume=Low	Begin=326.24	_	_	_	_
-+79-1	BO105	79	1	pensando,°	pensando	pensare	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Volume=Low	End=327.19	_	_	_	_
++79-1	BO105	79	1	pensando,°	pensando	pensare	VERB	_	_	_	linguistic	_	_	Volume=Low|Intonation=WeaklyRising	End=327.19	_	_	_	_
 +80-0	BO104	80	0	ti	ti	ti	PRON	_	_	_	linguistic	_	_	_	Begin=327.89	_	_	_	_
 +80-1	BO104	80	1	ricordi	ricordi	ricordare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +80-2	BO104	80	2	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_

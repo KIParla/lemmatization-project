@@ -1,6 +1,6 @@
 --- a/tsv/PBB004.vert.tsv
 +++ b/tsv/PBB004.vert.tsv
-@@ -1,6101 +1,6419 @@
+@@ -1,6126 +1,6444 @@
  token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
 -0-0	BOR005	0	0	allo:ra	allora	_	_	_	_	_	linguistic	_	_	_	Begin=0.64|End=1.759	3x1	_	_	_
 -1-0	BOI013	1	0	[i~	i~	_	_	_	_	_	linguistic	_	Dialect=Yes	Interrupted=Yes	Begin=0.96	_	_	_	0-2(0)
@@ -1331,6 +1331,10 @@
 -131-2	BOI013	131	2	la]	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(64)
 -131-3	BOI013	131	3	bomba	bomba	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -131-4	BOI013	131	4	enrico	enrico	_	_	_	_	_	linguistic	_	_	_	End=236.885	_	_	_	_
+-132-0	BOI013	132	0	>prima	prima	_	_	_	_	_	linguistic	_	_	_	Begin=237.255	_	Fast=0-5(0)	_	_
+-132-1	BOI013	132	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
+-132-2	BOI013	132	2	u~	u~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-2(0)	_	_
+-132-3	BOI013	132	3	si<	si	_	_	_	_	_	linguistic	_	_	_	End=238.145	_	Fast=0-2(0)	_	_
 -133-0	BOI013	133	0	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=238.31	_	_	_	_
 -133-1	BOI013	133	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -133-2	BOI013	133	2	troppa::	troppa	_	_	_	_	_	linguistic	_	_	_	_	5x2	_	_	_
@@ -1396,6 +1400,10 @@
 +131-2	BOI013	131	2	la]	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(64)
 +131-3	BOI013	131	3	bomba	bomba	bomba	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +131-4	BOI013	131	4	enrico	enrico	Enrico	PROPN	_	_	_	linguistic	_	_	_	End=236.885	_	_	_	_
++132-0	BOI013	132	0	>prima	prima	prima	ADV	_	_	_	linguistic	_	_	_	Begin=237.255	_	Fast=0-5(0)	_	_
++132-1	BOI013	132	1	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
++132-2	BOI013	132	2	u~	u~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-2(0)	_	_
++132-3	BOI013	132	3	si<	si	si	PRON	_	_	_	linguistic	_	_	_	End=238.145	_	Fast=0-2(0)	_	_
 +133-0	BOI013	133	0	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=238.31	_	_	_	_
 +133-1	BOI013	133	1	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-2	BOI013	133	2	troppa::	troppa	troppo	DET	_	_	_	linguistic	_	_	_	_	5x2	_	_	_
@@ -11645,11 +11653,43 @@
  1076-0	BOI013	1076	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2036.61|End=2037.546	_	_	_	_
  1077-0	BOI013	1077	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2039.499|End=2041.116	_	_	_	_
  1078-0	BOI012	1078	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2039.499|End=2041.116	_	_	_	_
+-1079-0	BOR005	1079	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=2041.443	_	_	_	_
+-1079-1	BOR005	1079	1	poi	poi	_	_	_	_	_	linguistic	_	_	_	End=2041.805	_	_	_	_
 -1080-0	BOI013	1080	0	[bel]	bel	_	_	_	_	_	linguistic	_	_	_	Begin=2041.95	_	_	_	0-3(27)
 -1080-1	BOI013	1080	1	bel	bel	_	_	_	_	_	linguistic	_	_	_	End=2042.312	_	_	_	_
+-1081-0	BOR005	1081	0	[parlan]do	parlando	_	_	_	_	_	linguistic	_	_	_	Begin=2041.961	_	_	_	0-6(28)
+-1081-1	BOR005	1081	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1081-2	BOR005	1081	2	musica	musica	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
++1079-0	BOR005	1079	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=2041.443	_	_	_	_
++1079-1	BOR005	1079	1	poi	poi	poi	ADV	_	_	_	linguistic	_	_	_	End=2041.805	_	_	_	_
 +1080-0	BOI013	1080	0	[bel]	bel	bello	ADJ	_	_	_	linguistic	_	_	_	Begin=2041.95	_	_	_	0-3(27)
 +1080-1	BOI013	1080	1	bel	bel	bello	ADJ	_	_	_	linguistic	_	_	_	End=2042.312	_	_	_	_
- 1081-3	BOR005	1081	0	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	Begin=2041.961|End=2046.132	_	_	_	_
++1081-0	BOR005	1081	0	[parlan]do	parlando	parlare	VERB	_	_	_	linguistic	_	_	_	Begin=2041.961	_	_	_	0-6(28)
++1081-1	BOR005	1081	1	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1081-2	BOR005	1081	2	musica	musica	musica	NOUN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
+ 1081-3	BOR005	1081	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+-1081-4	BOR005	1081	4	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1081-5	BOR005	1081	5	eravate	eravate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1081-6	BOR005	1081	6	giovani	giovani	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1081-7	BOR005	1081	7	vi	vi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1081-8	BOR005	1081	8	capitava	capitava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1081-9	BOR005	1081	9	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1081-10	BOR005	1081	10	andare	andare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1081-11	BOR005	1081	11	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1081-12	BOR005	1081	12	ballare	ballare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1081-13	BOR005	1081	13	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1081-14	BOR005	1081	14	discoteca?	discoteca	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=2046.132	_	_	_	_
++1081-4	BOR005	1081	4	quando	quando	quando	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1081-5	BOR005	1081	5	eravate	eravate	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1081-6	BOR005	1081	6	giovani	giovani	giovane	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1081-7	BOR005	1081	7	vi	vi	vi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1081-8	BOR005	1081	8	capitava	capitava	capitare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1081-9	BOR005	1081	9	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1081-10	BOR005	1081	10	andare	andare	andare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1081-11	BOR005	1081	11	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1081-12	BOR005	1081	12	ballare	ballare	ballare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1081-13	BOR005	1081	13	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1081-14	BOR005	1081	14	discoteca?	discoteca	discoteca	NOUN	_	_	_	linguistic	_	_	Intonation=Rising	End=2046.132	_	_	_	_
  1082-0	BOI013	1082	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2042.812|End=2043.418	_	_	_	_
 -1083-0	BOI013	1083	0	[living]	living	_	_	_	_	_	linguistic	_	_	_	Begin=2046.121|End=2046.706	_	_	_	0-6(32)
 -1084-0	BOI012	1084	0	[mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=2046.188	_	_	_	0-2(32)
@@ -12184,6 +12224,10 @@
 -1138-6	BOI013	1138	6	peggio	peggio	_	_	_	_	_	linguistic	_	_	_	End=2134.396	_	_	_	_
 -1139-0	BOI013	1139	0	evitiamo	evitiamo	_	_	_	_	_	linguistic	_	_	_	Begin=2135.949	_	_	_	_
 -1139-1	BOI013	1139	1	evitiamo	evitiamo	_	_	_	_	_	linguistic	_	_	_	End=2136.757	_	_	_	_
+-1140-0	BOI013	1140	0	evitare	evitare	_	_	_	_	_	linguistic	_	_	_	Begin=2137.366	_	_	_	_
+-1140-1	BOI013	1140	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1140-2	BOI013	1140	2	meglio	meglio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1140-3	BOI013	1140	3	che::	che	_	_	_	_	_	linguistic	_	_	_	End=2139.037	2x2	_	_	_
 +1131-4	BOR005	1131	4	dove	dove	dove	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1131-5	BOR005	1131	5	vi	vi	vi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1131-6	BOR005	1131	6	capita	capita	capitare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -12236,8 +12280,14 @@
 +1138-6	BOI013	1138	6	peggio	peggio	peggio	ADV	_	_	_	linguistic	_	_	_	End=2134.396	_	_	_	_
 +1139-0	BOI013	1139	0	evitiamo	evitiamo	evitare	VERB	_	_	_	linguistic	_	_	_	Begin=2135.949	_	_	_	_
 +1139-1	BOI013	1139	1	evitiamo	evitiamo	evitare	VERB	_	_	_	linguistic	_	_	_	End=2136.757	_	_	_	_
++1140-0	BOI013	1140	0	evitare	evitare	evitare	VERB	_	_	_	linguistic	_	_	_	Begin=2137.366	_	_	_	_
++1140-1	BOI013	1140	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1140-2	BOI013	1140	2	meglio	meglio	meglio	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1140-3	BOI013	1140	3	che::	che	che	SCONJ	_	_	_	linguistic	_	_	_	End=2139.037	2x2	_	_	_
  1141-0	BOI013	1141	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=2139.07	_	_	_	_
- 1141-2	BOI013	1141	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2140.432	_	_	_	_
+-1141-1	BOI013	1141	1	curare	curare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1141-1	BOI013	1141	1	curare	curare	curare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1141-2	BOI013	1141	2	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=2140.432	_	_	_	_
 -1142-0	BOI012	1142	0	°prevenire	prevenire	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=2140.93	_	_	_	_
 -1142-1	BOI012	1142	1	era	era	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
 -1142-2	BOI012	1142	2	poi°	poi	_	_	_	_	_	linguistic	_	_	Volume=Low	End=2141.919	_	_	_	_
