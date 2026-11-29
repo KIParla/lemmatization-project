@@ -1,315 +1,100 @@
 --- a/tsv/BOA1004.vert.tsv
 +++ b/tsv/BOA1004.vert.tsv
-@@ -44,7 +44,7 @@
- 6-10	BO027	6	10	di:<	di	di	ADP	_	_	_	linguistic	_	_	_	End=15.674	1x1	Fast=0-2(0)	_	_
- 7-0	BO027	7	0	rossi,	rossi	Rossi	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=16.751|End=17.518	_	_	_	_
- 8-0	BO026	8	0	°mh	mh	mh	INTJ	_	_	_	linguistic	_	_	Volume=Low	Begin=17.914	_	_	_	_
--8-1	BO026	8	1	mh°	mh	mh	NOUN	_	_	_	linguistic	_	_	Volume=Low	End=18.22	_	_	_	_
-+8-1	BO026	8	1	mh°	mh	mh	INTJ	_	_	_	linguistic	_	_	Volume=Low	End=18.22	_	_	_	_
- 9-0	BO027	9	0	chiara.	chiara	Chiara	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	Begin=18.612|End=19.15	_	_	_	_
- 10-0	BO026	10	0	°perfet(to).°	perfetto	perfetto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=19.453|End=20.355	_	_	6-8(0)	_
- 11-0	BO026	11	0	[e::]	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=26.257|End=26.825	0x2	_	_	0-1(1)
-@@ -54,11 +54,11 @@
- 12-3	BO027	12	3	esame	esame	esame	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(2)
- 12-4	BO027	12	4	di:	di	di	ADP	_	_	_	linguistic	_	_	_	_	1x1	_	_	0-2(2)
- 12-5	BO027	12	5	didattica	didattica	didattica	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(2)
--12-6	BO027	12	6	elledue]	elledue	L2	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(2)
-+12-6	BO027	12	6	elledue]	elledue	L2	NOUN	_	_	_	linguistic	NormForm=L2	_	_	_	_	_	_	0-7(2)
- 12-8	BO027	12	7	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 12-9	BO027	12	8	triennale,	triennale	triennale	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=29.826	_	_	_	_
- 13-0	BO026	13	0	[lei	lei	lei	PRON	_	_	_	linguistic	_	_	_	Begin=26.963	_	_	_	0-3(2)
--13-1	BO026	13	1	me	me	me	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(2)
-+13-1	BO026	13	1	me	me	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(2)
- 13-2	BO026	13	2	l'	l'	lo	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(2)
- 13-3	BO026	13	3	ha	ha	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(2)
- 13-4	BO026	13	4	già	già	già	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(2)
-@@ -140,7 +140,7 @@
- 24-5	BO026	24	5	de]lla::	della	di+il	ADP+DET	_	_	_	linguistic	_	_	_	End=51.115	4x2	_	_	0-2(8)
- 24-5a	BO026	24	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 24-5b	BO026	24	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
--25-0	BO027	25	0	[esatto].	esatto	esatto	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=49.785|End=50.423	_	_	_	0-6(8)
-+25-0	BO027	25	0	[esatto].	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=49.785|End=50.423	_	_	_	0-6(8)
- 26-0	BO026	26	0	e:h	eh	eh	INTJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=51.998	0x1	_	_	_
- 26-1	BO026	26	1	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=52.9	_	_	_	_
- 27-0	BO026	27	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=54.977|End=55.265	_	_	_	_
-@@ -150,7 +150,7 @@
- 28-3	BO026	28	3	serve	serve	servire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 28-4	BO026	28	4	comunque	comunque	comunque	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 28-5	BO026	28	5	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
--28-6	BO026	28	6	l~	l~	l~	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+28-6	BO026	28	6	l~	l~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 28-7	BO026	28	7	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 28-8	BO026	28	8	lei	lei	lei	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 28-9	BO026	28	9	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -204,7 +204,7 @@
- 31-6b	BO026	31	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 31-7	BO026	31	7	lingua	lingua	lingua	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 31-8	BO026	31	8	italiana	italiana	italiano	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
--31-9	BO026	31	9	[elledue]	elledue	L2	NOUN	_	_	_	linguistic	_	_	_	End=74.545	_	_	_	0-7(10)
-+31-9	BO026	31	9	[elledue]	elledue	L2	NOUN	_	_	_	linguistic	NormForm=L2	_	_	End=74.545	_	_	_	0-7(10)
- 32-0	BO027	32	0	[sì].	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=74.41	_	_	_	0-2(10)
- 32-1	BO027	32	1	sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
- 32-2	BO027	32	2	sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=75.155	_	_	_	_
-@@ -220,7 +220,7 @@
- 33-9	BO026	33	9	alcuni	alcuni	alcuno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 33-10	BO026	33	10	anni	anni	anno	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 33-11	BO026	33	11	[fa].	fa	fa	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=78.932	_	_	_	0-2(11)
--34-0	BO027	34	0	[esa]tto	esatto	esatto	ADV	_	_	_	linguistic	_	_	_	Begin=78.821	_	_	_	0-3(11)
-+34-0	BO027	34	0	[esa]tto	esatto	esatto	ADJ	_	_	_	linguistic	_	_	_	Begin=78.821	_	_	_	0-3(11)
- 34-1	BO027	34	1	[stiamo	stiamo	stare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(12)
- 34-2	BO027	34	2	parlando	parlando	parlare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(12)
- 34-3	BO027	34	3	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(12)
-@@ -274,13 +274,13 @@
- 41-11	BO026	41	11	lingue	lingue	lingua	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(16)
- 41-12	BO026	41	12	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(16)
- 41-13	BO026	41	13	cla]sse,	classe	classe	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=95.428	_	_	_	0-3(16)
--42-0	BO027	42	0	[esatto].	esatto	esatto	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=94.214|End=94.958	_	_	_	0-6(16)
-+42-0	BO027	42	0	[esatto].	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=94.214|End=94.958	_	_	_	0-6(16)
- 43-0	BO026	43	0	e:	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=99.978	0x1	_	_	_
- 43-1	BO026	43	1	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 43-2	BO026	43	2	capitoli	capitoli	capitolo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 43-3	BO026	43	3	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 43-4	BO026	43	4	fasulo.	fasulo	Fasulo	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	End=101.785	_	_	_	_
--44-0	BO027	44	0	esatto.	esatto	esatto	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=101.87|End=102.608	_	_	_	_
-+44-0	BO027	44	0	esatto.	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=101.87|End=102.608	_	_	_	_
- 45-0	BO026	45	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=104.202	_	_	_	_
- 45-1	BO026	45	1	le	le	le	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 45-2	BO026	45	2	servono	servono	servire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -319,7 +319,7 @@
- 50-2	BO026	50	2	quali	quali	quale	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(19)
- 50-3	BO026	50	3	so]no	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(19)
- 50-4	BO026	50	4	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
--50-5	BO026	50	5	sue	sue	suo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+50-5	BO026	50	5	sue	sue	suo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 50-6	BO026	50	6	lingue	lingue	lingua	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 50-7	BO026	50	7	straniere?	straniere	straniero	ADJ	_	_	_	linguistic	_	_	Intonation=Rising	End=119.178	_	_	_	_
- 51-0	BO027	51	0	e:	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=119.275	0x1	_	_	_
-@@ -345,7 +345,7 @@
- 52-14	BO026	52	14	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 52-15	BO026	52	15	classe,	classe	classe	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=126.073	_	_	_	_
- 53-0	BO027	53	0	[sì].	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=123.218|End=123.521	_	_	_	0-2(20)
--54-0	BO027	54	0	[esatto].	esatto	esatto	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=123.858|End=124.46	_	_	_	0-6(21)
-+54-0	BO027	54	0	[esatto].	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=123.858|End=124.46	_	_	_	0-6(21)
- 55-0	BO026	55	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=126.461	0x2	_	_	_
- 55-1	BO026	55	1	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=127.598	_	_	_	_
- 56-0	BO026	56	0	le	le	le	PRON	_	_	_	linguistic	_	_	_	Begin=132.383	_	_	_	_
-@@ -376,7 +376,7 @@
- 61-2	BO026	61	2	stephen	stephen	Stephen	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 61-3	BO026	61	3	walsh	walsh	Walsh	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 61-4	BO026	61	4	adesso	adesso	adesso	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
--61-5	BO026	61	5	me	me	me	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+61-5	BO026	61	5	me	me	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 61-6	BO026	61	6	lo	lo	lo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 61-7	BO026	61	7	segno	segno	segnare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 61-8	BO026	61	8	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -421,7 +421,7 @@
- 67-12	BO026	67	12	essere	essere	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 67-13	BO026	67	13	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 67-14	BO026	67	14	stessa,	stessa	stesso	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=164.133	_	_	_	_
--68-0	BO026	68	0	cioè,	cioè	cioè	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=164.576|End=165.04	_	_	_	_
-+68-0	BO026	68	0	cioè,	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=164.576|End=165.04	_	_	_	_
- 69-0	BO026	69	0	ab~	ab~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=165.331	_	_	_	_
- 69-1	BO026	69	1	m:h	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=166.051	0x1	_	_	_
- 70-0	BO026	70	0	diciamo	diciamo	dire	VERB	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=166.756	_	_	_	_
-@@ -468,7 +468,7 @@
- 77-6a	BO026	77	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 77-6b	BO026	77	_	_	gli	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 77-7	BO026	77	7	esem[pi].	esempi	esempio	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=185.527	_	_	_	4-6(25)
--78-0	BO027	78	0	[c]erto.	certo	certo	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=185.375|End=185.87	_	_	_	0-1(25)
-+78-0	BO027	78	0	[c]erto.	certo	certo	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=185.375|End=185.87	_	_	_	0-1(25)
- 79-0	BO026	79	0	così	così	così	ADV	_	_	_	linguistic	_	_	_	Begin=185.861	_	_	_	_
- 79-1	BO026	79	1	le	le	le	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 79-2	BO026	79	2	serve	serve	servire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -488,7 +488,7 @@
- 82-0b	BO026	82	_	_	li	li	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 82-1	BO026	82	1	mando::	mando	mandare	VERB	_	_	_	linguistic	_	_	_	_	4x2	_	_	_
- 82-2	BO026	82	2	adesso:	adesso	adesso	ADV	_	_	_	linguistic	_	_	_	_	5x1	_	_	_
--82-3	BO026	82	3	li~	li~	li~	PROPN	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+82-3	BO026	82	3	li~	li~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 82-4	BO026	82	4	appena	appena	appena	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 82-5	BO026	82	5	ho	ho	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 82-6	BO026	82	6	f[inito]	finito	finire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	1-6(28)
-@@ -522,7 +522,7 @@
- 87-0	BO026	87	0	[xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=200.773	_	_	_	0-2(31)
- 87-1	BO026	87	1	lo	lo	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(31)
- 87-2	BO026	87	2	scritto]	scritto	scritto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(31)
--87-3	BO026	87	3	lo	lo	il	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+87-3	BO026	87	3	lo	lo	lo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 87-4	BO026	87	4	deve	deve	dovere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 87-5	BO026	87	5	sostituire.	sostituire	sostituire	VERB	_	_	_	linguistic	_	_	Intonation=Falling	End=202.588	_	_	_	_
- 88-0	BO027	88	0	[e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=200.785	_	_	_	0-1(31)
-@@ -631,7 +631,7 @@
- 101-3	BO027	101	3	okay<].	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	End=234.148	_	Fast=0-4(0)	_	0-4(35)
- 102-0	BO026	102	0	[di	di	di	ADP	_	_	_	linguistic	_	_	_	Begin=233.417	_	_	_	0-2(35)
- 102-1	BO026	102	1	italiano	italiano	italiano	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(35)
--102-2	BO026	102	2	elle]due	elledue	L2	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(35)
-+102-2	BO026	102	2	elle]due	elledue	L2	NOUN	_	_	_	linguistic	NormForm=L2	_	_	_	_	_	_	0-1(35)
- 102-3	BO026	102	3	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 102-4	BO026	102	4	lo	lo	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 102-5	BO026	102	5	[studio].	studio	studio	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=235.233	_	_	_	0-6(36)
-@@ -660,7 +660,7 @@
- 104-10	BO027	104	10	u[na	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	1-3(38)
- 104-11	BO027	104	11	parte	parte	parte	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(38)
- 104-12	BO027	104	12	scr~	scr~	scrivere	VERB	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-4(38)
--104-13	BO027	104	13	esatto].	esatto	esatto	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=241.593	_	_	_	0-6(38)
-+104-13	BO027	104	13	esatto].	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=241.593	_	_	_	0-6(38)
- 105-0	BO026	105	0	[mentre	mentre	mentre	SCONJ	_	_	_	linguistic	_	_	_	Begin=237.566	_	_	_	0-6(37)
- 105-1	BO026	105	1	questo	questo	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(37)
- 105-2	BO026	105	2	riguarda	riguarda	riguardare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(37)
-@@ -683,7 +683,7 @@
- 107-9a	BO026	107	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 107-9b	BO026	107	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 107-10	BO026	107	10	in[terlingua].	interlingua	interlingua	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=244.144	_	_	_	2-11(40)
--108-0	BO027	108	0	[esatto].	esatto	esatto	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=242.586|End=243.263	_	_	_	0-6(39)
-+108-0	BO027	108	0	[esatto].	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=242.586|End=243.263	_	_	_	0-6(39)
- 109-0	BO027	109	0	[benissimo].	benissimo	bene	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=243.565|End=244.144	_	_	_	0-9(40)
- 110-0	BO027	110	0	[e:]:h	eh	eh	INTJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=244.863	0x2	_	_	0-1(41)
- 110-1	BO027	110	1	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=245.972	_	_	_	_
-@@ -733,7 +733,7 @@
- 117-5	BO026	117	5	dodi[ci	dodici	dodici	NUM	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	4-6(42)
- 117-6	BO026	117	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	X(42)
- 117-7	BO026	117	7	giu]gno?	giugno	giugno	NOUN	_	_	_	linguistic	_	_	Intonation=Rising	End=265.855	_	_	_	0-3(42)
--118-0	BO027	118	0	[esatto].	esatto	esatto	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=264.815|End=265.466	_	_	_	0-6(42)
-+118-0	BO027	118	0	[esatto].	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=264.815|End=265.466	_	_	_	0-6(42)
- 119-0	BO026	119	0	e:	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=266.553	0x1	_	_	_
- 119-1	BO026	119	1	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 119-2	BO026	119	2	avrò:	avrò	avere	VERB	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
-@@ -808,7 +808,7 @@
- 125-9	BO026	125	9	le	le	le	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 125-10	BO026	125	10	mando	mando	mandare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 125-11	BO026	125	11	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
--125-12	BO026	125	12	le	le	le	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+125-12	BO026	125	12	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 125-13	BO026	125	13	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 125-14	BO026	125	14	indicazione	indicazione	indicazione	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 125-15	BO026	125	15	de~	de~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-@@ -842,7 +842,7 @@
- 129-11	BO026	129	11	studio	studio	studio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 129-12	BO026	129	12	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 129-13	BO026	129	13	italiano	italiano	italiano	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
--129-14	BO026	129	14	elledue	elledue	L2	NOUN	_	_	_	linguistic	_	_	_	End=307.5	_	_	_	_
-+129-14	BO026	129	14	elledue	elledue	L2	NOUN	_	_	_	linguistic	NormForm=L2	_	_	End=307.5	_	_	_	_
- 130-0	BO027	130	0	okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=307.595|End=308.117	_	_	_	_
- 131-0	BO026	131	0	°va	va	andare	VERB	_	_	_	linguistic	_	_	Volume=Low	Begin=308.823	_	_	_	_
- 131-1	BO026	131	1	bene?°	bene	bene	ADV	_	_	_	linguistic	_	_	Intonation=Rising|Volume=Low	End=309.49	_	_	_	_
-@@ -881,7 +881,7 @@
- 139-8	BO027	139	8	scritto	scritto	scritto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(47)
- 139-9	BO027	139	9	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(47)
- 139-10	BO027	139	10	comunque,	comunque	comunque	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	0-8(47)
--139-11	BO027	139	11	esatto].	esatto	esatto	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=348.675	_	_	_	0-6(47)
-+139-11	BO027	139	11	esatto].	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=348.675	_	_	_	0-6(47)
- 140-0	BO026	140	0	[da	da	da	ADP	_	_	_	linguistic	_	_	_	Begin=344.276	_	_	_	0-2(46)
- 140-1	BO026	140	1	oggi	oggi	oggi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(46)
- 140-2	BO026	140	2	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(46)
-@@ -896,7 +896,7 @@
- 141-5	BO026	141	5	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(47)
- 141-6	BO026	141	6	io]	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(47)
- 141-7	BO026	141	7	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
--141-8	BO026	141	8	verifico	verifico	verifire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+141-8	BO026	141	8	verifico	verifico	verificare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 141-9	BO026	141	9	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 141-10	BO026	141	10	[sulla	sulla	su+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(48)
- 141-10a	BO026	141	_	_	su	su	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
-@@ -949,10 +949,10 @@
- 149-1	??	149	1	ho	ho	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 149-2	??	149	2	lo	lo	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 149-3	??	149	3	stesso	stesso	stesso	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
--149-4	??	149	4	suo	suo	suo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+149-4	??	149	4	suo	suo	suo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 149-5	??	149	5	problema,	problema	problema	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
- 149-6	??	149	6	ho	ho	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
--149-7	??	149	7	dato::	dato	dato	VERB	_	_	_	linguistic	_	_	_	_	3x2	_	_	_
-+149-7	??	149	7	dato::	dato	dare	VERB	_	_	_	linguistic	_	_	_	_	3x2	_	_	_
- 149-8	??	149	8	didattica:	didattica	didattica	NOUN	_	_	_	linguistic	_	_	_	_	8x1	_	_	_
- 149-9	??	149	9	d[elle	delle	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	1-5(51)
- 149-9a	??	149	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
-@@ -965,17 +965,17 @@
- 150-3	BO026	150	3	c~]	c~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-2(51)
- 150-4	BO026	150	4	co[s'	cos'	cos'	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	2-4(52)
- 150-5	BO026	150	5	era	era	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(52)
--150-6	BO026	150	6	duemil~	duemil~	duemil~	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-6(52)
-+150-6	BO026	150	6	duemil~	duemil~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-6(52)
- 150-7	BO026	150	7	duemilaquattordi]ci.	duemilaquattordici	duemilaquattordici	NUM	_	_	_	linguistic	_	_	Intonation=Falling	End=365.666	_	_	_	0-16(52)
- 151-0	??	151	0	[duemilatredici	duemilatredici	duemilatredici	NUM	_	_	_	linguistic	_	_	_	Begin=363.385	_	_	_	0-14(52)
--151-1	??	151	1	duemilaquattordici].	duemilaquattordici	duemilaquattordicI	NUM	_	_	_	linguistic	_	_	Intonation=Falling	End=365.472	_	_	_	0-18(52)
-+151-1	??	151	1	duemilaquattordici].	duemilaquattordici	duemilaquattordici	NUM	_	_	_	linguistic	_	_	Intonation=Falling	End=365.472	_	_	_	0-18(52)
- 152-0	??	152	0	no.	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=365.666	_	_	_	_
- 152-1	??	152	1	forse	forse	forse	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 152-2	??	152	2	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 152-3	??	152	3	programma	programma	programma	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 152-4	??	152	4	era	era	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 152-5	??	152	5	duemiladodici	duemiladodici	duemiladodici	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
--152-6	??	152	6	duemilatredici	duemilatredici	duemilatredicI	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+152-6	??	152	6	duemilatredici	duemilatredici	duemilatredici	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 152-7	??	152	7	però,	però	però	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=368.573	_	_	_	_
- 153-0	BO026	153	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=368.573	_	_	_	_
- 153-1	BO026	153	1	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=368.85	_	_	_	_
-@@ -988,8 +988,8 @@
- 155-1	BO026	155	1	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(53)
- 155-2	BO026	155	2	chiama	chiama	chiamare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(53)
- 155-3	BO026	155	3	lei]?	lei	lei	PRON	_	_	_	linguistic	_	_	Intonation=Rising	End=370.299	_	_	_	0-3(53)
--156-0	??	156	0	verdi	verdi	verdi	PROPN	_	_	_	linguistic	_	_	_	Begin=370.331	_	_	_	_
--156-1	??	156	1	mara.	mara	mara	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	End=371.322	_	_	_	_
-+156-0	??	156	0	verdi	verdi	Verdi	PROPN	_	_	_	linguistic	_	_	_	Begin=370.331	_	_	_	_
-+156-1	??	156	1	mara.	mara	Mara	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	End=371.322	_	_	_	_
- 157-0	??	157	0	°e:	e	e	CCONJ	_	_	_	linguistic	_	_	Volume=Low	Begin=374.503	0x1	_	_	_
- 157-1	??	157	1	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
- 157-2	??	157	2	ho	ho	avere	AUX	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
-@@ -1076,7 +1076,7 @@
- 164-13	??	164	13	libro].	libro	libro	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=399.915	_	_	_	0-5(56)
- 165-0	BO026	165	0	[sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=398.03	_	_	_	0-2(56)
- 165-1	BO026	165	1	questo	questo	questo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(56)
--165-2	BO026	165	2	volume	volume	volumere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(56)
-+165-2	BO026	165	2	volume	volume	volume	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(56)
- 165-3	BO026	165	3	d~	d~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-2(56)
- 165-4	BO026	165	4	sulle	sulle	su+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(56)
- 165-4a	BO026	165	_	_	su	su	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
-@@ -1085,7 +1085,7 @@
- 165-6	BO026	165	6	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 165-7	BO026	165	7	studio	studio	studio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 165-8	BO026	165	8	(in)	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
--165-9	BO026	165	9	elledue	elledue	L2	NOUN	_	_	_	linguistic	_	_	_	End=400.992	_	_	_	_
-+165-9	BO026	165	9	elledue	elledue	L2	NOUN	_	_	_	linguistic	NormForm=L2	_	_	End=400.992	_	_	_	_
- 166-0	??	166	0	s[osti]tuite	sostituite	sostituire	VERB	_	_	_	linguistic	_	_	_	Begin=401.021	_	_	_	1-5(60)
- 166-1	??	166	1	alla	alla	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 166-1a	??	166	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
-@@ -1122,7 +1122,7 @@
- 166-23	??	166	23	scritto.	scritto	scritto	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=407.11	_	_	_	_
- 167-0	BO026	167	0	[sì].	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=401.19|End=401.416	_	_	_	0-2(60)
- 168-0	BO026	168	0	[sì].	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=402.086|End=402.346	_	_	_	0-2(57)
--169-0	BO026	169	0	[°esatto.°]	esatto	esatto	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=402.963|End=403.556	_	_	_	0-6(58)
-+169-0	BO026	169	0	[°esatto.°]	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=402.963|End=403.556	_	_	_	0-6(58)
- 170-0	BO026	170	0	[sì].	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=404.905|End=405.238	_	_	_	0-2(59)
- 171-0	BO026	171	0	no.	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=407.637|End=408.015	_	_	_	_
- 172-0	??	172	0	okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=408.171|End=408.685	_	_	_	_
-@@ -1136,10 +1136,10 @@
- 174-5	BO026	174	5	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 174-6	BO026	174	6	riferimenti	riferimenti	riferimento	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 174-7	BO026	174	7	precisi	precisi	preciso	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
--174-8	BO026	174	8	della:	della	di+la	ADP+DET	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
-+174-8	BO026	174	8	della:	della	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
- 174-8a	BO026	174	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
--174-8b	BO026	174	_	_	la	la	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
--174-9	BO026	174	9	perché	perché	poiperché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+174-8b	BO026	174	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+174-9	BO026	174	9	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 174-10	BO026	174	10	era	era	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 174-11	BO026	174	11	era,	era	essere	AUX	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=414.307	_	_	_	_
- 175-0	BO026	175	0	quello	quello	quello	PRON	_	_	_	linguistic	_	_	_	Begin=415.578	_	_	_	_
-@@ -1190,14 +1190,14 @@
- 178-21	??	178	21	lei.°	lei	lei	PRON	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	End=428.527	_	_	_	_
- 179-0	BO026	179	0	[xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=423.75	_	_	_	0-2(61)
- 179-1	BO026	179	1	valentini].	valentini	Valentini	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	End=425.043	_	_	_	0-9(61)
--180-0	??	180	0	c[ioè	cioè	fare	ADV	_	_	_	linguistic	_	_	_	Begin=428.611	_	_	_	1-4(62)
-+180-0	??	180	0	c[ioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	Begin=428.611	_	_	_	1-4(62)
- 180-1	??	180	1	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(62)
- 180-2	??	180	2	rispond~]	rispond~	rispondere	VERB	_	_	_	linguistic	_	_	Interrupted=Yes	End=429.635	_	_	_	0-8(62)
- 181-0	BO026	181	0	[no	no	no	ADV	_	_	_	linguistic	_	_	_	Begin=428.685	_	_	_	0-2(62)
- 181-1	BO026	181	1	no	no	no	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(62)
- 181-2	BO026	181	2	me	me	me	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(62)
- 181-3	BO026	181	3	me	me	me	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(62)
--181-4	BO026	181	4	m]e	me	me	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(62)
-+181-4	BO026	181	4	m]e	me	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(62)
- 181-5	BO026	181	5	lo	lo	lo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 181-6	BO026	181	6	scrivo	scrivo	scrivere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 181-7	BO026	181	7	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -50,10 +50,9 @@
+ 12-3	BO027	12	3	esame	esame	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(2)
+ 12-4	BO027	12	4	di:	di	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	0-2(2)
+ 12-5	BO027	12	5	didattica	didattica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(2)
+-12-6	BO027	12	6	elle	elle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(2)
+-12-7	BO027	12	7	due]	due	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(2)
+-12-8	BO027	12	8	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-12-9	BO027	12	9	triennale,	triennale	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=29.826	_	_	_	_
++12-6	BO027	12	6	elledue]	elledue	_	_	_	_	_	linguistic	NormForm=L2	_	_	_	_	_	_	0-7(2)
++12-8	BO027	12	7	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++12-9	BO027	12	8	triennale,	triennale	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=29.826	_	_	_	_
+ 13-0	BO026	13	0	[lei	lei	_	_	_	_	_	linguistic	_	_	_	Begin=26.963	_	_	_	0-3(2)
+ 13-1	BO026	13	1	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(2)
+ 13-2	BO026	13	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(2)
+@@ -193,8 +192,7 @@
+ 31-6	BO026	31	6	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 31-7	BO026	31	7	lingua	lingua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 31-8	BO026	31	8	italiana	italiana	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-31-9	BO026	31	9	[elle	elle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(10)
+-31-10	BO026	31	10	due].	due	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=74.545	_	_	_	0-3(10)
++31-9	BO026	31	9	[elledue]	elledue	_	_	_	_	_	linguistic	NormForm=L2	_	_	End=74.545	_	_	_	0-7(10)
+ 32-0	BO027	32	0	[sì].	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=74.41	_	_	_	0-2(10)
+ 32-1	BO027	32	1	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
+ 32-2	BO027	32	2	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=75.155	_	_	_	_
+@@ -415,9 +413,11 @@
+ 73-0	BO026	73	0	sarà	sarà	_	_	_	_	_	linguistic	_	_	_	Begin=172.913	_	_	_	_
+ 73-1	BO026	73	1	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 73-2	BO026	73	2	ridotta	ridotta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-73-3	BO026	73	3	rispetto[a]quel	rispettoaquel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	8-9(24)
+-73-4	BO026	73	4	quel	quel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-73-5	BO026	73	5	programma.	programma	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=176.049	_	_	_	_
++73-3	BO026	73	3	rispetto	rispetto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	8-9(24)
++73-6	BO026	73	4	[a]	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++73-7	BO026	73	5	quel	quel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++73-4	BO026	73	6	quel	quel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++73-5	BO026	73	7	programma.	programma	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=176.049	_	_	_	_
+ 74-0	BO027	74	0	[okay].	okay	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=174.505|End=174.915	_	_	_	0-4(24)
+ 75-0	BO026	75	0	e::h	eh	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=176.56	0x2	_	_	_
+ 75-1	BO026	75	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=177.77	_	_	_	_
+@@ -581,7 +581,7 @@
+ 101-3	BO027	101	3	okay<].	okay	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=234.148	_	Fast=0-4(0)	_	0-4(35)
+ 102-0	BO026	102	0	[di	di	_	_	_	_	_	linguistic	_	_	_	Begin=233.417	_	_	_	0-2(35)
+ 102-1	BO026	102	1	italiano	italiano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(35)
+-102-2	BO026	102	2	L]due	ldue	_	_	_	_	_	linguistic	_	_	Volume=High	_	_	_	_	0-1(35)
++102-2	BO026	102	2	elle]due	elledue	_	_	_	_	_	linguistic	NormForm=L2	_	_	_	_	_	_	0-1(35)
+ 102-3	BO026	102	3	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 102-4	BO026	102	4	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 102-5	BO026	102	5	[studio].	studio	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=235.233	_	_	_	0-6(36)
+@@ -612,7 +612,7 @@
+ 104-12	BO027	104	12	scr~	scr~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-4(38)
+ 104-13	BO027	104	13	esatto].	esatto	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=241.593	_	_	_	0-6(38)
+ 105-0	BO026	105	0	[mentre	mentre	_	_	_	_	_	linguistic	_	_	_	Begin=237.566	_	_	_	0-6(37)
+-105-1	BO026	105	1	qusto	qusto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(37)
++105-1	BO026	105	1	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(37)
+ 105-2	BO026	105	2	riguarda	riguarda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(37)
+ 105-3	BO026	105	3	(la)	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	0-2(37)
+ 105-4	BO026	105	4	seconda],	seconda	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=239.588	_	_	_	0-7(37)
+@@ -776,8 +776,7 @@
+ 129-11	BO026	129	11	studio	studio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 129-12	BO026	129	12	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 129-13	BO026	129	13	italiano	italiano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-129-14	BO026	129	14	elle	elle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-129-15	BO026	129	15	due.	due	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=307.5	_	_	_	_
++129-14	BO026	129	14	elledue	elledue	_	_	_	_	_	linguistic	NormForm=L2	_	_	End=307.5	_	_	_	_
+ 130-0	BO027	130	0	okay.	okay	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=307.595|End=308.117	_	_	_	_
+ 131-0	BO026	131	0	°va	va	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=308.823	_	_	_	_
+ 131-1	BO026	131	1	bene?°	bene	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Volume=Low	End=309.49	_	_	_	_
+@@ -886,9 +885,8 @@
+ 150-3	BO026	150	3	c~]	c~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-2(51)
+ 150-4	BO026	150	4	co[s'	cos'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	2-4(52)
+ 150-5	BO026	150	5	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(52)
+-150-6	BO026	150	6	duemil	duemil	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(52)
+-150-7	BO026	150	7	duemila~	duemila~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-8(52)
+-150-8	BO026	150	8	quattordi]ci.	quattordici	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=365.666	_	_	_	0-9(52)
++150-6	BO026	150	6	duemil~	duemil~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-6(52)
++150-7	BO026	150	7	duemilaquattordi]ci.	duemilaquattordici	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=365.666	_	_	_	0-16(52)
+ 151-0	??	151	0	[duemilatredici	duemilatredici	_	_	_	_	_	linguistic	_	_	_	Begin=363.385	_	_	_	0-14(52)
+ 151-1	??	151	1	duemilaquattordici].	duemilaquattordici	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=365.472	_	_	_	0-18(52)
+ 152-0	??	152	0	no.	no	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=365.666	_	_	_	_
+@@ -989,8 +987,7 @@
+ 165-6	BO026	165	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 165-7	BO026	165	7	studio	studio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 165-8	BO026	165	8	(in)	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
+-165-9	BO026	165	9	elle	elle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-165-10	BO026	165	10	due.	due	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=400.992	_	_	_	_
++165-9	BO026	165	9	elledue	elledue	_	_	_	_	_	linguistic	NormForm=L2	_	_	End=400.992	_	_	_	_
+ 166-0	??	166	0	s[osti]tuite	sostituite	_	_	_	_	_	linguistic	_	_	_	Begin=401.021	_	_	_	1-5(60)
+ 166-1	??	166	1	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 166-2	??	166	2	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -1080,7 +1077,7 @@
+ 180-2	??	180	2	rispond~]	rispond~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=429.635	_	_	_	0-8(62)
+ 181-0	BO026	181	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=428.685	_	_	_	0-2(62)
+ 181-1	BO026	181	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(62)
+-181-2	BO026	181	2	m~	m~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-2(62)
++181-2	BO026	181	2	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(62)
+ 181-3	BO026	181	3	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(62)
+ 181-4	BO026	181	4	m]e	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(62)
+ 181-5	BO026	181	5	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

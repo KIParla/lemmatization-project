@@ -18,6 +18,15 @@
  104-6	BO094	104	6	con	con	_	_	_	_	_	linguistic	_	_	_	End=464.61	_	_	_	_
  105-0	??	105	0	no:.	no	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=464.643|End=465.12	1x1	_	_	_
  106-0	BO094	106	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=465.195	_	_	_	_
+@@ -671,7 +671,7 @@
+ 114-19	BO094	114	19	veramente	veramente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 114-20	BO094	114	20	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 114-21	BO094	114	21	due	due	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-114-22	BO094	114	22	xxxnari,	xxxnari	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=520.21	_	_	_	_
++114-22	BO094	114	22	xxxnari,	xnari	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=520.21	_	_	_	_
+ 115-0	BO094	115	0	uno	uno	_	_	_	_	_	linguistic	_	_	_	Begin=520.34	_	_	_	_
+ 115-1	BO094	115	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 115-2	BO094	115	2	essere	essere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -790,7 +790,7 @@
  138-1	BO094	138	1	ics	ics	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  138-2	BO094	138	2	uguale	uguale	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -143,6 +152,15 @@
  301-0	BO094	301	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=1248.293	_	_	_	_
  301-1	BO094	301	1	realtà	realtà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  301-2	BO094	301	2	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -1881,7 +1883,7 @@
+ 304-1	BO094	304	1	costruzione	costruzione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 304-2	BO094	304	2	linguistica	linguistica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 304-3	BO094	304	3	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-304-4	BO094	304	4	compelssa	compelssa	_	_	_	_	_	linguistic	_	_	_	End=1262.451	_	_	_	_
++304-4	BO094	304	4	compelssa	complessa	_	_	_	_	_	linguistic	_	_	_	End=1262.451	_	_	_	_
+ 305-0	BO094	305	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1262.74	_	_	_	_
+ 305-1	BO094	305	1	descrizione	descrizione	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 305-2	BO094	305	2	linguistica	linguistica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2909,7 +2911,8 @@
  441-5	BO094	441	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  441-6	BO094	441	6	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
@@ -182,6 +200,33 @@
  488-10	BO094	488	10	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  488-11	BO094	488	11	massima	massima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  488-12	BO094	488	12	importanza	importanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -3427,11 +3430,11 @@
+ 515-8	BO094	515	8	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 515-9	BO094	515	9	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 515-10	BO094	515	10	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-515-11	BO094	515	11	proof	proof	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-515-12	BO094	515	12	theory	theory	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++515-11	BO094	515	11	proof	proof	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++515-12	BO094	515	12	theory	theory	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
+ 515-13	BO094	515	13	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-515-14	BO094	515	14	proof	proof	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-515-15	BO094	515	15	theory	theory	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++515-14	BO094	515	14	proof	proof	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++515-15	BO094	515	15	theory	theory	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
+ 515-16	BO094	515	16	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 515-17	BO094	515	17	partita	partita	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 515-18	BO094	515	18	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -3570,8 +3573,8 @@
+ 530-1	BO094	530	1	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 530-2	BO094	530	2	derivazioni	derivazioni	_	_	_	_	_	linguistic	_	_	_	End=2161.232	_	_	_	_
+ 531-0	BO094	531	0	eccola	eccola	_	_	_	_	_	linguistic	_	_	_	Begin=2161.358	_	_	_	_
+-531-1	BO094	531	1	proof	proof	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-531-2	BO094	531	2	theory	theory	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++531-1	BO094	531	1	proof	proof	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++531-2	BO094	531	2	theory	theory	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
+ 531-3	BO094	531	3	va	va	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 531-4	BO094	531	4	bene,	bene	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
+ 531-5	BO094	531	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3816,7 +3819,7 @@
  556-8	BO094	556	8	principi	principi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  556-9	BO094	556	9	aritmetici	aritmetici	_	_	_	_	_	linguistic	_	_	_	End=2278.754	_	_	_	_
@@ -226,6 +271,15 @@
  682-0	BO094	682	0	al	al	_	_	_	_	_	linguistic	_	_	_	Begin=2739.632	_	_	_	_
  682-1	BO094	682	1	test?	test	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=2740.597	_	_	_	_
  683-0	BO094	683	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=2741.391	_	_	_	_
+@@ -5161,7 +5164,7 @@
+ 774-1	BO094	774	1	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 774-2	BO094	774	2	esempio	esempio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 774-3	BO094	774	3	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-774-4	BO094	774	4	axx	axx	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++774-4	BO094	774	4	axx	ax	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 774-5	BO094	774	5	seguente.	seguente	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3131.471	_	_	_	_
+ 775-0	BO094	775	0	o::h	oh	_	_	_	_	_	linguistic	_	_	_	Begin=3135.538|End=3136.103	0x2	_	_	_
+ 776-0	BO094	776	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=3136.738	_	_	_	_
 @@ -5497,7 +5500,7 @@
  823-1	BO094	823	1	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  823-2	BO094	823	2	occorra	occorra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -253,9 +307,17 @@
  887-4	BO094	887	4	esiste	esiste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  887-5	BO094	887	5	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  887-6	BO094	887	6	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
-@@ -6391,13 +6394,13 @@
+@@ -6386,18 +6389,18 @@
+ 940-6	BO094	940	6	forze	forze	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 940-7	BO094	940	7	logiche	logiche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 940-8	BO094	940	8	riguardano	riguardano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-940-9	BO094	940	9	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-940-10	BO094	940	10	end	end	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++940-9	BO094	940	9	no	not	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++940-10	BO094	940	10	end	and	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
  940-11	BO094	940	11	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 940-12	BO094	940	12	o.	o	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3884.994	_	_	_	_
+-940-12	BO094	940	12	o.	o	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3884.994	_	_	_	_
++940-12	BO094	940	12	o.	o	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling	End=3884.994	_	_	_	_
  941-0	BO094	941	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=3885.351	_	_	_	_
 -941-1	BO094	941	1	allroa	allroa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +941-1	BO094	941	1	allora	allora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -292,11 +354,19 @@
  990-0	BO094	990	0	lei	lei	_	_	_	_	_	linguistic	_	_	_	Begin=4319.577	_	_	_	_
  990-1	BO094	990	1	può	può	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  990-2	BO094	990	2	applicare	applicare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -6656,7 +6659,7 @@
- 991-0	BO094	991	0	not	not	_	_	_	_	_	linguistic	_	_	_	Begin=4328.212	_	_	_	_
- 991-1	BO094	991	1	end	end	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 991-2	BO094	991	2	or.	or	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=4329.819	_	_	_	_
+@@ -6652,11 +6655,11 @@
+ 990-14	BO094	990	14	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 990-15	BO094	990	15	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 990-16	BO094	990	16	connettivi	connettivi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-990-17	BO094	990	17	bureani.	bureani	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=4328.051	_	_	_	_
+-991-0	BO094	991	0	not	not	_	_	_	_	_	linguistic	_	_	_	Begin=4328.212	_	_	_	_
+-991-1	BO094	991	1	end	end	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-991-2	BO094	991	2	or.	or	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=4329.819	_	_	_	_
 -992-0	??	992	0	((domanda_incomprensibile))	((domanda_incomprensibile))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=4330.653|End=4331.637	_	_	_	_
++990-17	BO094	990	17	booleani.	booleani	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=4328.051	_	_	_	_
++991-0	BO094	991	0	not	not	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=4328.212	_	_	_	_
++991-1	BO094	991	1	end	and	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++991-2	BO094	991	2	or.	or	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling	End=4329.819	_	_	_	_
 +992-0	??	992	0	((una_studentessa_fa_una_domanda))	((una_studentessa_fa_una_domanda))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=4330.653|End=4331.637	_	_	_	_
  993-0	BO094	993	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=4335.446	_	_	_	_
  993-1	BO094	993	1	dev'	dev'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -319,6 +389,28 @@
  1018-1	BO094	1018	1	fino	fino	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1018-2	BO094	1018	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1018-3	BO094	1018	3	qui	qui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -6978,9 +6981,9 @@
+ 1041-8	BO094	1041	8	compaiono	compaiono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1041-9	BO094	1041	9	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1041-10	BO094	1041	10	connettivi	connettivi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1041-11	BO094	1041	11	not	not	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1041-12	BO094	1041	12	and	and	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1041-13	BO094	1041	13	or	or	_	_	_	_	_	linguistic	_	_	_	End=4678.557	_	_	_	_
++1041-11	BO094	1041	11	not	not	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++1041-12	BO094	1041	12	and	and	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++1041-13	BO094	1041	13	or	or	_	_	_	_	_	linguistic	_	Language=eng	_	End=4678.557	_	_	_	_
+ 1042-0	BO094	1042	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=4678.868	_	_	_	_
+ 1042-1	BO094	1042	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1042-2	BO094	1042	2	sua	sua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -7160,7 +7163,7 @@
+ 1056-21	BO094	1056	21	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1056-22	BO094	1056	22	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1056-23	BO094	1056	23	operatori	operatori	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1056-24	BO094	1056	24	end	end	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1056-24	BO094	1056	24	end	and	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
+ 1056-25	BO094	1056	25	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1056-26	BO094	1056	26	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1056-27	BO094	1056	27	va	va	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -7353,8 +7356,9 @@
  1082-1	BO094	1082	1	cinque	cinque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1082-2	BO094	1082	2	minuti	minuti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

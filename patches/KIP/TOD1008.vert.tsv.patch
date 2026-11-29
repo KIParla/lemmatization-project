@@ -9,20 +9,6 @@
  6-5	TO062	6	5	incontrato	incontrato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  6-6	TO062	6	6	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  6-7	TO062	6	7	laboratorio	laboratorio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -79,11 +79,11 @@
- 16-7	TO062	16	7	laurea,	laurea	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=53.956	_	_	_	_
- 17-0	TO062	17	0	e:	e	_	_	_	_	_	linguistic	_	_	_	Begin=54.656	0x1	_	_	_
- 17-1	TO062	17	1	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--17-2	TO062	17	2	erasmus,	erasmus	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+17-2	TO062	17	2	erasmus,	erasmus	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	_	_	_	_	_
- 17-3	TO062	17	3	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 17-4	TO062	17	4	studenti	studenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 17-5	TO062	17	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--17-6	TO062	17	6	erasmus	erasmus	_	_	_	_	_	linguistic	_	_	_	End=57.209	_	_	_	_
-+17-6	TO062	17	6	erasmus	erasmus	_	_	_	_	_	linguistic	_	Language=eng	_	End=57.209	_	_	_	_
- 18-0	TO062	18	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=57.219	_	_	_	_
- 18-1	TO062	18	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 18-2	TO062	18	2	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -495,7 +495,7 @@
  96-5	TO062	96	5	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  96-6	TO062	96	6	sento	sento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -86,33 +72,11 @@
  311-3	TO062	311	3	ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  311-4	TO062	311	4	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  311-5	TO062	311	5	un'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-@@ -1753,7 +1753,7 @@
- 353-3	TO062	353	3	po'	po'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 353-4	TO062	353	4	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 353-5	TO062	353	5	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--353-6	TO062	353	6	fi:le	file	_	_	_	_	_	linguistic	_	_	_	End=864.46	1x1	_	_	_
-+353-6	TO062	353	6	fi:le	file	_	_	_	_	_	linguistic	_	Language=eng	_	End=864.46	1x1	_	_	_
- 354-0	TO062	354	0	beh	beh	_	_	_	_	_	linguistic	_	_	_	Begin=864.486	_	_	_	_
- 354-1	TO062	354	1	dipende	dipende	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 354-2	TO062	354	2	dal	dal	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-@@ -1764,7 +1764,7 @@
- 355-1	TO062	355	1	collegamenti,	collegamenti	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=868.316	_	_	_	_
- 356-0	TO062	356	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=868.336	_	_	_	_
- 356-1	TO062	356	1	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--356-2	TO062	356	2	file	file	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+356-2	TO062	356	2	file	file	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
- 356-3	TO062	356	3	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 356-4	TO062	356	4	grossi,	grossi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
- 356-5	TO062	356	5	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2062,13 +2062,13 @@
- 416-5	TO062	416	5	nostro	nostro	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
- 416-6	TO062	416	6	tremilacentonovantacinque<	tremilacentonovantacinque	_	_	_	_	_	linguistic	_	_	_	End=1024.951	_	Fast=0-25(0)	_	_
+@@ -2064,11 +2064,11 @@
  417-0	TO062	417	0	leggiamo	leggiamo	_	_	_	_	_	linguistic	_	_	_	Begin=1025.204|End=1025.847	_	_	_	_
--418-0	TO062	418	0	<francisci>	francisci	_	_	_	_	_	linguistic	_	_	_	Begin=1026.429|End=1027.693	_	Slow=0-9(0)	_	_
--419-0	TO062	419	0	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	_	Begin=1028.4|End=1029.435	_	_	_	_
+ 418-0	TO062	418	0	<francisci>	francisci	_	_	_	_	_	linguistic	_	_	_	Begin=1026.429|End=1027.693	_	Slow=0-9(0)	_	_
+ 419-0	TO062	419	0	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	_	Begin=1028.4|End=1029.435	_	_	_	_
 -420-0	TO062	420	0	laureati	laureati	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1030.31	_	_	_	_
-+418-0	TO062	418	0	<francisci>	francisci	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=1026.429|End=1027.693	_	Slow=0-9(0)	_	_
-+419-0	TO062	419	0	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=1028.4|End=1029.435	_	_	_	_
 +420-0	TO062	420	0	laureati	laureati	_	_	_	_	_	linguistic	_	Language=lat	PauseAfter=Yes	Begin=1030.31	_	_	_	_
  420-1	TO062	420	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -420-2	TO062	420	2	poetae	poetae	_	_	_	_	_	linguistic	_	_	_	End=1032.626	_	_	_	_
@@ -185,14 +149,9 @@
  444-0	TO062	444	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1083.786	_	_	_	_
  444-1	TO062	444	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  444-2	TO062	444	2	frammenti:	frammenti	_	_	_	_	_	linguistic	_	_	_	_	8x1	_	_	_
-@@ -2191,11 +2191,11 @@
- 447-2	TO062	447	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 447-3	TO062	447	3	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 447-4	TO062	447	4	francesco?	francesco	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1093.699	_	_	_	_
--448-0	TO062	448	0	francisci	francisci	_	_	_	_	_	linguistic	_	_	_	Begin=1093.738	_	_	_	_
--448-1	TO062	448	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+448-0	TO062	448	0	francisci	francisci	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=1093.738	_	_	_	_
-+448-1	TO062	448	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
+@@ -2194,8 +2194,8 @@
+ 448-0	TO062	448	0	francisci	francisci	_	_	_	_	_	linguistic	_	_	_	Begin=1093.738	_	_	_	_
+ 448-1	TO062	448	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  448-2	TO062	448	2	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -448-3	TO062	448	3	laureati	laureati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -448-4	TO062	448	4	poetae	poetae	_	_	_	_	_	linguistic	_	_	_	End=1095.785	_	_	_	_
@@ -201,22 +160,13 @@
  449-0	TO062	449	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=1096.718	_	_	_	_
  449-1	TO062	449	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  449-2	TO062	449	2	auto::re	autore	_	_	_	_	_	linguistic	_	_	_	End=1097.955	3x2	_	_	_
-@@ -2513,7 +2513,7 @@
- 506-1	TO062	506	1	ai	ai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 506-2	TO062	506	2	sonetti	sonetti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 506-3	TO062	506	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--506-4	TO062	506	4	shakespeare,	shakespeare	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1246.989	_	_	_	_
-+506-4	TO062	506	4	shakespeare,	shakespeare	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=1246.989	_	_	_	_
- 507-0	TO062	507	0	pensate	pensate	_	_	_	_	_	linguistic	_	_	_	Begin=1247.827	_	_	_	_
- 507-1	TO062	507	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 507-2	TO062	507	2	tutta	tutta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3098,8 +3098,8 @@
  618-6	TO062	618	6	gli	gli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  618-7	TO062	618	7	americani	americani	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  618-8	TO062	618	8	chiamano	chiamano	_	_	_	_	_	linguistic	_	_	_	End=1497.013	_	_	_	_
 -619-0	TO062	619	0	retrival	retrival	_	_	_	_	_	linguistic	_	_	_	Begin=1497.221	_	_	_	_
 -619-1	TO062	619	1	practice,	practice	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1498.721	_	_	_	_
-+619-0	TO062	619	0	retrival	retrival	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=1497.221	_	_	_	_
++619-0	TO062	619	0	retrival	retrieval	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=1497.221	_	_	_	_
 +619-1	TO062	619	1	practice,	practice	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=1498.721	_	_	_	_
  620-0	TO062	620	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1498.908|End=1499.244	_	_	_	_
  621-0	TO062	621	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1499.836|End=1500.409	0x2	_	_	_
@@ -296,7 +246,7 @@
  842-7	TO062	842	7	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  842-8	TO062	842	8	intero	intero	_	_	_	_	_	linguistic	_	_	_	End=2010.67	_	_	_	_
  843-0	TO062	843	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=2010.77	_	_	_	_
-@@ -4320,16 +4320,16 @@
+@@ -4320,14 +4320,14 @@
  845-2	TO062	845	2	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  845-3	TO062	845	3	parti	parti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  845-4	TO062	845	4	de:l	del	_	_	_	_	_	linguistic	_	_	_	End=2016.353	1x1	_	_	_
@@ -311,17 +261,12 @@
 +846-3	TO062	846	3	n:atura	natura	_	_	_	_	_	linguistic	_	Language=lat	_	_	0x1	_	_	_
 +846-4	TO062	846	4	moris	moris	_	_	_	_	_	linguistic	_	Language=lat	_	End=2018.624	_	_	_	_
  847-0	TO062	847	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=2018.649	_	_	_	_
--847-1	TO062	847	1	guillaume	guillaume	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 847-1	TO062	847	1	guillaume	guillaume	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -847-2	TO062	847	2	de	de	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--847-3	TO062	847	3	saint	saint	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--847-4	TO062	847	4	thierry	thierry	_	_	_	_	_	linguistic	_	_	_	End=2019.9	_	_	_	_
-+847-1	TO062	847	1	guillaume	guillaume	_	_	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
 +847-2	TO062	847	2	de	de	_	_	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
-+847-3	TO062	847	3	saint	saint	_	_	_	_	_	linguistic	_	Language=fra	_	_	_	_	_	_
-+847-4	TO062	847	4	thierry	thierry	_	_	_	_	_	linguistic	_	Language=fra	_	End=2019.9	_	_	_	_
+ 847-3	TO062	847	3	saint	saint	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 847-4	TO062	847	4	thierry	thierry	_	_	_	_	_	linguistic	_	_	_	End=2019.9	_	_	_	_
  848-0	TO062	848	0	delle	delle	_	_	_	_	_	linguistic	_	_	_	Begin=2019.962	_	_	_	_
- 848-1	TO062	848	1	pa:rti	parti	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
- 848-2	TO062	848	2	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -5028,7 +5028,7 @@
  984-5	TO062	984	5	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  984-6	TO062	984	6	<non	non	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
@@ -351,15 +296,6 @@
  1120-0	TO062	1120	0	su	su	_	_	_	_	_	linguistic	_	_	_	Begin=2663.796	_	_	_	_
  1120-1	TO062	1120	1	cui	cui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1120-2	TO062	1120	2	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -6591,7 +6591,7 @@
- 1280-0	??	1280	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=3031.126	_	_	_	_
- 1280-1	??	1280	1	faccio	faccio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1280-2	??	1280	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--1280-3	??	1280	3	erasmus	erasmus	_	_	_	_	_	linguistic	_	_	_	End=3032.363	_	_	_	_
-+1280-3	??	1280	3	erasmus	erasmus	_	_	_	_	_	linguistic	_	Language=eng	_	End=3032.363	_	_	_	_
- 1281-0	TO062	1281	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=3032.421	_	_	_	_
- 1281-1	TO062	1281	1	ah	ah	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1281-2	TO062	1281	2	e:	e	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 @@ -7016,7 +7016,7 @@
  1348-2	TO062	1348	2	verifico.	verifico	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3235.421	_	_	_	_
  1349-0	TO062	1349	0	va	va	_	_	_	_	_	linguistic	_	_	_	Begin=3244.783	_	_	_	_
@@ -392,11 +328,20 @@
  1433-5	TO062	1433	5	allora	allora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1433-6	TO062	1433	6	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1433-7	TO062	1433	7	apposto	apposto	_	_	_	_	_	linguistic	_	_	_	End=3482.209	_	_	_	_
-+1433-7	TO062	1433	7	a	a	_	_	_	_	_	linguistic	_	_	_	End=3482.209	_	_	_	_
-+1433-8	TO062	_	0	posto	posto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1433-7	TO062	1433	7	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1433-8	TO062	1433	8	posto	posto	_	_	_	_	_	linguistic	_	_	_	End=3482.209	_	_	_	_
  1434-0	TO062	1434	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=3482.75	_	_	_	_
  1434-1	TO062	1434	1	riproduco	riproduco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1434-2	TO062	1434	2	questo	questo	_	_	_	_	_	linguistic	_	_	_	End=3484.207	_	_	_	_
+@@ -7627,7 +7628,7 @@
+ 1482-2	TO062	1482	2	pubblico	pubblico	_	_	_	_	_	linguistic	_	_	_	End=3624.937	_	_	_	_
+ 1483-0	TO062	1483	0	i	i	_	_	_	_	_	linguistic	_	_	_	Begin=3625.978	_	_	_	_
+ 1483-1	TO062	1483	1	manoscritti	manoscritti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1483-2	TO062	1483	2	destignati	destignati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1483-2	TO062	1483	2	destignati	destinati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1483-3	TO062	1483	3	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1483-4	TO062	1483	4	pubblicazione	pubblicazione	_	_	_	_	_	linguistic	_	_	_	End=3628.321	_	_	_	_
+ 1484-0	TO062	1484	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=3629.089	_	_	_	_
 @@ -7868,7 +7869,7 @@
  1533-0	TO062	1533	0	°eh°	eh	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=3782.227	_	_	_	_
  1533-1	TO062	1533	1	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -415,19 +360,15 @@
  1597-0	TO062	1597	0	nel	nel	_	_	_	_	_	linguistic	_	_	_	Begin=3940.2	_	_	_	_
  1597-1	TO062	1597	1	<cinquecento>	cinquecento	_	_	_	_	_	linguistic	_	_	_	End=3941.856	_	Slow=0-11(0)	_	_
  1598-0	TO062	1598	0	le	le	_	_	_	_	_	linguistic	_	_	_	Begin=3943.694	_	_	_	_
-@@ -9170,13 +9171,13 @@
- 1785-6	TO062	1785	6	dove	dove	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1785-7	TO062	1785	7	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+@@ -9172,11 +9173,11 @@
  1785-8	TO062	1785	8	è:	è	_	_	_	_	_	linguistic	_	_	_	End=4452.476	0x1	_	_	_
--1786-0	TO062	1786	0	francisci	francisci	_	_	_	_	_	linguistic	_	_	_	Begin=4452.883	_	_	_	_
--1786-1	TO062	1786	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1786-0	TO062	1786	0	francisci	francisci	_	_	_	_	_	linguistic	_	_	_	Begin=4452.883	_	_	_	_
+ 1786-1	TO062	1786	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1786-2	TO062	1786	2	laureati	laureati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1786-3	TO062	1786	3	poetae::	poetae	_	_	_	_	_	linguistic	_	_	_	_	5x2	_	_	_
 -1786-4	TO062	1786	4	rerum	rerum	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1786-5	TO062	1786	5	vulagarum	vulagarum	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1786-6	TO062	1786	6	fragmenta	fragmenta	_	_	_	_	_	linguistic	_	_	_	End=4456.31	_	_	_	_
-+1786-0	TO062	1786	0	francisci	francisci	_	_	_	_	_	linguistic	_	Language=lat	_	Begin=4452.883	_	_	_	_
-+1786-1	TO062	1786	1	petrarchae	petrarchae	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
 +1786-2	TO062	1786	2	laureati	laureati	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
 +1786-3	TO062	1786	3	poetae::	poetae	_	_	_	_	_	linguistic	_	Language=lat	_	_	5x2	_	_	_
 +1786-4	TO062	1786	4	rerum	rerum	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_

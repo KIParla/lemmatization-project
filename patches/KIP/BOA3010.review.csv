@@ -10,7 +10,7 @@ _,_,0-5,BO096,0,reagisce,reagisce,reagire,VERB,_,_,_,_
 _,_,0-6,BO096,0,con,con,con,ADP,_,_,_,_
 _,_,0-7,BO096,0,la,la,il,DET,_,_,_,_
 _,_,0-8,BO096,0,fiducia,fiducia,fiducia,NOUN,_,_,_,_
-_,_,0-9,BO096,0,cieca,cieca,cieca,ADJ,_,_,_,_
+_,_,0-9,BO096,0,cieca,cieca,cieco,ADJ,_,_,_,_
 _,_,0-10,BO096,0,da,da,da,ADP,_,_,_,_
 _,_,0-11,BO096,0,una,una,uno,PRON,_,_,_,_
 _,_,0-12,BO096,0,delle,delle,di+il,ADP+DET,_,_,_,_
@@ -93,8 +93,8 @@ _,_,13-5,BO096,13,po',po',poco,ADV,_,_,_,_
 _,_,13-6,BO096,13,più,più,più,ADV,_,_,_,_
 _,_,13-7,BO096,13,istruite,istruite,istruito,ADJ,_,_,_,_
 _,_,14-0,BO096,14,tipo,tipo,tipo,NOUN,_,_,_,_
-_,_,15-0,BO096,15,gei,gei,gei,NOUN,_,_,_,_
-_,_,15-1,BO096,15,chei,chei,K,PROPN,_,_,_,_
+OK,_,15-0,BO096,15,gei,gei,gei,NOUN,_,_,_,_
+OK,_,15-1,BO096,15,chei,chei,K,PROPN,_,_,_,_
 _,_,15-2,BO096,15,rowling,rowling,Rowling,PROPN,_,_,_,_
 _,_,16-0,BO095,16,mh,mh,mh,INTJ,_,_,_,_
 _,_,16-1,BO095,16,"mh,",mh,mh,INTJ,_,_,_,_
@@ -205,7 +205,7 @@ _,_,34-5a,_,_,_,da,da,ADP,_,_,_,_
 _,_,34-5b,_,_,_,l',il,DET,_,_,_,_
 _,_,34-6,BO095,34,altra,altra,altro,PRON,_,_,_,_
 _,_,35-0,BO096,35,in,in,in,ADP,_,_,_,_
-_,_,35-1,BO096,35,italia,italia,Italia,NOUN,_,_,_,_
+OK,_,35-1,BO096,35,italia,italia,Italia,PROPN,_,_,_,_
 _,_,35-2,BO096,35,sgarbi,sgarbi,Sgarbi,PROPN,_,_,_,_
 _,_,35-3,BO096,35,per,per,per,ADP,_,_,_,_
 _,_,35-4,BO096,35,carità,carità,carità,NOUN,_,_,_,_
@@ -261,7 +261,7 @@ _,_,43-1,BO096,43,vuole,vuole,volere,VERB,_,_,_,_
 _,_,43-2,BO096,43,fortuna,fortuna,fortuna,NOUN,_,_,_,_
 _,_,43-3,BO096,43,con,con,con,ADP,_,_,_,_
 _,_,44-0,BO095,44,dai,dai,dare,VERB,_,_,_,_
-_,_,44-1,BO095,44,toh,toh,toh,INTJ,_,_,_,_
+OK,_,44-1,BO095,44,toh,toh,toh,INTJ,_,_,_,_
 _,_,44-2,BO095,44,mangiatela,mangiatela,mangiare+ti+la,VERB+PRON+PRON,_,_,_,_
 _,_,44-2a,_,_,_,mangia,mangiare,VERB,_,_,_,_
 _,_,44-2b,_,_,_,te,ti,PRON,_,_,_,_
@@ -288,9 +288,9 @@ _,_,48-3,BO096,48,altro,altro,altro,PRON,_,_,_,_
 _,_,48-4,BO096,48,l',l',il,DET,_,_,_,SpaceAfter=No
 _,_,48-5,BO096,48,arroganza,arroganza,arroganza,NOUN,_,_,_,_
 _,_,48-6,BO096,48,di,di,di,ADP,_,_,_,_
-_,_,48-7,BO096,48,gei,gei,gei,NOUN,_,_,_,_
-_,_,48-8,BO096,48,chei,chei,K,PROPN,_,_,_,_
-_,_,48-9,BO096,48,rowling,rowling,Rowling,PROPN,_,_,_,_
+OK,_,48-7,BO096,48,gei,gei,gei,NOUN,_,_,_,_
+OK,_,48-8,BO096,48,chei,chei,K,PROPN,_,_,_,_
+OK,_,48-9,BO096,48,rowling,rowling,Rowling,PROPN,_,_,_,_
 _,_,48-10,BO096,48,non,non,non,ADV,_,_,_,_
 _,_,48-11,BO096,48,è,è,essere,AUX,_,_,_,_
 _,_,48-12,BO096,48,stata,stata,essere,AUX,_,_,_,_
@@ -1026,7 +1026,7 @@ _,_,158-13b,_,_,_,lo,lo,PRON,_,_,_,_
 _,_,159-0,BO095,159,monelli,monelli,monello,NOUN,_,_,_,_
 _,_,160-0,BO095,160,ottima,ottima,ottimo,ADJ,_,_,_,_
 _,_,160-1,BO095,160,idea,idea,idea,NOUN,_,_,_,_
-_,_,161-0,BO095,161,sti,sti,questi,DET,_,_,_,_
+_,_,161-0,BO095,161,sti,sti,questo,DET,_,_,_,_
 _,_,161-1,BO095,161,anelli,anelli,anello,NOUN,_,_,_,_
 _,_,161-2,BO095,161,di,di,di,ADP,_,_,_,_
 _,_,161-3,BO095,161,cipolla,cipolla,cipolla,NOUN,_,_,_,_
@@ -1119,7 +1119,7 @@ _,_,171-10,BO096,171,non,non,non,ADV,_,_,_,_
 _,_,171-11,BO096,171,c',c',ci,PRON,_,_,_,SpaceAfter=No
 _,_,171-12,BO096,171,è,è,essere,VERB,_,_,_,_
 _,_,172-0,BO096,172,manco,manco,manco,ADV,_,_,_,_
-_,_,172-1,BO096,172,morta,morta,morte,ADJ,_,_,_,_
+_,_,172-1,BO096,172,morta,morta,morto,ADJ,_,_,_,_
 _,_,173-0,BO096,173,e,e,e,CCONJ,_,_,_,_
 _,_,173-1,BO096,173,poi,poi,poi,ADV,_,_,_,_
 _,_,173-2,BO096,173,magari,magari,magari,ADV,_,_,_,_
@@ -1289,7 +1289,7 @@ _,_,211-1,BO096,211,per,per,per,ADP,_,_,_,_
 _,_,211-2,BO096,211,la,la,il,DET,_,_,_,_
 _,_,211-3,BO096,211,maggior,maggior,maggiore,ADJ,_,_,_,_
 _,_,211-4,BO096,211,parte,parte,parte,NOUN,_,_,_,_
-_,_,211-5,BO096,211,ragazzini,ragazzini,ragazzo,NOUN,_,_,_,_
+_,_,211-5,BO096,211,ragazzini,ragazzini,ragazzino,NOUN,_,_,_,_
 _,_,211-6,BO096,211,che,che,che,PRON,_,_,_,_
 _,_,211-7,BO096,211,si,si,si,PRON,_,_,_,_
 _,_,211-8,BO096,211,sono,sono,essere,AUX,_,_,_,_
@@ -1370,7 +1370,7 @@ _,_,225-4,BO096,225,un,un,uno,DET,_,_,_,_
 _,_,225-5,BO096,225,(.),(.),PAUSE,NVB,_,_,_,_
 _,_,225-6,BO096,225,drama,drama,drama,NOUN,_,_,_,_
 _,_,225-7,BO096,225,di,di,di,ADP,_,_,_,_
-_,_,225-8,BO096,225,ragazzini,ragazzini,ragazzo,NOUN,_,_,_,_
+_,_,225-8,BO096,225,ragazzini,ragazzini,ragazzino,NOUN,_,_,_,_
 _,_,225-9,BO096,225,che,che,che,PRON,_,_,_,_
 _,_,225-10,BO096,225,devono,devono,dovere,AUX,_,_,_,_
 _,_,225-11,BO096,225,aver,aver,avere,VERB,_,_,_,_
@@ -1454,7 +1454,7 @@ _,_,235-15,BO096,235,mia,mia,mio,ADJ,_,_,_,_
 _,_,235-16,BO096,235,vita,vita,vita,NOUN,_,_,_,_
 _,_,236-0,BO095,236,che,che,che,DET,_,_,_,_
 _,_,236-1,BO095,236,cosa,cosa,cosa,NOUN,_,_,_,_
-_,_,236-2,BO095,236,carina,carina,cara,ADJ,_,_,_,_
+_,_,236-2,BO095,236,carina,carina,carino,ADJ,_,_,_,_
 _,_,237-0,BO096,237,ed,ed,e,CCONJ,_,_,_,_
 _,_,237-1,BO096,237,è::,è,essere,AUX,_,_,_,_
 _,_,237-2,BO096,237,il,il,il,DET,_,_,_,_
@@ -1562,7 +1562,7 @@ _,_,252-3,BO095,252,po',po',poco,ADV,_,_,_,_
 _,_,252-4,BO095,252,esagerando,esagerando,esagerare,VERB,_,_,_,_
 _,_,253-0,BO095,253,e~,e~,essere,VERB,_,_,_,_
 _,_,253-1,BO095,253,era,era,essere,AUX,_,_,_,_
-_,_,253-2,BO095,253,carina,carina,cara,ADJ,_,_,_,_
+_,_,253-2,BO095,253,carina,carina,carino,ADJ,_,_,_,_
 _,_,253-3,BO095,253,questa,questa,questo,DET,_,_,_,_
 _,_,253-4,BO095,253,cosa,cosa,cosa,NOUN,_,_,_,_
 _,_,254-0,BO096,254,no,no,no,ADV,_,_,_,_
@@ -1572,7 +1572,7 @@ _,_,254-3,BO096,254,questi,questi,questo,DET,_,_,_,_
 _,_,254-4,BO096,254,due,due,due,NUM,_,_,_,_
 _,_,254-5,BO096,254,xxx,xxx,x,X,_,_,_,_
 _,_,255-0,BO095,255,due,due,due,NUM,_,_,_,_
-_,_,255-1,BO095,255,patatine?,patatine,patata,NOUN,_,_,_,_
+_,_,255-1,BO095,255,patatine?,patatine,patatina,NOUN,_,_,_,_
 _,_,256-0,BO095,256,°io,io,io,PRON,_,_,_,_
 _,_,256-1,BO095,256,non,non,non,ADV,_,_,_,_
 _,_,256-2,BO095,256,ce,ce,ci,PRON,_,_,_,_
@@ -1688,7 +1688,7 @@ _,_,277-0,BO096,277,cioè:::,cioè,cioè,CCONJ,_,_,_,_
 _,_,278-0,BO096,278,che,che,che,PRON,_,_,_,_
 _,_,278-1,BO096,278,è::,è,essere,AUX,_,_,_,_
 _,_,278-2,BO096,278,la,la,il,DET,_,_,_,_
-_,_,278-3,BO096,278,[tizia],tizia,tizia,NOUN,_,_,_,_
+_,_,278-3,BO096,278,[tizia],tizia,tizio,NOUN,_,_,_,_
 _,_,279-0,BO095,279,[ah,ah,ah,INTJ,_,_,_,_
 _,_,279-1,BO095,279,sì],sì,sì,ADV,_,_,_,_
 _,_,279-2,BO095,279,sì,sì,sì,ADV,_,_,_,_
@@ -1702,7 +1702,7 @@ _,_,279-9,BO095,279,scordo,scordo,scordare,VERB,_,_,_,_
 _,_,279-10,BO095,279,sempre,sempre,sempre,ADV,_,_,_,_
 _,_,280-0,BO096,280,[xxxx],xxxx,x,X,_,_,_,_
 _,_,281-0,BO096,281,e::h,eh,eh,INTJ,_,_,_,_
-_,_,282-0,BO095,282,veronica,veronica,Veronica,PROPN,_,_,_,_
+OK,_,282-0,BO095,282,veronica,veronica,Veronica,PROPN,_,_,_,_
 _,_,283-0,BO096,283,sì,sì,sì,ADV,_,_,_,_
 _,_,284-0,BO096,284,è,è,essere,AUX,_,_,_,_
 _,_,284-1,BO096,284,diventata,diventata,diventare,VERB,_,_,_,_
@@ -1813,7 +1813,7 @@ _,_,297-23,BO096,297,sono,sono,essere,AUX,_,_,_,_
 _,_,298-0,BO096,298,un,un,uno,DET,_,_,_,_
 _,_,298-1,BO096,298,po',po',poco,ADV,_,_,_,_
 _,_,298-2,BO096,298,una,una,uno,DET,_,_,_,_
-_,_,298-3,BO096,298,ragazza,ragazza,ragazzo,NOUN,_,_,_,_
+_,_,298-3,BO096,298,ragazza,ragazza,ragazza,NOUN,_,_,_,_
 _,_,298-4,BO096,298,noiosa,noiosa,noioso,ADJ,_,_,_,_
 _,_,298-5,BO096,298,una,una,uno,DET,_,_,_,_
 _,_,298-6,BO096,298,cosa,cosa,cosa,NOUN,_,_,_,_
@@ -1900,7 +1900,7 @@ _,_,310-8,BO096,310,quindi,quindi,quindi,ADV,_,_,_,_
 _,_,310-9,BO096,310,niente,niente,niente,PRON,_,_,_,_
 _,_,311-0,BO095,311,chi,chi,chi,PRON,_,_,_,_
 _,_,311-1,BO095,311,è,è,essere,AUX,_,_,_,_
-_,_,311-2,BO095,311,carl?,carl,Carl,PROPN,_,_,_,_
+OK,_,311-2,BO095,311,carl?,carl,Carl,PROPN,_,_,_,_
 _,_,312-0,BO096,312,carl,carl,Carl,PROPN,_,_,_,_
 _,_,312-1,BO096,312,è,è,essere,AUX,_,_,_,_
 _,_,312-2,BO096,312,il,il,il,DET,_,_,_,_
@@ -2210,7 +2210,7 @@ _,_,352-0,BO096,352,veronica,veronica,Veronica,PROPN,_,_,_,_
 _,_,352-1,BO096,352,ha,ha,avere,AUX,_,_,_,_
 _,_,352-2,BO096,352,adottato,adottato,adottare,VERB,_,_,_,_
 _,_,352-3,BO096,352,xxx,xxx,x,X,_,_,_,_
-_,_,353-0,BO096,353,svetlana,svetlana,Svetlana,PROPN,_,_,_,_
+OK,_,353-0,BO096,353,svetlana,svetlana,Svetlana,PROPN,_,_,_,_
 _,_,353-1,BO096,353,ha,ha,avere,AUX,_,_,_,_
 _,_,353-2,BO096,353,adottato,adottato,adottare,VERB,_,_,_,_
 _,_,353-3,BO096,353,le,le,il,DET,_,_,_,_
@@ -2279,7 +2279,7 @@ _,_,363-0,BO096,363,più,più,più,ADV,_,_,_,_
 _,_,363-1,BO096,363,o,o,o,CCONJ,_,_,_,_
 _,_,363-2,BO096,363,meno,meno,meno,ADV,_,_,_,_
 _,_,364-0,BO096,364,e::,e,e,CCONJ,_,_,_,_
-_,_,364-1,BO096,364,veronica,veronica,veronico,ADJ,_,_,_,_
+_,_,364-1,BO096,364,veronica,veronica,Veronica,PROPN,_,_,_,_
 _,_,364-2,BO096,364,tipo,tipo,tipo,NOUN,_,_,_,_
 _,_,364-3,BO096,364,è,è,essere,AUX,_,_,_,_
 _,_,364-4,BO096,364,preoccupata,preoccupata,preoccupare,VERB,_,_,_,_
@@ -2340,7 +2340,7 @@ _,_,375-0,BO096,375,eh,eh,eh,INTJ,_,_,_,_
 _,_,375-1,BO096,375,cioè,cioè,cioè,CCONJ,_,_,_,_
 _,_,375-2,BO096,375,gli,gli,il,DET,_,_,_,_
 _,_,375-3,BO096,375,danno,danno,danno,NOUN,_,_,_,_
-_,_,375-4,BO096,375,"amore,",amore,amore,ADJ,_,_,_,_
+_,_,375-4,BO096,375,"amore,",amore,amore,NOUN,_,_,_,_
 _,_,375-5,BO096,375,li,li,li,PRON,_,_,_,_
 _,_,375-6,BO096,375,coccolano,coccolano,coccolare,VERB,_,_,_,_
 _,_,375-7,BO096,375,eccetera,eccetera,eccetera,ADV,_,_,_,_
@@ -2395,7 +2395,7 @@ _,_,381-21,BO096,381,a,a,a,ADP,_,_,_,_
 _,_,381-22,BO096,381,combattere,combattere,combattere,VERB,_,_,_,_
 _,_,382-0,BO096,382,e,e,e,CCONJ,_,_,_,_
 _,_,382-1,BO096,382,veronica,veronica,Veronica,PROPN,_,_,_,_
-_,_,382-2,BO096,382,fa,fa,fare,ADV,_,_,_,_
+_,_,382-2,BO096,382,fa,fa,fare,VERB,_,_,_,_
 _,_,382-3,BO096,382,chi,chi,chi,PRON,_,_,_,_
 _,_,382-4,BO096,382,sono,sono,essere,AUX,_,_,_,_
 _,_,382-5,BO096,382,quelli?,quelli,quello,PRON,_,_,_,_
@@ -2498,7 +2498,7 @@ _,_,397-10,BO096,397,da,da,da,ADP,_,_,_,_
 _,_,397-11,BO096,397,fare,fare,fare,VERB,_,_,_,_
 _,_,397-12,BO096,397,schifo,schifo,schifo,NOUN,_,_,_,_
 _,_,397-13,BO096,397,però,però,però,ADV,_,_,_,_
-_,_,397-14,BO096,397,sono,sono,essere,CCONJ,_,_,_,_
+_,_,397-14,BO096,397,sono,sono,essere,AUX,_,_,_,_
 _,_,397-15,BO096,397,anche,anche,anche,ADV,_,_,_,_
 _,_,397-16,BO096,397,gentili,gentili,gentile,ADJ,_,_,_,_
 _,_,397-17,BO096,397,io,io,io,PRON,_,_,_,_
@@ -2587,7 +2587,7 @@ _,_,413-9,BO096,413,fiona,fiona,Fiona,PROPN,_,_,_,_
 _,_,413-10,BO096,413,e::h,eh,eh,INTJ,_,_,_,_
 _,_,414-0,BO096,414,cioè,cioè,cioè,CCONJ,_,_,_,_
 _,_,414-1,BO096,414,ha,ha,avere,AUX,_,_,_,_
-_,_,414-2,BO096,414,sniffato,sniffato,sniffare,VERB,_,_,_,_
+OK,_,414-2,BO096,414,sniffato,sniffato,sniffare,VERB,_,_,_,_
 _,_,414-3,BO096,414,per,per,per,ADP,_,_,_,_
 _,_,414-4,BO096,414,sbaglio,sbaglio,sbaglio,NOUN,_,_,_,_
 _,_,414-5,BO096,414,la,la,il,DET,_,_,_,_
@@ -2606,7 +2606,7 @@ _,_,415-10,BO096,415,non,non,non,ADV,_,_,_,_
 _,_,415-11,BO096,415,lo,lo,lo,PRON,_,_,_,_
 _,_,415-12,BO096,415,so,so,sapere,VERB,_,_,_,_
 _,_,415-13,BO096,415,aveva,aveva,avere,VERB,_,_,_,_
-_,_,415-14,BO096,415,amici,amici,amici,NOUN,_,_,_,_
+_,_,415-14,BO096,415,amici,amici,amico,NOUN,_,_,_,_
 _,_,415-15,BO096,415,lì,lì,lì,ADV,_,_,_,_
 _,_,416-0,BO096,416,però,però,però,ADV,_,_,_,_
 _,_,416-1,BO096,416,non,non,non,ADV,_,_,_,_
@@ -2936,7 +2936,7 @@ _,_,470-2,BO095,470,me,me,me,PRON,_,_,_,_
 _,_,470-3,BO095,470,cameriere,cameriere,cameriere,VERB,_,_,_,_
 _,_,471-0,BO096,471,chiediamo,chiediamo,chiedere,VERB,_,_,_,_
 _,_,471-1,BO096,471,il,il,il,DET,_,_,_,_
-_,_,471-2,BO096,471,menu?,menu,menù,NOUN,_,_,_,_
+_,_,471-2,BO096,471,menu?,menu,menu,NOUN,_,_,_,_
 _,_,472-0,BO096,472,che,che,che,SCONJ,_,_,_,_
 _,_,472-1,BO096,472,io,io,io,PRON,_,_,_,_
 _,_,472-2,BO096,472,voglio,voglio,volere,AUX,_,_,_,_
@@ -2974,7 +2974,7 @@ _,_,478-0,BO096,478,cioè,cioè,cioè,CCONJ,_,_,_,_
 _,_,478-1,BO096,478,ma,ma,ma,CCONJ,_,_,_,_
 _,_,478-2,BO096,478,proprio,proprio,proprio,ADV,_,_,_,_
 _,_,478-3,BO096,478,sembra,sembra,sembrare,VERB,_,_,_,_
-_,_,478-4,BO096,478,fatta,fatta,fare,AUX,_,_,_,_
+_,_,478-4,BO096,478,fatta,fatta,fare,VERB,_,_,_,_
 _,_,478-5,BO096,478,così,così,così,ADV,_,_,_,_
 _,_,478-6,BO096,478,puntata,puntata,puntata,NOUN,_,_,_,_
 _,_,478-7,BO096,478,per,per,per,ADP,_,_,_,_
@@ -3021,7 +3021,7 @@ _,_,482-9,BO096,482,se,se,se,SCONJ,_,_,_,_
 _,_,483-0,BO096,483,c',c',ci,PRON,_,_,_,SpaceAfter=No
 _,_,483-1,BO096,483,è,è,essere,VERB,_,_,_,_
 _,_,483-2,BO096,483,una,una,uno,DET,_,_,_,_
-_,_,483-3,BO096,483,tizia,tizia,tizia,NOUN,_,_,_,_
+_,_,483-3,BO096,483,tizia,tizia,tizio,NOUN,_,_,_,_
 _,_,483-4,BO096,483,nuova,nuova,nuovo,ADJ,_,_,_,_
 _,_,483-5,BO096,483,praticamente,praticamente,praticamente,ADV,_,_,_,_
 _,_,484-0,BO096,484,che,che,che,PRON,_,_,_,_
@@ -3053,14 +3053,14 @@ _,_,487-0,BO096,487,e,e,e,CCONJ,_,_,_,_
 _,_,487-1,BO096,487,c',c',ci,PRON,_,_,_,SpaceAfter=No
 _,_,487-2,BO096,487,è,è,essere,VERB,_,_,_,_
 _,_,487-3,BO096,487,una,una,uno,DET,_,_,_,_
-_,_,487-4,BO096,487,tizia,tizia,tizia,NOUN,_,_,_,_
+_,_,487-4,BO096,487,tizia,tizia,tizio,NOUN,_,_,_,_
 _,_,487-5,BO096,487,lesbo,lesbo,lesbo,ADJ,_,_,_,_
 _,_,487-6,BO096,487,(.),(.),PAUSE,NVB,_,_,_,_
 _,_,487-7,BO096,487,lì,lì,lì,ADV,_,_,_,_
 _,_,488-0,BO096,488,che,che,che,PRON,_,_,_,_
 _,_,488-1,BO096,488,però,però,però,ADV,_,_,_,_
 _,_,488-2,BO096,488,è,è,essere,AUX,_,_,_,_
-_,_,488-3,BO096,488,fidanzata,fidanzata,fidanzato,NOUN,_,_,_,_
+_,_,488-3,BO096,488,fidanzata,fidanzata,fidanzata,NOUN,_,_,_,_
 _,_,488-4,BO096,488,con,con,con,ADP,_,_,_,_
 _,_,488-5,BO096,488,una,una,uno,DET,_,_,_,_
 _,_,488-6,BO096,488,stronzissima,stronzissima,stronzo,ADJ,_,_,_,_
@@ -3069,7 +3069,7 @@ _,_,489-1,BO096,489,dice,dice,dire,VERB,_,_,_,_
 _,_,489-2,BO096,489,eh,eh,eh,INTJ,_,_,_,_
 _,_,489-3,BO096,489,sì,sì,sì,ADV,_,_,_,_
 _,_,489-4,BO096,489,le,le,il,DET,_,_,_,_
-_,_,489-5,BO096,489,stronze,stronze,stronza,NOUN,_,_,_,_
+_,_,489-5,BO096,489,stronze,stronze,stronzo,NOUN,_,_,_,_
 _,_,489-6,BO096,489,sono,sono,essere,AUX,_,_,_,_
 _,_,489-7,BO096,489,il,il,il,DET,_,_,_,_
 _,_,489-8,BO096,489,mio,mio,mio,ADJ,_,_,_,_
@@ -3210,7 +3210,7 @@ _,_,507-1,BO096,507,era,era,essere,AUX,_,_,_,_
 _,_,507-2,BO096,507,effettivamente,effettivamente,effettivamente,ADV,_,_,_,_
 _,_,507-3,BO096,507,un,un,uno,DET,_,_,_,_
 _,_,507-4,BO096,507,fidanzato,fidanzato,fidanzato,NOUN,_,_,_,_
-_,_,507-5,BO096,507,carino,carino,caro,ADJ,_,_,_,_
+_,_,507-5,BO096,507,carino,carino,carino,ADJ,_,_,_,_
 _,_,507-6,BO096,507,per,per,per,ADP,_,_,_,_
 _,_,507-7,BO096,507,heidi,heidi,Heidi,PROPN,_,_,_,_
 _,_,508-0,BO095,508,davvero?,davvero,davvero,ADV,_,_,_,_
@@ -3265,7 +3265,7 @@ _,_,519-4,BO096,519,conosciuti,conosciuti,conoscere,VERB,_,_,_,_
 _,_,520-0,BO096,520,e::hm,ehm,ehm,INTJ,_,_,_,_
 _,_,521-0,BO096,521,insomma,insomma,insomma,ADV,_,_,_,_
 _,_,521-1,BO096,521,essendo,essendo,essere,AUX,_,_,_,_
-_,_,521-2,BO096,521,isolati,isolati,isolare,ADJ,_,_,_,_
+_,_,521-2,BO096,521,isolati,isolati,isolato,ADJ,_,_,_,_
 _,_,521-3,BO096,521,hanno,hanno,avere,AUX,_,_,_,_
 _,_,521-4,BO096,521,fatto,fatto,fare,VERB,_,_,_,_
 _,_,521-5,BO096,521,un,un,uno,DET,_,_,_,_
@@ -3280,17 +3280,17 @@ _,_,522-3,BO096,522,li,li,li,PRON,_,_,_,_
 _,_,522-4,BO096,522,vede,vede,vedere,VERB,_,_,_,_
 _,_,522-5,BO096,522,e,e,e,CCONJ,_,_,_,_
 _,_,522-6,BO096,522,fa,fa,fare,VERB,_,_,_,_
-_,_,523-0,BO096,523,you',you',you,PRON,_,_,_,SpaceAfter=No
-_,_,523-1,BO096,523,re,re,are,VERB,_,_,_,_
-_,_,523-2,BO096,523,both,both,both,DET,_,_,_,_
-_,_,523-3,BO096,523,smart,smart,smart,ADJ,_,_,_,_
+OK,_,523-0,BO096,523,you',you',you,PRON,_,Language=eng,_,SpaceAfter=No
+WARN,forma non derivabile dallo span — verifica manuale,523-1,BO096,523,re,'re,be,AUX,_,Language=eng,_,_
+OK,_,523-2,BO096,523,both,both,both,DET,_,Language=eng,_,_
+OK,_,523-3,BO096,523,smart,smart,smart,ADJ,_,Language=eng,_,_
 _,_,523-4,BO096,523,cioè,cioè,cioè,CCONJ,_,_,_,_
-_,_,523-5,BO096,523,you',you',you,PRON,_,_,_,SpaceAfter=No
-_,_,523-6,BO096,523,re,re,are,VERB,_,_,_,_
-_,_,523-7,BO096,523,both,both,both,DET,_,_,_,_
-_,_,523-8,BO096,523,smart,smart,smart,ADJ,_,_,_,_
-_,_,523-9,BO096,523,and,and,and,CCONJ,_,_,_,_
-_,_,523-10,BO096,523,funny?,funny,funny,ADJ,_,_,_,_
+OK,_,523-5,BO096,523,you',you',you,PRON,_,Language=eng,_,SpaceAfter=No
+WARN,forma non derivabile dallo span — verifica manuale,523-6,BO096,523,re,'re,be,AUX,_,Language=eng,_,_
+OK,_,523-7,BO096,523,both,both,both,DET,_,Language=eng,_,_
+OK,_,523-8,BO096,523,smart,smart,smart,ADJ,_,Language=eng,_,_
+OK,_,523-9,BO096,523,and,and,and,CCONJ,_,Language=eng,_,_
+OK,_,523-10,BO096,523,funny?,funny,funny,ADJ,_,Language=eng,_,_
 _,_,524-0,BO096,524,però,però,però,ADV,_,_,_,_
 _,_,524-1,BO096,524,in,in,in,ADP,_,_,_,_
 _,_,524-2,BO096,524,questa,questa,questo,DET,_,_,_,_
@@ -3304,7 +3304,7 @@ _,_,525-1,BO096,525,tipo,tipo,tipo,NOUN,_,_,_,_
 _,_,525-2,BO096,525,lei,lei,lei,PRON,_,_,_,_
 _,_,525-3,BO096,525,lo,lo,lo,PRON,_,_,_,_
 _,_,525-4,BO096,525,salutava,salutava,salutare,VERB,_,_,_,_
-_,_,525-5,BO096,525,tutta,tutta,tutta,DET,_,_,_,_
+_,_,525-5,BO096,525,tutta,tutta,tutto,DET,_,_,_,_
 _,_,525-6,BO096,525,xxx,xxx,x,X,_,_,_,_
 _,_,526-0,BO096,526,e,e,e,CCONJ,_,_,_,_
 _,_,526-1,BO096,526,xxx,xxx,x,X,_,_,_,_
@@ -3342,7 +3342,7 @@ _,_,530-3,BO096,530,è,è,essere,AUX,_,_,_,_
 _,_,530-4,BO096,530,arrivato,arrivato,arrivare,VERB,_,_,_,_
 _,_,531-0,BO096,531,e:h,eh,eh,INTJ,_,_,_,_
 OK,_,531-1,BO096,531,what,what,what,DET,_,Language=eng,_,SpaceAfter=No
-OK,_,531-2,BO096,531,'s,'s,is,VERB,_,Language=eng,_,_
+OK,_,531-2,BO096,531,'s,'s,be,VERB,_,Language=eng,_,_
 OK,_,531-3,BO096,531,up,up,up,ADV,_,Language=eng,_,_
 OK,_,531-4,BO096,531,babe?,babe,babe,NOUN,_,Language=eng,_,_
 _,_,532-0,BO096,532,eh,eh,eh,INTJ,_,_,_,_
@@ -3368,7 +3368,7 @@ _,_,536-0,BO096,536,soprattutto,soprattutto,soprattutto,ADV,_,_,_,_
 _,_,536-1,BO096,536,per,per,per,ADP,_,_,_,_
 _,_,536-2,BO096,536,come,come,come,SCONJ,_,_,_,_
 _,_,536-3,BO096,536,è,è,essere,AUX,_,_,_,_
-_,_,536-4,BO096,536,successo,successo,successo,VERB,_,_,_,_
+_,_,536-4,BO096,536,successo,successo,succedere,VERB,_,_,_,_
 _,_,537-0,BO096,537,stava,stava,stare,VERB,_,_,_,_
 _,_,537-1,BO096,537,bene,bene,bene,ADV,_,_,_,_
 _,_,537-2,BO096,537,con,con,con,ADP,_,_,_,_
@@ -3394,7 +3394,7 @@ _,_,543-1,BO095,543,il,il,il,DET,_,_,_,_
 _,_,543-2,BO095,543,menu,menu,menu,NOUN,_,_,_,_
 _,_,543-3,BO095,543,per,per,per,ADP,_,_,_,_
 _,_,543-4,BO095,543,i,i,il,DET,_,_,_,_
-_,_,543-5,BO095,543,dolci,dolci,dolci,NOUN,_,_,_,_
+_,_,543-5,BO095,543,dolci,dolci,dolce,NOUN,_,_,_,_
 _,_,543-6,BO095,543,per,per,per,ADP,_,_,_,_
 _,_,543-7,BO095,543,favore?,favore,favore,NOUN,_,_,_,_
 _,_,544-0,BO096,544,ti,ti,ti,PRON,_,_,_,_
@@ -3612,7 +3612,7 @@ _,_,569-13,BO096,569,media,media,media,NOUN,_,_,_,_
 _,_,570-0,BO096,570,e::,e,e,CCONJ,_,_,_,_
 _,_,570-1,BO096,570,dicono,dicono,dire,VERB,_,_,_,_
 _,_,570-2,BO096,570,i,i,il,DET,_,_,_,_
-_,_,570-3,BO096,570,ragazzini,ragazzini,ragazzo,NOUN,_,_,_,_
+_,_,570-3,BO096,570,ragazzini,ragazzini,ragazzino,NOUN,_,_,_,_
 _,_,570-4,BO096,570,sono,sono,essere,AUX,_,_,_,_
 _,_,570-5,BO096,570,parecchio,parecchio,parecchio,ADJ,_,_,_,_
 _,_,570-6,BO096,570,a,a,a,ADP,_,_,_,_
@@ -3629,7 +3629,7 @@ _,_,571-8,BO096,571,se,se,se,SCONJ,_,_,_,_
 _,_,571-9,BO096,571,sei~,sei~,essere,VERB,_,_,_,_
 _,_,571-10,BO096,571,se,se,se,SCONJ,_,_,_,_
 _,_,571-11,BO096,571,sei,sei,essere,AUX,_,_,_,_
-_,_,571-12,BO096,571,affetto,affetto,affigente,VERB,_,_,_,_
+_,_,571-12,BO096,571,affetto,affetto,affetto,ADJ,_,_,_,_
 _,_,571-13,BO096,571,da,da,da,ADP,_,_,_,_
 _,_,571-14,BO096,571,questa,questa,questo,DET,_,_,_,_
 _,_,571-15,BO096,571,malattia,malattia,malattia,NOUN,_,_,_,_
@@ -3643,7 +3643,7 @@ _,_,572-4,BO096,572,fare,fare,fare,VERB,_,_,_,_
 _,_,572-5,BO096,572,ai,ai,a+il,ADP+DET,_,_,_,_
 _,_,572-5a,_,_,_,a,a,ADP,_,_,_,_
 _,_,572-5b,_,_,_,i,il,DET,_,_,_,_
-_,_,572-6,BO096,572,"ragazzini,",ragazzini,ragazzo,NOUN,_,_,_,_
+_,_,572-6,BO096,572,"ragazzini,",ragazzini,ragazzino,NOUN,_,_,_,_
 _,_,572-7,BO096,572,(.),(.),PAUSE,NVB,_,_,_,_
 _,_,572-8,BO096,572,in,in,in,ADP,_,_,_,_
 _,_,572-9,BO096,572,scuola,scuola,scuola,NOUN,_,_,_,_
@@ -3665,7 +3665,7 @@ _,_,574-10,BO096,574,"nuda,",nuda,nudo,ADJ,_,_,_,_
 _,_,575-0,BO096,575,e::,e,e,CCONJ,_,_,_,_
 _,_,576-0,BO096,576,e,e,e,CCONJ,_,_,_,_
 _,_,576-1,BO096,576,i,i,il,DET,_,_,_,_
-_,_,576-2,BO096,576,ragazzini,ragazzini,ragazzo,NOUN,_,_,_,_
+_,_,576-2,BO096,576,ragazzini,ragazzini,ragazzino,NOUN,_,_,_,_
 _,_,576-3,BO096,576,dovevano,dovevano,dovere,AUX,_,_,_,_
 _,_,576-4,BO096,576,notare,notare,notare,VERB,_,_,_,_
 _,_,576-5,BO096,576,un,un,uno,DET,_,_,_,_
@@ -3731,7 +3731,7 @@ _,_,586-11,BO096,586,i,i,il,DET,_,_,_,_
 _,_,586-12,BO096,586,peli,peli,pelo,NOUN,_,_,_,_
 _,_,586-13,BO096,586,lì::?,lì,lì,ADV,_,_,_,_
 _,_,587-0,BO096,587,che,che,che,SCONJ,_,_,_,_
-_,_,587-1,BO096,587,cos',cos',cos',PRON,_,_,_,SpaceAfter=No
+_,_,587-1,BO096,587,cos',cos',cosa,PRON,_,_,_,SpaceAfter=No
 _,_,587-2,BO096,587,è,è,essere,AUX,_,_,_,_
 _,_,587-3,BO096,587,quel,quel,quello,DET,_,_,_,_
 _,_,587-4,BO096,587,cespuglio::?,cespuglio,cespuglio,NOUN,_,_,_,_
@@ -3783,7 +3783,7 @@ _,_,593-2,BO096,593,le,le,il,DET,_,_,_,_
 _,_,593-3,BO096,593,persone,persone,persona,NOUN,_,_,_,_
 _,_,593-4,BO096,593,e,e,e,CCONJ,_,_,_,_
 _,_,593-5,BO096,593,le,le,le,PRON,_,_,_,_
-_,_,593-6,BO096,593,fa,fa,fare,AUX,_,_,_,_
+_,_,593-6,BO096,593,fa,fa,fare,VERB,_,_,_,_
 _,_,593-7,BO096,593,diventare,diventare,diventare,VERB,_,_,_,_
 _,_,593-8,BO096,593,sex,sex,sex,NOUN,_,_,_,_
 _,_,593-9,BO096,593,addicts,addicts,addicts,NOUN,_,_,_,_
@@ -3803,7 +3803,7 @@ _,_,594-6,BO096,594,con,con,con,ADP,_,_,_,_
 _,_,594-7,BO096,594,l',l',il,DET,_,_,_,SpaceAfter=No
 _,_,594-8,BO096,594,esercito,esercito,esercito,NOUN,_,_,_,_
 _,_,594-9,BO096,594,per,per,per,ADP,_,_,_,_
-_,_,594-10,BO096,594,sconfiggere,sconfiggere,sconfiggere,VERB,_,_,_,_
+OK,_,594-10,BO096,594,sconfiggere,sconfiggere,sconfiggere,VERB,_,_,_,_
 _,_,594-11,BO096,594,questo,questo,questo,DET,_,_,_,_
 _,_,594-12,BO096,594,alieno,alieno,alieno,NOUN,_,_,_,_
 _,_,595-0,BO096,595,e,e,e,CCONJ,_,_,_,_
@@ -3897,7 +3897,7 @@ _,_,601-13,BO096,601,uccidere,uccidere,uccidere,VERB,_,_,_,_
 _,_,601-14,BO096,601,dai,dai,da+il,ADP+DET,_,_,_,_
 _,_,601-14a,_,_,_,da,da,ADP,_,_,_,_
 _,_,601-14b,_,_,_,i,il,DET,_,_,_,_
-_,_,601-15,BO096,601,ragazzini,ragazzini,ragazzo,NOUN,_,_,_,_
+_,_,601-15,BO096,601,ragazzini,ragazzini,ragazzino,NOUN,_,_,_,_
 _,_,602-0,BO095,602,x,x,x,X,_,_,_,_
 _,_,602-1,BO095,602,xx,xx,x,X,_,_,_,_
 _,_,603-0,BO095,603,che,che,che,DET,_,_,_,_
@@ -3924,7 +3924,7 @@ _,_,606-16,BO096,606,gli,gli,il,DET,_,_,_,_
 _,_,606-17,BO096,606,altri,altri,altro,PRON,_,_,_,_
 _,_,606-18,BO096,606,e,e,e,CCONJ,_,_,_,_
 _,_,606-19,BO096,606,i,i,il,DET,_,_,_,_
-_,_,606-20,BO096,606,ragazzini,ragazzini,ragazzo,NOUN,_,_,_,_
+_,_,606-20,BO096,606,ragazzini,ragazzini,ragazzino,NOUN,_,_,_,_
 _,_,606-21,BO096,606,fermatelo,fermatelo,fermare+lo,VERB+PRON,_,_,_,_
 _,_,606-21a,_,_,_,fermate,fermare,VERB,_,_,_,_
 _,_,606-21b,_,_,_,lo,lo,PRON,_,_,_,_
@@ -4042,8 +4042,8 @@ _,_,622-3,BO096,622,in,in,in,ADP,_,_,_,_
 _,_,622-4,BO096,622,questi,questi,questo,DET,_,_,_,_
 _,_,622-5,BO096,622,"ca::si,",casi,caso,NOUN,_,_,_,_
 _,_,623-0,BO096,623,non,non,non,ADV,_,_,_,_
-_,_,623-1,BO096,623,fatevi,fatevi,fare+vi,AUX+PRON,_,_,_,_
-_,_,623-1a,_,_,_,fate,fare,AUX,_,_,_,_
+_,_,623-1,BO096,623,fatevi,fatevi,fare+vi,VERB+PRON,_,_,_,_
+_,_,623-1a,_,_,_,fate,fare,VERB,_,_,_,_
 _,_,623-1b,_,_,_,vi,vi,PRON,_,_,_,_
 _,_,623-2,BO096,623,vedere,vedere,vedere,VERB,_,_,_,_
 _,_,623-3,BO096,623,eccetera,eccetera,eccetera,ADV,_,_,_,_
@@ -4104,7 +4104,7 @@ _,_,632-2,BO096,632,solo,solo,solo,ADV,_,_,_,_
 _,_,632-3,BO096,632,[che,che,che,SCONJ,_,_,_,_
 _,_,632-4,BO096,632,è,è,essere,AUX,_,_,_,_
 _,_,632-5,BO096,632,un,un,uno,DET,_,_,_,_
-_,_,632-6,BO096,632,bambino],bambino,bambino,NOUN,_,_,_,_
+OK,_,632-6,BO096,632,bambino],bambino,bambino,NOUN,_,_,_,_
 _,_,632-7,BO096,632,no,no,no,ADV,_,_,_,_
 _,_,632-8,BO096,632,(.),(.),PAUSE,NVB,_,_,_,_
 _,_,632-9,BO096,632,era,era,essere,AUX,_,_,_,_
@@ -4141,7 +4141,7 @@ _,_,635-0,BO096,635,per,per,per,ADP,_,_,_,_
 _,_,635-1,BO096,635,fesso,fesso,fesso,NOUN,_,_,_,_
 _,_,635-2,BO096,635,cioè::,cioè,cioè,CCONJ,_,_,_,_
 _,_,635-3,BO096,635,per,per,per,ADP,_,_,_,_
-_,_,635-4,BO096,635,convincere,convincere,convincere,ADJ,_,_,_,_
+_,_,635-4,BO096,635,convincere,convincere,convincere,VERB,_,_,_,_
 _,_,635-5,BO096,635,kyle,kyle,Kyle,PROPN,_,_,_,_
 _,_,635-6,BO096,635,che::,che,che,PRON,_,_,_,_
 _,_,636-0,BO096,636,non,non,non,ADV,_,_,_,_
@@ -4430,7 +4430,7 @@ _,_,692-6,BO095,692,c',c',ci,PRON,_,_,_,SpaceAfter=No
 _,_,692-7,BO095,692,era,era,essere,VERB,_,_,_,_
 _,_,692-8,BO095,692,sopra,sopra,sopra,ADP,_,_,_,_
 _,_,692-9,BO095,692,il,il,il,DET,_,_,_,_
-_,_,692-10,BO095,692,pentolino,pentolino,pentolino,NOUN,_,_,_,_
+OK,_,692-10,BO095,692,pentolino,pentolino,pentolino,NOUN,_,_,_,_
 _,_,692-11,BO095,692,su,su,su,ADP,_,_,_,_
 _,_,692-12,BO095,692,per,per,per,ADP,_,_,_,_
 _,_,692-13,BO095,692,gianna,gianna,Gianna,PROPN,_,_,_,_
@@ -4751,7 +4751,7 @@ _,_,724-21,BO096,724,i,i,il,DET,_,_,_,_
 _,_,724-22,BO096,724,genitori,genitori,genitore,NOUN,_,_,_,_
 _,_,724-23,BO096,724,di,di,di,ADP,_,_,_,_
 _,_,724-24,BO096,724,dire,dire,dire,VERB,_,_,_,_
-_,_,724-25,BO096,724,quelle,quelle,quelle,DET,_,_,_,_
+_,_,724-25,BO096,724,quelle,quelle,quello,DET,_,_,_,_
 _,_,724-26,BO096,724,cose,cose,cosa,NOUN,_,_,_,_
 _,_,725-0,BO096,725,però,però,però,ADV,_,_,_,_
 _,_,725-1,BO096,725,sulla,sulla,su+il,ADP+DET,_,_,_,_
@@ -5104,7 +5104,7 @@ _,_,775-6,BO095,775,eccetera,eccetera,eccetera,ADV,_,_,_,_
 _,_,776-0,BO095,776,non,non,non,ADV,_,_,_,_
 _,_,776-1,BO095,776,mi,mi,mi,PRON,_,_,_,_
 _,_,776-2,BO095,776,ricordo,ricordo,ricordare,VERB,_,_,_,_
-_,_,776-3,BO095,776,qual,qual,quale,SCONJ,_,_,_,_
+_,_,776-3,BO095,776,qual,qual,qual,SCONJ,_,_,_,_
 _,_,776-4,BO095,776,era,era,essere,AUX,_,_,_,_
 _,_,777-0,BO096,777,xxx,xxx,x,X,_,_,_,_
 _,_,777-1,BO096,777,[xx],xx,x,X,_,_,_,_
@@ -5412,7 +5412,7 @@ _,_,836-4,BO096,836,caffè,caffè,caffè,NOUN,_,_,_,_
 _,_,836-5,BO096,836,e,e,e,CCONJ,_,_,_,_
 _,_,836-6,BO096,836,siccome,siccome,siccome,SCONJ,_,_,_,_
 _,_,836-7,BO096,836,lo,lo,il,DET,_,_,_,_
-_,_,836-8,BO096,836,volevo,volevo,volevo,NOUN,_,_,_,_
+_,_,836-8,BO096,836,volevo,volevo,volere,VERB,_,_,_,_
 _,_,837-0,BO095,837,tu,tu,tu,PRON,_,_,_,_
 _,_,837-1,BO095,837,dicevi,dicevi,dire,VERB,_,_,_,_
 _,_,837-2,BO095,837,ma,ma,ma,CCONJ,_,_,_,_
@@ -5649,7 +5649,7 @@ _,_,886-0,BO096,886,in,in,in,ADP,_,_,_,_
 _,_,886-1,BO096,886,generale,generale,generale,NOUN,_,_,_,_
 _,_,886-2,BO096,886,per,per,per,ADP,_,_,_,_
 _,_,886-3,BO096,886,i,i,il,DET,_,_,_,_
-_,_,886-4,BO096,886,dolci,dolci,dolci,NOUN,_,_,_,_
+_,_,886-4,BO096,886,dolci,dolci,dolce,NOUN,_,_,_,_
 _,_,887-0,BO095,887,wow,wow,wow,INTJ,_,_,_,_
 _,_,888-0,BO096,888,perché,perché,perché,SCONJ,_,_,_,_
 _,_,888-1,BO096,888,così::,così,così,ADV,_,_,_,_
@@ -5696,7 +5696,7 @@ _,_,895-2,BO095,895,la,la,il,DET,_,_,_,_
 _,_,895-3,BO095,895,torta,torta,torta,NOUN,_,_,_,_
 _,_,895-4,BO095,895,di,di,di,ADP,_,_,_,_
 _,_,895-5,BO095,895,mele,mele,mela,NOUN,_,_,_,_
-_,_,896-0,BO096,896,ye::,ye,ya,INTJ,_,_,_,_
+_,_,896-0,BO096,896,ye::,ye,ye,INTJ,_,_,_,_
 _,_,897-0,BO095,897,non,non,non,ADV,_,_,_,_
 _,_,897-1,BO095,897,è,è,essere,AUX,_,_,_,_
 _,_,897-2,BO095,897,giusto,giusto,giusto,ADJ,_,_,_,_
@@ -6041,7 +6041,7 @@ _,_,958-3,BO096,958,ragione,ragione,ragione,NOUN,_,_,_,_
 _,_,959-0,BO096,959,anche,anche,anche,ADV,_,_,_,_
 _,_,959-1,BO096,959,perché,perché,perché,ADV,_,_,_,_
 _,_,959-2,BO096,959,a,a,a,ADP,_,_,_,_
-_,_,959-3,BO096,959,natale,natale,Natale,ADJ,_,_,_,_
+_,_,959-3,BO096,959,natale,natale,Natale,PROPN,_,_,_,_
 _,_,959-4,BO096,959,se,se,se,SCONJ,_,_,_,_
 _,_,959-5,BO096,959,non,non,non,ADV,_,_,_,_
 _,_,959-6,BO096,959,sto,sto,stare,VERB,_,_,_,_
@@ -6123,8 +6123,8 @@ _,_,973-3,BO096,973,battere,battere,battere,VERB,_,_,_,_
 _,_,973-4,BO096,973,il,il,il,DET,_,_,_,_
 _,_,973-5,BO096,973,coso,coso,coso,NOUN,_,_,_,_
 _,_,973-6,BO096,973,di,di,di,ADP,_,_,_,_
-_,_,973-7,BO096,973,dark,dark,Dark,ADJ,_,_,_,_
-_,_,973-8,BO096,973,souls,souls,souls,NOUN,_,_,_,_
+_,_,973-7,BO096,973,dark,dark,Dark,PROPN,_,_,_,_
+_,_,973-8,BO096,973,souls,souls,Souls,PROPN,_,_,_,_
 _,_,974-0,BO096,974,ieri,ieri,ieri,ADV,_,_,_,_
 _,_,974-1,BO096,974,così,così,così,ADV,_,_,_,_
 _,_,974-2,BO096,974,aveva,aveva,avere,VERB,_,_,_,_
@@ -6136,8 +6136,8 @@ _,_,975-2,BO095,975,lo,lo,il,DET,_,_,_,_
 _,_,975-3,BO095,975,stesso,stesso,stesso,ADJ,_,_,_,_
 _,_,975-4,BO095,975,boss?,boss,boss,NOUN,_,_,_,_
 _,_,976-0,BO096,976,sì,sì,sì,ADV,_,_,_,_
-_,_,977-0,BO095,977,dark,dark,Dark,ADJ,_,_,_,_
-_,_,977-1,BO095,977,souls,souls,souls,NOUN,_,_,_,_
+_,_,977-0,BO095,977,dark,dark,Dark,PROPN,_,_,_,_
+_,_,977-1,BO095,977,souls,souls,Souls,PROPN,_,_,_,_
 _,_,978-0,BO096,978,vabbè,vabbè,vabbè,INTJ,_,_,_,_
 _,_,979-0,BO095,979,((ride)),((ride)),NVB,NVB,_,_,_,_
 _,_,980-0,BO096,980,per,per,per,ADP,_,_,_,_
@@ -6287,8 +6287,8 @@ _,_,995-10,BO096,995,più,più,più,ADV,_,_,_,_
 _,_,995-11,BO096,995,difficile,difficile,difficile,ADJ,_,_,_,_
 _,_,995-12,BO096,995,rispetto,rispetto,rispetto,ADV,_,_,_,_
 _,_,995-13,BO096,995,a,a,a,ADP,_,_,_,_
-_,_,995-14,BO096,995,dark,dark,Dark,ADJ,_,_,_,_
-_,_,995-15,BO096,995,souls,souls,souls,NOUN,_,_,_,_
+_,_,995-14,BO096,995,dark,dark,Dark,PROPN,_,_,_,_
+_,_,995-15,BO096,995,souls,souls,Souls,PROPN,_,_,_,_
 _,_,996-0,BO096,996,cioè,cioè,cioè,CCONJ,_,_,_,_
 _,_,996-1,BO096,996,praticamente,praticamente,praticamente,ADV,_,_,_,_
 _,_,996-2,BO096,996,devi,devi,dovere,AUX,_,_,_,_
@@ -6394,7 +6394,7 @@ _,_,1009-2,BO096,1009,era,era,essere,AUX,_,_,_,_
 _,_,1009-3,BO096,1009,così,così,così,ADV,_,_,_,_
 _,_,1009-4,BO096,1009,dietro,dietro,dietro,ADP,_,_,_,_
 _,_,1009-5,BO096,1009,il,il,il,DET,_,_,_,_
-_,_,1009-6,BO096,1009,nemico,nemico,nemico,NOUN,_,_,_,_
+OK,_,1009-6,BO096,1009,nemico,nemico,nemico,NOUN,_,_,_,_
 _,_,1010-0,BO096,1010,ora,ora,ora,ADV,_,_,_,_
 _,_,1010-1,BO096,1010,il,il,il,DET,_,_,_,_
 _,_,1010-2,BO096,1010,raggio,raggio,raggio,NOUN,_,_,_,_
@@ -6421,7 +6421,7 @@ _,_,1014-2,BO095,1014,invece?,invece,invece,ADV,_,_,_,_
 _,_,1015-0,BO096,1015,no,no,no,ADV,_,_,_,_
 _,_,1016-0,BO096,1016,però,però,però,ADV,_,_,_,_
 _,_,1016-1,BO096,1016,il,il,il,DET,_,_,_,_
-_,_,1016-2,BO096,1016,back,back,back,NOUN,_,_,_,_
+OK,_,1016-2,BO096,1016,back,back,back,NOUN,_,_,_,_
 _,_,1016-3,BO096,1016,up,up,up,ADJ,_,_,_,_
 _,_,1016-4,BO096,1016,in,in,in,ADP,_,_,_,_
 _,_,1016-5,BO096,1016,teoria,teoria,teoria,NOUN,_,_,_,_
@@ -6436,7 +6436,7 @@ _,_,1017-4,BO096,1017,era,era,essere,AUX,_,_,_,_
 _,_,1017-5,BO096,1017,più,più,più,ADV,_,_,_,_
 _,_,1017-6,BO096,1017,facile,facile,facile,ADJ,_,_,_,_
 _,_,1017-7,BO096,1017,il,il,il,DET,_,_,_,_
-_,_,1017-8,BO096,1017,back,back,back,NOUN,_,_,_,_
+OK,_,1017-8,BO096,1017,back,back,back,NOUN,_,_,_,_
 _,_,1017-9,BO096,1017,up,up,up,ADJ,_,_,_,_
 _,_,1017-10,BO096,1017,del,del,di+il,ADP+DET,_,_,_,_
 _,_,1017-10a,_,_,_,di,di,ADP,_,_,_,_
@@ -6625,7 +6625,7 @@ _,_,1047-0,BO095,1047,ci,ci,ci,PRON,_,_,_,_
 _,_,1047-1,BO095,1047,sono,sono,essere,VERB,_,_,_,_
 _,_,1047-2,BO095,1047,tipo,tipo,tipo,NOUN,_,_,_,_
 _,_,1047-3,BO095,1047,i,i,il,DET,_,_,_,_
-_,_,1047-4,BO095,1047,fantasmini,fantasmini,fantasma,NOUN,_,_,_,_
+_,_,1047-4,BO095,1047,fantasmini,fantasmini,fantasmino,NOUN,_,_,_,_
 _,_,1047-5,BO095,1047,dici?,dici,dire,VERB,_,_,_,_
 _,_,1048-0,BO096,1048,sì,sì,sì,ADV,_,_,_,_
 _,_,1049-0,BO096,1049,non,non,non,ADV,_,_,_,_
@@ -6850,7 +6850,7 @@ _,_,1087-5,BO096,1087,messo,messo,mettere,VERB,_,_,_,_
 _,_,1087-6,BO096,1087,uno,uno,uno,DET,_,_,_,_
 _,_,1087-7,BO096,1087,opzionale,opzionale,opzionale,NOUN,_,_,_,_
 _,_,1088-0,BO096,1088,che,che,che,SCONJ,_,_,_,_
-_,_,1088-1,BO096,1088,bastardi,bastardi,bastardo,VERB,_,_,_,_
+_,_,1088-1,BO096,1088,bastardi,bastardi,bastardo,ADJ,_,_,_,_
 _,_,1089-0,BO096,1089,brutto,brutto,brutto,ADJ,_,_,_,_
 _,_,1089-1,BO096,1089,stronzo,stronzo,stronzo,NOUN,_,_,_,_
 _,_,1090-0,BO095,1090,ma,ma,ma,CCONJ,_,_,_,_
@@ -6914,8 +6914,8 @@ _,_,1098-6,BO096,1098,più,più,più,ADV,_,_,_,_
 _,_,1098-7,BO096,1098,difficili,difficili,difficile,ADJ,_,_,_,_
 _,_,1098-8,BO096,1098,che,che,che,CCONJ,_,_,_,_
 _,_,1098-9,BO096,1098,in,in,in,ADP,_,_,_,_
-_,_,1098-10,BO096,1098,dark,dark,Dark,ADJ,_,_,_,_
-_,_,1098-11,BO096,1098,souls,souls,souls,NOUN,_,_,_,_
+_,_,1098-10,BO096,1098,dark,dark,Dark,PROPN,_,_,_,_
+_,_,1098-11,BO096,1098,souls,souls,Souls,PROPN,_,_,_,_
 _,_,1099-0,BO096,1099,cioè,cioè,cioè,CCONJ,_,_,_,_
 _,_,1099-1,BO096,1099,sono,sono,essere,AUX,_,_,_,_
 _,_,1099-2,BO096,1099,tutti,tutti,tutto,PRON,_,_,_,_
@@ -6924,10 +6924,10 @@ _,_,1099-4,BO096,1099,come,come,come,ADP,_,_,_,_
 _,_,1099-5,BO096,1099,l',l',il,DET,_,_,_,SpaceAfter=No
 _,_,1099-6,BO096,1099,ultimo,ultimo,ultimo,NOUN,_,_,_,_
 _,_,1099-7,BO096,1099,di,di,di,ADP,_,_,_,_
-_,_,1099-8,BO096,1099,dark,dark,Dark,ADJ,_,_,_,_
-_,_,1099-9,BO096,1099,souls,souls,souls,NOUN,_,_,_,_
+_,_,1099-8,BO096,1099,dark,dark,Dark,PROPN,_,_,_,_
+_,_,1099-9,BO096,1099,souls,souls,Souls,PROPN,_,_,_,_
 _,_,1099-10,BO096,1099,praticamente,praticamente,praticamente,ADV,_,_,_,_
-_,_,1100-0,BO096,1100,win,win,win,VERB,_,_,_,_
+OK,_,1100-0,BO096,1100,win,win,win,VERB,_,Language=eng,_,_
 _,_,1101-0,BO095,1101,sì,sì,sì,ADV,_,_,_,_
 _,_,1101-1,BO095,1101,sì,sì,sì,ADV,_,_,_,_
 _,_,1101-2,BO095,1101,me,me,mi,PRON,_,_,_,_
@@ -7006,8 +7006,8 @@ _,_,1111-4,BO096,1111,di,di,di,ADP,_,_,_,_
 _,_,1111-5,BO096,1111,tanto,tanto,tanto,DET,_,_,_,_
 _,_,1111-6,BO096,1111,farming,farming,farming,NOUN,_,_,_,_
 _,_,1112-0,BO096,1112,in,in,in,ADP,_,_,_,_
-_,_,1112-1,BO096,1112,dark,dark,Dark,ADJ,_,_,_,_
-_,_,1112-2,BO096,1112,souls,souls,souls,NOUN,_,_,_,_
+_,_,1112-1,BO096,1112,dark,dark,Dark,PROPN,_,_,_,_
+_,_,1112-2,BO096,1112,souls,souls,Souls,PROPN,_,_,_,_
 _,_,1113-0,BO096,1113,un,un,uno,DET,_,_,_,_
 _,_,1113-1,BO096,1113,po':::,po',poco,ADV,_,_,_,_
 _,_,1114-0,BO096,1114,insomma,insomma,insomma,ADV,_,_,_,_
@@ -7054,8 +7054,8 @@ _,_,1122-6,BO096,1122,con,con,con,ADP,_,_,_,_
 _,_,1122-7,BO096,1122,le,le,il,DET,_,_,_,_
 _,_,1122-8,BO096,1122,armi,armi,arma,NOUN,_,_,_,_
 _,_,1123-0,BO096,1123,in,in,in,ADP,_,_,_,_
-_,_,1123-1,BO096,1123,dark,dark,Dark,ADJ,_,_,_,_
-_,_,1123-2,BO096,1123,souls,souls,souls,NOUN,_,_,_,_
+_,_,1123-1,BO096,1123,dark,dark,Dark,PROPN,_,_,_,_
+_,_,1123-2,BO096,1123,souls,souls,Souls,PROPN,_,_,_,_
 _,_,1124-0,BO096,1124,se,se,se,SCONJ,_,_,_,_
 _,_,1124-1,BO096,1124,ti,ti,ti,PRON,_,_,_,_
 _,_,1124-2,BO096,1124,metti,metti,mettere,VERB,_,_,_,_
@@ -7223,8 +7223,8 @@ _,_,1149-1,BO096,1149,se,se,se,SCONJ,_,_,_,_
 _,_,1149-2,BO096,1149,tu,tu,tu,PRON,_,_,_,_
 _,_,1149-3,BO096,1149,vuoi::,vuoi,volere,AUX,_,_,_,_
 _,_,1149-4,BO096,1149,platinare,platinare,platinare,VERB,_,_,_,_
-_,_,1149-5,BO096,1149,dark,dark,Dark,ADJ,_,_,_,_
-_,_,1149-6,BO096,1149,souls,souls,souls,NOUN,_,_,_,_
+_,_,1149-5,BO096,1149,dark,dark,Dark,PROPN,_,_,_,_
+_,_,1149-6,BO096,1149,souls,souls,Souls,PROPN,_,_,_,_
 _,_,1150-0,BO096,1150,devi,devi,dovere,AUX,_,_,_,_
 _,_,1150-1,BO096,1150,almeno,almeno,almeno,ADV,_,_,_,_
 _,_,1150-2,BO096,1150,fare,fare,fare,VERB,_,_,_,_
@@ -7238,17 +7238,17 @@ _,_,1151-4,BO096,1151,game,game,game,NOUN,_,_,_,_
 _,_,1151-5,BO096,1151,plus,plus,plus,ADJ,_,_,_,_
 _,_,1152-0,BO096,1152,cioè,cioè,cioè,CCONJ,_,_,_,_
 _,_,1152-1,BO096,1152,due,due,due,NUM,_,_,_,_
-_,_,1152-2,BO096,1152,new,new,new,ADJ,_,_,_,_
-_,_,1152-3,BO096,1152,game,game,game,NOUN,_,_,_,_
-_,_,1152-4,BO096,1152,plus,plus,plus,ADJ,_,_,_,_
+OK,_,1152-2,BO096,1152,new,new,new,ADJ,_,Language=eng,_,_
+OK,_,1152-3,BO096,1152,game,game,game,NOUN,_,Language=eng,_,_
+OK,_,1152-4,BO096,1152,plus,plus,plus,ADJ,_,Language=eng,_,_
 _,_,1152-5,BO096,1152,in,in,in,ADP,_,_,_,_
 _,_,1152-6,BO096,1152,realtà,realtà,realtà,NOUN,_,_,_,_
 _,_,1153-0,BO096,1153,e:::,e,e,CCONJ,_,_,_,_
 _,_,1153-1,BO096,1153,il,il,il,DET,_,_,_,_
 _,_,1153-2,BO096,1153,secondo,secondo,secondo,ADJ,_,_,_,_
-_,_,1153-3,BO096,1153,new,new,new,ADJ,_,_,_,_
-_,_,1153-4,BO096,1153,game,game,game,NOUN,_,_,_,_
-_,_,1153-5,BO096,1153,plus,plus,plus,ADJ,_,_,_,_
+OK,_,1153-3,BO096,1153,new,new,new,ADJ,_,Language=eng,_,_
+OK,_,1153-4,BO096,1153,game,game,game,NOUN,_,Language=eng,_,_
+OK,_,1153-5,BO096,1153,plus,plus,plus,ADJ,_,Language=eng,_,_
 _,_,1153-6,BO096,1153,è,è,essere,AUX,_,_,_,_
 _,_,1153-7,BO096,1153,tostissimo,tostissimo,tosto,ADJ,_,_,_,_
 _,_,1153-8,BO096,1153,perché::,perché,perché,SCONJ,_,_,_,_
@@ -7260,7 +7260,7 @@ _,_,1153-13,BO096,1153,sono,sono,essere,AUX,_,_,_,_
 _,_,1153-14,BO096,1153,molto,molto,molto,ADV,_,_,_,_
 _,_,1153-15,BO096,1153,più,più,più,ADV,_,_,_,_
 _,_,1153-16,BO096,1153,forti,forti,forte,ADJ,_,_,_,_
-_,_,1154-0,BO096,1154,cioè::,cioè,cioè,CCONJ,_,_,_,_
+OK,_,1154-0,BO096,1154,cioè::,cioè,cioè,CCONJ,_,_,_,_
 OK,_,1154-7,BO096,1154,c',c',ci,PRON,_,_,_,SpaceAfter=No
 _,_,1154-1,BO096,1154,è,è,essere,AUX,_,_,_,_
 _,_,1154-2,BO096,1154,una,una,uno,DET,_,_,_,_
@@ -7271,9 +7271,9 @@ _,_,1154-6,BO096,1154,cioè::,cioè,cioè,CCONJ,_,_,_,_
 _,_,1155-0,BO096,1155,i~,i~,x,X,_,_,_,_
 _,_,1155-1,BO096,1155,il,il,il,DET,_,_,_,_
 _,_,1155-2,BO096,1155,primo,primo,primo,ADJ,_,_,_,_
-_,_,1155-3,BO096,1155,new,new,new,ADJ,_,_,_,_
-_,_,1155-4,BO096,1155,game,game,game,NOUN,_,_,_,_
-_,_,1155-5,BO096,1155,plus::,plus,plus,ADJ,_,_,_,_
+OK,_,1155-3,BO096,1155,new,new,new,ADJ,_,Language=eng,_,_
+OK,_,1155-4,BO096,1155,game,game,game,NOUN,_,Language=eng,_,_
+OK,_,1155-5,BO096,1155,plus::,plus,plus,ADJ,_,Language=eng,_,_
 _,_,1156-0,BO096,1156,è::,è,essere,AUX,_,_,_,_
 _,_,1156-1,BO096,1156,la,la,il,DET,_,_,_,_
 _,_,1156-2,BO096,1156,modalità,modalità,modalità,NOUN,_,_,_,_
@@ -7286,8 +7286,8 @@ _,_,1156-8,BO096,1156,cui,cui,cui,PRON,_,_,_,_
 _,_,1156-9,BO096,1156,puoi,puoi,potere,AUX,_,_,_,_
 _,_,1156-10,BO096,1156,giocare,giocare,giocare,VERB,_,_,_,_
 _,_,1156-11,BO096,1156,a,a,a,ADP,_,_,_,_
-OK,_,1156-12,BO096,1156,dark,dark,Dark,ADJ,_,Language=eng,_,_
-OK,_,1156-13,BO096,1156,souls,souls,Souls,NOUN,_,Language=eng,_,_
+OK,_,1156-12,BO096,1156,dark,dark,Dark,PROPN,_,Language=eng,_,_
+OK,_,1156-13,BO096,1156,souls,souls,Souls,PROPN,_,Language=eng,_,_
 _,_,1157-0,BO096,1157,e,e,e,CCONJ,_,_,_,_
 _,_,1157-1,BO096,1157,la,la,la,PRON,_,_,_,_
 _,_,1157-2,BO096,1157,devi,devi,dovere,AUX,_,_,_,_
@@ -7438,8 +7438,8 @@ _,_,1176-2,BO096,1176,completare,completare,completare,VERB,_,_,_,_
 _,_,1176-3,BO096,1176,il,il,il,DET,_,_,_,_
 _,_,1176-4,BO096,1176,gioco,gioco,gioco,NOUN,_,_,_,_
 _,_,1176-5,BO096,1176,in,in,in,ADP,_,_,_,_
-_,_,1176-6,BO096,1176,dark,dark,Dark,ADJ,_,_,_,_
-_,_,1176-7,BO096,1176,souls,souls,souls,NOUN,_,_,_,_
+_,_,1176-6,BO096,1176,dark,dark,Dark,PROPN,_,_,_,_
+_,_,1176-7,BO096,1176,souls,souls,Souls,PROPN,_,_,_,_
 _,_,1176-8,BO096,1176,significa,significa,significare,VERB,_,_,_,_
 _,_,1176-9,BO096,1176,morire,morire,morire,VERB,_,_,_,_
 _,_,1176-10,BO096,1176,in,in,in,ADP,_,_,_,_

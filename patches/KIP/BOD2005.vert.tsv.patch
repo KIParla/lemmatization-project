@@ -119,7 +119,7 @@
  98-9	BO021	98	9	[stesso	stesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(35)
  98-10	BO021	98	10	palazzo]?	palazzo	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=247.055	_	_	_	0-7(35)
 -99-0	BO073	99	0	[mado:'	mado'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	Begin=245.645	3x1	_	_	0-5(35)
-+99-0	BO073	99	0	[mado':	mado':	_	_	_	_	_	linguistic	_	_	Truncated=Yes	Begin=245.645	3x1	_	_	0-5(35)
++99-0	BO073	99	0	[mado':	mado'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	Begin=245.645	3x1	_	_	0-5(35)
  99-1	BO073	99	1	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(35)
  99-2	BO073	99	2	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(35)
  99-3	BO073	99	3	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(35)
@@ -315,8 +315,8 @@
 +245-12	BO073	245	12	sto	sto	_	_	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=questo	_	_	_	_	_	_
  245-13	BO073	245	13	quartiere	quartiere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -245-14	BO073	245	14	strazingro::,	strazingro	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=609.92	9x2	_	_	_
-+245-14	BO073	245	14	stra	stra	_	_	_	_	_	linguistic	_	_	_	End=609.92	9x2	_	_	_
-+245-15	BO073	_	0	zingaro::,	zingaro	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++245-14	BO073	245	14	stra	stra	_	_	_	_	_	linguistic	_	_	_	_	9x2	_	_	_
++245-15	BO073	245	15	zingaro::,	zingaro	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=609.92	_	_	_	_
  246-0	BO073	246	0	era	era	_	_	_	_	_	linguistic	_	_	_	Begin=610.408	_	_	_	_
  246-1	BO073	246	1	veramente	veramente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  246-2	BO073	246	2	bello,	bello	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=611.917	_	_	_	_
@@ -418,15 +418,6 @@
  282-0	BO073	282	0	si	si	_	_	_	_	_	linguistic	_	_	_	Begin=710.981	_	_	_	_
  282-1	BO073	282	1	sentono	sentono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  282-2	BO073	282	2	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2043,7 +2041,7 @@
- 282-12	BO073	282	12	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 282-13	BO073	282	13	sorriso	sorriso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 282-14	BO073	282	14	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--282-15	BO073	282	15	faccia,	faccia	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=715.162	_	_	_	_
-+282-15	BO073	282	15	faccia,,	faccia,,	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=715.162	_	_	_	_
- 283-0	BO073	283	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=715.388	_	_	_	_
- 283-1	BO073	283	1	loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 283-2	BO073	283	2	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2064,22 +2062,21 @@
  284-4	BO073	284	4	zitto.	zitto	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=719.654	_	_	_	_
  285-0	BO073	285	0	capito::	capito	_	_	_	_	_	linguistic	_	_	_	Begin=720.05	5x2	_	_	_
@@ -512,11 +503,13 @@
  297-3	BO073	297	3	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  297-4	BO073	297	4	niente	niente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  297-5	BO073	297	5	per::,	per	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=753.973	2x2	_	_	_
-@@ -2177,12 +2173,13 @@
+@@ -2176,13 +2172,14 @@
+ 298-8	BO073	298	8	merda.	merda	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=757.963	_	_	_	_
  299-0	BO021	299	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=757.315|End=758.233	_	_	_	_
  300-0	BO073	300	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=758.55	_	_	_	_
- 300-1	BO073	300	1	veramente.	veramente	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=759.433	_	_	_	_
-+300-2	_	_	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-300-1	BO073	300	1	veramente.	veramente	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=759.433	_	_	_	_
++300-1	BO073	300	1	veramente.	veramente	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
++300-2	BO073	300	2	ma	ma	_	_	_	_	_	linguistic	_	_	_	End=759.433	_	_	_	_
  301-0	BO021	301	0	tipo	tipo	_	_	_	_	_	linguistic	_	_	_	Begin=759.466	_	_	_	_
  301-1	BO021	301	1	xxx	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	_	_	_	_	_
 -301-2	BO021	301	2	[è]?	è	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=760.178	_	_	_	0-1(89)
@@ -546,6 +539,15 @@
  311-12	BO073	311	12	interessa	interessa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  311-13	BO073	311	13	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  311-14	BO073	311	14	nessun	nessun	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -2299,7 +2296,7 @@
+ 314-7	BO073	314	7	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 314-8	BO073	314	8	finire	finire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 314-9	BO073	314	9	ai	ai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-314-10	BO073	314	10	coinqili[ni::]	coinqilini	_	_	_	_	_	linguistic	_	_	_	End=809.223	9x2	_	_	8-10(90)
++314-10	BO073	314	10	coinqili[ni::]	coinquilini	_	_	_	_	_	linguistic	_	_	_	End=809.223	9x2	_	_	8-10(90)
+ 315-0	BO021	315	0	[eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=808.863	_	_	_	0-2(90)
+ 315-1	BO021	315	1	infatti]	infatti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(90)
+ 315-2	BO021	315	2	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -2356,7 +2353,7 @@
  321-6	BO073	321	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  321-7	BO073	321	7	ragazzi,	ragazzi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=828.511	_	_	_	_
@@ -707,8 +709,8 @@
  398-8	BO021	398	8	deve	deve	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  398-9	BO021	398	9	dura'	dura'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
 -398-10	BO021	398	10	mezzora,	mezzora	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1027.723	_	_	_	_
-+398-10	BO021	398	10	mezz'	mezz'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	End=1027.723	_	_	_	_
-+398-11	_	_	2	ora	ora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++398-10	BO021	398	10	mezz'	mezz'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++398-11	BO021	398	11	ora	ora	_	_	_	_	_	linguistic	_	_	_	End=1027.723	_	_	_	_
  399-0	BO072	399	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1028.694	_	_	_	_
  399-1	BO072	399	1	[quello	quello	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(105)
  399-2	BO072	399	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(105)
@@ -829,8 +831,8 @@
 -510-5	BO021	510	5	'a	'a	_	_	_	_	_	linguistic	_	_	Truncated=Yes	_	_	_	_	_
 -510-6	BO021	510	6	zapp'	zapp'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	End=1273.788	_	_	_	_
 +510-4	BO021	510	4	piglj'	piglj'	_	_	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=pigliare	Truncated=Yes	_	_	_	_	_
-+510-6	BO021	510	5	a	a	_	_	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=il	_	_	_	_	_	_
-+510-7	BO021	510	6	zapp'	zapp'	_	_	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=zappa	Truncated=Yes	End=1273.788	_	_	_	_
++510-5	BO021	510	5	a	a	_	_	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=il	_	_	_	_	_	_
++510-6	BO021	510	6	zapp'	zapp'	_	_	_	_	_	linguistic	_	Dialect=Yes|ItalianLemma=zappa	Truncated=Yes	End=1273.788	_	_	_	_
  511-0	BO073	511	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1273.788	_	_	_	_
 -511-1	BO073	511	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +511-1	BO073	511	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1044,7 +1046,7 @@
  588-6	BO073	588	6	salone,	salone	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1478.713	_	_	_	_
  589-0	BO073	589	0	sono::	sono	_	_	_	_	_	linguistic	_	_	_	Begin=1479.381	3x2	_	_	_
 -589-1	BO073	589	1	arancioni	arancioni	_	_	_	_	_	linguistic	_	_	_	End=1480.87	_	_	_	_
-+589-1	BO073	589	1	arancioni,,	arancioni,,	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1480.87	_	_	_	_
++589-1	BO073	589	1	arancioni,	arancioni	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1480.87	_	_	_	_
  590-0	BO021	590	0	ossia	ossia	_	_	_	_	_	linguistic	_	_	_	Begin=1481.259	_	_	_	_
  590-1	BO021	590	1	rosa	rosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  590-2	BO021	590	2	schifo	schifo	_	_	_	_	_	linguistic	_	_	_	End=1482.509	_	_	_	_
@@ -1135,7 +1137,7 @@
  640-0	BO073	640	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=1609.49	_	_	_	_
  640-1	BO073	640	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  640-2	BO073	640	2	arrivato	arrivato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4695,13 +4685,13 @@
+@@ -4695,7 +4685,7 @@
  641-0	BO021	641	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1612.402	_	_	_	_
  641-1	BO021	641	1	sai	sai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  641-2	BO021	641	2	s'	s'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -1144,13 +1146,6 @@
  641-4	BO021	641	4	divertito	divertito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  641-5	BO021	641	5	abbastanza.	abbastanza	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
  641-6	BO021	641	6	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 641-7	BO021	641	7	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 641-8	BO021	641	8	grazie.	grazie	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1615.416	_	_	_	_
--642-0	BO073	642	0	capi'?	capi'	_	_	_	_	_	linguistic	_	_	Intonation=Rising|Truncated=Yes	Begin=1616.19|End=1616.634	_	_	_	_
-+642-0	BO073	642	0	capi?'	capi?'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	Begin=1616.19|End=1616.634	_	_	_	_
- 643-0	BO021	643	0	sì,	sì	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=1616.637|End=1617.177	_	_	_	_
- 644-0	BO073	644	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1617.499	0x2	_	_	_
- 644-1	BO073	644	1	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -4825,7 +4815,7 @@
  659-5	BO073	659	5	solamente::	solamente	_	_	_	_	_	linguistic	_	_	_	_	8x2	_	_	_
  659-6	BO073	659	6	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

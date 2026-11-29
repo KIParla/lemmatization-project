@@ -1,6 +1,6 @@
 --- a/tsv/TOD1005.vert.tsv
 +++ b/tsv/TOD1005.vert.tsv
-@@ -1,8746 +1,9435 @@
+@@ -1,8746 +1,9437 @@
  token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
 -0-0	TO017	0	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=1.62	_	_	_	_
 -0-1	TO017	0	1	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -97,8 +97,8 @@
 +2-1	TO017	2	1	che	che	che	SCONJ	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
 +2-2	TO017	2	2	possiamo	possiamo	potere	AUX	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
 +2-3	TO017	2	3	far(cela)°	farcela	fare+ci+la	VERB+PRON+PRON	_	_	_	linguistic	_	_	Volume=Low	End=22.605	_	_	3-7(0)	_
-+2-3a	TO017	2	_	_	fare	fare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+2-3b	TO017	2	_	_	ci	ci	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
++2-3a	TO017	2	_	_	far	fare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
++2-3b	TO017	2	_	_	ce	ci	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +2-3c	TO017	2	_	_	la	la	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +3-0	TO017	3	0	°(a)	a	a	ADP	_	_	_	linguistic	_	_	Volume=Low	Begin=24.606	_	_	0-1(0)	_
 +3-1	TO017	3	1	caso	caso	caso	NOUN	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
@@ -116,7 +116,7 @@
 +6-2	??	6	2	risata	risata	risata	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +6-3	??	6	3	che	che	che	PRON	_	_	_	linguistic	_	_	_	End=60.566	_	_	_	_
 +7-0	??	7	0	isterica	isterica	isterico	ADJ	_	_	_	linguistic	_	_	_	Begin=61.06|End=61.819	_	_	_	_
-+8-0	??	8	0	ta:	ta	ta	X	_	_	_	linguistic	_	_	_	Begin=71.293	1x1	_	_	_
++8-0	??	8	0	ta:	ta	ta	INTJ	_	_	_	linguistic	_	_	_	Begin=71.293	1x1	_	_	_
 +8-1	??	8	1	ta::n,	tan	x	X	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	1x2	_	_	_
 +8-2	??	8	2	ventu:no,	ventuno	ventuno	NUM	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=72.809	4x1	_	_	_
 +9-0	??	9	0	°stai	stai	stare	VERB	_	_	_	linguistic	_	_	Volume=Low	Begin=73.58	_	_	_	_
@@ -168,7 +168,7 @@
 +17-1	TO017	17	1	professore,	professore	professore	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +17-2	TO017	17	2	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +17-3	TO017	17	3	dimmi.	dimmi	dire+mi	VERB+PRON	_	_	_	linguistic	_	_	Intonation=Falling	End=186.345	_	_	_	_
-+17-3a	TO017	17	_	_	dire	dire	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
++17-3a	TO017	17	_	_	di	dire	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +17-3b	TO017	17	_	_	mi	mi	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +18-0	??	18	0	e:h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=186.337	0x1	_	_	_
 +18-1	??	18	1	volevo	volevo	volere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -346,7 +346,7 @@
 +29-4	??	29	4	[siamo	siamo	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(7)
 +29-5	??	29	5	asia	asia	asia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(7)
 +29-6	??	29	6	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(7)
-+29-7	??	29	7	africa	africa	Africa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(7)
++29-7	??	29	7	africa	africa	Africa	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(7)
 +29-8	??	29	8	sì].	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=208.091	_	_	_	0-2(7)
 +30-0	TO017	30	0	[studi]	studi	studio	NOUN	_	_	_	linguistic	_	_	_	Begin=207.155	_	_	_	0-5(7)
 +30-1	TO017	30	1	okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
@@ -1096,7 +1096,7 @@
 +80-13b	TO017	80	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +80-14	TO017	80	14	sottoscritto].	sottoscritto	sottoscritto	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=314.869	_	_	_	0-12(33)
 +81-0	??	81	0	[una	una	uno	DET	_	_	_	linguistic	_	_	_	Begin=313.885	_	_	_	0-3(33)
-+81-1	??	81	1	cosina	cosina	cosa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(33)
++81-1	??	81	1	cosina	cosina	cosina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(33)
 +81-2	??	81	2	tranqui]lla.	tranquilla	tranquillo	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=315.177	_	_	_	0-7(33)
 +82-0	TO017	82	0	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	Begin=315.163	_	_	_	_
 +82-1	TO017	82	1	infatti	infatti	infatti	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1682,7 +1682,7 @@
 +122-14	TO017	122	14	due	due	due	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +122-15	TO017	122	15	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +122-16	TO017	122	16	dieci	dieci	dieci	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+122-17	TO017	122	17	inizierei	inizierei	iniziereo	NOUN	_	_	_	linguistic	_	_	_	End=523.173	_	_	_	_
++122-17	TO017	122	17	inizierei	inizierei	iniziare	VERB	_	_	_	linguistic	_	_	_	End=523.173	_	_	_	_
 +123-0	TO017	123	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=523.591	_	_	_	_
 +123-1	TO017	123	1	senza	senza	senza	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +123-2	TO017	123	2	pausa	pausa	pausa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2045,7 +2045,7 @@
 +147-0	TO017	147	0	e:::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=582.032|End=582.752	0x3	_	_	_
 +148-0	TO017	148	0	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	Begin=583.067	_	_	_	_
 +148-1	TO017	148	1	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+148-2	TO017	148	2	volete	volete	volere	NOUN	_	_	_	linguistic	_	_	_	End=584.197	_	_	_	_
++148-2	TO017	148	2	volete	volete	volere	VERB	_	_	_	linguistic	_	_	_	End=584.197	_	_	_	_
 +149-0	??	149	0	°sì°	sì	sì	ADV	_	_	_	linguistic	_	_	Volume=Low	Begin=585.197|End=585.59	_	_	_	_
 +150-0	TO017	150	0	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	Begin=586.008|End=586.466	_	_	_	_
 +151-0	TO017	151	0	possiamo	possiamo	potere	AUX	_	_	_	linguistic	_	_	_	Begin=586.777	_	_	_	_
@@ -2430,7 +2430,7 @@
 +175-1	TO017	175	1	sottoscritto.	sottoscritto	sottoscritto	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=649.745	_	_	_	_
 +176-0	TO017	176	0	la	la	il	DET	_	_	_	linguistic	_	_	_	Begin=650.135	_	_	_	_
 +176-1	TO017	176	1	bianchi	bianchi	Bianchi	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+176-2	TO017	176	2	immagino	immagino	immagino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++176-2	TO017	176	2	immagino	immagino	immaginare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +176-3	TO017	176	3	vi	vi	vi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +176-4	TO017	176	4	abbia	abbia	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +176-5	TO017	176	5	spiegato	spiegato	spiegare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2921,7 +2921,7 @@
 +204-9	TO017	204	9	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +204-10	TO017	204	10	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +204-11	TO017	204	11	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+204-12	TO017	204	12	nessun	nessun	nessun	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++204-12	TO017	204	12	nessun	nessun	nessuno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +204-13	TO017	204	13	problema	problema	problema	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +204-14	TO017	204	14	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +204-15	TO017	204	15	solo	solo	solo	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3977,7 +3977,7 @@
 +264-5	TO017	264	5	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +264-6	TO017	264	6	ti	ti	ti	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +264-7	TO017	264	7	dice	dice	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+264-8	TO017	264	8	guarda	guarda	guardo	ADJ	_	_	_	linguistic	_	_	_	End=890.133	_	_	_	_
++264-8	TO017	264	8	guarda	guarda	guardare	VERB	_	_	_	linguistic	_	_	_	End=890.133	_	_	_	_
 +265-0	TO017	265	0	adesso	adesso	adesso	ADV	_	_	_	linguistic	_	_	_	Begin=891.13	_	_	_	_
 +265-1	TO017	265	1	cominciamo	cominciamo	cominciare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +265-2	TO017	265	2	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4399,7 +4399,7 @@
 +310-3	??	310	3	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +310-4	??	310	4	nata	nata	nascere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +310-5	??	310	5	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+310-6	??	310	6	italia	italia	Italia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++310-6	??	310	6	italia	italia	Italia	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +310-7	??	310	7	io.	io	io	PRON	_	_	_	linguistic	_	_	Intonation=Falling	End=1002.249	_	_	_	_
 +311-0	TO017	311	0	okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=1002.415	_	_	_	_
 +311-1	TO017	311	1	però,	però	però	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1003.305	_	_	_	_
@@ -4512,7 +4512,7 @@
 -340-1	??	340	1	col	col	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -340-2	??	340	2	marocchino.	marocchino	_	_	_	_	_	linguistic	_	_	Intonation=Falling|PauseAfter=Yes	_	_	_	_	_
 +322-0	TO017	322	0	okay,	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=1017.49|End=1018.11	_	_	_	_
-+323-0	??	323	0	egiziano	egiziano	egiziano	VERB	_	_	_	linguistic	_	_	_	Begin=1018.757|End=1019.485	_	_	_	_
++323-0	??	323	0	egiziano	egiziano	egiziano	ADJ	_	_	_	linguistic	_	_	_	Begin=1018.757|End=1019.485	_	_	_	_
 +324-0	TO017	324	0	a:::h	ah	ah	INTJ	_	_	_	linguistic	_	_	_	Begin=1020.455	0x3	_	_	_
 +324-1	TO017	324	1	egiziano	egiziano	egiziano	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +324-2	TO017	324	2	ottimo,	ottimo	ottimo	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1022.335	_	_	_	_
@@ -4771,7 +4771,7 @@
 +359-0	TO017	359	0	la	la	il	DET	_	_	_	linguistic	_	_	_	Begin=1097.375	_	_	_	_
 +359-1	TO017	359	1	dia~	dia~	dialettologia	NOUN	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +359-2	TO017	359	2	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+359-3	TO017	359	3	cos'	cos'	cos'	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++359-3	TO017	359	3	cos'	cos'	cosa	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +359-4	TO017	359	4	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +359-5	TO017	359	5	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +359-6	TO017	359	6	dialettologia	dialettologia	dialettologia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4993,7 +4993,7 @@
 +378-1	TO017	378	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +378-2	TO017	378	2	libanese	libanese	libanese	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +378-3	TO017	378	3	vi	vi	vi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+378-4	TO017	378	4	insegna	insegna	insegna	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++378-4	TO017	378	4	insegna	insegna	insegnare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +378-5	TO017	378	5	vi	vi	vi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +378-6	TO017	378	6	può	può	potere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +378-7	TO017	378	7	insegnare	insegnare	insegnare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5024,7 +5024,7 @@
 +382-3	TO017	382	3	arrivati	arrivati	arrivare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +382-4	TO017	382	4	qui	qui	qui	ADV	_	_	_	linguistic	_	_	_	End=1142.635	_	_	_	_
 +383-0	TO017	383	0	e:::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=1143.08|End=1143.69	0x3	_	_	_
-+384-0	TO017	384	0	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	Begin=1143.76	_	_	_	_
++384-0	TO017	384	0	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	Begin=1143.76	_	_	_	_
 +384-1	TO017	384	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +384-2	TO017	384	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +384-3	TO017	384	3	situazione	situazione	situazione	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5210,7 +5210,7 @@
 +400-1	TO017	400	1	finiamo	finiamo	finire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +400-2	TO017	400	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +400-3	TO017	400	3	parte	parte	parte	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+400-4	TO017	400	4	s~	s~	storica	ADJ	_	_	_	linguistic	_	_	Interrupted=Yes	End=1174.94	_	_	_	_
++400-4	TO017	400	4	s~	s~	storico	ADJ	_	_	_	linguistic	_	_	Interrupted=Yes	End=1174.94	_	_	_	_
 +401-0	TO017	401	0	di	di	di	ADP	_	_	_	linguistic	_	_	_	Begin=1175.125	_	_	_	_
 +401-1	TO017	401	1	lin~,	lin~	x	X	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Interrupted=Yes	End=1175.715	_	_	_	_
 +402-0	TO017	402	0	storica,	storica	storico	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=1175.885|End=1176.375	_	_	_	_
@@ -6212,7 +6212,7 @@
 -522-11	TO017	522	11	momento>,	momento	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1418.89	_	Slow=0-7(0)	_	_
 -523-0	TO017	523	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=1419.725	_	_	_	_
 -523-1	TO017	523	1	cui	cui	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-+499-2	TO017	499	2	rispondete	rispondete	rispondeto	ADJ	_	_	_	linguistic	_	_	_	End=1366.2	_	_	_	_
++499-2	TO017	499	2	rispondete	rispondete	rispondere	VERB	_	_	_	linguistic	_	_	_	End=1366.2	_	_	_	_
 +500-0	??	500	0	una	una	uno	DET	_	_	_	linguistic	_	_	_	Begin=1366.2	_	_	_	_
 +500-1	??	500	1	varietà	varietà	varietà	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +500-2	??	500	2	di::	di	di	ADP	_	_	_	linguistic	_	_	_	_	1x2	_	_	_
@@ -6902,10 +6902,10 @@
 +561-5	TO017	561	5	questa	questa	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +561-6	TO017	561	6	lingua?	lingua	lingua	NOUN	_	_	_	linguistic	_	_	Intonation=Rising	End=1501.44	_	_	_	_
 +562-0	??	562	0	è	è	essere	AUX	_	_	_	linguistic	_	_	_	Begin=1515.849	_	_	_	_
-+562-1	??	562	1	indoeurope:a,	indoeuropea	indoeuropea	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1517.107	9x1	_	_	_
++562-1	??	562	1	indoeurope:a,	indoeuropea	indoeuropeo	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1517.107	9x1	_	_	_
 +563-0	TO017	563	0	ah.	ah	ah	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=1518.45|End=1518.79	_	_	_	_
 +564-0	??	564	0	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	Begin=1518.866	_	_	_	_
-+564-1	??	564	1	son	son	son	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++564-1	??	564	1	son	son	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +564-2	??	564	2	dell[e	delle	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	4-5(15)
 +564-2a	??	564	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +564-2b	??	564	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -6921,7 +6921,7 @@
 +565-4	TO017	565	4	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(15)
 +565-5	TO017	565	5	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(15)
 +565-6	TO017	565	6	lin]gua	lingua	lingua	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(15)
-+565-7	TO017	565	7	indoeuropea.	indoeuropea	indoeuropea	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=1521.565	_	_	_	_
++565-7	TO017	565	7	indoeuropea.	indoeuropea	indoeuropeo	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=1521.565	_	_	_	_
 +566-0	TO017	566	0	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	Begin=1523.96	_	_	_	_
 +566-1	TO017	566	1	dici	dici	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +566-2	TO017	566	2	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6932,7 +6932,7 @@
 +567-0	??	567	0	[perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	Begin=1525.099	_	_	_	0-6(16)
 +567-1	??	567	1	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(16)
 +567-2	??	567	2	s]on	son	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(16)
-+567-3	??	567	3	certe	certe	crire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++567-3	??	567	3	certe	certe	certo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +567-4	??	567	4	parole	parole	parola	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +567-5	??	567	5	simili	simili	simile	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +567-6	??	567	6	all'	all'	a+il	ADP+DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -7678,7 +7678,7 @@
 +649-6	TO017	649	6	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +649-7	TO017	649	7	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +649-8	TO017	649	8	riguarda,	riguarda	riguardare	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1706.3	_	_	_	_
-+650-0	TO017	650	0	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	Begin=1706.815	_	_	_	_
++650-0	TO017	650	0	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	Begin=1706.815	_	_	_	_
 +650-1	TO017	650	1	è,	è	essere	AUX	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1707.145	_	_	_	_
 +651-0	TO017	651	0	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	Begin=1708.055	_	_	_	_
 +651-1	TO017	651	1	noi	noi	noi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7705,7 +7705,7 @@
 +655-5	TO017	655	5	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +655-6	TO017	655	6	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +655-7	TO017	655	7	dialetto	dialetto	dialetto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+655-8	TO017	655	8	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++655-8	TO017	655	8	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +655-9	TO017	655	9	è?	è	essere	AUX	_	_	_	linguistic	_	_	Intonation=Rising	End=1718.415	_	_	_	_
 +656-0	TO017	656	0	(son)	son	essere	AUX	_	_	_	linguistic	_	_	_	Begin=1722.26	_	_	0-3(0)	_
 +656-1	TO017	656	1	tanti	tanti	tanto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7766,7 +7766,7 @@
 +661-5	TO017	661	5	>la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
 +661-6	TO017	661	6	risposta<	risposta	risposta	NOUN	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
 +661-7	TO017	661	7	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+661-8	TO017	661	8	nessuna.	nessuna	nessuna	DET	_	_	_	linguistic	_	_	Intonation=Falling	End=1733.34	_	_	_	_
++661-8	TO017	661	8	nessuna.	nessuna	nessuno	DET	_	_	_	linguistic	_	_	Intonation=Falling	End=1733.34	_	_	_	_
 +662-0	TO017	662	0	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	Begin=1734.75	_	_	_	_
 +662-1	TO017	662	1	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +662-2	TO017	662	2	i~	i~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
@@ -8238,7 +8238,7 @@
 +686-9	TO017	686	9	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +686-10	TO017	686	10	realtà	realtà	realtà	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +686-11	TO017	686	11	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+686-12	TO017	686	12	cos'	cos'	cos'	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++686-12	TO017	686	12	cos'	cos'	cosa	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +686-13	TO017	686	13	è?	è	essere	AUX	_	_	_	linguistic	_	_	Intonation=Rising	End=1803.12	_	_	_	_
 +687-0	TO017	687	0	°(da	da	da	ADP	_	_	_	linguistic	_	_	Volume=Low	Begin=1804.55	_	_	0-2(0)	_
 +687-1	TO017	687	1	dove	dove	dove	ADV	_	_	_	linguistic	_	_	Volume=Low	_	_	_	0-4(0)	_
@@ -8995,7 +8995,7 @@
 -763-4	TO017	763	4	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -763-5	TO017	763	5	parlati.	parlati	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1945.168	_	_	_	_
 -764-0	TO017	764	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=1947.383|End=1947.793	_	_	_	_
--765-0	TO017	765	0	ricodiamoci	ricodiamoci	_	_	_	_	_	linguistic	_	_	_	Begin=1947.863	_	_	_	_
+-765-0	TO017	765	0	ricodiamoci	ricordiamoci	_	_	_	_	_	linguistic	_	_	_	Begin=1947.863	_	_	_	_
 -765-1	TO017	765	1	q:uesta,	questa	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1949.283	0x1	_	_	_
 -766-0	TO017	766	0	e:::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1949.478|End=1950.138	0x3	_	_	_
 -767-0	TO017	767	0	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	Begin=1952.133	_	_	_	_
@@ -9075,7 +9075,7 @@
 -782-4	TO017	782	4	u:~	u~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	0x1	_	_	_
 -782-5	TO017	782	5	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -782-6	TO017	782	6	varietà	varietà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--782-7	TO017	782	7	liguistica	liguistica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-782-7	TO017	782	7	liguistica	linguistica	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -782-8	TO017	782	8	circoscritta,	circoscritta	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1986.1	_	_	_	_
 -783-0	TO017	783	0	(a)	a	_	_	_	_	_	linguistic	_	_	_	Begin=1986.192	_	_	0-1(0)	_
 -783-1	TO017	783	1	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9192,7 +9192,9 @@
 +763-4	TO017	763	4	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +763-5	TO017	763	5	parlati.	parlati	parlare	VERB	_	_	_	linguistic	_	_	Intonation=Falling	End=1945.168	_	_	_	_
 +764-0	TO017	764	0	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	Begin=1947.383|End=1947.793	_	_	_	_
-+765-0	TO017	765	0	ricodiamoci	ricodiamoci	ricodiamoci	VERB	_	_	_	linguistic	_	_	_	Begin=1947.863	_	_	_	_
++765-0	TO017	765	0	ricodiamoci	ricordiamoci	ricordare+ci	VERB+PRON	_	_	_	linguistic	_	_	_	Begin=1947.863	_	_	_	_
++765-0a	TO017	765	_	_	ricordiamo	ricordare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
++765-0b	TO017	765	_	_	ci	ci	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +765-1	TO017	765	1	q:uesta,	questa	questo	DET	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1949.283	0x1	_	_	_
 +766-0	TO017	766	0	e:::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=1949.478|End=1950.138	0x3	_	_	_
 +767-0	TO017	767	0	cosa	cosa	cosa	NOUN	_	_	_	linguistic	_	_	_	Begin=1952.133	_	_	_	_
@@ -9278,7 +9280,7 @@
 +782-4	TO017	782	4	u:~	u~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	0x1	_	_	_
 +782-5	TO017	782	5	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +782-6	TO017	782	6	varietà	varietà	varietà	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+782-7	TO017	782	7	liguistica	liguistica	liguistico	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++782-7	TO017	782	7	liguistica	linguistica	linguistico	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +782-8	TO017	782	8	circoscritta,	circoscritta	circoscritto	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1986.1	_	_	_	_
 +783-0	TO017	783	0	(a)	a	a	ADP	_	_	_	linguistic	_	_	_	Begin=1986.192	_	_	0-1(0)	_
 +783-1	TO017	783	1	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10519,7 +10521,7 @@
 +914-6	TO017	914	6	racco:lta	raccolta	raccolta	NOUN	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
 +914-7	TO017	914	7	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +914-8	TO017	914	8	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+914-9	TO017	914	9	fa	fa	fare	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
++914-9	TO017	914	9	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +914-10	TO017	914	10	niente.	niente	niente	PRON	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +914-11	TO017	914	11	allora,	allora	allora	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2274.35	_	_	_	_
 +915-0	TO017	915	0	questo	questo	questo	PRON	_	_	_	linguistic	_	_	_	Begin=2274.405	_	_	_	_
@@ -10528,7 +10530,7 @@
 +916-1	TO017	916	1	delle	delle	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +916-1a	TO017	916	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +916-1b	TO017	916	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+916-2	TO017	916	2	tantissime,	tantissime	tantissima	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2276.095	_	_	_	_
++916-2	TO017	916	2	tantissime,	tantissime	tanto	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2276.095	_	_	_	_
 +917-0	TO017	917	0	carte	carte	carta	NOUN	_	_	_	linguistic	_	_	_	Begin=2276.145	_	_	_	_
 +917-1	TO017	917	1	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +917-2	TO017	917	2	stanno	stanno	stare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10709,7 +10711,7 @@
 +934-8	TO017	934	8	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +934-9	TO017	934	9	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +934-10	TO017	934	10	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+934-11	TO017	934	11	son	son	essere	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++934-11	TO017	934	11	son	son	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +934-12	TO017	934	12	dei	dei	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +934-12a	TO017	934	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +934-12b	TO017	934	_	_	i	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -10742,7 +10744,7 @@
 +940-9b	TO017	940	_	_	ve	vi	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +940-9c	TO017	940	_	_	la	la	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +940-10	TO017	940	10	vedere	vedere	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-+940-11	TO017	940	11	tutta	tutta	tutta	DET	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
++940-11	TO017	940	11	tutta	tutta	tutto	DET	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
 +940-12	TO017	940	12	<insieme>	insieme	insieme	NOUN	_	_	_	linguistic	_	_	_	End=2326.1	_	Slow=0-7(1)	_	_
 +941-0	TO017	941	0	vedete	vedete	vedere	VERB	_	_	_	linguistic	_	_	_	Begin=2326.57	_	_	_	_
 +941-1	TO017	941	1	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10837,7 +10839,7 @@
 -958-2	TO017	958	2	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -958-3	TO017	958	3	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -958-4	TO017	958	4	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--958-5	TO017	958	5	delle~	delle~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
+-958-5	TO017	958	5	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -958-6	TO017	958	6	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -958-7	TO017	958	7	elementi	elementi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -958-8	TO017	958	8	lessicali	lessicali	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10872,7 +10874,7 @@
 +958-2	TO017	958	2	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +958-3	TO017	958	3	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +958-4	TO017	958	4	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+958-5	TO017	958	5	delle~	delle~	di+il	ADP+DET	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
++958-5	TO017	958	5	delle	delle	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +958-5a	TO017	958	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +958-5b	TO017	958	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +958-6	TO017	958	6	degli	degli	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10927,7 +10929,7 @@
 -969-0	TO017	969	0	>corrispondenza	corrispondenza	_	_	_	_	_	linguistic	_	_	_	Begin=2376.4	_	Fast=0-14(0)	_	_
 -969-1	TO017	969	1	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
 -969-2	TO017	969	2	principali	principali	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-10(0)	_	_
-+964-3	TO017	964	3	concentrato	concentrato	concentrato	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++964-3	TO017	964	3	concentrato	concentrato	concentrare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +964-4	TO017	964	4	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +964-5	TO017	964	5	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +964-6	TO017	964	6	zona	zona	zona	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -11805,7 +11807,7 @@
 +1062-9	TO017	1062	9	voi<	voi	voi	PRON	_	_	_	linguistic	_	_	_	End=2561.38	_	Fast=0-3(0)	_	_
 +1063-0	TO017	1063	0	si	si	si	PRON	_	_	_	linguistic	_	_	_	Begin=2561.845	_	_	_	_
 +1063-1	TO017	1063	1	ricorda	ricorda	ricordare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1063-2	TO017	1063	2	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1063-2	TO017	1063	2	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1063-3	TO017	1063	3	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1063-4	TO017	1063	4	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1063-5	TO017	1063	5	famosa,	famosa	famoso	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2563.815	_	_	_	_
@@ -12028,7 +12030,7 @@
 +1080-11	TO017	1080	11	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1080-12	TO017	1080	12	monastero	monastero	monastero	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1080-13	TO017	1080	13	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1080-14	TO017	1080	14	san	san	San	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1080-14	TO017	1080	14	san	san	Santo	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1080-15	TO017	1080	15	benedetto.	benedetto	Benedetto	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +1080-16	TO017	1080	16	dicevano	dicevano	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1080-17	TO017	1080	17	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -12315,7 +12317,7 @@
 -1117-0	TO017	1117	0	questo	questo	_	_	_	_	_	linguistic	_	_	_	Begin=2658.028	_	_	_	_
 -1117-1	TO017	1117	1	parte	parte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1117-2	TO017	1117	2	sancti	sancti	_	_	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
--1117-3	TO017	1117	3	benedicti,	benedicti	_	_	_	_	_	linguistic	_	Language=lat	Intonation=WeaklyRising	End=2659.978	_	_	_	_
+-1117-3	TO017	1117	3	benedicti,	benedicti	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2659.978	_	_	_	_
 -1118-0	TO017	1118	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=2660.098	_	_	_	_
 -1118-1	TO017	1118	1	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1118-2	TO017	1118	2	stato	stato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -12346,7 +12348,7 @@
 +1117-0	TO017	1117	0	questo	questo	questo	DET	_	_	_	linguistic	_	_	_	Begin=2658.028	_	_	_	_
 +1117-1	TO017	1117	1	parte	parte	parte	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1117-2	TO017	1117	2	sancti	sancti	sanctus	PRON	_	_	_	linguistic	_	Language=lat	_	_	_	_	_	_
-+1117-3	TO017	1117	3	benedicti,	benedicti	Benedictus	PROPN	_	_	_	linguistic	_	Language=lat	Intonation=WeaklyRising	End=2659.978	_	_	_	_
++1117-3	TO017	1117	3	benedicti,	benedicti	Benedictus	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2659.978	_	_	_	_
 +1118-0	TO017	1118	0	è	è	essere	AUX	_	_	_	linguistic	_	_	_	Begin=2660.098	_	_	_	_
 +1118-1	TO017	1118	1	uno	uno	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1118-2	TO017	1118	2	stato	stato	stato	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -12490,7 +12492,7 @@
 +1122-0	TO017	1122	0	il	il	il	DET	_	_	_	linguistic	_	_	_	Begin=2667.858	_	_	_	_
 +1122-1	TO017	1122	1	monastero	monastero	monastero	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1122-2	TO017	1122	2	di:,	di	di	ADP	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2668.838	1x1	_	_	_
-+1123-0	TO017	1123	0	san	san	san	NOUN	_	_	_	linguistic	_	_	_	Begin=2668.973	_	_	_	_
++1123-0	TO017	1123	0	san	san	santo	NOUN	_	_	_	linguistic	_	_	_	Begin=2668.973	_	_	_	_
 +1123-1	TO017	1123	1	benedetto	benedetto	benedire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1123-2	TO017	1123	2	noi	noi	noi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1123-3	TO017	1123	3	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -13074,7 +13076,7 @@
 +1164-16	TO017	1164	16	altra	altra	altro	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1164-17	TO017	1164	17	lingua.	lingua	lingua	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=2765.17	_	_	_	_
 +1165-0	TO017	1165	0	>abbiamo<	abbiamo	avere	VERB	_	_	_	linguistic	_	_	_	Begin=2765.598	_	Fast=0-7(0)	_	_
-+1165-1	TO017	1165	1	tutta	tutta	tutta	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1165-1	TO017	1165	1	tutta	tutta	tutto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1165-2	TO017	1165	2	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1165-3	TO017	1165	3	serie	serie	serie	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1165-4	TO017	1165	4	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -13838,7 +13840,7 @@
 +1233-1	TO017	1233	1	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1233-2	TO017	1233	2	questione	questione	questione	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1233-3	TO017	1233	3	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1233-4	TO017	1233	4	cos'	cos'	cos'	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++1233-4	TO017	1233	4	cos'	cos'	cosa	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1233-5	TO017	1233	5	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1233-6	TO017	1233	6	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1233-7	TO017	1233	7	dialetto,	dialetto	dialetto	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2922.475	_	_	_	_
@@ -13858,7 +13860,7 @@
 +1236-7	TO017	1236	7	vostro	vostro	vostro	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1236-8	TO017	1236	8	aiuto.	aiuto	aiuto	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=2928.215	_	_	_	_
 +1237-0	TO017	1237	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=2929.405	_	_	_	_
-+1237-1	TO017	1237	1	cos'	cos'	cos'	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++1237-1	TO017	1237	1	cos'	cos'	cosa	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1237-2	TO017	1237	2	è	è	essere	AUX	_	_	_	linguistic	_	_	_	End=2930.075	_	_	_	_
 +1238-0	TO017	1238	0	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=2930.695	_	_	_	_
 +1238-1	TO017	1238	1	arabo.	arabo	arabo	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=2931.195	_	_	_	_
@@ -14424,12 +14426,12 @@
 +1278-1	??	1278	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1278-2	??	1278	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1278-3	??	1278	3	più	più	più	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1278-4	??	1278	4	parlata.	parlata	parlare	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=3035.52	_	_	_	_
++1278-4	??	1278	4	parlata.	parlata	parlato	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=3035.52	_	_	_	_
 +1279-0	TO017	1279	0	che	che	che	PRON	_	_	_	linguistic	_	_	_	Begin=3035.685	_	_	_	_
 +1279-1	TO017	1279	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1279-2	TO017	1279	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1279-3	TO017	1279	3	più	più	più	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1279-4	TO017	1279	4	parlata.	parlata	parlare	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
++1279-4	TO017	1279	4	parlata.	parlata	parlato	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
 +1279-5	TO017	1279	5	delle	delle	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1279-5a	TO017	1279	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1279-5b	TO017	1279	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -14517,7 +14519,7 @@
 +1289-0	??	1289	0	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	Begin=3058.206	_	_	_	_
 +1289-1	??	1289	1	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1289-2	??	1289	2	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1289-3	??	1289	3	parlato	parlato	parlato	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1289-3	??	1289	3	parlato	parlato	parlare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1289-4	??	1289	4	dal~	dal~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +1289-5	??	1289	5	dalla	dalla	da+il	ADP+DET	_	_	_	linguistic	_	_	_	End=3059.306	_	_	_	_
 +1289-5a	??	1289	_	_	da	da	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -14599,7 +14601,7 @@
 +1298-15	TO017	1298	15	nessuno.	nessuno	nessuno	PRON	_	_	_	linguistic	_	_	Intonation=Falling	End=3079.41	_	_	_	_
 +1299-0	TO017	1299	0	facciamo	facciamo	fare	VERB	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=3080.51	_	_	_	_
  1299-1	TO017	1299	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
--1299-2	TO017	1299	2	un.,	un.,	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3081.5	_	_	_	_
+-1299-2	TO017	1299	2	un.	un	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3081.5	_	_	_	_
 -1300-0	TO017	1300	0	>(allora)	allora	_	_	_	_	_	linguistic	_	_	_	Begin=3081.62	_	Fast=0-6(0)	0-6(0)	_
 -1300-1	TO017	1300	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Fast=0-2(0)	_	_
 -1300-2	TO017	1300	2	arabo	arabo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
@@ -14649,7 +14651,7 @@
 -1304-16	TO017	1304	16	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1304-17	TO017	1304	17	nel	nel	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1304-18	TO017	1304	18	deserto	deserto	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-+1299-2	TO017	1299	2	un.,	un.,	uno	DET	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3081.5	_	_	_	_
++1299-2	TO017	1299	2	un.	un	uno	DET	_	_	_	linguistic	_	_	Intonation=Falling	End=3081.5	_	_	_	_
 +1300-0	TO017	1300	0	>(allora)	allora	allora	ADV	_	_	_	linguistic	_	_	_	Begin=3081.62	_	Fast=0-6(0)	0-6(0)	_
 +1300-1	TO017	1300	1	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Fast=0-2(0)	_	_
 +1300-2	TO017	1300	2	arabo	arabo	arabo	NOUN	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
@@ -14665,7 +14667,7 @@
 +1301-1	TO017	1301	1	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
 +1301-2	TO017	1301	2	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	Slow=0-2(0)	_	_
 +1301-3	TO017	1301	3	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	Slow=0-1(0)	_	_
-+1301-4	TO017	1301	4	nessun	nessun	nessun	DET	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
++1301-4	TO017	1301	4	nessun	nessun	nessuno	DET	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
 +1301-5	TO017	1301	5	dialetto>	dialetto	dialetto	NOUN	_	_	_	linguistic	_	_	_	End=3087.03	_	Slow=0-8(0)	_	_
 +1302-0	TO017	1302	0	<in	in	in	ADP	_	_	_	linguistic	_	_	_	Begin=3087.085	_	Slow=0-2(0)	_	_
 +1302-1	TO017	1302	1	giro	giro	giro	NOUN	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
@@ -14841,7 +14843,7 @@
 +1313-4	TO017	1313	4	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1313-5	TO017	1313	5	domanda	domanda	domanda	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1313-6	TO017	1313	6	di,	di	di	ADP	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3110.99	_	_	_	_
-+1314-0	TO017	1314	0	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	Begin=3111.1	_	_	_	_
++1314-0	TO017	1314	0	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	Begin=3111.1	_	_	_	_
 +1314-1	TO017	1314	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1314-2	TO017	1314	2	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1314-3	TO017	1314	3	dialetto	dialetto	dialetto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -14951,7 +14953,7 @@
 +1323-8	TO017	1323	8	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1323-9	TO017	1323	9	lingua	lingua	lingua	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1323-10	TO017	1323	10	più	più	più	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1323-11	TO017	1323	11	parlata	parlata	parlare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1323-11	TO017	1323	11	parlata	parlata	parlato	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1323-12	TO017	1323	12	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1323-12a	TO017	1323	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1323-12b	TO017	1323	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -15657,7 +15659,7 @@
 +1376-0	TO017	1376	0	ne~	ne~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=3255.67	_	_	_	_
 +1376-1	TO017	1376	1	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1376-2	TO017	1376	2	paesi	paesi	paese	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1376-3	TO017	1376	3	colorati	colorati	colorare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1376-3	TO017	1376	3	colorati	colorati	colorato	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1376-4	TO017	1376	4	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1376-5	TO017	1376	5	rosso	rosso	rosso	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1376-6	TO017	1376	6	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -15677,7 +15679,7 @@
 +1378-3	TO017	1378	3	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1378-4	TO017	1378	4	carta	carta	carta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1378-5	TO017	1378	5	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1378-6	TO017	1378	6	muta	muta	mere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1378-6	TO017	1378	6	muta	muta	muto	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1378-7	TO017	1378	7	voi	voi	voi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1378-8	TO017	1378	8	sapete	sapete	sapere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1378-9	TO017	1378	9	tutti	tutti	tutto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -15731,7 +15733,7 @@
 +1386-0	TO017	1386	0	COSA?	cosa	cosa	PRON	_	_	_	linguistic	_	_	Intonation=Rising|Volume=High	Begin=3282.77|End=3283.24	_	_	_	_
 +1387-0	TO017	1387	0	SOTTO	sotto	sotto	ADP	_	_	_	linguistic	_	_	Volume=High	Begin=3283.596	_	_	_	_
 +1387-1	TO017	1387	1	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1387-2	TO017	1387	2	marocco	marocco	Marocco	NOUN	_	_	_	linguistic	_	_	_	End=3284.662	_	_	_	_
++1387-2	TO017	1387	2	marocco	marocco	Marocco	PROPN	_	_	_	linguistic	_	_	_	End=3284.662	_	_	_	_
 +1388-0	??	1388	0	la	la	il	DET	_	_	_	linguistic	_	_	_	Begin=3284.829	_	_	_	_
 +1388-1	??	1388	1	mauritania	mauritania	Mauritania	PROPN	_	_	_	linguistic	_	_	_	End=3285.897	_	_	_	_
 +1389-0	TO017	1389	0	e:::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=3288.35|End=3288.91	0x3	_	_	_
@@ -15807,7 +15809,7 @@
 -1403-2	TO017	1403	2	curdo	curdo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 +1396-2	TO017	1396	2	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1396-3	TO017	1396	3	questi	questi	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1396-4	TO017	1396	4	paesi	paesi	paesi	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1396-4	TO017	1396	4	paesi	paesi	paese	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1396-5	TO017	1396	5	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1396-6	TO017	1396	6	parlano	parlano	parlare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1396-7	TO017	1396	7	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -15841,7 +15843,7 @@
 +1400-1	TO017	1400	1	dell'	dell'	di+il	ADP+DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1400-1a	TO017	1400	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1400-1b	TO017	1400	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+1400-2	TO017	1400	2	egitto,	egitto	Egitto	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3310.8	_	_	_	_
++1400-2	TO017	1400	2	egitto,	egitto	Egitto	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3310.8	_	_	_	_
 +1401-0	TO017	1401	0	ma::,	ma	ma	CCONJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=3311.13|End=3311.66	1x2	_	_	_
 +1402-0	TO017	1402	0	si	si	si	PRON	_	_	_	linguistic	_	_	_	Begin=3311.78	_	_	_	_
 +1402-1	TO017	1402	1	parla	parla	parlare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -15941,7 +15943,7 @@
 +1415-4a	TO017	1415	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1415-4b	TO017	1415	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1415-5	TO017	1415	5	africa	africa	Africa	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1415-6	TO017	1415	6	subsahariana,	subsahariana	subsahariana	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++1415-6	TO017	1415	6	subsahariana,	subsahariana	subsahariano	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +1415-8	TO017	1415	7	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1415-9	TO017	1415	8	particolare	particolare	particolare	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1415-10	TO017	1415	9	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -16100,7 +16102,7 @@
 +1417-5	TO017	1417	5	dell'	dell'	di+il	ADP+DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1417-5a	TO017	1417	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +1417-5b	TO017	1417	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+1417-6	TO017	1417	6	africa	africa	Africa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1417-6	TO017	1417	6	africa	africa	Africa	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1417-7	TO017	1417	7	centrale,	centrale	centrale	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3342.53	_	_	_	_
 +1418-0	TO017	1418	0	si	si	si	PRON	_	_	_	linguistic	_	_	_	Begin=3343.506	_	_	_	_
 +1418-1	TO017	1418	1	parlano	parlano	parlare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -16263,7 +16265,7 @@
 -1443-5	TO017	1443	5	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
 -1443-6	TO017	1443	6	sue	sue	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
 -1443-7	TO017	1443	7	lingue	lingue	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
--1443-8	TO017	1443	8	uffiiali	uffiiali	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
+-1443-8	TO017	1443	8	uffiiali	ufficiali	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
 -1443-9	TO017	1443	9	dove<,	dove	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3395.471	_	Fast=0-4(0)	_	_
 -1444-0	TO017	1444	0	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=3395.961	_	_	_	_
 -1444-1	TO017	1444	1	arabo	arabo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -16290,7 +16292,7 @@
 +1443-5	TO017	1443	5	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
 +1443-6	TO017	1443	6	sue	sue	suo	ADJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
 +1443-7	TO017	1443	7	lingue	lingue	lingua	NOUN	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-+1443-8	TO017	1443	8	uffiiali	uffiiali	uffiiale	ADJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
++1443-8	TO017	1443	8	uffiiali	ufficiali	ufficiale	ADJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
 +1443-9	TO017	1443	9	dove<,	dove	dove	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3395.471	_	Fast=0-4(0)	_	_
 +1444-0	TO017	1444	0	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=3395.961	_	_	_	_
 +1444-1	TO017	1444	1	arabo	arabo	arabo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -16610,7 +16612,7 @@
 +1464-0	TO017	1464	0	più	più	più	ADV	_	_	_	linguistic	_	_	_	Begin=3434.258	_	_	_	_
 +1464-1	TO017	1464	1	o	o	o	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1464-2	TO017	1464	2	meno	meno	meno	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1464-3	TO017	1464	3	subsahariana,	subsahariana	subsahariana	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3435.698	_	_	_	_
++1464-3	TO017	1464	3	subsahariana,	subsahariana	subsahariano	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3435.698	_	_	_	_
 +1465-0	TO017	1465	0	okay,	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=3435.893|End=3436.213	_	_	_	_
 +1466-0	TO017	1466	0	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=3436.648	_	_	_	_
 +1466-1	TO017	1466	1	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -16736,7 +16738,7 @@
 +1491-0	TO017	1491	0	la	la	la	PRON	_	_	_	linguistic	_	_	_	Begin=3484.06	_	_	_	_
 +1491-1	TO017	1491	1	<co:sta>	costa	costa	NOUN	_	_	_	linguistic	_	_	_	_	1x1	Slow=0-5(0)	_	_
 +1491-2	TO017	1491	2	alcuni	alcuni	alcuno	DET	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-+1491-3	TO017	1491	3	<po:sti>	posti	posta	NOUN	_	_	_	linguistic	_	_	_	_	1x1	Slow=0-5(1)	_	_
++1491-3	TO017	1491	3	<po:sti>	posti	posto	NOUN	_	_	_	linguistic	_	_	_	_	1x1	Slow=0-5(1)	_	_
 +1491-4	TO017	1491	4	>alcuni	alcuni	alcuno	DET	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(1)	_	_
 +1491-5	TO017	1491	5	punti<	punti	punto	NOUN	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(1)	_	_
 +1491-6	TO017	1491	6	della	della	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -17118,7 +17120,7 @@
 +1511-2	TO017	1511	2	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1511-3	TO017	1511	3	malta,	malta	Malta	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +1511-4	TO017	1511	4	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1511-5	TO017	1511	5	puntino	puntino	punto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1511-5	TO017	1511	5	puntino	puntino	puntino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1511-6	TO017	1511	6	verde	verde	verde	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1511-7	TO017	1511	7	ne	ne	ne	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1511-8	TO017	1511	8	abbiamo	abbiamo	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -17191,7 +17193,7 @@
 +1525-7	TO017	1525	7	ben	ben	bene	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1525-8	TO017	1525	8	documentato	documentato	documentare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1525-9	TO017	1525	9	abbiamo	abbiamo	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1525-10	TO017	1525	10	tutta	tutta	tutta	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1525-10	TO017	1525	10	tutta	tutta	tutto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1525-11	TO017	1525	11	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1525-12	TO017	1525	12	serie	serie	serie	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1525-13	TO017	1525	13	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -17243,7 +17245,7 @@
 +1527-7	TO017	1527	7	qua	qua	qua	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1527-8	TO017	1527	8	sotto	sotto	sotto	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1527-9	TO017	1527	9	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1527-10	TO017	1527	10	ho	ho	ho	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1527-10	TO017	1527	10	ho	ho	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1527-11	TO017	1527	11	segnate	segnate	segnare	VERB	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  1527-12	TO017	1527	12	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -1527-13	TO017	1527	13	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -17300,7 +17302,7 @@
 +1528-3	TO017	1528	3	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1528-4	TO017	1528	4	sudan,	sudan	Sudan	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +1528-5	TO017	1528	5	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1528-6	TO017	1528	6	cos'	cos'	cos'	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++1528-6	TO017	1528	6	cos'	cos'	cosa	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +1528-7	TO017	1528	7	è?	è	essere	AUX	_	_	_	linguistic	_	_	Intonation=Rising	End=3584.95	_	_	_	_
 +1529-0	TO017	1529	0	e:h	eh	eh	INTJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=3586.535	0x1	_	_	_
 +1529-1	TO017	1529	1	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=3586.985	_	_	_	_
@@ -17325,7 +17327,7 @@
 +1533-6	TO017	1533	6	kenya	kenya	Kenya	PROPN	_	_	_	linguistic	_	_	_	End=3594.415	_	_	_	_
 +1534-0	TO017	1534	0	in	in	in	ADP	_	_	_	linguistic	_	_	_	Begin=3595.975	_	_	_	_
 +1534-1	TO017	1534	1	questi	questi	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1534-2	TO017	1534	2	paesi	paesi	paesi	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1534-2	TO017	1534	2	paesi	paesi	paese	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1534-3	TO017	1534	3	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1534-4	TO017	1534	4	parlano	parlano	parlare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +1534-5	TO017	1534	5	pidgin	pidgin	pidgin	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_

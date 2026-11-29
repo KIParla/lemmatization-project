@@ -1,14 +1,5 @@
 --- a/tsv/BOD2007.vert.tsv
 +++ b/tsv/BOD2007.vert.tsv
-@@ -47,7 +47,7 @@
- 11-3	BO052	11	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 11-4	BO052	11	4	abito	abito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 11-5	BO052	11	5	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--11-6	BO052	11	6	@nomepaese,	@nomepaese	_	_	_	_	_	anonymized	_	_	Intonation=WeaklyRising|Anonymized=Yes	End=21.09	_	_	_	_
-+11-6	BO052	11	6	@nomepaese,	@nomepaese,	_	_	_	_	_	anonymized	_	_	Intonation=WeaklyRising|Anonymized=Yes	End=21.09	_	_	_	_
- 12-0	BO049	12	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=21.09|End=21.837	_	_	_	_
- 13-0	BO052	13	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=22.125	_	_	_	_
- 13-1	BO052	13	1	una:::	una	_	_	_	_	_	linguistic	_	_	_	_	2x3	_	_	_
 @@ -76,7 +76,7 @@
  17-0	BO049	17	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=32.281	_	_	_	_
  17-1	BO049	17	1	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -33,7 +24,7 @@
 -22-8	BO052	22	8	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -22-9	BO052	22	9	essere	essere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -22-10	BO052	22	10	precisi	precisi	_	_	_	_	_	linguistic	_	_	_	End=47.072	_	_	_	_
-+22-0	BO052	22	0	[si::	sì	_	_	_	_	_	linguistic	_	_	_	Begin=43.379	1x2	_	_	0-4(?)
++22-0	BO052	22	0	[sì::	sì	_	_	_	_	_	linguistic	_	_	_	Begin=43.379	1x2	_	_	0-4(?)
 +22-11	BO052	22	1	mh]	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +22-1	BO052	22	2	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +22-2	BO052	22	3	intorno	intorno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -75,24 +66,23 @@
  118-2	BO049	118	2	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  118-3	BO049	118	3	tranquil[lo]?	tranquillo	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=254.582	_	_	_	8-10(20)
  119-0	BO052	119	0	[cose]	cose	_	_	_	_	_	linguistic	_	_	_	Begin=254.442	_	_	_	0-4(20)
-@@ -957,12 +958,10 @@
- 141-13	BO052	141	13	quartiere	quartiere	_	_	_	_	_	linguistic	_	_	_	End=340.474	_	_	_	_
+@@ -958,11 +959,10 @@
  142-0	BO049	142	0	[e	e	_	_	_	_	_	linguistic	_	_	_	Begin=341.41	_	_	_	0-1(25)
  142-1	BO049	142	1	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(25)
--142-2	BO049	142	2	come]	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(25)
+ 142-2	BO049	142	2	come]	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(25)
 -142-3	BO049	142	3	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -142-4	BO049	142	4	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -142-5	BO049	142	5	muovi	muovi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -142-6	BO049	142	6	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -142-7	BO049	142	7	@nomepaese?	@nomepaese	_	_	_	_	_	anonymized	_	_	Intonation=Rising|Anonymized=Yes	End=343.801	_	_	_	_
-+142-3	BO049	142	2	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+142-4	BO049	142	3	muovi	muovi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+142-5	BO049	142	4	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+142-6	BO049	142	5	@nomepaese?	@nomepaese?	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=343.801	_	_	_	_
++142-4	BO049	142	3	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++142-5	BO049	142	4	muovi	muovi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++142-6	BO049	142	5	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++142-7	BO049	142	6	@nomepaese?	@nomepaese	_	_	_	_	_	anonymized	_	_	Intonation=Rising|Anonymized=Yes	End=343.801	_	_	_	_
  143-0	BO052	143	0	[e::h]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=341.422|End=342.117	0x2	_	_	0-2(25)
  144-0	BO049	144	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=344.593	_	_	_	_
  144-1	BO049	144	1	mezzi	mezzi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1064,22 +1063,20 @@
+@@ -1064,22 +1064,20 @@
  158-0	BO052	158	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=372.26	_	_	_	0-2(30)
  158-1	BO052	158	1	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(30)
  158-2	BO052	158	2	ma::]	ma	_	_	_	_	_	linguistic	_	_	_	End=373.326	1x2	_	_	0-2(30)
@@ -105,12 +95,12 @@
 -159-6	BO052	159	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -159-7	BO052	159	7	cioè::	cioè	_	_	_	_	_	linguistic	_	_	_	End=376.639	3x2	_	_	_
 +159-0	BO052	159	0	[la~]	la~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=373.372	_	_	_	0-2(31)
-+159-1	BO052	159	1	bicicletta	bicicletta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+159-2	BO052	159	2	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+159-3	BO052	159	3	piace	piace	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+159-4	BO052	159	4	tantissimo	tantissimo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+159-5	BO052	159	5	(.)	(.)	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Intonation=Falling	_	_	_	_	_
-+159-6	BO052	159	6	cioè::	cioè	_	_	_	_	_	shortpause	_	_	_	End=376.639	_	_	_	_
++159-2	BO052	159	1	bicicletta	bicicletta	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++159-3	BO052	159	2	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++159-4	BO052	159	3	piace	piace	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++159-5	BO052	159	4	tantissimo	tantissimo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
++159-6	BO052	159	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
++159-7	BO052	159	6	cioè::	cioè	_	_	_	_	_	linguistic	_	_	_	End=376.639	3x2	_	_	_
  160-0	BO052	160	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=377.68	_	_	_	0-1(32)
  160-1	BO052	160	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(32)
  160-2	BO052	160	2	me~]	me~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-3(32)
@@ -119,24 +109,24 @@
 -160-5	BO052	160	5	preferito	preferito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -160-6	BO052	160	6	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -160-7	BO052	160	7	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=379.626	_	_	_	_
-+160-3	BO052	160	3	mezzo	mezzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+160-4	BO052	160	4	preferito	preferito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+160-5	BO052	160	5	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+160-6	BO052	160	6	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=379.626	_	_	_	_
++160-4	BO052	160	3	mezzo	mezzo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++160-5	BO052	160	4	preferito	preferito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++160-6	BO052	160	5	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++160-7	BO052	160	6	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=379.626	_	_	_	_
  161-0	BO049	161	0	[bene]	bene	_	_	_	_	_	linguistic	_	_	_	Begin=377.695|End=378.179	_	_	_	0-4(32)
  162-0	BO052	162	0	chiaro	chiaro	_	_	_	_	_	linguistic	_	_	_	Begin=380.143	_	_	_	_
  162-1	BO052	162	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1576,7 +1573,8 @@
+@@ -1576,7 +1574,8 @@
  222-13	BO052	222	13	cambiato	cambiato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  222-14	BO052	222	14	idea	idea	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  222-15	BO052	222	15	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -222-16	BO052	222	16	però::	però	_	_	_	_	_	linguistic	_	_	_	End=528.699	3x2	_	_	_
-+222-16	BO052	222	16	[]	x	_	_	_	_	_	linguistic	_	_	_	_	3x2	_	_	_
-+222-17	BO052	222	17	però::	però	_	_	_	_	_	linguistic	_	_	_	End=528.699	_	_	_	_
++222-17	BO052	222	16	[]	x	_	_	_	_	_	unknown	_	_	_	_	_	_	_	_
++222-16	BO052	222	17	però::	però	_	_	_	_	_	linguistic	_	_	_	End=528.699	3x2	_	_	_
  223-0	BO049	223	0	[°sì°]	sì	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=527.72|End=528.364	_	_	_	0-2(53)
  224-0	BO052	224	0	>cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=529.801	_	Fast=0-4(0)	_	_
  224-1	BO052	224	1	io<	io	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-@@ -1607,7 +1605,7 @@
+@@ -1607,7 +1606,7 @@
  227-3	BO052	227	3	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  227-4	BO052	227	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  227-5	BO052	227	5	bici	bici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -145,22 +135,7 @@
  228-0	BO049	228	0	[eh]	eh	_	_	_	_	_	linguistic	_	_	_	Begin=539.689	_	_	_	0-2(55)
  228-1	BO049	228	1	beh	beh	_	_	_	_	_	linguistic	_	_	_	End=540.214	_	_	_	_
  229-0	BO049	229	0	se	se	_	_	_	_	_	linguistic	_	_	_	Begin=540.877	_	_	_	_
-@@ -1984,11 +1982,9 @@
- 265-2	BO052	265	2	condivide	condivide	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 265-3	BO052	265	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 265-4	BO052	265	4	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--265-5	BO052	265	5	deve	deve	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--265-6	BO052	265	6	[deve	deve	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(64)
--265-7	BO052	265	7	condividere	condividere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-11(64)
--265-8	BO052	265	8	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(64)
--265-9	BO052	265	9	pulizie]	pulizie	_	_	_	_	_	linguistic	_	_	_	End=668.837	_	_	_	0-7(64)
-+265-6	BO052	265	5	condividere	condividere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(64)
-+265-7	BO052	265	6	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-11(64)
-+265-8	BO052	265	7	pulizie]	pulizie	_	_	_	_	_	linguistic	_	_	_	End=668.837	_	_	_	0-2(64)
- 266-0	BO049	266	0	[non	non	_	_	_	_	_	linguistic	_	_	_	Begin=667.198	_	_	_	0-3(64)
- 266-1	BO049	266	1	ti	ti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(64)
- 266-2	BO049	266	2	dispiace	dispiace	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(64)
-@@ -2039,29 +2035,31 @@
+@@ -2039,29 +2038,31 @@
  274-0	BO052	274	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=685.608	_	_	_	_
  274-1	BO052	274	1	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  274-2	BO052	274	2	coi	coi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -188,7 +163,7 @@
 -274-24	BO052	274	24	conto	conto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -274-25	BO052	274	25	[nostro],	nostro	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=693.438	_	_	_	0-6(67)
 +274-3	BO052	274	3	miei::	miei	_	_	_	_	_	linguistic	_	_	_	_	3x2	Fast=4-7(0)	_	_
-+274-27	BO052	274	4	>coi	coi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++274-26	BO052	274	4	>coi	coi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +274-4	BO052	274	5	miei	miei	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
 +274-5	BO052	274	6	amici<	amici	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
 +274-6	BO052	274	7	stavamo	stavamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -201,21 +176,21 @@
 +274-13	BO052	274	14	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +274-14	BO052	274	15	qui	qui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +274-15	BO052	274	16	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+274-16	BO052	274	17	@nomepaese,	@nomepaese,	_	_	_	_	_	anonymized	_	_	Intonation=WeaklyRising|PauseAfter=Yes|Anonymized=Yes	_	_	_	_	_
++274-16	BO052	274	17	@nomepaese,	@nomepaese	_	_	_	_	_	anonymized	_	_	Intonation=WeaklyRising|PauseAfter=Yes|Anonymized=Yes	_	_	_	_	_
 +274-17	BO052	274	18	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-+274-18	BO052	274	19	[]	x	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+274-19	BO052	274	20	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+274-20	BO052	274	21	in	in	_	_	_	_	_	linguistic	_	_	_	_	3x2	_	_	_
-+274-21	BO052	274	22	casa::	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+274-22	BO052	274	23	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+274-23	BO052	274	24	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+274-24	BO052	274	25	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+274-25	BO052	274	26	conto	conto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(67)
-+274-26	BO052	274	27	[nostro],	nostro	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=693.438	_	_	_	_
++274-27	BO052	274	19	[]	x	_	_	_	_	_	unknown	_	_	_	_	_	_	_	_
++274-18	BO052	274	20	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++274-19	BO052	274	21	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++274-20	BO052	274	22	casa::	casa	_	_	_	_	_	linguistic	_	_	_	_	3x2	_	_	_
++274-21	BO052	274	23	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++274-22	BO052	274	24	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++274-23	BO052	274	25	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++274-24	BO052	274	26	conto	conto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++274-25	BO052	274	27	[nostro],	nostro	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=693.438	_	_	_	0-6(67)
  275-0	BO049	275	0	[ah]	ah	_	_	_	_	_	linguistic	_	_	_	Begin=690.519|End=690.988	_	_	_	0-2(67)
  276-0	BO049	276	0	[sì],	sì	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=693.158|End=693.437	_	_	_	0-2(68)
  277-0	BO052	277	0	e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=694.121	0x2	_	_	_
-@@ -2086,7 +2084,7 @@
+@@ -2086,7 +2087,7 @@
  277-19	BO052	277	19	altissimo	altissimo	_	_	_	_	_	linguistic	_	_	_	End=700.868	_	_	_	_
  278-0	BO049	278	0	[°okay°]	okay	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=696.225|End=696.851	_	_	_	0-4(69)
  279-0	BO052	279	0	e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=701.648	0x2	_	_	_
@@ -224,7 +199,7 @@
  279-2	BO052	279	2	son	son	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  279-3	BO052	279	3	abituato	abituato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  279-4	BO052	279	4	ad	ad	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2166,7 +2164,7 @@
+@@ -2166,7 +2167,7 @@
  287-2	BO049	287	2	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(72)
  287-3	BO049	287	3	se]::re	sere	_	_	_	_	_	linguistic	_	_	_	End=729.506	1x2	_	_	0-2(72)
  288-0	BO052	288	0	[però::]	però	_	_	_	_	_	linguistic	_	_	_	Begin=728.253|End=728.925	3x2	_	_	0-4(72)
@@ -233,7 +208,7 @@
  289-1	BO052	289	1	tutte	tutte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  289-2	BO052	289	2	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  289-3	BO052	289	3	sere	sere	_	_	_	_	_	linguistic	_	_	_	End=731.193	_	_	_	_
-@@ -2209,7 +2207,7 @@
+@@ -2209,7 +2210,7 @@
  298-2	BO052	298	2	avere	avere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  298-3	BO052	298	3	anche::	anche	_	_	_	_	_	linguistic	_	_	_	_	4x2	_	_	_
  298-4	BO052	298	4	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -242,7 +217,7 @@
  298-6	BO052	298	6	abbastanza	abbastanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  298-7	BO052	298	7	abbastanza	abbastanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  298-8	BO052	298	8	ampio	ampio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2227,39 +2225,38 @@
+@@ -2227,39 +2228,40 @@
  299-0	BO052	299	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=750.614	_	_	_	_
  299-1	BO052	299	1	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  299-2	BO052	299	2	esempio	esempio	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -279,42 +254,44 @@
 -299-33	BO052	299	33	soffitto	soffitto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -299-34	BO052	299	34	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -299-35	BO052	299	35	basso,	basso	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=759.723	_	_	_	_
-+299-4	BO052	299	3	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+299-5	BO052	299	4	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+299-6	BO052	299	5	carlo,	carlo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+299-7	BO052	299	6	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-+299-8	BO052	299	7	[loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	0-4(77)
-+299-9	BO052	299	8	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	0-4(77)
-+299-10	BO052	299	9	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	0-2(77)
-+299-11	BO052	299	10	due]	due	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Slow=0-3(0)	_	0-3(77)
-+299-12	BO052	299	11	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-+299-13	BO052	299	12	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
-+299-14	BO052	299	13	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
-+299-15	BO052	299	14	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
-+299-16	BO052	299	15	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-1(0)	_	_
-+299-17	BO052	299	16	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
-+299-18	BO052	299	17	sembra	sembra	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
-+299-19	BO052	299	18	mol~	mol~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Slow=0-4(0)	_	_
-+299-20	BO052	299	19	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
-+299-21	BO052	299	20	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-7(1)	_	_
-+299-22	BO052	299	21	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-+299-23	BO052	299	22	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+299-24	BO052	299	23	[ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(78)
-+299-25	BO052	299	24	dato	dato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(78)
-+299-26	BO052	299	25	un'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-3(78)
-+299-27	BO052	299	26	impres]sione::	impressione	_	_	_	_	_	linguistic	_	_	_	_	10x2	_	_	0-6(78)
-+299-28	BO052	299	27	[cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(79)
-+299-29	BO052	299	28	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(79)
-+299-30	BO052	299	29	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(79)
-+299-31	BO052	299	30	casa]	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(79)
-+299-32	BO052	299	31	col	col	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+299-33	BO052	299	32	soffitto	soffitto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+299-34	BO052	299	33	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+299-35	BO052	299	34	basso,	basso	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=759.723	_	_	_	_
++299-3	BO052	299	3	la::	la	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	_	_
++299-36	BO052	299	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++299-4	BO052	299	5	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++299-5	BO052	299	6	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++299-6	BO052	299	7	carlo,	carlo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++299-7	BO052	299	8	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
++299-8	BO052	299	9	[loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	0-4(77)
++299-9	BO052	299	10	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	0-4(77)
++299-10	BO052	299	11	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	0-2(77)
++299-11	BO052	299	12	due]	due	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Slow=0-3(0)	_	0-3(77)
++299-12	BO052	299	13	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
++299-13	BO052	299	14	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
++299-14	BO052	299	15	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
++299-15	BO052	299	16	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
++299-16	BO052	299	17	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-1(0)	_	_
++299-17	BO052	299	18	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-2(0)	_	_
++299-18	BO052	299	19	sembra	sembra	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
++299-19	BO052	299	20	mol~	mol~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Slow=0-4(0)	_	_
++299-20	BO052	299	21	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
++299-21	BO052	299	22	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-7(1)	_	_
++299-22	BO052	299	23	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
++299-23	BO052	299	24	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++299-24	BO052	299	25	[ha	ha	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(78)
++299-25	BO052	299	26	dato	dato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(78)
++299-26	BO052	299	27	un'	un'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-3(78)
++299-27	BO052	299	28	impres]sione::	impressione	_	_	_	_	_	linguistic	_	_	_	_	10x2	_	_	0-6(78)
++299-28	BO052	299	29	[cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(79)
++299-29	BO052	299	30	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(79)
++299-30	BO052	299	31	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(79)
++299-31	BO052	299	32	casa]	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(79)
++299-32	BO052	299	33	col	col	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++299-33	BO052	299	34	soffitto	soffitto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++299-34	BO052	299	35	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++299-35	BO052	299	36	basso,	basso	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=759.723	_	_	_	_
  300-0	BO049	300	0	[okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=752.729	_	_	_	0-4(77)
  300-1	BO049	300	1	sì]	sì	_	_	_	_	_	linguistic	_	_	_	End=753.594	_	_	_	0-2(77)
  301-0	BO049	301	0	[ah	ah	_	_	_	_	_	linguistic	_	_	_	Begin=755.856	_	_	_	0-2(78)
-@@ -2289,11 +2286,11 @@
+@@ -2289,11 +2291,11 @@
  304-0	BO049	304	0	okay	okay	_	_	_	_	_	linguistic	_	_	_	Begin=764.666|End=765.165	_	_	_	_
  305-0	BO052	305	0	se	se	_	_	_	_	_	linguistic	_	_	_	Begin=765.17	_	_	_	_
  305-1	BO052	305	1	no:	no	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
@@ -328,7 +305,7 @@
  307-2	BO049	307	2	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  307-3	BO049	307	3	aria:	aria	_	_	_	_	_	linguistic	_	_	_	End=768.048	3x1	_	_	_
  308-0	BO052	308	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	_	Begin=767.175|End=767.365	_	_	_	0-2(81)
-@@ -2321,7 +2318,7 @@
+@@ -2321,7 +2323,7 @@
  310-7	BO052	310	7	adesso	adesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  310-8	BO052	310	8	>insomma<	insomma	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-7(0)	_	_
  310-9	BO052	310	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -337,12 +314,7 @@
  310-11	BO052	310	11	nascendo	nascendo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  310-12	BO052	310	12	delle	delle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  310-13	BO052	310	13	case	case	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2354,11 +2351,11 @@
- 313-12	BO049	313	12	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 313-13	BO049	313	13	baracca::	baracca	_	_	_	_	_	linguistic	_	_	_	_	6x2	_	_	_
- 313-14	BO049	313	14	[(gigante?)]	gigante	_	_	_	_	_	linguistic	_	_	Intonation=Rising	_	_	_	0-7(0)	0-7(87)
--313-15	BO049	313	15	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=789.371	_	_	_	_
-+313-16	BO049	313	15	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=789.371	_	_	_	_
+@@ -2358,7 +2360,7 @@
  314-0	BO052	314	0	[°però°]	però	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=781.251|End=781.614	_	_	_	0-4(85)
  315-0	BO052	315	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=783.418	0x2	_	_	_
  315-1	BO052	315	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=783.934	_	_	_	_
@@ -351,7 +323,7 @@
  316-1	BO052	316	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  316-2	BO052	316	2	eh.	eh	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=788.873	_	_	_	_
  317-0	BO052	317	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=789.772	_	_	_	_
-@@ -2402,7 +2399,7 @@
+@@ -2402,7 +2404,7 @@
  323-3	BO052	323	3	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  323-4	BO052	323	4	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  323-5	BO052	323	5	m'	m'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -360,36 +332,16 @@
  323-7	BO052	323	7	molto	molto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  323-8	BO052	323	8	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
  323-9	BO052	323	9	alle	alle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2417,18 +2414,16 @@
- 325-5	BO052	325	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 325-6	BO052	325	6	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 325-7	BO052	325	7	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--325-8	BO052	325	8	stare:	stare	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
--325-9	BO052	325	9	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--325-10	BO052	325	10	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -2420,7 +2422,7 @@
+ 325-8	BO052	325	8	stare:	stare	_	_	_	_	_	linguistic	_	_	_	_	4x1	_	_	_
+ 325-9	BO052	325	9	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 325-10	BO052	325	10	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -325-11	BO052	325	11	patire	patire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--325-12	BO052	325	12	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--325-13	BO052	325	13	freddo	freddo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--325-14	BO052	325	14	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--325-15	BO052	325	15	inverno::	inverno	_	_	_	_	_	linguistic	_	_	_	_	6x2	_	_	_
--325-16	BO052	325	16	magari	magari	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--325-17	BO052	325	17	no	no	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
--325-18	BO052	325	18	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
--325-19	BO052	325	19	però::	però	_	_	_	_	_	linguistic	_	_	_	End=808.093	3x2	_	_	_
-+325-9	BO052	325	8	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+325-10	BO052	325	9	partire	partire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+325-11	BO052	325	10	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+325-12	BO052	325	11	freddo	freddo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+325-13	BO052	325	12	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+325-14	BO052	325	13	inverno::	inverno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+325-15	BO052	325	14	magari	magari	_	_	_	_	_	linguistic	_	_	_	_	6x2	_	_	_
-+325-16	BO052	325	15	no	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+325-17	BO052	325	16	(.)	(.)	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes|Intonation=Falling	_	_	_	_	_
-+325-18	BO052	325	17	però::	però	_	_	_	_	_	shortpause	_	_	_	End=808.093	_	_	_	_
- 326-0	BO052	326	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=809.169	_	_	_	_
- 326-1	BO052	326	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 326-2	BO052	326	2	insomma	insomma	_	_	_	_	_	linguistic	_	_	_	End=809.833	_	_	_	_
-@@ -2657,7 +2652,7 @@
++325-11	BO052	325	11	partire	partire	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 325-12	BO052	325	12	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 325-13	BO052	325	13	freddo	freddo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 325-14	BO052	325	14	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -2657,7 +2659,7 @@
  347-21	BO049	347	21	a::ltra	altra	_	_	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
  347-22	BO049	347	22	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  347-23	BO049	347	23	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -398,7 +350,7 @@
  347-25	BO049	347	25	(stesso	stesso	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-6(0)	0-6(94)
  347-26	BO049	347	26	quartiere)]	quartiere	_	_	_	_	_	linguistic	_	_	_	End=880.071	_	_	0-9(0)	0-9(94)
  348-0	BO052	348	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=877.946	_	_	_	0-2(94)
-@@ -2678,7 +2673,7 @@
+@@ -2678,7 +2680,7 @@
  349-3	BO052	349	3	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  349-4	BO052	349	4	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  349-5	BO052	349	5	t'	t'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -407,7 +359,7 @@
  349-7	BO052	349	7	detto	detto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  349-8	BO052	349	8	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  349-9	BO052	349	9	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2914,7 +2909,7 @@
+@@ -2914,7 +2916,7 @@
  377-5	BO052	377	5	figli	figli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  377-6	BO052	377	6	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  377-7	BO052	377	7	gra::ndi	grandi	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
@@ -416,25 +368,16 @@
  377-9	BO052	377	9	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  377-10	BO052	377	10	miei	miei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  377-11	BO052	377	11	cugini	cugini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -2953,7 +2948,7 @@
+@@ -2953,7 +2955,7 @@
  380-9	BO049	380	9	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  380-10	BO049	380	10	[loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(101)
  380-11	BO049	380	11	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(101)
 -380-12	BO049	380	12	@nomepaese]?	@nomepaese	_	_	_	_	_	anonymized	_	_	Intonation=Rising|Anonymized=Yes	End=958.867	_	_	_	0-10(101)
-+380-12	BO049	380	12	@nomepaese]?,	@nomepaese?,	_	_	_	_	_	anonymized	_	_	Anonymized=Yes|Intonation=WeaklyRising	End=958.867	_	_	_	0-10(101)
++380-12	BO049	380	12	@nomepaese]?,	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes|Intonation=WeaklyRising	End=958.867	_	_	_	0-10(101)
  381-0	BO052	381	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=957.705	_	_	_	0-2(101)
  381-1	BO052	381	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(101)
  381-2	BO052	381	2	no:]	no	_	_	_	_	_	linguistic	_	_	_	_	1x1	_	_	0-2(101)
-@@ -2961,7 +2956,7 @@
- 381-4	BO052	381	4	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 381-5	BO052	381	5	loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 381-6	BO052	381	6	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--381-7	BO052	381	7	[@nomepaese],	@nomepaese	_	_	_	_	_	anonymized	_	_	Intonation=WeaklyRising|Anonymized=Yes	End=959.905	_	_	_	0-10(102)
-+381-7	BO052	381	7	[@nomepaese],	@nomepaese,	_	_	_	_	_	anonymized	_	_	Intonation=WeaklyRising|Anonymized=Yes	End=959.905	_	_	_	0-10(102)
- 382-0	BO049	382	0	[tutti]	tutti	_	_	_	_	_	linguistic	_	_	_	Begin=959.467	_	_	_	0-5(102)
- 382-1	BO049	382	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 382-2	BO049	382	2	@nomepaese	@nomepaese	_	_	_	_	_	anonymized	_	_	Anonymized=Yes	_	_	_	_	_
-@@ -2971,7 +2966,7 @@
+@@ -2971,7 +2973,7 @@
  384-0	BO052	384	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=961.451	_	_	_	_
  384-1	BO052	384	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  384-2	BO052	384	2	quartiere	quartiere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -443,7 +386,7 @@
  384-4	BO052	384	4	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  384-5	BO052	384	5	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  384-6	BO052	384	6	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3060,19 +3055,20 @@
+@@ -3060,19 +3062,20 @@
  394-4	BO052	394	4	mia	mia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  394-5	BO052	394	5	nonna,	nonna	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
  394-6	BO052	394	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -458,25 +401,25 @@
 -394-15	BO052	394	15	si,	si	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 -394-16	BO052	394	16	abbastanza	abbastanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -394-17	BO052	394	17	spazioso,	spazioso	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=993.684	_	_	_	_
-+394-7	BO052	394	7	[]	x	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+394-8	BO052	394	8	giù	giù	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+394-9	BO052	394	9	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+394-10	BO052	394	10	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+394-11	BO052	394	11	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+394-12	BO052	394	12	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+394-13	BO052	394	13	piano	piano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(109)
-+394-14	BO052	394	14	[terra]	terra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+394-15	BO052	394	15	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+394-16	BO052	394	16	si,	si	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+394-17	BO052	394	17	abbastanza	abbastanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+394-18	BO052	394	18	spazioso,	spazioso	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=993.684	_	_	_	_
++394-18	BO052	394	7	[]	x	_	_	_	_	_	unknown	_	_	_	_	_	_	_	_
++394-7	BO052	394	8	giù	giù	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++394-8	BO052	394	9	perché	perché	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++394-9	BO052	394	10	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++394-10	BO052	394	11	fine	fine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++394-11	BO052	394	12	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++394-12	BO052	394	13	piano	piano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++394-13	BO052	394	14	[terra]	terra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(109)
++394-14	BO052	394	15	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++394-15	BO052	394	16	si,	si	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++394-16	BO052	394	17	abbastanza	abbastanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++394-17	BO052	394	18	spazioso,	spazioso	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=993.684	_	_	_	_
  395-0	BO049	395	0	[okay],	okay	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=989.172|End=989.725	_	_	_	0-4(108)
 -396-0	BO049	396	0	[xxx]	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=991.494|End=992.384	_	_	_	0-3(109)
 +396-0	BO049	396	0	[xxx]	x	_	_	_	_	_	unknown	_	_	Syllables=3	Begin=991.494|End=992.384	_	_	_	0-3(109)
  397-0	BO052	397	0	oppure::	oppure	_	_	_	_	_	linguistic	_	_	_	Begin=994.666	5x2	_	_	_
  397-1	BO052	397	1	oppure	oppure	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  397-2	BO052	397	2	sì	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-@@ -3121,7 +3117,7 @@
+@@ -3121,7 +3124,7 @@
  400-1	BO052	400	1	estate	estate	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  400-2	BO052	400	2	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  400-3	BO052	400	3	infatti:	infatti	_	_	_	_	_	linguistic	_	_	_	_	6x1	_	_	_
@@ -485,7 +428,7 @@
  400-5	BO052	400	5	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  400-6	BO052	400	6	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  400-7	BO052	400	7	ultima	ultima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3162,20 +3158,20 @@
+@@ -3162,20 +3165,20 @@
  404-10	BO052	404	10	tutte	tutte	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  404-11	BO052	404	11	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  404-12	BO052	404	12	altre	altre	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -509,7 +452,7 @@
  407-0	BO052	407	0	°eh	eh	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=1024.395	_	_	_	_
  407-1	BO052	407	1	non	non	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
  407-2	BO052	407	2	lo	lo	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
-@@ -3267,10 +3263,10 @@
+@@ -3267,10 +3270,10 @@
  418-3	BO052	418	3	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  418-4	BO052	418	4	casa	casa	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  418-5	BO052	418	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -522,7 +465,7 @@
  418-10	BO052	418	10	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  418-11	BO052	418	11	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  418-12	BO052	418	12	settimana	settimana	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-@@ -3308,7 +3304,7 @@
+@@ -3308,7 +3311,7 @@
  421-5	BO052	421	5	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(121)
  421-6	BO052	421	6	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(121)
  421-7	BO052	421	7	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(121)
@@ -531,7 +474,7 @@
  421-9	BO052	421	9	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  421-10	BO052	421	10	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  421-11	BO052	421	11	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3334,7 +3330,7 @@
+@@ -3334,7 +3337,7 @@
  421-31	BO052	421	31	adattati	adattati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  421-32	BO052	421	32	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	End=1075.173	_	_	_	_
  422-0	BO049	422	0	[ci	ci	_	_	_	_	_	linguistic	_	_	_	Begin=1065.088	_	_	_	0-2(121)
@@ -540,7 +483,7 @@
  422-2	BO049	422	2	stati	stati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(121)
  422-3	BO049	422	3	episodi::	episodi	_	_	_	_	_	linguistic	_	_	_	_	6x2	_	_	0-7(121)
  422-4	BO049	422	4	stra::ni],	strani	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1067.672	3x2	_	_	0-6(121)
-@@ -3495,7 +3491,7 @@
+@@ -3495,7 +3498,7 @@
  435-0	BO049	435	0	[okay]	okay	_	_	_	_	_	linguistic	_	_	_	Begin=1116.369|End=1116.971	_	_	_	0-4(127)
  436-0	BO052	436	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1117.598	_	_	_	_
  436-1	BO052	436	1	insomma	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -549,7 +492,7 @@
  436-3	BO052	436	3	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  436-4	BO052	436	4	dà	dà	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  436-5	BO052	436	5	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3543,21 +3539,22 @@
+@@ -3543,21 +3546,22 @@
  441-1	BO052	441	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  441-2	BO052	441	2	su	su	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  441-3	BO052	441	3	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -587,7 +530,7 @@
  442-0	BO052	442	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1139.266	0x2	_	_	_
  442-1	BO052	442	1	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  442-2	BO052	442	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3630,7 +3627,7 @@
+@@ -3630,7 +3634,7 @@
  446-4	BO052	446	4	abbiamo	abbiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  446-5	BO052	446	5	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  446-6	BO052	446	6	molti	molti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -596,7 +539,7 @@
  446-8	BO052	446	8	[per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(131)
  446-9	BO052	446	9	decidere	decidere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(131)
  446-10	BO052	446	10	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(131)
-@@ -3668,7 +3665,7 @@
+@@ -3668,7 +3672,7 @@
  450-10	BO052	450	10	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  450-11	BO052	450	11	oh	oh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  450-12	BO052	450	12	purtroppo	purtroppo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -605,7 +548,7 @@
  450-14	BO052	450	14	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  450-15	BO052	450	15	dodici	dodici	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  450-16	BO052	450	16	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3725,7 +3722,7 @@
+@@ -3725,7 +3729,7 @@
  455-9	BO049	455	9	riguarda	riguarda	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  455-10	BO049	455	10	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  455-11	BO049	455	11	convivenza	convivenza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -614,7 +557,7 @@
  455-13	BO049	455	13	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  455-14	BO049	455	14	degli	degli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  455-15	BO049	455	15	amici,	amici	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-@@ -3797,7 +3794,7 @@
+@@ -3797,7 +3801,7 @@
  460-27	BO052	460	27	gente	gente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  460-28	BO052	460	28	che:	che	_	_	_	_	_	linguistic	_	_	_	_	2x1	_	_	_
  460-29	BO052	460	29	insomma	insomma	_	_	_	_	_	linguistic	_	_	_	End=1223.571	_	_	_	_
@@ -623,7 +566,7 @@
  462-0	BO052	462	0	[che	che	_	_	_	_	_	linguistic	_	_	_	Begin=1223.971	_	_	_	0-3(135)
  462-1	BO052	462	1	non]	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(135)
  462-2	BO052	462	2	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3836,15 +3833,14 @@
+@@ -3836,15 +3840,14 @@
  465-12	BO052	465	12	questo	questo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  465-13	BO052	465	13	sì	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  465-14	BO052	465	14	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -647,7 +590,7 @@
  466-0	BO049	466	0	sì?	sì	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=1236.373|End=1237.053	_	_	_	_
  467-0	BO049	467	0	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=1238.246	_	_	_	_
  467-1	BO049	467	1	vi	vi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3968,7 +3964,7 @@
+@@ -3968,7 +3971,7 @@
  474-3	BO049	474	3	beh	beh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  474-4	BO049	474	4	allora	allora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  474-5	BO049	474	5	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=1274.953	_	_	_	_
@@ -656,28 +599,7 @@
  475-1	BO052	475	1	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  475-2	BO052	475	2	abbastanza	abbastanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  475-3	BO052	475	3	sono	sono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4068,19 +4064,19 @@
- 489-4	BO052	489	4	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 489-5	BO052	489	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 489-6	BO052	489	6	spiaggia	spiaggia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--489-7	BO052	489	7	era::	era	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
--489-8	BO052	489	8	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--489-9	BO052	489	9	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--489-10	BO052	489	10	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
--489-11	BO052	489	11	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--489-12	BO052	489	12	ancora	ancora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--489-13	BO052	489	13	troppa	troppa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--489-14	BO052	489	14	gente	gente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--489-15	BO052	489	15	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	End=1316.256	_	_	_	_
-+489-7	BO052	489	7	era::	era::	_	_	_	_	_	linguistic	_	_	_	_	2x2	_	_	_
-+489-15	BO052	489	8	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	End=1316.256	_	_	_	_
-+489-8	BO052	489	9	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+489-9	BO052	489	10	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+489-10	BO052	489	11	era	era	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+489-11	BO052	489	12	ancora	ancora	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+489-12	BO052	489	13	troppa	troppa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+489-13	BO052	489	14	gente	gente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+489-14	BO052	489	15	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -4080,7 +4083,7 @@
  490-0	BO052	490	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=1316.717	_	_	_	_
  490-1	BO052	490	1	mattina	mattina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  490-2	BO052	490	2	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -686,7 +608,7 @@
  490-4	BO052	490	4	messi	messi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  490-5	BO052	490	5	subito	subito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  490-6	BO052	490	6	lì	lì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4114,7 +4110,7 @@
+@@ -4114,7 +4117,7 @@
  493-2	BO052	493	2	però	però	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  493-3	BO052	493	3	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  493-4	BO052	493	4	insomma	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -695,7 +617,7 @@
  493-6	BO052	493	6	dalla	dalla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  493-7	BO052	493	7	bellezza	bellezza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  493-8	BO052	493	8	della	della	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4124,7 +4120,7 @@
+@@ -4124,7 +4127,7 @@
  493-12	BO052	493	12	posto::.	posto	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1332.996	4x2	_	_	_
  494-0	BO049	494	0	si	si	_	_	_	_	_	linguistic	_	_	_	Begin=1334.018	_	_	_	_
  494-1	BO049	494	1	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -704,7 +626,7 @@
  495-0	BO052	495	0	[si]	si	_	_	_	_	_	linguistic	_	_	_	Begin=1334.273	_	_	_	0-2(142)
  495-1	BO052	495	1	è:::	è	_	_	_	_	_	linguistic	_	_	_	End=1335.673	0x3	_	_	_
  496-0	BO052	496	0	era	era	_	_	_	_	_	linguistic	_	_	_	Begin=1337.192	_	_	_	_
-@@ -4137,7 +4133,7 @@
+@@ -4137,7 +4140,7 @@
  498-2	BO052	498	2	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  498-3	BO052	498	3	vabbè:	vabbè	_	_	_	_	_	linguistic	_	_	_	End=1342.434	4x1	_	_	_
  499-0	BO052	499	0	ci	ci	_	_	_	_	_	linguistic	_	_	_	Begin=1343.636	_	_	_	_
@@ -713,7 +635,7 @@
  499-2	BO052	499	2	stati	stati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  499-3	BO052	499	3	altri	altri	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  499-4	BO052	499	4	momenti	momenti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4154,7 +4150,7 @@
+@@ -4154,7 +4157,7 @@
  499-15	BO052	499	15	andati	andati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  499-16	BO052	499	16	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  499-17	BO052	499	17	balla:re	ballare	_	_	_	_	_	linguistic	_	_	_	End=1348.773	4x1	_	_	_
@@ -722,7 +644,7 @@
  500-1	BO052	500	1	andati	andati	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  500-2	BO052	500	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  500-3	BO052	500	3	ballare	ballare	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-@@ -4167,7 +4163,7 @@
+@@ -4167,7 +4170,7 @@
  500-10	BO052	500	10	ultima	ultima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  500-11	BO052	500	11	cena	cena	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  500-12	BO052	500	12	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -731,7 +653,7 @@
  500-14	BO052	500	14	fatto,	fatto	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
  500-15	BO052	500	15	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  500-16	BO052	500	16	stata	stata	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4248,7 +4244,7 @@
+@@ -4248,7 +4251,7 @@
  511-1	BO049	511	1	adesso::	adesso	_	_	_	_	_	linguistic	_	_	_	_	5x2	_	_	_
  511-2	BO049	511	2	inizi	inizi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  511-3	BO049	511	3	le	le	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -740,7 +662,7 @@
  511-5	BO049	511	5	tra	tra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  511-6	BO049	511	6	poco	poco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  511-7	BO049	511	7	opp[ure::]	oppure	_	_	_	_	_	linguistic	_	_	_	End=1387.298	5x2	_	_	3-6(145)
-@@ -4303,12 +4299,13 @@
+@@ -4303,12 +4306,13 @@
  515-15	BO052	515	15	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
  515-16	BO052	515	16	anno	anno	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  515-17	BO052	515	17	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -750,17 +672,17 @@
 -515-21	BO052	515	21	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -515-22	BO052	515	22	ottobre,	ottobre	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 -515-23	BO052	515	23	novembre,	novembre	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1404.526	_	_	_	_
-+515-18	BO052	515	18	[]	x	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+515-19	BO052	515	19	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+515-20	BO052	515	20	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+515-21	BO052	515	21	appelli	appelli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+515-22	BO052	515	22	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+515-23	BO052	515	23	ottobre,	ottobre	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+515-24	BO052	515	24	novembre,	novembre	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1404.526	_	_	_	_
++515-24	BO052	515	18	[]	x	_	_	_	_	_	unknown	_	_	_	_	_	_	_	_
++515-18	BO052	515	19	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++515-19	BO052	515	20	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++515-20	BO052	515	21	appelli	appelli	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++515-21	BO052	515	22	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++515-22	BO052	515	23	ottobre,	ottobre	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++515-23	BO052	515	24	novembre,	novembre	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1404.526	_	_	_	_
  516-0	BO049	516	0	ah:.	ah	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=1401.924|End=1402.515	1x1	_	_	_
  517-0	BO049	517	0	[quindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=1405.466	_	_	_	0-6(148)
  517-1	BO049	517	1	(puoi	puoi	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	0-4(148)
-@@ -4332,7 +4329,7 @@
+@@ -4332,7 +4336,7 @@
  519-5	BO052	519	5	riesco	riesco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  519-6	BO052	519	6	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  519-7	BO052	519	7	dare	dare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -769,7 +691,7 @@
  519-9	BO052	519	9	due	due	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  519-10	BO052	519	10	qua	qua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  519-11	BO052	519	11	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4343,10 +4340,11 @@
+@@ -4343,10 +4347,11 @@
  519-16	BO052	519	16	mancano	mancano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  519-17	BO052	519	17	due	due	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  519-18	BO052	519	18	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -777,15 +699,15 @@
 -519-20	BO052	519	20	insomma	insomma	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 -519-21	BO052	519	21	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -519-22	BO052	519	22	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=1416.074	_	_	_	_
-+519-19	BO052	519	19	[]	x	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+519-20	BO052	519	20	quindi	quindi	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
-+519-21	BO052	519	21	insomma	insomma	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
-+519-22	BO052	519	22	(.)	(.)	_	_	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
-+519-23	BO052	519	23	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=1416.074	_	_	_	_
++519-23	BO052	519	19	[]	x	_	_	_	_	_	unknown	_	_	_	_	_	_	_	_
++519-19	BO052	519	20	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++519-20	BO052	519	21	insomma	insomma	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
++519-21	BO052	519	22	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
++519-22	BO052	519	23	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=1416.074	_	_	_	_
  520-0	BO049	520	0	[bravo]	bravo	_	_	_	_	_	linguistic	_	_	_	Begin=1414.768|End=1415.191	_	_	_	0-5(149)
  521-0	BO049	521	0	bravo	bravo	_	_	_	_	_	linguistic	_	_	_	Begin=1416.135|End=1416.661	_	_	_	_
  522-0	BO049	522	0	poi	poi	_	_	_	_	_	linguistic	_	_	_	Begin=1417.105	_	_	_	_
-@@ -4374,7 +4372,7 @@
+@@ -4374,7 +4379,7 @@
  525-2	BO052	525	2	subito,	subito	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
  525-3	BO052	525	3	sì	sì	_	_	_	_	_	linguistic	_	_	_	End=1423.815	_	_	_	_
  526-0	BO052	526	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=1424.705	_	_	_	_
@@ -794,7 +716,7 @@
  526-2	BO052	526	2	partito	partito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  526-3	BO052	526	3	subito	subito	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  526-4	BO052	526	4	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4413,7 +4411,7 @@
+@@ -4413,7 +4418,7 @@
  533-3	BO049	533	3	casa	casa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  533-4	BO049	533	4	oppure::	oppure	_	_	_	_	_	linguistic	_	_	_	_	5x2	_	_	_
  533-5	BO049	533	5	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -803,7 +725,7 @@
  533-7	BO049	533	7	dei	dei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  533-8	BO049	533	8	[posti:::]	posti	_	_	_	_	_	linguistic	_	_	_	End=1441.984	4x3	_	_	0-5(154)
  534-0	BO052	534	0	[sì]	sì	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=1441.414	_	_	_	0-2(154)
-@@ -4451,7 +4449,7 @@
+@@ -4451,7 +4456,7 @@
  539-1	BO052	539	1	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  539-2	BO052	539	2	zone	zone	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  539-3	BO052	539	3	dove:	dove	_	_	_	_	_	linguistic	_	_	_	End=1455.733	3x1	_	_	_
@@ -812,7 +734,7 @@
  540-1	BO052	540	1	solo	solo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  540-2	BO052	540	2	case	case	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  540-3	BO052	540	3	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4549,7 +4547,7 @@
+@@ -4549,7 +4554,7 @@
  551-26	BO052	551	26	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  551-27	BO052	551	27	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  551-28	BO052	551	28	insegue::	insegue	_	_	_	_	_	linguistic	_	_	_	End=1487.879	6x2	_	_	_
@@ -821,7 +743,7 @@
  553-0	BO049	553	0	per	per	_	_	_	_	_	linguistic	_	_	_	Begin=1487.9	_	_	_	_
  553-1	BO049	553	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  553-2	BO049	553	2	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4829,7 +4827,7 @@
+@@ -4829,7 +4834,7 @@
  580-11	BO052	580	11	diventi	diventi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(164)
  580-12	BO052	580	12	una]	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(164)
  580-13	BO052	580	13	metropoli.	metropoli	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=1584.072	_	_	_	_
@@ -830,25 +752,7 @@
  582-0	BO052	582	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=1585.035	_	_	_	_
  582-1	BO052	582	1	stanno	stanno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  582-2	BO052	582	2	già	già	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4970,7 +4968,7 @@
- 598-6	BO052	598	6	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 598-7	BO052	598	7	uno	uno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 598-8	BO052	598	8	di::di	didi	_	_	_	_	_	linguistic	_	_	_	_	1x2	_	_	_
--598-9	BO052	598	9	pub	pub	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+598-9	BO052	598	9	pub	pub	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
- 598-10	BO052	598	10	diciamo	diciamo	_	_	_	_	_	linguistic	_	_	_	End=1629.837	_	_	_	_
- 599-0	BO049	599	0	e	e	_	_	_	_	_	linguistic	_	_	_	Begin=1630.143	_	_	_	_
- 599-1	BO049	599	1	tu	tu	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -4983,7 +4981,7 @@
- 601-1	BO052	601	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 601-2	BO052	601	2	[è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(172)
- 601-3	BO052	601	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(172)
--601-4	BO052	601	4	pub]	pub	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(172)
-+601-4	BO052	601	4	pub]	pub	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	0-3(172)
- 601-5	BO052	601	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 601-6	BO052	601	6	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 601-7	BO052	601	7	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -5011,7 +5009,7 @@
+@@ -5011,7 +5016,7 @@
  604-10	BO052	604	10	corso	corso	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  604-11	BO052	604	11	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  604-12	BO052	604	12	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -857,7 +761,7 @@
  604-14	BO052	604	14	quindi::	quindi	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	5x2	_	_	_
  604-15	BO052	604	15	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  604-16	BO052	604	16	ci	ci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -5055,7 +5053,7 @@
+@@ -5055,7 +5060,7 @@
  610-9	BO052	610	9	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  610-10	BO052	610	10	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  610-11	BO052	610	11	città	città	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -866,7 +770,7 @@
  610-13	BO052	610	13	giuste	giuste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  610-14	BO052	610	14	grandezze	grandezze	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  610-15	BO052	610	15	secondo	secondo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -5162,7 +5160,7 @@
+@@ -5162,7 +5167,7 @@
  625-0	BO049	625	0	va	va	_	_	_	_	_	linguistic	_	_	_	Begin=1686.422	_	_	_	_
  625-1	BO049	625	1	bene	bene	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  625-2	BO049	625	2	okay	okay	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

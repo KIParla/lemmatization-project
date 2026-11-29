@@ -131,7 +131,11 @@ def estrai(nome_file_csv, file_output=None, file_anomalie=None, dir_output=DIR_O
                                  f"lemma o upos: {intest}")
 
             I_SPAN = intest.index("span") if "span" in intest else None
-            I_FEATS = intest.index("jefferson_feats") if "jefferson_feats" in intest else None
+            I_FEATS = (
+                intest.index("transcription_feats")
+                if "transcription_feats" in intest
+                else (intest.index("jefferson_feats") if "jefferson_feats" in intest else None)
+            )
 
         # tengo tutte le righe in memoria per guardare quelle successive: le parti di un
         # composto (7-5a, 7-5b) stanno nelle righe DOPO la riga del composto (7-5), e

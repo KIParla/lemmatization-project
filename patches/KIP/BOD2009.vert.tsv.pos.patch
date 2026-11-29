@@ -1,6 +1,6 @@
 --- a/tsv/BOD2009.vert.tsv
 +++ b/tsv/BOD2009.vert.tsv
-@@ -1,5774 +1,6134 @@
+@@ -1,5774 +1,6132 @@
  token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
 -0-0	BO056	0	0	io	io	_	_	_	_	_	linguistic	_	_	_	Begin=0.4	_	_	_	_
 -0-1	BO056	0	1	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -104,7 +104,7 @@
 +2-4	BO056	2	4	lì	lì	lì	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2-5	BO056	2	5	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2-6	BO056	2	6	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+2-7	BO056	2	7	spostato	spostato	spostato	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++2-7	BO056	2	7	spostato	spostato	spostare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2-8	BO056	2	8	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2-9	BO056	2	9	cento	cento	cento	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2-10	BO056	2	10	metri	metri	metro	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -140,7 +140,7 @@
 +4-1	BO056	4	1	perdevo	perdevo	perdere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +4-2	BO056	4	2	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +4-3	BO056	4	3	miei	miei	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+4-4	BO056	4	4	amici	amici	amici	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++4-4	BO056	4	4	amici	amici	amico	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +4-5	BO056	4	5	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +4-6	BO056	4	6	>in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
 +4-7	BO056	4	7	generale<	generale	generale	NOUN	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
@@ -1072,7 +1072,7 @@
 +44-3	BO056	44	3	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +44-4	BO056	44	4	abitava	abitava	abitare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +44-5	BO056	44	5	mia	mia	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+44-6	BO056	44	6	cugina	cugina	cugino	NOUN	_	_	_	linguistic	_	_	_	End=119.116	_	_	_	_
++44-6	BO056	44	6	cugina	cugina	cugina	NOUN	_	_	_	linguistic	_	_	_	End=119.116	_	_	_	_
 +45-0	BO056	45	0	mia	mia	mio	ADJ	_	_	_	linguistic	_	_	_	Begin=119.148	_	_	_	_
 +45-1	BO056	45	1	cugi~	cugi~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +45-2	BO056	45	2	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1080,7 +1080,7 @@
 +45-4	BO056	45	4	cugine	cugine	cugino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +45-5	BO056	45	5	dico	dico	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +45-6	BO056	45	6	mia	mia	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+45-7	BO056	45	7	cugina	cugina	cugino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++45-7	BO056	45	7	cugina	cugina	cugina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +45-8	BO056	45	8	perché	perché	perché	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +45-9	BO056	45	9	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +45-10	BO056	45	10	realtà	realtà	realtà	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1645,7 +1645,7 @@
 +65-8	BO056	65	8	quando	quando	quando	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +65-9	BO056	65	9	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +65-10	BO056	65	10	giocavo	giocavo	giocare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+65-11	BO056	65	11	quelle	quelle	quelle	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++65-11	BO056	65	11	quelle	quelle	quello	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +65-12	BO056	65	12	robe	robe	roba	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +65-13	BO056	65	13	lì	lì	lì	ADV	_	_	_	linguistic	_	_	_	End=169.535	_	_	_	_
 +66-0	BO056	66	0	e::::	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=169.793	0x4	_	_	_
@@ -1916,7 +1916,7 @@
 -99-0	BO054	99	0	°e:::::hm°	ehm	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=238.0|End=240.227	0x5	_	_	_
 +87-0	BO056	87	0	[ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=213.564	_	_	_	0-2(25)
 +87-1	BO056	87	1	alme]no	almeno	almeno	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(25)
-+87-2	BO056	87	2	musica	musica	musica	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++87-2	BO056	87	2	musica	musica	musica	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +87-3	BO056	87	3	bella?	bella	bello	ADJ	_	_	_	linguistic	_	_	Intonation=Rising	End=214.901	_	_	_	_
 +88-0	BO054	88	0	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	Begin=214.965	_	_	_	_
 +88-1	BO054	88	1	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2022,7 +2022,7 @@
 +105-1	BO054	105	1	mi	mi	mi	PRON	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
 +105-2	BO054	105	2	ricordo	ricordo	ricordare	VERB	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
 +105-3	BO054	105	3	più	più	più	ADV	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
-+105-4	BO054	105	4	cos'	cos'	cos'	PRON	_	_	_	linguistic	_	_	SpaceAfter=No|Volume=Low	_	_	_	_	_
++105-4	BO054	105	4	cos'	cos'	cosa	PRON	_	_	_	linguistic	_	_	SpaceAfter=No|Volume=Low	_	_	_	_	_
 +105-5	BO054	105	5	è°	è	essere	AUX	_	_	_	linguistic	_	_	Volume=Low	End=247.463	_	_	_	_
 +106-0	BO054	106	0	[ah	ah	ah	INTJ	_	_	_	linguistic	_	_	_	Begin=247.474	_	_	_	0-2(32)
 +106-1	BO054	106	1	no	no	no	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(32)
@@ -2456,7 +2456,7 @@
 +133-2	BO054	133	2	mia	mia	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-3	BO054	133	3	mamma	mamma	mamma	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-4	BO054	133	4	mia	mia	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+133-5	BO054	133	5	mamma	mamma	mamma	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++133-5	BO054	133	5	mamma	mamma	mamma	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-6	BO054	133	6	luce	luce	luce	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-7	BO054	133	7	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-8	BO054	133	8	televisione	televisione	televisione	NOUN	_	_	_	linguistic	_	_	_	End=290.963	_	_	_	_
@@ -2800,8 +2800,8 @@
 +163-10	BO054	163	10	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
 +163-11	BO054	163	11	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +163-12	BO054	163	12	altre	altre	altro	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+163-13	BO054	163	13	volte	volte	volte	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+163-14	BO054	163	14	magari	magari	magari	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++163-13	BO054	163	13	volte	volte	volta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++163-14	BO054	163	14	magari	magari	magari	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +163-15	BO054	163	15	dormivo	dormivo	dormire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +163-16	BO054	163	16	via	via	via	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +163-17	BO054	163	17	però	però	però	ADV	_	_	_	linguistic	_	_	_	End=340.46	_	_	_	_
@@ -2942,7 +2942,7 @@
 -173-4	BO054	173	4	serrande,	serrande	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|PauseAfter=Yes	_	_	_	_	_
 +171-2	BO054	171	2	luce	luce	luce	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +171-3	BO054	171	3	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+171-4	BO054	171	4	spegne	spegne	spegna	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++171-4	BO054	171	4	spegne	spegne	spegnere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +171-5	BO054	171	5	sempre,	sempre	sempre	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=357.754	_	_	_	_
 +172-0	BO056	172	0	°mh	mh	mh	INTJ	_	_	_	linguistic	_	_	Volume=Low	Begin=357.756	_	_	_	_
 +172-1	BO056	172	1	mh°	mh	mh	INTJ	_	_	_	linguistic	_	_	Volume=Low	End=358.214	_	_	_	_
@@ -3124,7 +3124,7 @@
 +178-6b	BO054	178	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +178-7	BO054	178	7	otto	otto	otto	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +178-8	BO054	178	8	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+178-9	BO054	178	9	mezza	mezza	mezzo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++178-9	BO054	178	9	mezza	mezza	mezza	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +178-10	BO054	178	10	lei	lei	lei	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +178-11	BO054	178	11	alle	alle	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +178-11a	BO054	178	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -3208,7 +3208,7 @@
 -189-1	BO054	189	1	portato	portato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -189-2	BO054	189	2	via	via	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -189-3	BO054	189	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--189-4	BO054	189	4	ca[xx]	x	_	_	_	_	_	linguistic	_	_	_	End=393.975	_	_	_	2-4(62)
+-189-4	BO054	189	4	ca[xx]	cax	_	_	_	_	_	linguistic	_	_	_	End=393.975	_	_	_	2-4(62)
 -190-0	BO056	190	0	[ma]	ma	_	_	_	_	_	linguistic	_	_	_	Begin=393.524	_	_	_	0-2(62)
 -190-1	BO056	190	1	loro	loro	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -190-2	BO056	190	2	semmai	semmai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3274,7 +3274,7 @@
 +189-1	BO054	189	1	portato	portato	portare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +189-2	BO054	189	2	via	via	via	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +189-3	BO054	189	3	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+189-4	BO054	189	4	ca[xx]	x	x	X	_	_	_	linguistic	_	_	_	End=393.975	_	_	_	2-4(62)
++189-4	BO054	189	4	ca[xx]	cax	x	X	_	_	_	linguistic	_	_	_	End=393.975	_	_	_	2-4(62)
 +190-0	BO056	190	0	[ma]	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=393.524	_	_	_	0-2(62)
 +190-1	BO056	190	1	loro	loro	loro	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +190-2	BO056	190	2	semmai	semmai	semmai	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3613,7 +3613,7 @@
 +215-0	BO056	215	0	l'	l'	la	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=430.507	_	_	_	_
 +215-1	BO056	215	1	avete	avete	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +215-2	BO056	215	2	compra~	compra~	comprare	VERB	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+215-3	BO056	215	3	beh	beh	beh	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++215-3	BO056	215	3	beh	beh	beh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +215-4	BO056	215	4	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +215-5	BO056	215	5	sta	sta	stare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +215-6	BO056	215	6	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3630,7 +3630,7 @@
 +217-5	BO054	217	5	rossi	rossi	Rossi	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +217-6	BO054	217	6	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
 +217-7	BO054	217	7	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+217-8	BO054	217	8	proprietaria	proprietaria	proprietaria	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++217-8	BO054	217	8	proprietaria	proprietaria	proprietario	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +217-9	BO054	217	9	ha	ha	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +217-10	BO054	217	10	chiesto	chiesto	chiedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +217-11	BO054	217	11	di::	di	di	ADP	_	_	_	linguistic	_	_	_	End=437.4	1x2	_	_	_
@@ -3644,7 +3644,7 @@
 +218-5	BO054	218	5	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +218-6	BO054	218	6	ho	ho	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +218-7	BO054	218	7	detto	detto	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+218-8	BO054	218	8	guarda	guarda	guarda	NOUN	_	_	_	linguistic	_	_	_	End=439.423	_	_	_	_
++218-8	BO054	218	8	guarda	guarda	guardare	VERB	_	_	_	linguistic	_	_	_	End=439.423	_	_	_	_
 +219-0	BO056	219	0	[mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=438.261	_	_	_	0-2(72)
 +219-1	BO056	219	1	mh]	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=438.807	_	_	_	0-2(72)
 +220-0	BO054	220	0	mia	mia	mio	ADJ	_	_	_	linguistic	_	_	_	Begin=440.046	_	_	_	_
@@ -3901,7 +3901,7 @@
 +239-2	BO054	239	2	magari	magari	magari	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +239-3	BO054	239	3	magari	magari	magari	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +239-4	BO054	239	4	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+239-5	BO054	239	5	volte	volte	volte	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++239-5	BO054	239	5	volte	volte	volta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +239-6	BO054	239	6	se	se	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +239-7	BO054	239	7	la	la	la	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +239-8	BO054	239	8	portavano	portavano	portare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4534,7 +4534,7 @@
 +281-2	BO054	281	2	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +281-3	BO054	281	3	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +281-4	BO054	281	4	far	far	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+281-5	BO054	281	5	casino	casino	caso	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++281-5	BO054	281	5	casino	casino	casino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +281-6	BO054	281	6	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +281-7	BO054	281	7	notte	notte	notte	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +281-8	BO054	281	8	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4694,7 +4694,7 @@
 +294-2	BO056	294	2	una:	una	uno	DET	_	_	_	linguistic	_	_	_	_	2x1	_	_	0-3(93)
 +294-3	BO056	294	3	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(93)
 +294-4	BO056	294	4	torna	torna	tornare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(93)
-+294-5	BO056	294	5	fa	fa	fare	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(93)
++294-5	BO056	294	5	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(93)
 +294-6	BO056	294	6	casino]	casino	casino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(93)
 +294-7	BO056	294	7	tu	tu	tu	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +294-8	BO056	294	8	glielo	glielo	gli+lo	PRON+PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5133,7 +5133,7 @@
 +321-4	BO054	321	4	son	son	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +321-5	BO054	321	5	loro	loro	loro	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +321-6	BO054	321	6	li	li	li	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+321-7	BO054	321	7	ascolto	ascolto	ascoltare	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++321-7	BO054	321	7	ascolto	ascolto	ascolto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +321-8	BO054	321	8	o	o	o	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +321-9	BO054	321	9	nel~	nel~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +321-10	BO054	321	10	[nelle	nelle	in+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(101)
@@ -5166,7 +5166,7 @@
 +325-8a	BO056	325	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +325-8b	BO056	325	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +325-9	BO056	325	9	[sue	sue	suo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(104)
-+325-10	BO056	325	10	coinquiline]	coinquiline	coinquilina	NOUN	_	_	_	linguistic	_	_	_	End=614.049	_	_	_	0-11(104)
++325-10	BO056	325	10	coinquiline]	coinquiline	coinquilino	NOUN	_	_	_	linguistic	_	_	_	End=614.049	_	_	_	0-11(104)
 +326-0	BO054	326	0	[no	no	no	ADV	_	_	_	linguistic	_	_	_	Begin=613.405	_	_	_	0-2(104)
 +326-1	BO054	326	1	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(104)
 +326-2	BO054	326	2	di~]	di~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	0-3(104)
@@ -5174,7 +5174,7 @@
 +326-4	BO054	326	4	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +326-5	BO054	326	5	dipende	dipende	dipendere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +326-6	BO054	326	6	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+326-7	BO054	326	7	stiam	stiam	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
++326-7	BO054	326	7	stiam	stiam	stare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +326-8	BO054	326	8	parlando	parlando	parlare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +326-9	BO054	326	9	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +326-10	BO054	326	10	cinese	cinese	cinese	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5570,9 +5570,7 @@
 +352-3	BO056	352	3	ho	ho	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +352-4	BO056	352	4	mai	mai	mai	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +352-5	BO056	352	5	visti	visti	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+352-6	BO056	352	6	abbracciar~	abbracciar~	abbracciare+si	VERB+PRON	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+352-6a	BO056	352	_	_	abbracciar	abbracciare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+352-6b	BO056	352	_	_	si	si	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
++352-6	BO056	352	6	abbracciar~	abbracciar~	abbracciare	VERB	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +352-7	BO056	352	7	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
 +352-8	BO056	352	8	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
 +352-9	BO056	352	9	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	Slow=0-4(0)	_	_
@@ -5757,7 +5755,7 @@
 +357-1	BO056	357	1	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +357-2	BO056	357	2	sonno	sonno	sonno	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +357-3	BO056	357	3	super	super	super	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+357-4	BO056	357	4	pesante	pesante	pesare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++357-4	BO056	357	4	pesante	pesante	pesante	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +357-5	BO056	357	5	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	End=675.416	_	Fast=0-4(0)	_	_
 +358-0	BO056	358	0	non	non	non	ADV	_	_	_	linguistic	_	_	_	Begin=675.724	_	_	_	_
 +358-1	BO056	358	1	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6164,7 +6162,7 @@
 +374-18b	BO056	374	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +374-19	BO056	374	19	inizio	inizio	inizio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(117)
 +374-20	BO056	374	20	studiava]mo	studiavamo	studiare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(117)
-+374-21	BO056	374	21	tutti	tutti	tutti	PRON	_	_	_	linguistic	_	_	_	End=733.932	_	_	_	_
++374-21	BO056	374	21	tutti	tutti	tutto	PRON	_	_	_	linguistic	_	_	_	End=733.932	_	_	_	_
 +375-0	BO054	375	0	°[ah	ah	ah	INTJ	_	_	_	linguistic	_	_	Volume=Low	Begin=732.329	_	_	_	0-2(117)
 +375-1	BO054	375	1	okay]°	okay	ok	INTJ	_	_	_	linguistic	_	_	Volume=Low	End=733.36	_	_	_	0-4(117)
 +376-0	BO056	376	0	allora	allora	allora	ADV	_	_	_	linguistic	_	_	_	Begin=734.012	_	_	_	_
@@ -6729,7 +6727,7 @@
 +405-3	BO056	405	3	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +405-4	BO056	405	4	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +405-5	BO056	405	5	gran	gran	grande	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+405-6	BO056	405	6	casino	casino	caso	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++405-6	BO056	405	6	casino	casino	casino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +405-7	BO056	405	7	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +405-8	BO056	405	8	lui	lui	lui	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +405-9	BO056	405	9	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
@@ -6910,7 +6908,7 @@
 +410-13	BO056	410	13	averci	averci	avere+ci	AUX+PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +410-13a	BO056	410	_	_	aver	avere	AUX	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +410-13b	BO056	410	_	_	ci	ci	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+410-14	BO056	410	14	rapporto	rapporto	rapporgere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++410-14	BO056	410	14	rapporto	rapporto	rapporto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +410-15	BO056	410	15	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +410-16	BO056	410	16	lui	lui	lui	PRON	_	_	_	linguistic	_	_	_	End=827.3	_	_	_	_
 +411-0	BO054	411	0	tutti	tutti	tutto	PRON	_	_	_	linguistic	_	_	_	Begin=827.388|End=828.007	_	_	_	_
@@ -7611,7 +7609,7 @@
 +446-0	BO054	446	0	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	Begin=922.638|End=922.824	_	_	_	_
 +447-0	BO056	447	0	ogni	ogni	ogni	DET	_	_	_	linguistic	_	_	_	Begin=922.824	_	_	_	_
 +447-1	BO056	447	1	martedì	martedì	martedì	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+447-2	BO056	447	2	(hai	hai	hai	ADV	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	_
++447-2	BO056	447	2	(hai	hai	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	0-3(0)	_
 +447-3	BO056	447	3	presente)	presente	presente	ADJ	_	_	_	linguistic	_	_	_	_	_	_	0-8(0)	_
  447-4	BO056	447	4	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	_
 -447-5	BO056	447	5	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7862,7 +7860,7 @@
 +458-8	BO056	458	8	l[etto]	letto	letto	NOUN	_	_	_	linguistic	_	_	_	End=950.349	_	_	_	1-5(131)
 +459-0	BO054	459	0	°[assur]do:::°	assurdo	assurdo	ADJ	_	_	_	linguistic	_	_	Volume=Low	Begin=949.923|End=950.996	6x3	_	_	0-5(131)
 +460-0	BO056	460	0	a	a	a	ADP	_	_	_	linguistic	_	_	_	Begin=950.983	_	_	_	_
-+460-1	BO056	460	1	volte	volte	volte	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++460-1	BO056	460	1	volte	volte	volta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +460-2	BO056	460	2	[va	va	andare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(133)
 +460-3	BO056	460	3	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(133)
 +460-4	BO056	460	4	letto]	letto	letto	NOUN	_	_	_	linguistic	_	_	_	End=951.885	_	_	_	0-5(133)
@@ -7881,7 +7879,7 @@
 +462-1	BO056	462	1	informatica	informatica	informatico	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +462-2	BO056	462	2	infatti	infatti	infatti	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +462-3	BO056	462	3	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-+462-4	BO056	462	4	potevi	potevi	poteve	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++462-4	BO056	462	4	potevi	potevi	potere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +462-5	BO056	462	5	[scegliertene	scegliertene	scegliere+ti+ne	VERB+PRON+PRON	_	_	_	linguistic	_	_	_	_	_	_	_	0-12(135)
 +462-5a	BO056	462	_	_	sceglier	scegliere	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +462-5b	BO056	462	_	_	te	ti	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -8235,7 +8233,7 @@
 -485-0	BO056	485	0	[no::]	no	_	_	_	_	_	linguistic	_	_	_	Begin=1004.227	1x2	_	_	0-2(141)
 -485-1	BO056	485	1	infatti	infatti	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -485-2	BO056	485	2	no:	no	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	1x1	_	_	_
-+478-2	BO056	478	2	educato,	educato	educare	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++478-2	BO056	478	2	educato,	educato	educato	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +478-3	BO056	478	3	molto::	molto	molto	ADV	_	_	_	linguistic	_	_	_	End=991.251	4x2	_	_	_
 +479-0	BO056	479	0	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	Begin=991.343	_	_	_	_
 +479-1	BO056	479	1	nel	nel	in+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8598,7 +8596,7 @@
 +496-12	BO054	496	12	mara	mara	Mara	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +496-13	BO054	496	13	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +496-14	BO054	496	14	mia	mia	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+496-15	BO054	496	15	amica	amica	amica	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++496-15	BO054	496	15	amica	amica	amico	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +496-16	BO054	496	16	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +496-17	BO054	496	17	>potevo	potevo	potere	AUX	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
 +496-18	BO054	496	18	ent[rare<	entrare	entrare	VERB	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	3-7(145)
@@ -9977,7 +9975,7 @@
 +580-0	BO056	580	0	io	io	io	PRON	_	_	_	linguistic	_	_	_	Begin=1196.655	_	_	_	_
 +580-1	BO056	580	1	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +580-2	BO056	580	2	loro	loro	loro	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+580-3	BO056	580	3	tutti	tutti	tutti	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++580-3	BO056	580	3	tutti	tutti	tutto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +580-4	BO056	580	4	li	li	li	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +580-5	BO056	580	5	ho	ho	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +580-6	BO056	580	6	trovati	trovati	trovare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10122,7 +10120,7 @@
 +589-3	BO056	589	3	eravamo	eravamo	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +589-4	BO056	589	4	presentati	presentati	presentare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +589-5	BO056	589	5	lo	lo	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+589-6	BO056	589	6	capivi	capivi	capivo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++589-6	BO056	589	6	capivi	capivi	capire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +589-7	BO056	589	7	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +589-8	BO056	589	8	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +589-9	BO056	589	9	classico	classico	classico	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10704,7 +10702,7 @@
 +622-17	BO056	622	17	senso]	senso	senso	NOUN	_	_	_	linguistic	_	_	_	End=1291.278	_	_	_	0-5(186)
 +623-0	BO054	623	0	[non	non	non	ADV	_	_	_	linguistic	_	_	_	Begin=1289.7	_	_	_	0-3(186)
 +623-1	BO054	623	1	gli	gli	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(186)
-+623-2	BO054	623	2	interessa	interessa	intere	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(186)
++623-2	BO054	623	2	interessa	interessa	interessare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-9(186)
 +623-3	BO054	623	3	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(186)
 +623-4	BO054	623	4	ha	ha	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(186)
 +623-5	BO054	623	5	edu]cazione	educazione	educazione	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(186)
@@ -11028,7 +11026,7 @@
 +637-3	BO056	637	3	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +637-4	BO056	637	4	dimenticato	dimenticato	dimenticare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +637-5	BO056	637	5	sto	sto	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+637-6	BO056	637	6	daniel	daniel	Daniel	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++637-6	BO056	637	6	daniel	daniel	Daniel	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +637-7	BO056	637	7	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +637-8	BO056	637	8	gli	gli	gli	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +637-9	BO056	637	9	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	End=1322.991	_	_	_	_
@@ -11317,7 +11315,7 @@
 +657-1	BO056	657	1	l'	l'	lo	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +657-2	BO056	657	2	ha	ha	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +657-3	BO056	657	3	tipo	tipo	tipo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+657-4	BO056	657	4	mandato	mandato	mandare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++657-4	BO056	657	4	mandato	mandato	mandare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +657-5	BO056	657	5	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +657-6	BO056	657	6	cagare	cagare	cagare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +657-7	BO056	657	7	ha	ha	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -11611,7 +11609,7 @@
 +665-9	BO056	665	9	daniel	daniel	Daniel	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +665-10	BO056	665	10	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +665-11	BO056	665	11	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+665-12	BO056	665	12	successo	successo	successo	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++665-12	BO056	665	12	successo	successo	succedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +665-13	BO056	665	13	ne~	ne~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +665-14	BO056	665	14	niente	niente	niente	PRON	_	_	_	linguistic	_	_	_	End=1388.128	_	_	_	_
 +666-0	BO056	666	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=1388.565	_	_	_	_

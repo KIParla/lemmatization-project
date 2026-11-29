@@ -29,20 +29,7 @@
  129-0	BO145	129	0	o	o	_	_	_	_	_	linguistic	_	_	_	Begin=255.536	_	_	_	_
  129-1	BO145	129	1	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  129-2	BO145	129	2	zara	zara	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -771,9 +769,9 @@
- 145-10	BO145	145	10	versace	versace	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 145-11	BO145	145	11	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=294.751	_	_	_	_
- 146-0	BO139	146	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=292.341|End=293.201	_	_	_	_
--147-0	BO139	147	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=295.296|End=295.996	_	_	_	0-2(33)
--148-0	BO145	148	0	[vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=295.296	_	_	_	0-5(33)
--148-1	BO145	148	1	>cioè<]	cioè	_	_	_	_	_	linguistic	_	_	_	End=295.996	_	Fast=0-4(0)	_	0-4(33)
-+147-0	BO139	147	0	[vabbè	vabbè	_	_	_	_	_	linguistic	_	_	_	Begin=295.296	_	_	_	0-2(33)
-+147-1	BO145	147	1	>cioè<]	cioè	_	_	_	_	_	linguistic	_	_	_	End=295.996	_	_	_	_
-+148-0	BO145	148	0	[mh]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=295.296|End=295.996	_	_	_	0-5(33)
- 149-0	BO145	149	0	no?	no	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=296.331	_	_	_	_
- 149-1	BO145	149	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 149-2	BO145	149	2	dice	dice	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -1052,17 +1050,18 @@
+@@ -1052,14 +1050,15 @@
  195-6	BO139	195	6	diverso]	diverso	_	_	_	_	_	linguistic	_	_	_	End=410.786	_	_	_	0-7(41)
  196-0	BO145	196	0	[secondo	secondo	_	_	_	_	_	linguistic	_	_	_	Begin=408.816	_	_	_	0-7(41)
  196-1	BO145	196	1	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(41)
@@ -54,9 +41,6 @@
 -196-7	BO145	196	7	e:h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 -196-8	BO145	196	8	radical	radical	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -196-9	BO145	196	9	chic	chic	_	_	_	_	_	linguistic	_	_	_	End=414.246	_	_	_	_
--197-0	BO139	197	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=414.506	_	_	_	_
--197-1	BO139	197	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=415.006	_	_	_	_
--198-0	BO145	198	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=414.506|End=415.006	_	_	_	_
 +196-2	BO145	196	2	è:	è	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	0-3(41)
 +196-10	BO145	196	3	in]	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +196-3	BO145	196	4	concomitanza	concomitanza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -66,12 +50,9 @@
 +196-7	BO145	196	8	e:h	eh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 +196-8	BO145	196	9	radical	radical	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +196-9	BO145	196	10	chic	chic	_	_	_	_	_	linguistic	_	_	_	End=414.246	_	_	_	_
-+197-0	BO139	197	0	((ride))	((ride))	_	_	_	_	_	linguistic	_	_	_	Begin=414.506|End=415.006	_	_	_	_
-+198-0	BO145	198	0	mh	mh	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=414.506	_	_	_	_
-+198-1	BO139	198	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=415.006	_	_	_	_
- 199-0	BO145	199	0	>cioè<	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=415.101	_	Fast=0-4(0)	_	_
- 199-1	BO145	199	1	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 199-2	BO145	199	2	quando	quando	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 197-0	BO139	197	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=414.506	_	_	_	_
+ 197-1	BO139	197	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=415.006	_	_	_	_
+ 198-0	BO145	198	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=414.506|End=415.006	_	_	_	_
 @@ -1098,7 +1097,7 @@
  213-4	BO145	213	4	secondo	secondo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  213-5	BO145	213	5	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -216,21 +197,26 @@
  540-2	BO145	540	2	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  540-3	BO145	540	3	rimbaud	rimbaud	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  540-4	BO145	540	4	erano	erano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -3621,10 +3621,10 @@
- 683-3	BO139	683	3	chiamo	chiamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 683-4	BO139	683	4	socs	socs	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -3369,8 +3369,8 @@
+ 631-0	BO139	631	0	mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=1250.77	_	_	_	_
+ 631-1	BO139	631	1	mh	mh	_	_	_	_	_	linguistic	_	_	_	End=1251.24	_	_	_	_
+ 632-0	BO145	632	0	fare	fare	_	_	_	_	_	linguistic	_	_	_	Begin=1251.61	_	_	_	_
+-632-1	BO145	632	1	coming	coming	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-632-2	BO145	632	2	out	out	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++632-1	BO145	632	1	coming	coming	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++632-2	BO145	632	2	out	out	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
+ 632-3	BO145	632	3	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 632-4	BO145	632	4	(dire)	dire	_	_	_	_	_	linguistic	_	_	_	_	_	_	0-4(0)	_
+ 632-5	BO145	632	5	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -3623,7 +3623,7 @@
  683-5	BO139	683	5	comunque	comunque	_	_	_	_	_	linguistic	_	_	_	End=1363.65	_	_	_	_
--684-0	BO139	684	0	stream	stream	_	_	_	_	_	linguistic	_	_	_	Begin=1363.82	_	_	_	_
--684-1	BO139	684	1	of	of	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 684-0	BO139	684	0	stream	stream	_	_	_	_	_	linguistic	_	_	_	Begin=1363.82	_	_	_	_
+ 684-1	BO139	684	1	of	of	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -684-2	BO139	684	2	conscoiusnes:::	conscoiusnes	_	_	_	_	_	linguistic	_	_	_	End=1365.33	11x3	_	_	_
--685-0	BO145	685	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1363.82|End=1364.33	_	_	_	_
-+684-0	BO139	684	0	((ride))	((ride))	_	_	_	_	_	linguistic	_	_	_	Begin=1363.82|End=1365.33	_	_	_	_
-+685-0	BO145	685	0	stream	stream	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1363.82	_	_	_	_
-+685-1	BO139	685	1	of	of	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+685-2	BO139	685	2	consciousnes:::	consciousnes	_	_	_	_	_	linguistic	_	_	_	End=1364.33	_	_	_	_
++684-2	BO139	684	2	consciousnes:::	consciousnes	_	_	_	_	_	linguistic	_	_	_	End=1365.33	11x3	_	_	_
+ 685-0	BO145	685	0	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	Begin=1363.82|End=1364.33	_	_	_	_
  686-0	BO145	686	0	oh	oh	_	_	_	_	_	linguistic	_	_	_	Begin=1365.64	_	_	_	_
  686-1	BO145	686	1	scusa	scusa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 686-2	BO145	686	2	eh	eh	_	_	_	_	_	linguistic	_	_	_	End=1366.82	_	_	_	_
 @@ -3656,7 +3656,7 @@
  693-6	BO139	693	6	sacco	sacco	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  693-7	BO139	693	7	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

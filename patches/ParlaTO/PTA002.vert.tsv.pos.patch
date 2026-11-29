@@ -115,11 +115,11 @@
 +11-4	TOI003	11	4	altre	altre	altro	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +11-5	TOI003	11	5	[lingue]	lingue	lingua	NOUN	_	_	_	linguistic	_	_	_	End=26.32	_	_	_	0-6(0)
 +12-0	TOI002	12	0	[che]	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=25.989	_	_	_	0-3(0)
-+12-1	TOI002	12	1	lingue	lingue	lingue	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+12-2	TOI002	12	2	cono:sci?	conosci	conosce	NOUN	_	_	_	linguistic	_	_	Intonation=Rising	End=27.097	3x1	_	_	_
++12-1	TOI002	12	1	lingue	lingue	lingua	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++12-2	TOI002	12	2	cono:sci?	conosci	conoscere	VERB	_	_	_	linguistic	_	_	Intonation=Rising	End=27.097	3x1	_	_	_
 +13-0	TOI003	13	0	eh?	eh	eh	INTJ	_	_	_	linguistic	_	_	Intonation=Rising	Begin=27.103|End=27.476	_	_	_	_
 +14-0	TOI002	14	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=27.476	_	_	_	_
-+14-1	TOI002	14	1	lingue	lingue	lingue	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
++14-1	TOI002	14	1	lingue	lingue	lingua	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +14-2	TOI002	14	2	conosci?	conosci	conoscere	VERB	_	_	_	linguistic	_	_	Intonation=Rising	End=28.532	_	_	_	_
 +15-0	TOI003	15	0	vabbè	vabbè	vabbè	INTJ	_	_	_	linguistic	_	_	_	Begin=28.563	_	_	_	_
 +15-1	TOI003	15	1	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -208,7 +208,7 @@
 +25-0	TOR001	25	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=57.228	_	_	_	_
 +25-1	TOR001	25	1	ba:sta	basta	bastare	VERB	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
 +25-2	TOR001	25	2	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+25-3	TOR001	25	3	ste	ste	queste	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++25-3	TOR001	25	3	ste	ste	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +25-4	TOR001	25	4	lu:ci	luci	luce	NOUN	_	_	_	linguistic	_	_	_	_	1x1	_	_	_
  25-5	TOR001	25	5	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=58.93	_	_	_	_
 -26-0	TOI003	26	0	quanti	quanti	_	_	_	_	_	linguistic	_	_	_	Begin=59.477	_	_	_	_
@@ -273,7 +273,7 @@
 +35-3	TOI002	35	3	intervista	intervista	intervista	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +35-4	TOI002	35	4	doppia	doppia	doppio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +35-5	TOI002	35	5	o	o	o	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+35-6	TOI002	35	6	singola?	singola	singola	ADJ	_	_	_	linguistic	_	_	Intonation=Rising	End=76.15	_	_	_	_
++35-6	TOI002	35	6	singola?	singola	singolo	ADJ	_	_	_	linguistic	_	_	Intonation=Rising	End=76.15	_	_	_	_
 +36-0	TOR001	36	0	doppia	doppia	doppio	ADJ	_	_	_	linguistic	_	_	_	Begin=76.166	_	_	_	_
 +36-1	TOR001	36	1	doppia	doppia	doppio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +36-2	TOR001	36	2	la	la	la	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -621,7 +621,7 @@
 +85-4	TOI003	85	4	azienda	azienda	azienda	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +85-5	TOI003	85	5	unica	unica	unico	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +85-6	TOI003	85	6	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+85-7	TOI003	85	7	italia	italia	Italia	NOUN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
++85-7	TOI003	85	7	italia	italia	Italia	PROPN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  85-8	TOI003	85	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -85-9	TOI003	85	9	[che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(13)
 -85-10	TOI003	85	10	fa]	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(13)
@@ -1256,7 +1256,7 @@
 -148-2	TOI003	148	2	corruzione	corruzione	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 +147-2	TOI003	147	2	MAGARI	magari	magari	ADV	_	_	_	linguistic	_	_	Volume=High	End=248.21	_	_	_	_
 +148-0	TOI003	148	0	sai	sai	sapere	VERB	_	_	_	linguistic	_	_	_	Begin=248.32	_	_	_	_
-+148-1	TOI003	148	1	quanta	quanta	quanta	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++148-1	TOI003	148	1	quanta	quanta	quanto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +148-2	TOI003	148	2	corruzione	corruzione	corruzione	NOUN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  148-3	TOI003	148	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -148-4	TOI003	148	4	sai	sai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

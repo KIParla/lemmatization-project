@@ -425,7 +425,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 84-1,BOI012,84,(.),(.),PAUSE,NVB,_,_,_,_
 84-2,BOI012,84,non,non,non,ADV,_,_,_,_
 84-3,BOI012,84,so::,so,sapere,VERB,_,_,_,_
-85-0,BOI013,85,sì,sì,sì,ADV,_,_,_,_
+85-0,BOI013,85,[sì],sì,sì,ADV,_,_,_,_
 86-0,BOI013,86,sì,sì,sì,ADV,_,_,_,_
 87-4,BOI013,87,sì,sì,sì,ADV,_,_,_,_
 87-0,BOI013,87,>cioè<,cioè,cioè,CCONJ,_,_,_,_
@@ -576,7 +576,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 108-2,BOI013,108,entra],entra,entrare,VERB,_,_,_,_
 109-0,BOI012,109,[ah,ah,ah,INTJ,_,_,_,_
 109-1,BOI012,109,c',c',ci,PRON,_,_,_,SpaceAfter=No
-109-5,BOI012,109,entra,entra,entrare,VERB,_,_,_,_
+109-5,BOI012,109,entra],entra,entrare,VERB,_,_,_,_
 109-2,BOI012,109,(.),(.),PAUSE,NVB,_,_,_,_
 109-3,BOI012,109,c',c',ci,PRON,_,_,_,SpaceAfter=No
 109-4,BOI012,109,entra,entra,entrare,VERB,_,_,_,_
@@ -613,7 +613,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 114-8,BOR005,114,in,in,in,ADP,_,_,_,_
 114-9,BOR005,114,p[eggio],peggio,peggio,NOUN,_,_,_,_
 115-0,BOI012,115,[no],no,no,ADV,_,_,_,_
-116-0,BOI012,116,no,no,no,ADV,_,_,_,_
+116-0,BOI012,116,[no],no,no,ADV,_,_,_,_
 117-0,BOI013,117,[°ah°],ah,ah,INTJ,_,_,_,_
 117-1,BOI013,117,io,io,io,PRON,_,_,_,_
 117-2,BOI013,117,m:h,mh,mh,INTJ,_,_,_,_
@@ -695,6 +695,10 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 131-2,BOI013,131,la],la,il,DET,_,_,_,_
 131-3,BOI013,131,bomba,bomba,bomba,NOUN,_,_,_,_
 131-4,BOI013,131,enrico,enrico,Enrico,PROPN,_,_,_,_
+132-0,BOI013,132,>prima,prima,prima,ADV,_,_,_,_
+132-1,BOI013,132,si,si,si,PRON,_,_,_,_
+132-2,BOI013,132,u~,u~,x,X,_,_,Interrupted=Yes,_
+132-3,BOI013,132,si<,si,si,PRON,_,_,_,_
 133-0,BOI013,133,c',c',ci,PRON,_,_,_,SpaceAfter=No
 133-1,BOI013,133,è,è,essere,VERB,_,_,_,_
 133-2,BOI013,133,troppa::,troppa,troppo,DET,_,_,_,_
@@ -746,7 +750,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 142-6,BOI013,142,in,in,in,ADP,_,_,_,_
 142-7,BOI013,142,monta[gnola]?,montagnola,Montagnola,PROPN,_,_,_,_
 143-0,BOI012,143,[beh,beh,beh,INTJ,_,_,_,_
-143-1,BOI012,143,va,vabbè,vabbè,INTJ,_,_,_,_
+143-1,BOI012,143,va],vabbè,vabbè,INTJ,_,_,_,_
 143-3,BOI012,143,oh,oh,oh,INTJ,_,_,_,_
 143-4,BOI012,143,(.),(.),PAUSE,NVB,_,_,_,_
 143-5,BOI012,143,punti,punti,punto,NOUN,_,_,_,_
@@ -1114,7 +1118,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 202-1,BOI013,202,n~,n~,x,X,_,_,_,_
 202-2,BOI013,202,proprio:::,proprio,proprio,ADV,_,_,_,_
 202-3,BOI013,202,in[contri],incontri,incontrare,VERB,_,_,_,_
-203-0,BOI012,203,[beh,beh,beh,INTJ,_,_,_,_
+203-0,BOI012,203,[beh],beh,beh,INTJ,_,_,_,_
 203-1,BOI012,203,(.),(.),PAUSE,NVB,_,_,_,_
 203-2,BOI012,203,ma:,ma,ma,CCONJ,_,_,_,_
 203-3,BOI012,203,[(è),è,essere,AUX,_,_,_,_
@@ -2145,7 +2149,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 381-4a,_,_,_,di,di,ADP,_,_,_,_
 381-4b,_,_,_,la,il,DET,_,_,_,_
 381-5,BOR005,381,f[univia<?],funivia,funivia,NOUN,_,_,_,_
-382-0,BOI013,382,[sì,sì,sì,ADV,_,_,_,_
+382-0,BOI013,382,[sì],sì,sì,ADV,_,_,_,_
 382-1,BOI013,382,(.),(.),PAUSE,NVB,_,_,_,_
 382-2,BOI013,382,>sì,sì,sì,ADV,_,_,_,_
 382-3,BOI013,382,sì,sì,sì,ADV,_,_,_,_
@@ -2391,8 +2395,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 429-2,BOI012,429,visto<°),visto,vedere,VERB,_,_,_,_
 430-0,BOR005,430,che,che,che,SCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
 430-1,BOR005,430,bo',bo',_,VERB,_,ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=volere,_,_
-431-0,BOI013,431,che,che,che,SCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
-431-1,BOI013,431,bo',bo',_,VERB,_,ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=volere,_,_
+431-0,BOI013,431,ch[e,che,che,SCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
+431-1,BOI013,431,bo'],bo',_,VERB,_,ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=volere,_,_
 432-0,BOI012,432,[>sto<],sto,stare,AUX,_,_,_,_
 432-1,BOI012,432,sto,sto,stare,AUX,_,_,_,_
 432-2,BOI012,432,ridendo::,ridendo,ridere,VERB,_,_,_,_
@@ -2692,7 +2696,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 478-0,BOI013,478,[>no,no,no,ADV,_,_,_,_
 478-1,BOI013,478,è,è,essere,AUX,_,_,_,_
 478-2,BOI013,478,bella<],bella,bello,ADJ,_,_,_,_
-479-0,BOI012,479,[sì,sì,sì,ADV,_,_,_,_
+479-0,BOI012,479,[sì],sì,sì,ADV,_,_,_,_
 479-1,BOI012,479,(.),(.),PAUSE,NVB,_,_,_,_
 479-2,BOI012,479,sì,sì,sì,ADV,_,_,_,_
 479-3,BOI012,479,sì,sì,sì,ADV,_,_,_,_
@@ -3237,7 +3241,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 565-3a,_,_,_,di,di,ADP,_,_,_,_
 565-3b,_,_,_,l',il,DET,_,_,_,_
 565-4,BOI012,565,emilia,emilia,Emilia,PROPN,_,_,_,_
-565-5,BOI012,565,romagna,romagna,Romagna,PROPN,_,_,_,_
+565-5,BOI012,565,romagna],romagna,Romagna,PROPN,_,_,_,_
 565-6,BOI012,565,(.),(.),PAUSE,NVB,_,_,_,_
 565-7,BOI012,565,le,le,il,DET,_,_,_,_
 565-8,BOI012,565,città,città,città,NOUN,_,_,_,_
@@ -3754,7 +3758,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 655-3,BOR005,655,tuo,tuo,tuo,ADJ,_,_,_,_
 655-4,BOR005,655,lavoro,lavoro,lavoro,NOUN,_,_,_,_
 655-5,BOR005,655,[gina]?,gina,Gina,PROPN,_,_,_,_
-656-0,BOI013,656,[io,io,io,PRON,_,_,_,_
+656-0,BOI013,656,[io],io,io,PRON,_,_,_,_
 656-1,BOI013,656,(.),(.),PAUSE,NVB,_,_,_,_
 656-2,BOI013,656,aiuto,aiuto,aiuto,NOUN,_,_,_,_
 656-3,BOI013,656,infermiera,infermiera,infermiera,NOUN,_,_,_,_
@@ -3857,7 +3861,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 677-3,BOI012,677,ri]cambio:>,ricambio,ricambio,NOUN,_,_,_,_
 678-0,BOI013,678,dopo,dopo,dopo,ADP,_,_,_,_
 678-1,BOI013,678,i,i,il,DET,_,_,_,_
-678-2,BOI013,678,cinquantanni,cinquant',cinquanta,NOUN,_,_,_,SpaceAfter=No
+678-2,BOI013,678,cinquantanni,cinquant',cinquanta,NUM,_,_,_,SpaceAfter=No
 678-8,BOI013,678,anni,anni,anno,NOUN,_,_,_,_
 678-3,BOI013,678,non,non,non,ADV,_,_,_,_
 678-4,BOI013,678,è,è,essere,AUX,_,_,_,_
@@ -3996,7 +4000,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 707-0,BOI013,707,perché:,perché,perché,SCONJ,_,_,_,_
 707-1,BOI013,707,son,son,essere,AUX,_,_,_,_
 707-2,BOI013,707,chiusi:,chiusi,chiudere,VERB,_,_,_,_
-707-3,BOI013,707,o::,o,o,INTJ,_,_,_,_
+707-3,BOI013,707,o::,o,o,CCONJ,_,_,_,_
 707-4,BOI013,707,son,son,essere,AUX,_,_,_,_
 707-5,BOI013,707,chiusi,chiusi,chiudere,VERB,_,_,_,_
 707-6,BOI013,707,i,i,il,DET,_,_,_,_
@@ -4009,7 +4013,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 711-0,BOR005,711,[>e,e,e,CCONJ,_,_,_,_
 711-1,BOR005,711,quindi<],quindi,quindi,ADV,_,_,_,_
 712-0,BOI013,712,[>noi,noi,noi,PRON,_,_,_,_
-712-1,BOI013,712,dobbiam<,dobbiam,dovere,AUX,_,_,_,_
+712-1,BOI013,712,dobbiam<],dobbiam,dovere,AUX,_,_,_,_
 712-2,BOI013,712,(.),(.),PAUSE,NVB,_,_,_,_
 712-3,BOI013,712,prendere,prendere,prendere,VERB,_,_,_,_
 712-4,BOI013,712,tutto,tutto,tutto,PRON,_,_,_,_
@@ -4194,7 +4198,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 744-10,BOR005,744,>come,come,come,SCONJ,_,_,_,_
 744-11,BOR005,744,dice,dice,dire,VERB,_,_,_,_
 744-12,BOR005,744,lei<?,lei,lei,PRON,_,_,_,_
-745-0,BOI012,745,[avoglia,avoglia,avoglia,INTJ,_,_,_,_
+745-0,BOI012,745,[avoglia],avoglia,avoglia,INTJ,_,_,_,_
 745-1,BOI012,745,(.),(.),PAUSE,NVB,_,_,_,_
 745-2,BOI012,745,sì,sì,sì,ADV,_,_,_,_
 745-3,BOI012,745,eh,eh,eh,INTJ,_,_,_,_
@@ -6074,9 +6078,25 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1076-0,BOI013,1076,((ride)),((ride)),NVB,NVB,_,_,_,_
 1077-0,BOI013,1077,((ride)),((ride)),NVB,NVB,_,_,_,_
 1078-0,BOI012,1078,((ride)),((ride)),NVB,NVB,_,_,_,_
+1079-0,BOR005,1079,che,che,che,SCONJ,_,_,_,_
+1079-1,BOR005,1079,poi,poi,poi,ADV,_,_,_,_
 1080-0,BOI013,1080,[bel],bel,bello,ADJ,_,_,_,_
 1080-1,BOI013,1080,bel,bel,bello,ADJ,_,_,_,_
+1081-0,BOR005,1081,[parlan]do,parlando,parlare,VERB,_,_,_,_
+1081-1,BOR005,1081,di,di,di,ADP,_,_,_,_
+1081-2,BOR005,1081,musica,musica,musica,NOUN,_,_,_,_
 1081-3,BOR005,1081,(.),(.),PAUSE,NVB,_,_,_,_
+1081-4,BOR005,1081,quando,quando,quando,SCONJ,_,_,_,_
+1081-5,BOR005,1081,eravate,eravate,essere,AUX,_,_,_,_
+1081-6,BOR005,1081,giovani,giovani,giovane,ADJ,_,_,_,_
+1081-7,BOR005,1081,vi,vi,vi,PRON,_,_,_,_
+1081-8,BOR005,1081,capitava,capitava,capitare,VERB,_,_,_,_
+1081-9,BOR005,1081,di,di,di,ADP,_,_,_,_
+1081-10,BOR005,1081,andare,andare,andare,VERB,_,_,_,_
+1081-11,BOR005,1081,a,a,a,ADP,_,_,_,_
+1081-12,BOR005,1081,ballare,ballare,ballare,VERB,_,_,_,_
+1081-13,BOR005,1081,in,in,in,ADP,_,_,_,_
+1081-14,BOR005,1081,discoteca?,discoteca,discoteca,NOUN,_,_,Intonation=rising,_
 1082-0,BOI013,1082,((ride)),((ride)),NVB,NVB,_,_,_,_
 1083-0,BOI013,1083,[living],living,Living,PROPN,_,_,_,_
 1084-0,BOI012,1084,[mi,mi,mi,PRON,_,_,_,_
@@ -6230,7 +6250,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1114-0,BOI013,1114,a,a,a,ADP,_,_,_,_
 1114-1,BOI013,1114,[corticella],corticella,Corticella,PROPN,_,_,_,_
 1115-0,BOI012,1115,[poi,poi,poi,ADV,_,_,_,_
-1115-1,BOI012,1115,dopo,dopo,dopo,ADV,_,_,_,_
+1115-1,BOI012,1115,dopo],dopo,dopo,ADV,_,_,_,_
 1115-2,BOI012,1115,(.),(.),PAUSE,NVB,_,_,_,_
 1115-3,BOI012,1115,credo,credo,credere,VERB,_,_,_,_
 1115-4,BOI012,1115,che,che,che,SCONJ,_,_,_,_
@@ -6382,7 +6402,12 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1138-6,BOI013,1138,peggio,peggio,peggio,ADV,_,_,_,_
 1139-0,BOI013,1139,evitiamo,evitiamo,evitare,VERB,_,_,_,_
 1139-1,BOI013,1139,evitiamo,evitiamo,evitare,VERB,_,_,_,_
+1140-0,BOI013,1140,evitare,evitare,evitare,VERB,_,_,_,_
+1140-1,BOI013,1140,è,è,essere,AUX,_,_,_,_
+1140-2,BOI013,1140,meglio,meglio,meglio,ADV,_,_,_,_
+1140-3,BOI013,1140,che::,che,che,SCONJ,_,_,_,_
 1141-0,BOI013,1141,((ride)),((ride)),NVB,NVB,_,_,_,_
+1141-1,BOI013,1141,curare,curare,curare,VERB,_,_,_,_
 1141-2,BOI013,1141,((ride)),((ride)),NVB,NVB,_,_,_,_
 1142-0,BOI012,1142,°prevenire,prevenire,prevenire,VERB,_,_,_,_
 1142-1,BOI012,1142,era,era,essere,AUX,_,_,_,_

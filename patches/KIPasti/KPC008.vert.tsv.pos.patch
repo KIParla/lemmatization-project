@@ -56,7 +56,7 @@
 +2-14	PKP069	2	14	erano	erano	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(0)
 +2-15	PKP069	2	15	le]	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(0)
 +2-16	PKP069	2	16	mie	mie	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+2-17	PKP069	2	17	coinquiline	coinquiline	coinquilina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++2-17	PKP069	2	17	coinquiline	coinquiline	coinquilino	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2-18	PKP069	2	18	all'	all'	a+il	ADP+DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +2-18a	PKP069	2	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +2-18b	PKP069	2	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -1246,7 +1246,7 @@
 +88-14	PKP063	88	14	cla:ssiche	classiche	classico	ADJ	_	_	_	linguistic	_	_	_	_	2x1	Slow=0-9(0)	_	_
 +88-15	PKP063	88	15	quelle	quelle	quello	PRON	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	_
 +88-16	PKP063	88	16	alternati:[ve	alternative	alternativo	ADJ	_	_	_	linguistic	_	_	_	_	8x1	Slow=0-11(0)	_	9-11(33)
-+88-17	PKP063	88	17	quelle	quelle	quelle	DET	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	0-6(33)
++88-17	PKP063	88	17	quelle	quelle	quello	DET	_	_	_	linguistic	_	_	_	_	_	Slow=0-6(0)	_	0-6(33)
 +88-18	PKP063	88	18	mains]trea:m	mainstream	mainstream	ADJ	_	_	_	linguistic	_	_	_	_	8x1	Slow=0-10(0)	_	0-5(33)
 +88-19	PKP063	88	19	>bla	bla	bla	INTJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(1)	_	_
 +88-20	PKP063	88	20	bla	bla	bla	INTJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(1)	_	_
@@ -1677,7 +1677,7 @@
 +116-10	PKP069	116	10	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +116-11	PKP069	116	11	prati[che:	pratiche	pratica	NOUN	_	_	_	linguistic	_	_	_	_	7x1	_	_	5-8(42)
 +116-12	PKP069	116	12	an]cestrali	ancestrali	ancestrale	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(42)
-+116-13	PKP069	116	13	indigene	indigene	indigena	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++116-13	PKP069	116	13	indigene	indigene	indigeno	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +116-14	PKP069	116	14	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +116-15	PKP069	116	15	culture	culture	cultura	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +116-16	PKP069	116	16	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2790,7 +2790,7 @@
 -203-7	PKP069	203	7	parentesi	parentesi	_	_	_	_	_	linguistic	_	_	_	End=479.674	_	_	_	_
 -204-0	PKP069	204	0	e:h	eh	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=480.424	0x1	_	_	_
 +203-5	PKP069	203	5	apro	apro	aprire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+203-6	PKP069	203	6	piccola	piccola	piccola	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++203-6	PKP069	203	6	piccola	piccola	piccolo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +203-7	PKP069	203	7	parentesi	parentesi	parentesi	NOUN	_	_	_	linguistic	_	_	_	End=479.674	_	_	_	_
 +204-0	PKP069	204	0	e:h	eh	eh	INTJ	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=480.424	0x1	_	_	_
  204-1	PKP069	204	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -4069,8 +4069,8 @@
 +280-0	PKP063	280	0	[a::h]	ah	ah	INTJ	_	_	_	linguistic	_	_	_	Begin=690.102|End=690.97	0x2	_	_	0-2(95)
 +281-0	PKP069	281	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=692.137	_	_	_	_
 +281-1	PKP069	281	1	ascoltava	ascoltava	ascoltare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+281-2	PKP069	281	2	tutti	tutti	tutti	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+281-3	PKP069	281	3	tutti	tutti	tutti	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++281-2	PKP069	281	2	tutti	tutti	tutto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++281-3	PKP069	281	3	tutti	tutti	tutto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +281-4	PKP069	281	4	quanti	quanti	quanto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +281-5	PKP069	281	5	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +281-6	PKP069	281	6	erano	erano	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4968,7 +4968,7 @@
 +347-7	PKP069	347	7	era	era	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +347-8	PKP069	347	8	verso	verso	verso	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +347-9	PKP069	347	9	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+347-10	PKP069	347	10	sud	sud	Sud	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++347-10	PKP069	347	10	sud	sud	sud	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +347-11	PKP069	347	11	era	era	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +347-12	PKP069	347	12	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +347-13	PKP069	347	13	bolgia	bolgia	bolgia	NOUN	_	_	_	linguistic	_	_	_	End=871.71	_	_	_	_
@@ -6437,7 +6437,7 @@
 +444-1	PKP069	444	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +444-2	PKP069	444	2	difficile	difficile	difficile	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +444-3	PKP069	444	3	stabile	stabile	stabile	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+444-4	PKP069	444	4	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++444-4	PKP069	444	4	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +444-5	PKP069	444	5	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +444-6	PKP069	444	6	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +444-7	PKP069	444	7	paese	paese	paese	NOUN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
@@ -6920,9 +6920,9 @@
 +487-0	PKP063	487	0	>abbiam	abbiam	avere	AUX	_	_	_	linguistic	_	_	_	Begin=1203.42	_	Fast=0-6(0)	_	_
 +487-1	PKP063	487	1	visto<	visto	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
 +487-2	PKP063	487	2	quello	quello	quello	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+487-3	PKP063	487	3	nord	nord	Nord	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++487-3	PKP063	487	3	nord	nord	nord	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +487-4	PKP063	487	4	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+487-5	PKP063	487	5	sud	sud	Sud	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++487-5	PKP063	487	5	sud	sud	sud	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +487-6	PKP063	487	6	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +487-6a	PKP063	487	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +487-6b	PKP063	487	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -7975,7 +7975,7 @@
 +555-0	PKP069	555	0	all'	all'	a+il	ADP+DET	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=1352.912	_	_	_	_
 +555-0a	PKP069	555	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +555-0b	PKP069	555	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+555-1	PKP069	555	1	otto[cento]	ottocento	Ottocento	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	4-9(187)
++555-1	PKP069	555	1	otto[cento]	ottocento	ottocento	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	4-9(187)
 +555-2	PKP069	555	2	continuano	continuano	continuare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +555-3	PKP069	555	3	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +555-4	PKP069	555	4	essere	essere	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9001,7 +9001,7 @@
 +631-0	PKP069	631	0	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	Begin=1558.544	_	_	_	_
 +631-1	PKP069	631	1	sere~	sere~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +631-2	PKP069	631	2	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+631-3	PKP069	631	3	serena	serena	serena	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++631-3	PKP069	631	3	serena	serena	sereno	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +631-4	PKP069	631	4	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +631-5	PKP069	631	5	decrescita	decrescita	decrescita	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +631-6	PKP069	631	6	°non	non	non	ADV	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
@@ -9768,7 +9768,7 @@
 +693-1	PKP069	693	1	era	era	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +693-2	PKP069	693	2	tutta	tutta	tutto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +693-3	PKP069	693	3	questa	questa	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+693-4	PKP069	693	4	retorica	retorica	retorica	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++693-4	PKP069	693	4	retorica	retorica	retorico	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +693-5	PKP069	693	5	delle	delle	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +693-5a	PKP069	693	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +693-5b	PKP069	693	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -11628,7 +11628,7 @@
 +835-2	PKP069	835	2	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +835-3	PKP069	835	3	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +835-4	PKP069	835	4	parte	parte	parte	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+835-5	PKP069	835	5	piccola	piccola	piccola	ADJ	_	_	_	linguistic	_	_	_	End=2045.666	_	_	_	_
++835-5	PKP069	835	5	piccola	piccola	piccolo	ADJ	_	_	_	linguistic	_	_	_	End=2045.666	_	_	_	_
 +836-0	PKP063	836	0	mhmh	mhmh	mhmh	INTJ	_	_	_	linguistic	_	_	_	Begin=2045.666|End=2046.074	_	_	_	_
 +837-0	PKP069	837	0	°mh,°	mh	mh	INTJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Volume=Low	Begin=2046.083	_	_	_	_
 +837-1	PKP069	837	1	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -11926,7 +11926,7 @@
 +857-7b	PKP069	857	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +857-8	PKP069	857	8	Afric~	afric~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes|Volume=High	_	_	_	_	_
 +857-9	PKP069	857	9	>cioè<	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-+857-10	PKP069	857	10	africana	africana	africana	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++857-10	PKP069	857	10	africana	africana	africano	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +857-11	PKP069	857	11	come	come	come	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +857-12	PKP069	857	12	i[l	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	1-2(273)
 +857-13	PKP069	857	13	nome	nome	nome	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(273)
@@ -12012,7 +12012,7 @@
 +860-9	PKP069	860	9	coltiva	coltiva	coltivare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +860-10	PKP069	860	10	tantissimo	tantissimo	tanto	ADV	_	_	_	linguistic	_	_	_	End=2105.01	_	_	_	_
 +861-0	PKP063	861	0	okay	okay	ok	INTJ	_	_	_	linguistic	_	_	_	Begin=2105.029|End=2105.455	_	_	_	_
-+862-0	PKP069	862	0	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	Begin=2105.457	_	_	_	_
++862-0	PKP069	862	0	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	Begin=2105.457	_	_	_	_
 +862-1	PKP069	862	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +862-2	PKP069	862	2	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +862-3	PKP069	862	3	problema	problema	problema	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -12631,7 +12631,7 @@
 +904-3	PKP069	904	3	sviluppo<]	sviluppo	sviluppo	NOUN	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	0-8(290)
 +904-4	PKP069	904	4	mainstream	mainstream	mainstream	ADJ	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 +904-5	PKP069	904	5	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+904-6	PKP069	904	6	alternative	alternative	alternativa	ADJ	_	_	_	linguistic	_	_	_	End=2201.37	_	_	_	_
++904-6	PKP069	904	6	alternative	alternative	alternativo	ADJ	_	_	_	linguistic	_	_	_	End=2201.37	_	_	_	_
 +905-0	PKP063	905	0	[disugaglia:nze],	disugaglianze	disugaglianza	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=2200.093|End=2201.355	9x1	_	_	0-13(290)
 +906-0	PKP069	906	0	questa	questa	questo	DET	_	_	_	linguistic	_	_	_	Begin=2201.37	_	_	_	_
 +906-1	PKP069	906	1	questa	questa	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -12870,7 +12870,7 @@
 +927-4	PKP063	927	4	mainstream	mainstream	mainstream	ADJ	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
 +927-5	PKP063	927	5	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +927-6	PKP063	927	6	basano	basano	basare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+927-7	PKP063	927	7	tutte	tutte	tutte	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++927-7	PKP063	927	7	tutte	tutte	tutto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +927-8	PKP063	927	8	essenzialmente	essenzialmente	essenzialmente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +927-9	PKP063	927	9	sulla	sulla	su+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +927-9a	PKP063	927	_	_	su	su	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_

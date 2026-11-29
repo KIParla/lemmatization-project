@@ -125,7 +125,7 @@ _,_,19-9,BO094,19,nell',nell',in+il,ADP+DET,_,_,Truncated=Yes,SpaceAfter=No
 _,_,19-9a,_,_,_,in,in,ADP,_,_,_,_
 _,_,19-9b,_,_,_,l',il,DET,_,_,_,_
 _,_,19-10,BO094,19,assunzione,assunzione,assunzione,NOUN,_,_,_,_
-_,_,20-0,BO094,20,capite?,capite,capire,NOUN,_,_,Intonation=rising,_
+_,_,20-0,BO094,20,capite?,capite,capire,VERB,_,_,Intonation=rising,_
 _,_,21-0,BO094,21,se,se,se,SCONJ,_,_,_,_
 _,_,21-1,BO094,21,questa,questa,questo,PRON,_,_,_,_
 _,_,21-2,BO094,21,è,è,essere,AUX,_,_,_,_
@@ -166,7 +166,7 @@ _,_,25-0,BO094,25,(va,va,andare,VERB,_,_,_,_
 _,_,25-1,BO094,25,bene?),bene,bene,ADV,_,_,Intonation=rising,_
 _,_,26-0,BO094,26,quindi,quindi,quindi,ADV,_,_,_,_
 _,_,26-1,BO094,26,io,io,io,PRON,_,_,_,_
-_,_,26-2,BO094,26,quest',quest',quest',DET,_,_,Truncated=Yes,SpaceAfter=No
+_,_,26-2,BO094,26,quest',quest',questo,DET,_,_,Truncated=Yes,SpaceAfter=No
 _,_,26-3,BO094,26,a,a,a,NOUN,_,_,_,_
 _,_,26-4,BO094,26,bi,bi,bi,NOUN,_,_,_,_
 _,_,26-5,BO094,26,ci,ci,ci,NOUN,_,_,_,_
@@ -461,7 +461,7 @@ _,_,77-5,BO094,77,che,che,che,SCONJ,_,_,_,_
 _,_,77-6,BO094,77,a,a,a,NOUN,_,_,_,_
 _,_,77-7,BO094,77,è,è,essere,AUX,_,_,_,_
 _,_,77-8,BO094,77,conseguenza,conseguenza,conseguenza,NOUN,_,_,_,_
-_,_,77-9,BO094,77,logica,logica,logica,ADJ,_,_,_,_
+_,_,77-9,BO094,77,logica,logica,logico,ADJ,_,_,_,_
 _,_,77-10,BO094,77,di,di,di,ADP,_,_,_,_
 _,_,77-11,BO094,77,gamma,gamma,gamma,NOUN,_,_,_,_
 _,_,77-12,BO094,77,abbiamo,abbiamo,avere,AUX,_,_,_,_
@@ -660,7 +660,7 @@ _,_,103-3,BO094,103,bene?,bene,bene,ADV,_,_,Intonation=rising,_
 _,_,104-0,BO094,104,eh,eh,eh,INTJ,_,_,_,_
 _,_,104-1,BO094,104,vi,vi,vi,ADV,_,_,_,_
 _,_,104-2,BO094,104,sentite,sentite,sentire,VERB,_,_,_,_
-_,_,104-3,BO094,104,tutti,tutti,tutti,PRON,_,_,_,_
+_,_,104-3,BO094,104,tutti,tutti,tutto,PRON,_,_,_,_
 _,_,104-4,BO094,104,molto,molto,molto,ADV,_,_,_,_
 OK,_,104-5,BO094,104,familiare,familiare,familiare,ADJ,_,_,_,_
 _,_,104-6,BO094,104,con,con,con,ADP,_,_,_,_
@@ -718,7 +718,7 @@ _,_,114-18,BO094,114,bisogno,bisogno,bisogno,NOUN,_,_,_,_
 _,_,114-19,BO094,114,veramente,veramente,veramente,ADV,_,_,_,_
 _,_,114-20,BO094,114,di,di,di,ADP,_,_,_,_
 _,_,114-21,BO094,114,due,due,due,NUM,_,_,_,_
-_,_,114-22,BO094,114,"xxxnari,",xxxnari,xxxnari,X,_,_,Intonation=weakly_rising,_
+WARN,forma non derivabile dallo span — verifica manuale,114-22,BO094,114,"xxxnari,",xnari,x,X,_,_,Intonation=weakly_rising,_
 _,_,115-0,BO094,115,uno,uno,uno,PRON,_,_,_,_
 _,_,115-1,BO094,115,è,è,essere,AUX,_,_,_,_
 _,_,115-2,BO094,115,essere,essere,essere,AUX,_,_,_,_
@@ -733,7 +733,7 @@ _,_,115-10,BO094,115,che,che,che,PRON,_,_,_,_
 _,_,115-11,BO094,115,voglia,voglia,volere,AUX,_,_,_,_
 _,_,115-12,BO094,115,dire,dire,dire,VERB,_,_,_,_
 _,_,115-13,BO094,115,mandare,mandare,mandare,VERB,_,_,_,_
-_,_,115-14,BO094,115,messagini,messagini,messaggio,NOUN,_,_,_,_
+_,_,115-14,BO094,115,messagini,messagini,messaggino,NOUN,_,_,_,_
 _,_,116-0,BO094,116,va,va,andare,VERB,_,_,_,_
 _,_,116-1,BO094,116,bene?,bene,bene,ADV,_,_,Intonation=rising,_
 _,_,117-0,BO094,117,la,la,il,DET,_,_,_,_
@@ -775,14 +775,14 @@ _,_,123-1,BO094,123,è,è,essere,AUX,_,_,_,_
 _,_,123-2,BO094,123,studente,studente,studente,NOUN,_,_,_,_
 _,_,123-3,BO094,123,e,e,e,CCONJ,_,_,_,_
 _,_,123-4,BO094,123,manda,manda,mandare,VERB,_,_,_,_
-_,_,123-5,BO094,123,messaggini,messaggini,messaggio,ADJ,_,_,_,_
+_,_,123-5,BO094,123,messaggini,messaggini,messaggino,ADJ,_,_,_,_
 _,_,124-0,BO094,124,e,e,e,CCONJ,_,_,_,_
 _,_,124-1,BO094,124,ipsilon,ipsilon,ipsilon,NOUN,_,_,_,_
 _,_,124-2,BO094,124,è,è,essere,AUX,_,_,_,_
 _,_,124-3,BO094,124,studente,studente,studente,ADJ,_,_,_,_
 _,_,124-4,BO094,124,e,e,e,CCONJ,_,_,_,_
 _,_,124-5,BO094,124,manda,manda,mandare,VERB,_,_,_,_
-_,_,124-6,BO094,124,messaggini,messaggini,messaggio,NOUN,_,_,_,_
+_,_,124-6,BO094,124,messaggini,messaggini,messaggino,NOUN,_,_,_,_
 _,_,125-0,BO094,125,vi,vi,vi,PRON,_,_,_,_
 _,_,125-1,BO094,125,sembra,sembra,sembrare,VERB,_,_,_,_
 _,_,125-2,BO094,125,vi,vi,vi,PRON,_,_,_,_
@@ -937,7 +937,7 @@ _,_,152-3,BO094,152,manda,manda,manda,NOUN,_,_,_,_
 _,_,152-4,BO094,152,"messaggetti,",messaggetti,messaggetto,NOUN,_,_,Intonation=weakly_rising,_
 _,_,153-0,BO094,153,o,o,o,CCONJ,_,_,_,_
 _,_,153-1,BO094,153,due,due,due,NUM,_,_,_,_
-_,_,153-2,BO094,153,studenti,studenti,studenti,NOUN,_,_,_,_
+_,_,153-2,BO094,153,studenti,studenti,studente,NOUN,_,_,_,_
 _,_,153-3,BO094,153,mandano,mandano,mandare,VERB,_,_,_,_
 _,_,153-4,BO094,153,messaggetti,messaggetti,messaggetto,NOUN,_,_,_,_
 _,_,153-5,BO094,153,fine.,fine,fine,NOUN,_,_,Intonation=falling,_
@@ -966,7 +966,7 @@ _,_,156-6,BO094,156,quantificatore,quantificatore,quantificatore,NOUN,_,_,_,_
 _,_,156-7,BO094,156,esistenziale,esistenziale,esistenziale,ADJ,_,_,_,_
 _,_,157-0,BO094,157,tutte,tutte,tutto,DET,_,_,_,_
 _,_,157-1,BO094,157,le,le,il,DET,_,_,_,_
-_,_,157-2,BO094,157,volte,volte,volte,NOUN,_,_,_,_
+_,_,157-2,BO094,157,volte,volte,volta,NOUN,_,_,_,_
 _,_,157-3,BO094,157,che,che,che,PRON,_,_,_,_
 _,_,157-4,BO094,157,io,io,io,PRON,_,_,_,_
 _,_,157-5,BO094,157,uso,uso,uso,NOUN,_,_,_,_
@@ -1149,7 +1149,7 @@ _,_,187-3a,_,_,_,su,su,ADP,_,_,_,_
 _,_,187-3b,_,_,_,il,il,DET,_,_,_,_
 _,_,187-4,BO094,187,conseguente?,conseguente,conseguente,NOUN,_,_,Intonation=rising,_
 _,_,188-0,BO094,188,no,no,no,ADV,_,_,_,_
-_,_,189-0,BO094,189,capite,capite,capita,NOUN,_,_,_,_
+_,_,189-0,BO094,189,capite,capite,capire,VERB,_,_,_,_
 _,_,189-1,BO094,189,che,che,che,PRON,_,_,_,_
 _,_,189-2,BO094,189,non,non,non,ADV,_,_,_,_
 _,_,189-3,BO094,189,lo,lo,lo,PRON,_,_,_,_
@@ -1346,7 +1346,7 @@ _,_,211-2,BO094,211,esistono,esistono,esistere,VERB,_,_,_,_
 _,_,212-0,BO094,212,almeno,almeno,almeno,ADV,_,_,_,_
 _,_,212-1,BO094,212,due,due,due,NUM,_,_,_,_
 _,_,212-2,BO094,212,studenti,studenti,studente,NOUN,_,_,_,_
-_,_,212-3,BO094,212,tali,tali,tali,ADJ,_,_,_,_
+_,_,212-3,BO094,212,tali,tali,tale,ADJ,_,_,_,_
 _,_,212-4,BO094,212,che,che,che,PRON,_,_,_,_
 _,_,212-5,BO094,212,mandano,mandano,mandare,VERB,_,_,_,_
 _,_,212-6,BO094,212,i,i,il,DET,_,_,_,_
@@ -1948,7 +1948,7 @@ _,_,297-1,BO094,297,soluzione,soluzione,soluzione,NOUN,_,_,_,_
 _,_,297-2,BO094,297,alla,alla,a+il,ADP+DET,_,_,_,_
 _,_,297-2a,_,_,_,a,a,ADP,_,_,_,_
 _,_,297-2b,_,_,_,la,il,DET,_,_,_,_
-_,_,297-3,BO094,297,russell,russell,Russel,PROPN,_,_,_,_
+_,_,297-3,BO094,297,russell,russell,Russell,PROPN,_,_,_,_
 _,_,298-0,BO094,298,di,di,di,ADP,_,_,_,_
 _,_,298-1,BO094,298,trattare,trattare,trattare,VERB,_,_,_,_
 _,_,298-2,BO094,298,descrizioni,descrizioni,descrizione,NOUN,_,_,_,_
@@ -2002,7 +2002,7 @@ _,_,304-0,BO094,304,la,la,il,DET,_,_,_,_
 _,_,304-1,BO094,304,costruzione,costruzione,costruzione,NOUN,_,_,_,_
 _,_,304-2,BO094,304,linguistica,linguistica,linguistico,ADJ,_,_,_,_
 _,_,304-3,BO094,304,più,più,più,ADV,_,_,_,_
-_,_,304-4,BO094,304,compelssa,compelssa,compelsso,ADJ,_,_,_,_
+WARN,forma non derivabile dallo span — verifica manuale,304-4,BO094,304,compelssa,complessa,complesso,ADJ,_,_,_,_
 _,_,305-0,BO094,305,eh,eh,eh,INTJ,_,_,_,_
 _,_,305-1,BO094,305,descrizione,descrizione,descrizione,NOUN,_,_,_,_
 _,_,305-2,BO094,305,linguistica,linguistica,linguistico,ADJ,_,_,_,_
@@ -2085,7 +2085,7 @@ _,_,317-1,BO094,317,aggiungere,aggiungere,aggiungere,VERB,_,_,_,_
 _,_,317-2,BO094,317,altri,altri,altro,ADJ,_,_,_,_
 _,_,317-3,BO094,317,operatori,operatori,operatore,NOUN,_,_,_,_
 _,_,317-4,BO094,317,ad,ad,a,ADP,_,_,_,_
-_,_,317-5,BO094,317,esempio,esempio,esempio,ADJ,_,_,_,_
+_,_,317-5,BO094,317,esempio,esempio,esempio,NOUN,_,_,_,_
 _,_,317-6,BO094,317,operatore,operatore,operatore,NOUN,_,_,_,_
 _,_,317-7,BO094,317,iota,iota,iota,NOUN,_,_,_,_
 _,_,318-0,BO094,318,ho,ho,avere,AUX,_,_,_,_
@@ -2187,7 +2187,7 @@ _,_,334-2,BO094,334,presentiamo,presentiamo,presentare,VERB,_,_,_,_
 _,_,334-3,BO094,334,la,la,il,DET,_,_,_,_
 _,_,334-4,BO094,334,soluzione,soluzione,soluzione,NOUN,_,_,_,_
 _,_,334-5,BO094,334,di,di,di,ADP,_,_,_,_
-_,_,334-6,BO094,334,"russell,",russell,Russel,PROPN,_,_,Intonation=weakly_rising,_
+_,_,334-6,BO094,334,"russell,",russell,Russell,PROPN,_,_,Intonation=weakly_rising,_
 _,_,335-0,BO094,335,che,che,che,PRON,_,_,_,_
 _,_,335-1,BO094,335,è,è,essere,AUX,_,_,_,_
 _,_,335-2,BO094,335,molto,molto,molto,ADV,_,_,_,_
@@ -2317,7 +2317,7 @@ _,_,356-1,BO094,356,dovete,dovete,dovere,AUX,_,_,_,_
 _,_,356-2,BO094,356,ripetere,ripetere,ripetere,VERB,_,_,_,_
 _,_,356-3,BO094,356,right,right,right,NOUN,_,_,_,_
 _,_,356-4,BO094,356,of,of,of,ADP,_,_,_,_
-_,_,357-0,BO094,357,zeta,zeta,zeta,VERB,_,_,_,_
+_,_,357-0,BO094,357,zeta,zeta,zeta,NOUN,_,_,_,_
 _,_,357-1,BO094,357,"bi:,",bi,bi,NOUN,_,_,Intonation=weakly_rising,_
 _,_,358-0,BO094,358,e,e,e,CCONJ,_,_,_,_
 _,_,358-1,BO094,358,preso,preso,prendere,VERB,_,_,_,_
@@ -2400,7 +2400,7 @@ _,_,369-4,BO094,369,esistenziale,esistenziale,esistenziale,ADJ,_,_,_,_
 _,_,369-5,BO094,369,davanti,davanti,davanti,ADV,_,_,_,_
 _,_,370-0,BO094,370,a,a,a,ADP,_,_,_,_
 _,_,370-1,BO094,370,tutto,tutto,tutto,PRON,_,_,_,_
-_,_,370-2,BO094,370,quest',quest',quest',DET,_,_,Truncated=Yes,SpaceAfter=No
+_,_,370-2,BO094,370,quest',quest',questo,DET,_,_,Truncated=Yes,SpaceAfter=No
 _,_,370-3,BO094,370,enunciato.,enunciato,enunciato,NOUN,_,_,Intonation=falling,_
 _,_,371-0,BO094,371,ci,ci,ci,PRON,_,_,_,_
 _,_,371-1,BO094,371,siamo?,siamo,essere,AUX,_,_,Intonation=rising,_
@@ -2736,7 +2736,7 @@ _,_,408-5,BO094,408,a,a,a,ADP,_,_,_,_
 _,_,408-6,BO094,408,voi,voi,voi,PRON,_,_,_,_
 _,_,408-7,BO094,408,la,la,il,DET,_,_,_,_
 _,_,408-8,BO094,408,possibilità,possibilità,possibilità,NOUN,_,_,_,_
-_,_,409-0,BO094,409,guardate,guardate,guardata,NOUN,_,_,_,_
+_,_,409-0,BO094,409,guardate,guardate,guardare,VERB,_,_,_,_
 _,_,409-1,BO094,409,che,che,che,PRON,_,_,_,_
 _,_,409-2,BO094,409,è,è,essere,AUX,_,_,_,_
 _,_,409-3,BO094,409,un,un,uno,DET,_,_,_,_
@@ -3096,7 +3096,7 @@ _,_,441-4,BO094,441,piuttosto,piuttosto,piuttosto,ADV,_,_,_,_
 _,_,441-5,BO094,441,che,che,che,ADP,_,_,_,_
 _,_,441-6,BO094,441,xx,xx,x,X,_,_,_,_
 _,_,441-7,BO094,441,di,di,di,ADP,_,_,_,_
-OK,_,441-9,_,_,un,un,uno,DET,_,_,_,_
+OK,_,441-9,BO094,441,un,un,uno,DET,_,_,_,_
 OK,_,441-8,BO094,441,xxx,xxx,x,X,_,_,_,_
 _,_,442-0,BO094,442,quindi,quindi,quindi,ADV,_,_,_,_
 _,_,442-1,BO094,442,studiare,studiare,studiare,VERB,_,_,_,_
@@ -3222,7 +3222,7 @@ _,_,454-5,BO094,454,avete,avete,avere,VERB,_,_,_,_
 _,_,454-6,BO094,454,gli,gli,il,DET,_,_,_,_
 _,_,454-7,BO094,454,"appunti,",appunti,appunto,NOUN,_,_,Intonation=weakly_rising,_
 _,_,455-0,BO094,455,quindi,quindi,quindi,ADV,_,_,_,_
-_,_,455-1,BO094,455,quelle,quelle,quelle,DET,_,_,_,_
+_,_,455-1,BO094,455,quelle,quelle,quello,DET,_,_,_,_
 _,_,455-2,BO094,455,cose,cose,cosa,NOUN,_,_,_,_
 _,_,455-3,BO094,455,lì,lì,lì,ADV,_,_,_,_
 _,_,455-4,BO094,455,vanno,vanno,andare,VERB,_,_,_,_
@@ -3374,7 +3374,7 @@ _,_,475-3a,_,_,_,su,su,ADP,_,_,_,_
 _,_,475-3b,_,_,_,le,il,DET,_,_,_,_
 _,_,475-4,BO094,475,derivazioni.,derivazioni,derivazione,NOUN,_,_,Intonation=falling,_
 _,_,476-0,BO094,476,quindi,quindi,quindi,ADV,_,_,_,_
-_,_,476-1,BO094,476,diamo,diamo,dire,VERB,_,_,_,_
+_,_,476-1,BO094,476,diamo,diamo,dare,VERB,_,_,_,_
 _,_,476-2,BO094,476,la,la,il,DET,_,_,_,_
 _,_,476-3,BO094,476,definizione,definizione,definizione,NOUN,_,_,_,_
 _,_,476-4,BO094,476,derivazione,derivazione,derivazione,NOUN,_,_,_,_
@@ -3469,7 +3469,7 @@ _,_,488-13,BO094,488,no:,no,no,ADV,_,_,_,_
 _,_,488-14,BO094,488,almeno,almeno,almeno,ADV,_,_,_,_
 _,_,488-15,BO094,488,allora,allora,allora,ADV,_,_,_,_
 _,_,488-16,BO094,488,ascolti.,ascolti,ascoltare,VERB,_,_,Intonation=falling,_
-_,_,489-0,BO094,489,qual,qual,quale,PRON,_,_,_,_
+_,_,489-0,BO094,489,qual,qual,qual,PRON,_,_,_,_
 _,_,489-1,BO094,489,è,è,essere,AUX,_,_,_,_
 _,_,489-2,BO094,489,il,il,il,DET,_,_,_,_
 _,_,489-3,BO094,489,punto?,punto,punto,NOUN,_,_,Intonation=rising,_
@@ -3661,11 +3661,11 @@ _,_,515-7,BO094,515,perché,perché,perché,SCONJ,_,_,_,_
 _,_,515-8,BO094,515,si,si,si,PRON,_,_,_,_
 _,_,515-9,BO094,515,fa,fa,fare,VERB,_,_,_,_
 _,_,515-10,BO094,515,la,la,il,DET,_,_,_,_
-_,_,515-11,BO094,515,proof,proof,proof,X,_,_,_,_
-_,_,515-12,BO094,515,theory,theory,theory,X,_,_,_,_
+OK,_,515-11,BO094,515,proof,proof,proof,X,_,Language=eng,_,_
+OK,_,515-12,BO094,515,theory,theory,theory,X,_,Language=eng,_,_
 _,_,515-13,BO094,515,la,la,la,X,_,_,_,_
-_,_,515-14,BO094,515,proof,proof,proof,X,_,_,_,_
-_,_,515-15,BO094,515,theory,theory,theory,X,_,_,_,_
+OK,_,515-14,BO094,515,proof,proof,proof,X,_,Language=eng,_,_
+OK,_,515-15,BO094,515,theory,theory,theory,X,_,Language=eng,_,_
 _,_,515-16,BO094,515,è,è,essere,AUX,_,_,_,_
 _,_,515-17,BO094,515,partita,partita,partire,VERB,_,_,_,_
 _,_,515-18,BO094,515,con,con,con,ADP,_,_,_,_
@@ -3691,7 +3691,7 @@ _,_,517-3,BO094,517,considerata,considerata,considerare,VERB,_,_,_,_
 _,_,517-4,BO094,517,come,come,come,ADP,_,_,_,_
 _,_,517-5,BO094,517,la,la,il,DET,_,_,_,_
 _,_,517-6,BO094,517,teoria,teoria,teoria,NOUN,_,_,_,_
-_,_,517-7,BO094,517,matematica,matematica,matematica,ADJ,_,_,_,_
+_,_,517-7,BO094,517,matematica,matematica,matematico,ADJ,_,_,_,_
 _,_,517-8,BO094,517,"basilare,",basilare,basilare,VERB,_,_,Intonation=weakly_rising,_
 _,_,518-0,BO094,518,xx,xx,x,X,_,_,_,_
 _,_,518-1,BO094,518,posto,posto,posto,NOUN,_,_,_,_
@@ -3794,7 +3794,7 @@ _,_,526-8,BO094,526,molto,molto,molto,ADV,_,_,_,_
 _,_,526-9,BO094,526,concreto.,concreto,concreto,ADJ,_,_,Intonation=falling,_
 _,_,527-0,BO094,527,dice,dice,dire,VERB,_,_,_,_
 _,_,527-1,BO094,527,bene,bene,bene,ADV,_,_,_,_
-_,_,527-2,BO094,527,diamo,diamo,dire,VERB,_,_,_,_
+_,_,527-2,BO094,527,diamo,diamo,dare,VERB,_,_,_,_
 _,_,527-3,BO094,527,una,una,uno,DET,_,_,_,_
 _,_,527-4,BO094,527,definizione,definizione,definizione,NOUN,_,_,_,_
 _,_,527-5,BO094,527,precisa,precisa,preciso,ADJ,_,_,_,_
@@ -3816,7 +3816,7 @@ _,_,528-10,BO094,528,è,è,essere,AUX,_,_,_,_
 _,_,528-11,BO094,528,niente,niente,niente,PRON,_,_,_,_
 _,_,528-12,BO094,528,di,di,di,ADP,_,_,_,_
 _,_,528-13,BO094,528,più,più,più,ADV,_,_,_,_
-_,_,529-0,BO094,529,diamo,diamo,dire,VERB,_,_,_,_
+_,_,529-0,BO094,529,diamo,diamo,dare,VERB,_,_,_,_
 _,_,529-1,BO094,529,una,una,uno,DET,_,_,_,_
 _,_,529-2,BO094,529,definizione,definizione,definizione,NOUN,_,_,_,_
 _,_,529-3,BO094,529,precisa,precisa,preciso,ADJ,_,_,_,_
@@ -3828,8 +3828,8 @@ _,_,530-2,BO094,530,derivazioni,derivazioni,derivazione,NOUN,_,_,_,_
 _,_,531-0,BO094,531,eccola,eccola,ecco+la,ADV+PRON,_,_,_,_
 _,_,531-0a,_,_,_,ecco,ecco,ADV,_,_,_,_
 _,_,531-0b,_,_,_,la,la,PRON,_,_,_,_
-_,_,531-1,BO094,531,proof,proof,proof,X,_,_,_,_
-_,_,531-2,BO094,531,theory,theory,theory,X,_,_,_,_
+OK,_,531-1,BO094,531,proof,proof,proof,X,_,Language=eng,_,_
+OK,_,531-2,BO094,531,theory,theory,theory,X,_,Language=eng,_,_
 _,_,531-3,BO094,531,va,va,andare,VERB,_,_,_,_
 _,_,531-4,BO094,531,"bene,",bene,bene,ADV,_,_,Intonation=weakly_rising,_
 _,_,531-5,BO094,531,a,a,a,ADP,_,_,_,_
@@ -3930,7 +3930,7 @@ _,_,536-15,BO094,536,tutto,tutto,tutto,DET,_,_,_,_
 _,_,536-16,BO094,536,teoremi,teoremi,teorema,NOUN,_,_,_,_
 _,_,536-17,BO094,536,veri,veri,vero,ADJ,_,_,_,_
 _,_,536-18,BO094,536,falsi,falsi,falso,ADJ,_,_,_,_
-_,_,536-19,BO094,536,tutti,tutti,tutti,PRON,_,_,_,_
+_,_,536-19,BO094,536,tutti,tutti,tutto,PRON,_,_,_,_
 _,_,536-20,BO094,536,xx,xx,x,X,_,_,_,_
 _,_,537-0,BO094,537,va,va,andare,VERB,_,_,_,_
 _,_,537-1,BO094,537,bene?,bene,bene,ADV,_,_,Intonation=rising,_
@@ -4077,7 +4077,7 @@ _,_,551-0,BO094,551,o:::h,oh,oh,INTJ,_,_,_,_
 _,_,552-0,BO094,552,allora,allora,allora,ADV,_,_,_,_
 _,_,552-1,BO094,552,ora,ora,ora,ADV,_,_,_,_
 _,_,552-2,BO094,552,voi,voi,voi,PRON,_,_,_,_
-_,_,552-3,BO094,552,capite,capite,capita,NOUN,_,_,_,_
+_,_,552-3,BO094,552,capite,capite,capire,VERB,_,_,_,_
 _,_,552-4,BO094,552,che,che,che,PRON,_,_,_,_
 _,_,553-0,BO094,553,pe::r,per,per,ADP,_,_,_,_
 _,_,554-0,BO094,554,cercare,cercare,cercare,VERB,_,_,_,_
@@ -4142,7 +4142,7 @@ _,_,563-1,BO094,563,calcolo,calcolo,calcolo,NOUN,_,_,_,_
 _,_,563-2,BO094,563,dei,dei,di+il,ADP+DET,_,_,_,_
 _,_,563-2a,_,_,_,di,di,ADP,_,_,_,_
 _,_,563-2b,_,_,_,i,il,DET,_,_,_,_
-_,_,563-3,BO094,563,sequenti.,sequenti,sequento,NOUN,_,_,Intonation=falling,_
+_,_,563-3,BO094,563,sequenti.,sequenti,sequente,NOUN,_,_,Intonation=falling,_
 _,_,564-0,BO094,564,no:n,non,non,ADV,_,_,_,_
 _,_,564-1,BO094,564,però,però,però,ADV,_,_,_,_
 _,_,564-2,BO094,564,letto,letto,letto,NOUN,_,_,_,_
@@ -4329,7 +4329,7 @@ _,_,589-10,BO094,589,si,si,si,PRON,_,_,_,_
 _,_,589-11,BO094,589,metteva,metteva,mettere,VERB,_,_,_,_
 _,_,589-12,BO094,589,qua,qua,qua,ADV,_,_,_,_
 _,_,589-13,BO094,589,poi,poi,poi,ADV,_,_,_,_
-_,_,589-14,BO094,589,eran,eran,erande,ADJ,_,_,_,_
+_,_,589-14,BO094,589,eran,eran,essere,VERB,_,_,_,_
 _,_,589-15,BO094,589,divisi,divisi,dividere,VERB,_,_,_,_
 _,_,589-16,BO094,589,in,in,in,ADP,_,_,_,_
 _,_,589-17,BO094,589,due,due,due,NUM,_,_,_,_
@@ -4371,7 +4371,7 @@ _,_,593-3,BO094,593,insieme,insieme,insieme,NOUN,_,_,_,_
 _,_,593-4,BO094,593,delta,delta,delta,NOUN,_,_,_,_
 _,_,593-5,BO094,593,uno,uno,uno,PRON,_,_,_,_
 _,_,593-6,BO094,593,sia,sia,essere,AUX,_,_,_,_
-_,_,593-7,BO094,593,vuoto,vuoto,vuore,VERB,_,_,_,_
+_,_,593-7,BO094,593,vuoto,vuoto,vuoto,ADJ,_,_,_,_
 _,_,593-8,BO094,593,a,a,a,ADP,_,_,_,_
 _,_,593-9,BO094,593,noi,noi,noi,PRON,_,_,_,_
 _,_,593-10,BO094,593,ci,ci,ci,PRON,_,_,_,_
@@ -4402,7 +4402,7 @@ _,_,596-4,BO094,596,da,da,da,ADP,_,_,_,_
 _,_,596-5,BO094,596,gamma,gamma,gamma,NOUN,_,_,_,_
 _,_,596-6,BO094,596,"uno,",uno,uno,PRON,_,_,Intonation=weakly_rising,_
 _,_,597-0,BO094,597,e,e,e,CCONJ,_,_,_,_
-_,_,597-1,BO094,597,bi,bi,bi,PRON,_,_,_,_
+_,_,597-1,BO094,597,bi,bi,bi,NOUN,_,_,_,_
 _,_,597-2,BO094,597,è,è,essere,AUX,_,_,_,_
 _,_,597-3,BO094,597,derivabile,derivabile,derivabile,ADJ,_,_,_,_
 _,_,597-4,BO094,597,da,da,da,ADP,_,_,_,_
@@ -4845,7 +4845,7 @@ _,_,658-6,BO094,658,delle,delle,di+il,ADP+DET,_,_,_,_
 _,_,658-6a,_,_,_,di,di,ADP,_,_,_,_
 _,_,658-6b,_,_,_,le,il,DET,_,_,_,_
 _,_,658-7,BO094,658,"deduzioni,",deduzioni,deduzione,NOUN,_,_,Intonation=weakly_rising,_
-OK,_,659-0,BO094,659,vabbe,vabbe,vabbe,INTJ,_,_,_,_
+OK,_,659-0,BO094,659,vabbe,vabbe,vabbè,INTJ,_,_,_,_
 _,_,659-1,BO094,659,è,è,essere,AUX,_,_,_,_
 _,_,659-2,BO094,659,centrale,centrale,centrale,ADJ,_,_,_,_
 _,_,659-3,BO094,659,ecco,ecco,ecco,ADV,_,_,_,_
@@ -5294,7 +5294,7 @@ _,_,734-3,BO094,734,"universali,",universali,universale,ADJ,_,_,Intonation=weakl
 _,_,734-4,BO094,734,"mescolati:,",mescolati,mescolato,NOUN,_,_,Intonation=weakly_rising,_
 _,_,734-5,BO094,734,non,non,non,ADV,_,_,_,_
 _,_,734-6,BO094,734,ha,ha,avere,VERB,_,_,_,_
-_,_,734-7,BO094,734,nessuna,nessuna,nessuna,DET,_,_,_,_
+_,_,734-7,BO094,734,nessuna,nessuna,nessuno,DET,_,_,_,_
 _,_,734-8,BO094,734,importanza.,importanza,importanza,NOUN,_,_,Intonation=falling,_
 _,_,735-0,BO094,735,u:na,una,uno,DET,_,_,_,_
 _,_,735-1,BO094,735,lista,lista,lista,NOUN,_,_,_,_
@@ -5333,7 +5333,7 @@ _,_,741-1,BO094,741,formula,formula,formula,NOUN,_,_,_,_
 _,_,741-2,BO094,741,"vi,",vi,vi,ADV,_,_,Intonation=weakly_rising,_
 _,_,742-0,BO094,742,può,può,potere,AUX,_,_,_,_
 _,_,742-1,BO094,742,anch',anch',anche,ADV,_,_,Truncated=Yes,SpaceAfter=No
-_,_,742-2,BO094,742,essa,essa,esso,PRON,_,_,_,_
+_,_,742-2,BO094,742,essa,essa,essa,PRON,_,_,_,_
 _,_,742-3,BO094,742,avere,avere,avere,VERB,_,_,_,_
 _,_,742-4,BO094,742,una,una,uno,DET,_,_,_,_
 _,_,742-5,BO094,742,forma,forma,forma,NOUN,_,_,_,_
@@ -5362,14 +5362,14 @@ _,_,745-2,BO094,745,solo,solo,solo,ADV,_,_,_,_
 _,_,745-3,BO094,745,i,i,il,DET,_,_,_,_
 _,_,745-4,BO094,745,connettivi,connettivi,connettivo,NOUN,_,_,_,_
 _,_,745-5,BO094,745,"no::n,",non,non,ADV,_,_,Intonation=weakly_rising,_
-_,_,746-0,BO094,746,enne,enne,enere,VERB,_,_,_,_
+_,_,746-0,BO094,746,enne,enne,enne,NOUN,_,_,_,_
 _,_,746-1,BO094,746,e,e,e,CCONJ,_,_,_,_
 _,_,746-2,BO094,746,"o,",o,o,CCONJ,_,_,Intonation=weakly_rising,_
 _,_,747-0,BO094,747,d',d',di,ADP,_,_,_,SpaceAfter=No
 _,_,747-1,BO094,747,accordo?,accordo,accordo,NOUN,_,_,Intonation=rising,_
 _,_,748-0,BO094,748,beh,beh,beh,INTJ,_,_,_,_
 _,_,748-1,BO094,748,questo,questo,questo,DET,_,_,_,_
-_,_,748-2,BO094,748,capite,capite,capita,NOUN,_,_,_,_
+_,_,748-2,BO094,748,capite,capite,capire,VERB,_,_,_,_
 _,_,748-3,BO094,748,che,che,che,PRON,_,_,_,_
 _,_,748-4,BO094,748,il,il,il,DET,_,_,_,_
 _,_,748-5,BO094,748,fatto,fatto,fatto,NOUN,_,_,_,_
@@ -5557,7 +5557,7 @@ _,_,774-0,BO094,774,eh,eh,eh,INTJ,_,_,_,_
 _,_,774-1,BO094,774,per,per,per,ADP,_,_,_,_
 _,_,774-2,BO094,774,esempio,esempio,esempio,NOUN,_,_,_,_
 _,_,774-3,BO094,774,l',l',il,DET,_,_,Truncated=Yes,SpaceAfter=No
-_,_,774-4,BO094,774,axx,axx,axx,X,_,_,_,_
+WARN,forma non derivabile dallo span — verifica manuale,774-4,BO094,774,axx,ax,x,X,_,_,_,_
 _,_,774-5,BO094,774,seguente.,seguente,seguente,ADJ,_,_,Intonation=falling,_
 _,_,775-0,BO094,775,o::h,oh,oh,INTJ,_,_,_,_
 _,_,776-0,BO094,776,che,che,che,SCONJ,_,_,_,_
@@ -5677,7 +5677,7 @@ _,_,789-17,BO094,789,del,del,di+il,ADP+DET,_,_,_,_
 _,_,789-17a,_,_,_,di,di,ADP,_,_,_,_
 _,_,789-17b,_,_,_,il,il,DET,_,_,_,_
 _,_,789-18,BO094,789,non.,non,non,ADV,_,_,Intonation=falling,_
-_,_,790-0,BO094,790,capite?,capite,capita,NOUN,_,_,Intonation=rising,_
+_,_,790-0,BO094,790,capite?,capite,capire,VERB,_,_,Intonation=rising,_
 _,_,791-0,BO094,791,o::h,oh,oh,INTJ,_,_,_,_
 _,_,791-1,BO094,791,andiamo,andiamo,andare,VERB,_,_,_,_
 _,_,791-2,BO094,791,avanti,avanti,avanti,ADV,_,_,_,_
@@ -5914,7 +5914,7 @@ _,_,824-8,BO094,824,bi,bi,bi,NOUN,_,_,_,_
 _,_,824-9,BO094,824,qui,qui,qui,ADV,_,_,_,_
 _,_,824-10,BO094,824,non,non,non,ADV,_,_,_,_
 _,_,824-11,BO094,824,aumento,aumento,aumento,NOUN,_,_,_,_
-_,_,824-12,BO094,824,nessuna,nessuna,nessuna,DET,_,_,_,_
+_,_,824-12,BO094,824,nessuna,nessuna,nessuno,DET,_,_,_,_
 _,_,824-13,BO094,824,"condizione,",condizione,condizione,NOUN,_,_,Intonation=weakly_rising,_
 _,_,825-0,BO094,825,è,è,essere,AUX,_,_,_,_
 _,_,825-1,BO094,825,quivalente,quivalente,quivalente,ADJ,_,_,_,_
@@ -5978,7 +5978,7 @@ _,_,830-1,BO094,830,io,io,io,PRON,_,_,_,_
 _,_,830-2,BO094,830,sto,sto,stare,AUX,_,_,_,_
 _,_,830-3,BO094,830,semplicemente,semplicemente,semplicemente,ADV,_,_,_,_
 _,_,830-4,BO094,830,dicendo,dicendo,dire,VERB,_,_,_,_
-_,_,830-5,BO094,830,guardate,guardate,guardare,NOUN,_,_,_,_
+_,_,830-5,BO094,830,guardate,guardate,guardare,VERB,_,_,_,_
 _,_,830-6,BO094,830,che,che,che,PRON,_,_,_,_
 _,_,830-7,BO094,830,c',c',ci,PRON,_,_,Truncated=Yes,SpaceAfter=No
 _,_,830-8,BO094,830,è,è,essere,VERB,_,_,_,_
@@ -6048,7 +6048,7 @@ _,_,836-3,BO094,836,tale,tale,tale,DET,_,_,_,_
 _,_,836-4,BO094,836,che,che,che,SCONJ,_,_,_,_
 _,_,836-5,BO094,836,a,a,a,NOUN,_,_,_,_
 _,_,836-6,BO094,836,implica,implica,implicare,VERB,_,_,_,_
-_,_,836-7,BO094,836,"bi,",bi,bi,VERB,_,_,Intonation=weakly_rising,_
+_,_,836-7,BO094,836,"bi,",bi,bi,NOUN,_,_,Intonation=weakly_rising,_
 _,_,837-0,BO094,837,questo,questo,questo,PRON,_,_,_,_
 _,_,837-1,BO094,837,sappiamo,sappiamo,sapere,VERB,_,_,_,_
 _,_,837-2,BO094,837,essere,essere,essere,AUX,_,_,_,_
@@ -6732,7 +6732,7 @@ _,_,926-3,BO094,926,mia,mia,mio,ADJ,_,_,_,_
 _,_,926-4,BO094,926,formula,formula,formula,NOUN,_,_,_,_
 _,_,926-5,BO094,926,in,in,in,ADP,_,_,_,_
 _,_,926-6,BO094,926,"fo::rma,",forma,forma,NOUN,_,_,Intonation=weakly_rising,_
-_,_,927-0,BO094,927,prenessa.,prenessa,prenessa,ADJ,_,_,Intonation=falling,_
+_,_,927-0,BO094,927,prenessa.,prenessa,prenesso,ADJ,_,_,Intonation=falling,_
 _,_,928-0,BO094,928,perché,perché,perché,SCONJ,_,_,_,_
 _,_,928-1,BO094,928,io,io,io,PRON,_,_,_,_
 _,_,928-2,BO094,928,ho,ho,avere,VERB,_,_,_,_
@@ -6822,10 +6822,10 @@ _,_,940-5,BO094,940,le,le,il,DET,_,_,_,_
 _,_,940-6,BO094,940,forze,forze,forza,NOUN,_,_,_,_
 _,_,940-7,BO094,940,logiche,logiche,logico,ADJ,_,_,_,_
 _,_,940-8,BO094,940,riguardano,riguardano,riguardare,VERB,_,_,_,_
-_,_,940-9,BO094,940,no,no,no,ADV,_,_,_,_
-_,_,940-10,BO094,940,end,end,end,X,_,_,_,_
+WARN,forma non derivabile dallo span — verifica manuale,940-9,BO094,940,no,not,not,X,_,Language=eng,_,_
+WARN,forma non derivabile dallo span — verifica manuale,940-10,BO094,940,end,and,and,X,_,Language=eng,_,_
 _,_,940-11,BO094,940,e,e,e,CCONJ,_,_,_,_
-_,_,940-12,BO094,940,o.,o,o,CCONJ,_,_,Intonation=falling,_
+OK,_,940-12,BO094,940,o.,o,or,X,_,Language=eng,Intonation=falling,_
 _,_,941-0,BO094,941,e,e,e,CCONJ,_,_,_,_
 OK,_,941-1,BO094,941,allora,allora,allora,ADV,_,_,_,_
 _,_,941-2,BO094,941,qui,qui,qui,ADV,_,_,_,_
@@ -6849,7 +6849,7 @@ _,_,945-2,BO094,945,contiene,contiene,contenere,VERB,_,_,_,_
 _,_,945-3,BO094,945,la,la,il,DET,_,_,_,_
 _,_,945-4,BO094,945,freccia,freccia,freccia,NOUN,_,_,_,_
 _,_,945-5,BO094,945,e,e,e,CCONJ,_,_,_,_
-_,_,945-6,BO094,945,qual,qual,quale,PRON,_,_,_,_
+_,_,945-6,BO094,945,qual,qual,qual,PRON,_,_,_,_
 _,_,945-7,BO094,945,è?,è,essere,AUX,_,_,Intonation=rising,_
 _,_,946-0,BO094,946,a,a,a,ADP,_,_,_,_
 _,_,946-1,BO094,946,voce,voce,voce,NOUN,_,_,_,_
@@ -6897,7 +6897,7 @@ _,_,956-0a,_,_,_,ecco,ecco,ADV,_,_,_,_
 _,_,956-0b,_,_,_,lo,lo,PRON,_,_,_,_
 _,_,957-0,BO094,957,questo,questo,questo,PRON,_,_,_,_
 _,_,957-1,BO094,957,ora,ora,ora,ADV,_,_,_,_
-_,_,957-2,BO094,957,capite,capite,capita,NOUN,_,_,_,_
+_,_,957-2,BO094,957,capite,capite,capire,VERB,_,_,_,_
 _,_,958-0,BO094,958,è,è,essere,AUX,_,_,_,_
 _,_,958-1,BO094,958,molto,molto,molto,ADV,_,_,_,_
 _,_,958-2,BO094,958,più,più,più,ADV,_,_,_,_
@@ -7109,11 +7109,11 @@ _,_,990-12,BO094,990,finale,finale,finale,ADJ,_,_,_,_
 _,_,990-13,BO094,990,contenga,contenga,contenere,VERB,_,_,_,_
 _,_,990-14,BO094,990,solo,solo,solo,ADV,_,_,_,_
 _,_,990-15,BO094,990,i,i,il,DET,_,_,_,_
-_,_,990-16,BO094,990,connettivi,connettivi,connettivo,ADJ,_,_,_,_
-_,_,990-17,BO094,990,bureani.,bureani,bureano,NOUN,_,_,Intonation=falling,_
-_,_,991-0,BO094,991,not,not,not,X,_,_,_,_
-_,_,991-1,BO094,991,end,end,end,X,_,_,_,_
-_,_,991-2,BO094,991,or.,or,or,X,_,_,Intonation=falling,_
+_,_,990-16,BO094,990,connettivi,connettivi,connettivo,NOUN,_,_,_,_
+OK,_,990-17,BO094,990,booleani.,booleani,booleano,ADJ,_,_,Intonation=falling,_
+OK,_,991-0,BO094,991,not,not,not,X,_,Language=eng,_,_
+WARN,forma non derivabile dallo span — verifica manuale,991-1,BO094,991,end,and,and,X,_,Language=eng,_,_
+OK,_,991-2,BO094,991,or.,or,or,X,_,Language=eng,Intonation=falling,_
 OK,_,992-0,???,992,((una_studentessa_fa_una_domanda)),((una_studentessa_fa_una_domanda)),NVB,NVB,_,_,_,_
 _,_,993-0,BO094,993,eh,eh,eh,INTJ,_,_,_,_
 _,_,993-1,BO094,993,dev',dev',dovere,AUX,_,_,Truncated=Yes,SpaceAfter=No
@@ -7135,7 +7135,7 @@ _,_,996-2,BO094,996,qui,qui,qui,ADV,_,_,_,_
 _,_,996-3,BO094,996,dentro,dentro,dentro,ADP,_,_,_,_
 _,_,996-4,BO094,996,la,la,il,DET,_,_,_,_
 _,_,996-5,BO094,996,parentesi,parentesi,parentesi,NOUN,_,_,_,_
-_,_,996-6,BO094,996,"quadra,",quadra,quadra,ADJ,_,_,Intonation=weakly_rising,_
+_,_,996-6,BO094,996,"quadra,",quadra,quadro,ADJ,_,_,Intonation=weakly_rising,_
 _,_,997-0,BO094,997,è,è,essere,AUX,_,_,_,_
 _,_,997-1,BO094,997,logicamente,logicamente,logicamente,ADV,_,_,_,_
 _,_,997-2,BO094,997,equivalente,equivalente,equivalente,ADJ,_,_,_,_
@@ -7184,7 +7184,7 @@ _,_,1003-0,BO094,1003,ha,ha,avere,AUX,_,_,_,_
 _,_,1003-1,BO094,1003,fatto,fatto,fare,VERB,_,_,_,_
 _,_,1003-2,BO094,1003,qualcosa?,qualcosa,qualcosa,PRON,_,_,Intonation=rising,_
 _,_,1003-3,BO094,1003,no,no,no,ADV,_,_,_,_
-_,_,1004-0,BO094,1004,guardate,guardate,guardata,NOUN,_,_,_,_
+_,_,1004-0,BO094,1004,guardate,guardate,guardare,VERB,_,_,_,_
 _,_,1004-1,BO094,1004,son,son,essere,AUX,_,_,_,_
 _,_,1004-2,BO094,1004,tutte,tutte,tutto,DET,_,_,_,_
 _,_,1004-3,BO094,1004,regole,regole,regola,NOUN,_,_,_,_
@@ -7280,7 +7280,7 @@ _,_,1016-12,BO094,1016,ci,ci,ci,PRON,_,_,_,_
 _,_,1016-13,BO094,1016,sia,sia,essere,AUX,_,_,_,_
 _,_,1016-14,BO094,1016,chissà,chissà,chissà,ADV,_,_,_,_
 _,_,1016-15,BO094,1016,quale,quale,quale,DET,_,_,_,_
-_,_,1016-16,BO094,1016,cosa,cosa,coso,NOUN,_,_,_,_
+_,_,1016-16,BO094,1016,cosa,cosa,cosa,NOUN,_,_,_,_
 _,_,1017-0,BO094,1017,è,è,essere,AUX,_,_,_,_
 _,_,1017-1,BO094,1017,solo,solo,solo,ADV,_,_,_,_
 _,_,1017-2,BO094,1017,questo,questo,questo,PRON,_,_,_,_
@@ -7288,7 +7288,7 @@ _,_,1017-3,BO094,1017,spostare,spostare,spostare,VERB,_,_,_,_
 _,_,1017-4,BO094,1017,i,i,il,DET,_,_,_,_
 _,_,1017-5,BO094,1017,simboli,simboli,simbolo,NOUN,_,_,_,_
 _,_,1017-6,BO094,1017,no?,no,no,ADV,_,_,Intonation=rising,_
-OK,_,1018-0,BO094,1018,benissimo.,benissimo,benissimo,ADJ,_,_,_,_
+OK,_,1018-0,BO094,1018,benissimo.,benissimo,bene,ADJ,_,_,_,_
 _,_,1018-1,BO094,1018,fino,fino,fino,ADV,_,_,_,_
 _,_,1018-2,BO094,1018,a,a,a,ADP,_,_,_,_
 _,_,1018-3,BO094,1018,qui,qui,qui,ADV,_,_,_,_
@@ -7321,7 +7321,7 @@ _,_,1022-1,BO094,1022,ultimo,ultimo,ultimo,NOUN,_,_,_,_
 _,_,1022-2,BO094,1022,dall',dall',da+il,ADP+DET,_,_,Truncated=Yes,SpaceAfter=No
 _,_,1022-2a,_,_,_,da,da,ADP,_,_,_,_
 _,_,1022-2b,_,_,_,l',il,DET,_,_,_,_
-_,_,1022-3,BO094,1022,esiste,esiste,esista,NOUN,_,_,_,_
+_,_,1022-3,BO094,1022,esiste,esiste,esistere,VERB,_,_,_,_
 _,_,1022-4,BO094,1022,zeta,zeta,zeta,NOUN,_,_,_,_
 _,_,1022-5,BO094,1022,che,che,che,PRON,_,_,_,_
 _,_,1022-6,BO094,1022,è,è,essere,AUX,_,_,_,_
@@ -7349,7 +7349,7 @@ _,_,1025-3,BO094,1025,ce,ce,ci,PRON,_,_,_,_
 _,_,1025-4,BO094,1025,lo,lo,lo,PRON,_,_,_,_
 _,_,1025-5,BO094,1025,riscriviamo.,riscriviamo,riscrivere,VERB,_,_,Intonation=falling,_
 _,_,1026-0,BO094,1026,oh,oh,oh,INTJ,_,_,_,_
-_,_,1026-1,BO094,1026,aspetti,aspetti,aspettere,VERB,_,_,_,_
+_,_,1026-1,BO094,1026,aspetti,aspetti,aspettare,VERB,_,_,_,_
 _,_,1026-2,BO094,1026,lei,lei,lei,PRON,_,_,_,_
 _,_,1026-3,BO094,1026,però,però,però,ADV,_,_,_,_
 _,_,1026-4,BO094,1026,qui,qui,qui,ADV,_,_,_,_
@@ -7457,10 +7457,10 @@ _,_,1041-6,BO094,1041,in,in,in,ADP,_,_,_,_
 _,_,1041-7,BO094,1041,cui,cui,cui,PRON,_,_,_,_
 _,_,1041-8,BO094,1041,compaiono,compaiono,comparire,VERB,_,_,_,_
 _,_,1041-9,BO094,1041,solo,solo,solo,ADV,_,_,_,_
-_,_,1041-10,BO094,1041,connettivi,connettivi,connettivo,ADJ,_,_,_,_
-_,_,1041-11,BO094,1041,not,not,not,NOUN,_,_,_,_
-_,_,1041-12,BO094,1041,and,and,and,CCONJ,_,_,_,_
-_,_,1041-13,BO094,1041,or,or,or,ADV,_,_,_,_
+_,_,1041-10,BO094,1041,connettivi,connettivi,connettivo,NOUN,_,_,_,_
+OK,_,1041-11,BO094,1041,not,not,not,X,_,Language=eng,_,_
+OK,_,1041-12,BO094,1041,and,and,and,X,_,Language=eng,_,_
+OK,_,1041-13,BO094,1041,or,or,or,X,_,Language=eng,_,_
 _,_,1042-0,BO094,1042,però,però,però,ADV,_,_,_,_
 _,_,1042-1,BO094,1042,la,la,il,DET,_,_,_,_
 _,_,1042-2,BO094,1042,sua,sua,suo,ADJ,_,_,_,_
@@ -7656,7 +7656,7 @@ _,_,1056-20,BO094,1056,combino,combino,combinare,VERB,_,_,_,_
 _,_,1056-21,BO094,1056,con,con,con,ADP,_,_,_,_
 _,_,1056-22,BO094,1056,gli,gli,il,DET,_,_,_,_
 _,_,1056-23,BO094,1056,operatori,operatori,operatore,NOUN,_,_,_,_
-_,_,1056-24,BO094,1056,end,end,end,CCONJ,_,_,_,_
+WARN,forma non derivabile dallo span — verifica manuale,1056-24,BO094,1056,end,and,and,X,_,Language=eng,_,_
 _,_,1056-25,BO094,1056,e,e,e,CCONJ,_,_,_,_
 _,_,1056-26,BO094,1056,o,o,o,CCONJ,_,_,_,_
 _,_,1056-27,BO094,1056,va,va,andare,VERB,_,_,_,_
@@ -7685,10 +7685,10 @@ _,_,1061-10,BO094,1061,sugli,sugli,su+il,ADP+DET,_,_,_,_
 _,_,1061-10a,_,_,_,su,su,ADP,_,_,_,_
 _,_,1061-10b,_,_,_,gli,il,DET,_,_,_,_
 _,_,1061-11,BO094,1061,atomi.,atomi,atomo,NOUN,_,_,Intonation=falling,_
-_,_,1062-0,BO094,1062,din,din,din,X,_,_,_,_
-_,_,1062-1,BO094,1062,don,don,don,X,_,_,_,_
-_,_,1062-2,BO094,1062,din,din,din,X,_,_,_,_
-_,_,1062-3,BO094,1062,don,don,don,X,_,_,_,_
+_,_,1062-0,BO094,1062,din,din,din,INTJ,_,_,_,_
+_,_,1062-1,BO094,1062,don,don,don,INTJ,_,_,_,_
+_,_,1062-2,BO094,1062,din,din,din,INTJ,_,_,_,_
+_,_,1062-3,BO094,1062,don,don,don,INTJ,_,_,_,_
 _,_,1062-4,BO094,1062,quali,quali,quale,PRON,_,_,_,_
 _,_,1062-5,BO094,1062,sono?,sono,essere,AUX,_,_,Intonation=rising,_
 _,_,1063-0,BO094,1063,lei,lei,lei,PRON,_,_,_,_
@@ -7859,7 +7859,7 @@ _,_,1082-0,BO094,1082,facciamo,facciamo,fare,VERB,_,_,_,_
 _,_,1082-1,BO094,1082,cinque,cinque,cinque,NUM,_,_,_,_
 _,_,1082-2,BO094,1082,minuti,minuti,minuto,NOUN,_,_,_,_
 _,_,1082-3,BO094,1082,di,di,di,ADP,_,_,_,_
-OK,_,1082-6,_,_,intervallo,intervallo,intervallo,NOUN,_,_,_,_
+OK,_,1082-6,BO094,1082,intervallo,intervallo,intervallo,NOUN,_,_,_,_
 OK,_,1082-4,BO094,1082,poi,poi,poi,ADV,_,_,_,_
 _,_,1082-5,BO094,1082,riprendiamo.,riprendiamo,riprendere,VERB,_,_,Intonation=falling,_
 _,_,1083-0,???,1083,io,io,io,PRON,_,_,_,_

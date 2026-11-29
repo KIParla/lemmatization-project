@@ -194,7 +194,7 @@
  375-10	PKP026	375	10	qua	qua	_	_	_	_	_	linguistic	_	_	_	End=887.051	_	_	_	_
  376-0	PKP025	376	0	>è	è	_	_	_	_	_	linguistic	_	_	_	Begin=887.465	_	Fast=0-1(0)	_	_
 -376-1	PKP025	376	1	ap<~	ap~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	Fast=0-2(0)	_	_
-+376-1	PKP025	376	1	aperto	aperto	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
++376-1	PKP025	376	1	aperto<	aperto	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
  376-2	PKP025	376	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  376-3	PKP025	376	3	aperto	aperto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  376-4	PKP025	376	4	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -216,12 +216,21 @@
  414-9	PKP026	414	9	[sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(140)
  414-10	PKP026	414	10	c'	c'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-2(140)
  414-11	PKP026	414	11	e]ra	era	_	_	_	_	_	linguistic	_	_	_	End=969.702	_	_	_	0-1(140)
+@@ -3061,7 +3061,7 @@
+ 521-0	PKP025	521	0	uno	uno	_	_	_	_	_	linguistic	_	_	_	Begin=1203.461	_	_	_	_
+ 521-1	PKP025	521	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 521-2	PKP025	521	2	girava	girava	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-521-3	PKP025	521	3	co	co	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++521-3	PKP025	521	3	co(n)	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 521-4	PKP025	521	4	na	na	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 521-5	PKP025	521	5	rosa	rosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 521-6	PKP025	521	6	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -3140,7 +3140,7 @@
  536-9	PKP025	536	9	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
  536-10	PKP025	536	10	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  536-11	PKP025	536	11	venerdì	venerdì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -536-12	PKP025	536	12	mado::'	mado'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	End=1236.433	3x2	_	_	_
-+536-12	PKP025	536	12	mado'::	mado'::	_	_	_	_	_	linguistic	_	_	Truncated=Yes	End=1236.433	3x2	_	_	_
++536-12	PKP025	536	12	mado'::	mado'	_	_	_	_	_	linguistic	_	_	Truncated=Yes	End=1236.433	3x2	_	_	_
  537-0	PKP026	537	0	>°che	che	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=1237.27	_	Fast=0-3(0)	_	_
  537-1	PKP026	537	1	v(u)ol	vuol	_	_	_	_	_	linguistic	_	_	Reduced=Yes|Volume=Low	_	_	Fast=0-4(0)	_	_
  537-2	PKP026	537	2	di(re)°<	dire	_	_	_	_	_	linguistic	_	_	Volume=Low	End=1237.768	_	Fast=0-4(0)	2-4(0)	_

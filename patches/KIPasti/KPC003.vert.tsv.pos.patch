@@ -1,6 +1,6 @@
 --- a/tsv/KPC003.vert.tsv
 +++ b/tsv/KPC003.vert.tsv
-@@ -1,3812 +1,3952 @@
+@@ -1,3813 +1,3953 @@
  token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
 -0-0	PKP093	0	0	no	no	_	_	_	_	_	linguistic	_	_	_	Begin=1.02	_	_	_	_
 -0-1	PKP093	0	1	dai	dai	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -451,7 +451,7 @@
 +36-8	PKP093	36	8	una	una	una	NOUN	_	_	_	linguistic	_	_	_	End=113.522	_	_	_	_
 +37-0	PKP024	37	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=114.727	_	_	_	_
 +37-1	PKP024	37	1	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+37-2	PKP024	37	2	sto	sto	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++37-2	PKP024	37	2	sto	sto	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +37-3	PKP024	37	3	caldo	caldo	caldo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +37-4	PKP024	37	4	m(u)ori	muori	morire	VERB	_	_	_	linguistic	_	_	_	End=115.958	_	_	1-2(0)	_
 +38-0	PKP093	38	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=118.637	_	_	_	_
@@ -494,7 +494,7 @@
 +41-0	PKP093	41	0	come	come	come	ADV	_	_	_	linguistic	_	_	_	Begin=123.995	_	_	_	_
 +41-1	PKP093	41	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +41-2	PKP093	41	2	venuto	venuto	venire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+41-3	PKP093	41	3	sto	sto	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++41-3	PKP093	41	3	sto	sto	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +41-4	PKP093	41	4	carpaccio	carpaccio	carpaccio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +41-5	PKP093	41	5	[manca]	manca	mancare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(4)
 +41-6	PKP093	41	6	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -579,7 +579,7 @@
 +52-4	PKP024	52	4	gli	gli	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +52-5	PKP024	52	5	spaghetti	spaghetti	spaghetto	NOUN	_	_	_	linguistic	_	_	_	End=154.127	_	_	_	_
 +53-0	PKP024	53	0	vabbè	vabbè	vabbè	INTJ	_	_	_	linguistic	_	_	_	Begin=154.922	_	_	_	_
-+53-1	PKP024	53	1	(paghi)	paghi	paga	NOUN	_	_	_	linguistic	_	_	_	_	_	_	0-5(0)	_
++53-1	PKP024	53	1	(paghi)	paghi	pagare	VERB	_	_	_	linguistic	_	_	_	_	_	_	0-5(0)	_
 +53-2	PKP024	53	2	m:h	mh	mh	INTJ	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 +53-3	PKP024	53	3	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +53-4	PKP024	53	4	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -977,7 +977,7 @@
 +83-5	PKP093	83	5	sera	sera	sera	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +83-6	PKP093	83	6	sgarri	sgarri	sgarrare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +83-7	PKP093	83	7	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+83-8	PKP093	83	8	sto	sto	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++83-8	PKP093	83	8	sto	sto	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +83-9	PKP093	83	9	punto	punto	punto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +83-10	PKP093	83	10	ti	ti	ti	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +83-11	PKP093	83	11	fai	fai	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1139,13 +1139,13 @@
 -97-1	PKP024	97	1	oh	oh	_	_	_	_	_	linguistic	_	_	_	End=306.101	_	_	_	_
 -98-0	PKP024	98	0	così	così	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	Begin=312.128	_	_	_	_
 +94-7	PKP024	94	7	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+94-8	PKP024	94	8	sto	sto	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++94-8	PKP024	94	8	sto	sto	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +94-9	PKP024	94	9	caldo	caldo	caldo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +94-10	PKP024	94	10	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +94-11	PKP024	94	11	mette	mette	mettere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +94-12	PKP024	94	12	pensiero	pensiero	pensiero	NOUN	_	_	_	linguistic	_	_	_	End=304.717	_	_	_	_
 +95-0	PKP093	95	0	[la	la	la	PRON	_	_	_	linguistic	_	_	_	Begin=300.819	_	_	_	0-2(13)
-+95-1	PKP093	95	1	mangi	mangi	mangiare	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(13)
++95-1	PKP093	95	1	mangi	mangi	mangiare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(13)
 +95-2	PKP093	95	2	lì	lì	lì	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(13)
 +95-3	PKP093	95	3	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(13)
 +95-4	PKP093	95	4	pran~]	pran~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	End=301.998	_	_	_	0-5(13)
@@ -1942,7 +1942,7 @@
 +157-0	PKP024	157	0	tipo	tipo	tipo	NOUN	_	_	_	linguistic	_	_	_	Begin=497.704	_	_	_	_
 +157-1	PKP024	157	1	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +157-2	PKP024	157	2	mie	mie	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+157-3	PKP024	157	3	amiche	amiche	amica	NOUN	_	_	_	linguistic	_	_	_	End=498.422	_	_	_	_
++157-3	PKP024	157	3	amiche	amiche	amico	NOUN	_	_	_	linguistic	_	_	_	End=498.422	_	_	_	_
 +158-0	PKP093	158	0	a	a	a	ADP	_	_	_	linguistic	_	_	_	Begin=498.973	_	_	_	_
  158-1	PKP093	158	1	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	_	_	_	_	_
 -158-2	PKP093	158	2	non	non	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2038,7 +2038,7 @@
 +165-2	PKP024	165	2	ma]	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	End=528.772	_	_	_	0-2(25)
 +166-0	PKP024	166	0	così	così	così	ADV	_	_	_	linguistic	_	_	_	Begin=529.942	_	_	_	_
 +166-1	PKP024	166	1	(no)n	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	0-2(0)	_
-+166-2	PKP024	166	2	dormo	dormo	dormire	NOUN	_	_	_	linguistic	_	_	_	End=530.652	_	_	_	_
++166-2	PKP024	166	2	dormo	dormo	dormire	VERB	_	_	_	linguistic	_	_	_	End=530.652	_	_	_	_
 +167-0	PKP093	167	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=531.229|End=531.536	_	_	_	_
 +168-0	PKP093	168	0	<eleonora>	eleonora	Eleonora	PROPN	_	_	_	linguistic	_	_	_	Begin=563.922|End=564.537	_	Slow=0-8(0)	_	_
 +169-0	PKP024	169	0	oh	oh	oh	INTJ	_	_	_	linguistic	_	_	_	Begin=564.831|End=565.037	_	_	_	_
@@ -2622,7 +2622,7 @@
 +226-12	PKP093	226	12	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +226-13	PKP093	226	13	man~	man~	mangiare	VERB	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +226-14	PKP093	226	14	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+226-15	PKP093	226	15	mangi	mangi	mangio	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++226-15	PKP093	226	15	mangi	mangi	mangiare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +226-16	PKP093	226	16	poco	poco	poco	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +226-17	PKP093	226	17	svieni	svieni	svenire	VERB	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  226-18	PKP093	226	18	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -2760,7 +2760,7 @@
 +239-1	PKP024	239	1	avevo	avevo	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +239-2	PKP024	239	2	tipo	tipo	tipo	NOUN	_	_	_	linguistic	_	_	_	End=776.819	_	_	_	_
 +240-0	PKP024	240	0	la	la	il	DET	_	_	_	linguistic	_	_	_	Begin=777.806	_	_	_	_
-+240-1	PKP024	240	1	massima	massima	massimo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++240-1	PKP024	240	1	massima	massima	massima	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +240-2	PKP024	240	2	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +240-3	PKP024	240	3	novanta	novanta	novanta	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +240-4	PKP024	240	4	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3151,7 +3151,7 @@
 +256-18	PKP093	256	18	pressione	pressione	pressione	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +256-19	PKP093	256	19	gli	gli	gli	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +256-20	PKP093	256	20	regalavano	regalavano	regalare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+256-21	PKP093	256	21	ste	ste	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++256-21	PKP093	256	21	ste	ste	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +256-22	PKP093	256	22	cose	cose	cosa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +256-23	PKP093	256	23	qua	qua	qua	ADV	_	_	_	linguistic	_	_	_	End=845.357	_	_	_	_
 +257-0	PKP024	257	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=844.998|End=845.229	_	_	_	_
@@ -3390,7 +3390,7 @@
 +271-8a	PKP093	271	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +271-8b	PKP093	271	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +271-9	PKP093	271	9	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+271-10	PKP093	271	10	nonna	nonna	nonno	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++271-10	PKP093	271	10	nonna	nonna	nonna	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +271-11	PKP093	271	11	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +271-11a	PKP093	271	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +271-11b	PKP093	271	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -3672,7 +3672,7 @@
 +288-3	PKP024	288	3	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +288-4	PKP024	288	4	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +288-5	PKP024	288	5	avevo	avevo	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+288-6	PKP024	288	6	sto	sto	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++288-6	PKP024	288	6	sto	sto	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +288-7	PKP024	288	7	mal	mal	male	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +288-8	PKP024	288	8	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +288-9	PKP024	288	9	testa	testa	testa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3766,7 +3766,7 @@
 +297-3	PKP024	297	3	guarda	guarda	guardare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +297-4	PKP024	297	4	che:	che	che	SCONJ	_	_	_	linguistic	_	_	_	End=975.615	2x1	_	_	_
 +298-0	PKP024	298	0	con	con	con	ADP	_	_	_	linguistic	_	_	_	Begin=976.448	_	_	_	_
-+298-1	PKP024	298	1	sta	sta	sta	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++298-1	PKP024	298	1	sta	sta	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +298-2	PKP024	298	2	pressione	pressione	pressione	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +298-3	PKP024	298	3	qua	qua	qua	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +298-4	PKP024	298	4	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3846,7 +3846,7 @@
 +305-6	PKP024	305	6	lì	lì	lì	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +305-7	PKP024	305	7	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +305-8	PKP024	305	8	disse	disse	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+305-9	PKP024	305	9	sta	sta	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++305-9	PKP024	305	9	sta	sta	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +305-10	PKP024	305	10	cosa	cosa	cosa	NOUN	_	_	_	linguistic	_	_	_	End=1013.948	_	_	_	_
 +306-0	PKP024	306	0	da	da	da	ADP	_	_	_	linguistic	_	_	_	Begin=1015.743	_	_	_	_
 +306-1	PKP024	306	1	quel	quel	quello	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4009,7 +4009,7 @@
 +319-2	PKP093	319	2	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +319-3	PKP093	319	3	sono	sono	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +319-4	PKP093	319	4	divertenti	divertenti	divertente	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+319-5	PKP093	319	5	ste	ste	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++319-5	PKP093	319	5	ste	ste	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +319-6	PKP093	319	6	cose	cose	cosa	NOUN	_	_	_	linguistic	_	_	_	End=1050.994	_	_	_	_
 +320-0	PKP024	320	0	tirò	tirò	tirare	VERB	_	_	_	linguistic	_	_	_	Begin=1051.673	_	_	_	_
 +320-1	PKP024	320	1	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4017,7 +4017,8 @@
  320-3	PKP024	320	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -320-4	PKP024	320	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -320-5	PKP024	320	5	terra	terra	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--320-6	PKP024	320	6	madonna	madonna	_	_	_	_	_	linguistic	_	_	_	End=1054.493	_	_	_	_
+-320-6	PKP024	320	6	madonna	madonna	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-320-7	PKP024	320	7	mi	mi	_	_	_	_	_	linguistic	_	_	_	End=1054.493	_	_	_	_
 -321-0	PKP093	321	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=1054.493	_	_	_	_
 -321-1	PKP093	321	1	quando?	quando	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=1055.077	_	_	_	_
 -322-0	PKP024	322	0	quando	quando	_	_	_	_	_	linguistic	_	_	_	Begin=1056.487	_	_	_	_
@@ -4033,7 +4034,8 @@
 -323-5	PKP024	323	5	chierixx	chierixx	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +320-4	PKP024	320	4	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +320-5	PKP024	320	5	terra	terra	terra	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+320-6	PKP024	320	6	madonna	madonna	Madonna	PROPN	_	_	_	linguistic	_	_	_	End=1054.493	_	_	_	_
++320-6	PKP024	320	6	madonna	madonna	Madonna	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++320-7	PKP024	320	7	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	End=1054.493	_	_	_	_
 +321-0	PKP093	321	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=1054.493	_	_	_	_
 +321-1	PKP093	321	1	quando?	quando	quando	PRON	_	_	_	linguistic	_	_	Intonation=Rising	End=1055.077	_	_	_	_
 +322-0	PKP024	322	0	quando	quando	quando	SCONJ	_	_	_	linguistic	_	_	_	Begin=1056.487	_	_	_	_
@@ -4082,7 +4084,7 @@
 -326-7	PKP024	326	7	parina:	parina	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	5x1	_	_	_
 +326-4	PKP024	326	4	però	però	però	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +326-5	PKP024	326	5	fatto	fatto	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+326-6	PKP024	326	6	sta	sta	sta	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++326-6	PKP024	326	6	sta	sta	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +326-7	PKP024	326	7	parina:	parina	parina	NOUN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	5x1	_	_	_
  326-8	PKP024	326	8	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -326-9	PKP024	326	9	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4194,7 +4196,7 @@
 +334-0	PKP024	334	0	un	un	uno	DET	_	_	_	linguistic	_	_	_	Begin=1109.999	_	_	_	_
 +334-1	PKP024	334	1	a:ttimo:	attimo	attimo	NOUN	_	_	_	linguistic	_	_	_	_	0x1,5x1	_	_	_
 +334-2	PKP024	334	2	>dammi	dammi	dare+mi	VERB+PRON	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
-+334-2a	PKP024	334	_	_	dam	dare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
++334-2a	PKP024	334	_	_	da	dare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +334-2b	PKP024	334	_	_	mi	mi	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +334-3	PKP024	334	3	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
 +334-4	PKP024	334	4	tempo	tempo	tempo	NOUN	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
@@ -4607,7 +4609,7 @@
 +359-4	PKP093	359	4	predi[che]	prediche	predica	NOUN	_	_	_	linguistic	_	_	_	End=1196.896	_	_	_	5-8(49)
 +360-0	PKP024	360	0	[a	a	a	ADP	_	_	_	linguistic	_	_	_	Begin=1196.69	_	_	_	0-1(49)
 +360-1	PKP024	360	1	parte]	parte	parte	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(49)
-+360-2	PKP024	360	2	cucinare	cucinare	cucinare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++360-2	PKP024	360	2	cucinare	cucinare	cucinare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +360-3	PKP024	360	3	tommaso	tommaso	Tommaso	PROPN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  360-4	PKP024	360	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -360-5	PKP024	360	5	li	li	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5301,11 +5303,11 @@
 +398-13	PKP024	398	13	devo	devo	dovere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +398-14	PKP024	398	14	fa	fa	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +398-15	PKP024	398	15	incazzare	incazzare	incazzare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+398-16	PKP024	398	16	scusa	scusa	scusa	VERB	_	_	_	linguistic	_	_	_	End=1288.506	_	_	_	_
++398-16	PKP024	398	16	scusa	scusa	scusare	VERB	_	_	_	linguistic	_	_	_	End=1288.506	_	_	_	_
 +399-0	PKP024	399	0	che	che	che	PRON	_	_	_	linguistic	_	_	_	Begin=1288.56	_	_	_	_
 +399-1	PKP024	399	1	vuol	vuol	volere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +399-2	PKP024	399	2	dire	dire	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+399-3	PKP024	399	3	sta	sta	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++399-3	PKP024	399	3	sta	sta	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +399-4	PKP024	399	4	cosa	cosa	cosa	PRON	_	_	_	linguistic	_	_	_	End=1290.134	_	_	_	_
 +400-0	PKP024	400	0	semplicemente	semplicemente	semplicemente	ADV	_	_	_	linguistic	_	_	_	Begin=1290.181	_	_	_	_
 +400-1	PKP024	400	1	ti	ti	ti	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5457,7 +5459,7 @@
 +415-5	PKP024	415	5	messo	messo	mettere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +415-6	PKP024	415	6	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +415-7	PKP024	415	7	camicia	camicia	camicia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+415-8	PKP024	415	8	bellina	bellina	bella	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++415-8	PKP024	415	8	bellina	bellina	bellino	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +415-9	PKP024	415	9	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +415-10	PKP024	415	10	mangiare?	mangiare	mangiare	VERB	_	_	_	linguistic	_	_	Intonation=Rising	End=1327.02	_	_	_	_
 +416-0	PKP093	416	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=1327.948	_	_	_	_
@@ -5581,7 +5583,7 @@
 +424-1	PKP093	424	1	li	li	li	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +424-2	PKP093	424	2	verso	verso	versare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +424-3	PKP093	424	3	dentro	dentro	dentro	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+424-4	PKP093	424	4	sta	sta	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++424-4	PKP093	424	4	sta	sta	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +424-5	PKP093	424	5	ciotola	ciotola	ciotola	ADJ	_	_	_	linguistic	_	_	_	End=1362.204	_	_	_	_
 +425-0	PKP024	425	0	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	Begin=1362.383	_	_	_	_
 +425-1	PKP024	425	1	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	End=1362.742	_	_	_	_
@@ -5649,7 +5651,7 @@
 -435-3	PKP024	435	3	tipo:	tipo	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
 -435-4	PKP024	435	4	mh	mh	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 +432-6	PKP024	432	6	visto	visto	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+432-7	PKP024	432	7	sto	sto	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++432-7	PKP024	432	7	sto	sto	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +432-8	PKP024	432	8	neo	neo	neo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +432-9	PKP024	432	9	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +432-10	PKP024	432	10	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5756,7 +5758,7 @@
 +439-0	PKP093	439	0	allora	allora	allora	ADV	_	_	_	linguistic	_	_	_	Begin=1420.243	_	_	_	_
 +439-1	PKP093	439	1	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +439-2	PKP093	439	2	fattelo	fattelo	fare+ti+lo	VERB+PRON+PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+439-2a	PKP093	439	_	_	fat	fare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
++439-2a	PKP093	439	_	_	fa	fare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +439-2b	PKP093	439	_	_	te	ti	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +439-2c	PKP093	439	_	_	lo	lo	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
  439-3	PKP093	439	3	x	x	_	_	_	_	_	unknown	_	_	Syllables=1	End=1421.268	_	_	_	_
@@ -5764,7 +5766,7 @@
 -440-1	PKP093	440	1	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -440-2	PKP093	440	2	modo	modo	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
 +440-0	PKP093	440	0	°>comunque<°	comunque	comunque	ADV	_	_	_	linguistic	_	_	Volume=Low	Begin=1423.973	_	Fast=0-8(0)	_	_
-+440-1	PKP093	440	1	sto	sto	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++440-1	PKP093	440	1	sto	sto	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +440-2	PKP093	440	2	modo	modo	modo	NOUN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  440-3	PKP093	440	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
 -440-4	PKP093	440	4	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6004,7 +6006,7 @@
 -466-2	PKP024	466	2	dato	dato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -466-3	PKP024	466	3	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -466-4	PKP024	466	4	[manata]	manata	_	_	_	_	_	linguistic	_	_	_	End=1518.255	_	_	_	0-6(78)
--467-0	PKP093	467	0	[co	co	_	_	_	_	_	linguistic	_	_	_	Begin=1517.754	_	_	_	0-2(78)
+-467-0	PKP093	467	0	[co(n)	con	_	_	_	_	_	linguistic	_	_	_	Begin=1517.754	_	_	_	0-2(78)
 -467-1	PKP093	467	1	ste	ste	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(78)
 -467-2	PKP093	467	2	ma]ni	mani	_	_	_	_	_	linguistic	_	_	_	End=1518.677	_	_	_	0-2(78)
 -468-0	PKP024	468	0	>domani	domani	_	_	_	_	_	linguistic	_	_	_	Begin=1523.794	_	Fast=0-6(0)	_	_
@@ -6045,8 +6047,8 @@
 +466-2	PKP024	466	2	dato	dato	dare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +466-3	PKP024	466	3	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +466-4	PKP024	466	4	[manata]	manata	manata	NOUN	_	_	_	linguistic	_	_	_	End=1518.255	_	_	_	0-6(78)
-+467-0	PKP093	467	0	[co	co	con	ADP	_	_	_	linguistic	_	_	_	Begin=1517.754	_	_	_	0-2(78)
-+467-1	PKP093	467	1	ste	ste	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(78)
++467-0	PKP093	467	0	[co(n)	con	con	ADP	_	_	_	linguistic	_	_	_	Begin=1517.754	_	_	_	0-2(78)
++467-1	PKP093	467	1	ste	ste	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(78)
 +467-2	PKP093	467	2	ma]ni	mani	mano	NOUN	_	_	_	linguistic	_	_	_	End=1518.677	_	_	_	0-2(78)
 +468-0	PKP024	468	0	>domani	domani	domani	ADV	_	_	_	linguistic	_	_	_	Begin=1523.794	_	Fast=0-6(0)	_	_
 +468-1	PKP024	468	1	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
@@ -6571,16 +6573,16 @@
 +504-0	PKP024	504	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=1640.049	_	_	_	_
 +504-1	PKP024	504	1	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +504-2	PKP024	504	2	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+504-3	PKP024	504	3	sto	sto	sto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++504-3	PKP024	504	3	sto	sto	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +504-4	PKP024	504	4	coso	coso	coso	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +504-5	PKP024	504	5	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +504-6	PKP024	504	6	xxx?	xxx	x	X	_	_	_	linguistic	_	_	Intonation=Rising	End=1641.408	_	_	_	_
 +505-0	PKP093	505	0	sarà	sarà	essere	VERB	_	_	_	linguistic	_	_	_	Begin=1642.869	_	_	_	_
 +505-1	PKP093	505	1	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +505-2	PKP093	505	2	moscone	moscone	moscone	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+505-3	PKP093	505	3	ste	ste	ste	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++505-3	PKP093	505	3	ste	ste	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +505-4	PKP093	505	4	cose	cose	cosa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+505-5	PKP093	505	5	qua	qua	quo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++505-5	PKP093	505	5	qua	qua	qua	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +505-6	PKP093	505	6	sono	sono	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +505-7	PKP093	505	7	qui	qui	qui	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +505-8	PKP093	505	8	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6712,7 +6714,7 @@
 +518-4	PKP024	518	4	quella	quella	quello	PRON	_	_	_	linguistic	_	_	_	End=1680.908	_	_	_	_
 +519-0	PKP093	519	0	poi	poi	poi	ADV	_	_	_	linguistic	_	_	_	Begin=1681.664	_	_	_	_
 +519-1	PKP093	519	1	avevo	avevo	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+519-2	PKP093	519	2	chiuso	chiuso	chiuso	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++519-2	PKP093	519	2	chiuso	chiuso	chiudere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +519-3	PKP093	519	3	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +519-4	PKP093	519	4	finestra	finestra	finestra	NOUN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  519-5	PKP093	519	5	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
@@ -6979,7 +6981,7 @@
 +537-9	PKP024	537	9	dopo	dopo	dopo	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +537-10	PKP024	537	10	ho	ho	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +537-11	PKP024	537	11	smesso	smesso	smettere	VERB	_	_	_	linguistic	_	_	_	End=1729.641	_	_	_	_
-+538-0	PKP024	538	0	quanta	quanta	quanta	DET	_	_	_	linguistic	_	_	_	Begin=1730.846	_	_	_	_
++538-0	PKP024	538	0	quanta	quanta	quanto	DET	_	_	_	linguistic	_	_	_	Begin=1730.846	_	_	_	_
 +538-1	PKP024	538	1	roba	roba	roba	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +538-2	PKP024	538	2	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +538-3	PKP024	538	3	avevo	avevo	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7496,10 +7498,10 @@
 -578-0	PKP024	578	0	mi	mi	_	_	_	_	_	linguistic	_	_	_	Begin=1829.848	_	_	_	_
 -578-1	PKP024	578	1	butto	butto	_	_	_	_	_	linguistic	_	_	_	End=1830.489	_	_	_	_
 +577-0	PKP024	577	0	dammi	dammi	dare+mi	VERB+PRON	_	_	_	linguistic	_	_	_	Begin=1828.72|End=1829.156	_	_	_	_
-+577-0a	PKP024	577	_	_	dam	dare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
++577-0a	PKP024	577	_	_	da	dare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +577-0b	PKP024	577	_	_	mi	mi	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +578-0	PKP024	578	0	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	Begin=1829.848	_	_	_	_
-+578-1	PKP024	578	1	butto	butto	buttare	NOUN	_	_	_	linguistic	_	_	_	End=1830.489	_	_	_	_
++578-1	PKP024	578	1	butto	butto	buttare	VERB	_	_	_	linguistic	_	_	_	End=1830.489	_	_	_	_
  579-0	PKP093	579	0	(xx)	xx	_	_	_	_	_	unknown	_	_	Syllables=2	Begin=1831.104|End=1831.617	_	_	0-2(0)	_
 -580-0	PKP024	580	0	andrò	andrò	_	_	_	_	_	linguistic	_	_	_	Begin=1832.281	_	_	_	_
 -580-1	PKP024	580	1	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

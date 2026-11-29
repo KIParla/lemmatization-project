@@ -31,7 +31,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 6-4,BO146,6,emozio[nato],emozionato,emozionare,VERB,_,_,_,_
 7-0,BO145,7,[ma,ma,ma,CCONJ,_,_,_,_
 7-1,BO145,7,già],già,già,ADV,_,_,_,_
-7-2,BO145,7,quattro,quattro,quattro,X,_,_,_,_
+7-2,BO145,7,quattro,quattro,quattro,NUM,_,_,_,_
 7-3,BO145,7,>cioè<,cioè,cioè,CCONJ,_,_,_,_
 7-4,BO145,7,quattro,quattro,quattro,NUM,_,_,_,_
 7-5,BO145,7,[poi,poi,poi,ADV,_,_,_,_
@@ -1441,6 +1441,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 300-0,BO147,300,((ride)),((ride)),NVB,NVB,_,_,_,_
 301-0,BO145,301,((ride)),((ride)),NVB,NVB,_,_,_,_
 302-0,BO139,302,((ride)),((ride)),NVB,NVB,_,_,_,_
+304-0,BO139,304,m:h,mh,mh,INTJ,_,_,_,_
 305-0,BO145,305,facciamo,facciamo,fare,VERB,_,_,_,_
 305-1,BO145,305,pubblicità:,pubblicità,pubblicità,NOUN,_,_,_,_
 305-2,BO145,305,(.),(.),PAUSE,NVB,_,_,_,_
@@ -2080,7 +2081,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 474-0,BO145,474,(mangiato),mangiato,mangiare,VERB,_,_,_,_
 474-1,BO145,474,un,un,uno,DET,_,_,_,_
 474-2,BO145,474,bel,bel,bello,ADJ,_,_,_,_
-474-3,BO145,474,[po',po',poco,NOUN,_,_,_,_
+474-3,BO145,474,[po'],po',poco,NOUN,_,_,_,_
 474-4,BO145,474,eh,eh,eh,INTJ,_,_,_,_
 475-0,BO146,475,[m:]:h,mh,mh,INTJ,_,_,_,_
 475-1,BO146,475,xx,xx,x,X,_,_,_,_
@@ -2368,6 +2369,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 551-2,BO145,551,conosciuto:,conosciuto,conoscere,VERB,_,_,_,_
 552-0,BO147,552,xxx,xxx,x,X,_,_,_,_
 553-0,BO145,553,((ride)),((ride)),NVB,NVB,_,_,_,_
+554-0,BO147,554,oh,oh,oh,INTJ,_,_,_,_
 555-0,BO139,555,((ride)),((ride)),NVB,NVB,_,_,_,_
 556-0,BO146,556,xx[xx],xxxx,x,X,_,_,_,_
 557-0,BO147,557,((ride)),((ride)),NVB,NVB,_,_,_,_
@@ -2417,6 +2419,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 576-0,BO139,576,mh,mh,mh,INTJ,_,_,_,_
 577-0,BO145,577,xx,xx,x,X,_,_,_,_
 577-1,BO145,577,x[x,xx,x,X,_,_,_,_
+577-2,BO145,577,xx]?,xx,x,X,_,_,Intonation=rising,_
 578-0,BO147,578,[xx],xx,x,X,_,_,_,_
 579-0,BO139,579,davvero,davvero,davvero,ADV,_,_,_,_
 579-1,BO139,579,@nomepersona,[PERSON_NAME],PERSON_NAME,PROPN,_,_,_,_
@@ -3008,6 +3011,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 683-5,BO145,683,il,il,il,DET,_,_,_,_
 683-6,BO145,683,biglietto,biglietto,biglietto,NOUN,_,_,_,_
 683-7,BO145,683,però,però,però,ADV,_,_,_,_
+684-0,BO139,684,xxxxxxx?,xxxxxxx,x,X,_,_,Intonation=rising,_
 685-0,BO145,685,comunque,comunque,comunque,ADV,_,_,_,_
 685-1,BO145,685,pensavo,pensavo,pensare,VERB,_,_,_,_
 685-2,BO145,685,(di),di,di,ADP,_,_,_,_
@@ -3124,6 +3128,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 710-0,BO139,710,vabbè,vabbè,vabbè,INTJ,_,_,_,_
 710-1,BO139,710,comunque,comunque,comunque,ADV,_,_,_,_
 711-0,BO147,711,((ride)),((ride)),NVB,NVB,_,_,_,_
+712-0,BO147,712,m:h,mh,mh,INTJ,_,_,_,_
 713-0,BO139,713,vuoi?,vuoi,volere,VERB,_,_,_,_
 714-0,BO145,714,no,no,no,ADV,_,_,_,_
 714-1,BO145,714,no,no,no,ADV,_,_,_,_
@@ -3185,8 +3190,12 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 730-0,BO139,730,((ride)),((ride)),NVB,NVB,_,_,_,_
 731-0,BO145,731,((ride)),((ride)),NVB,NVB,_,_,_,_
 732-0,BO139,732,xxxxxxxx[xxxx],xxxxxxxxxxxx,x,X,_,_,_,_
+733-0,BO145,733,([eh,eh,eh,INTJ,_,_,_,_
+733-1,BO145,733,no,no,no,ADV,_,_,_,_
+733-2,BO145,733,che],che,che,SCONJ,_,_,_,_
 733-3,BO145,733,xx),xx,x,X,_,_,_,_
 734-0,BO145,734,x,x,x,X,_,_,_,_
+734-1,BO145,734,(cazzo),cazzo,cazzo,INTJ,_,_,_,_
 735-0,BO139,735,[non,non,non,ADV,_,_,_,_
 735-1,BO139,735,>cioè<=,cioè,cioè,CCONJ,_,_,_,_
 735-2,BO139,735,n~,n~,x,X,_,_,_,_
@@ -3650,6 +3659,9 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 853-4,BO145,853,(ti),ti,ti,PRON,_,_,_,_
 853-5,BO145,853,(cago),cago,cagare,VERB,_,_,_,_
 854-0,BO147,854,((ride)),((ride)),NVB,NVB,_,_,_,_
+855-0,BO139,855,almeno,almeno,almeno,ADV,_,_,_,_
+855-1,BO139,855,è,è,essere,AUX,_,_,_,_
+855-2,BO139,855,gratis,gratis,gratis,ADV,_,_,_,_
 856-0,BO145,856,((ride)),((ride)),NVB,NVB,_,_,_,_
 857-0,BO139,857,((ride)),((ride)),NVB,NVB,_,_,_,_
 858-0,BO145,858,no,no,no,ADV,_,_,_,_
@@ -3955,6 +3967,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 931-2,BO145,931,l',l',lo,PRON,_,_,_,SpaceAfter=No
 931-3,BO145,931,hai,hai,avere,AUX,_,_,_,_
 931-4,BO145,931,raccontato],raccontato,raccontare,VERB,_,_,_,_
+932-0,BO139,932,eh,eh,eh,INTJ,_,_,_,_
 933-0,BO139,933,uno,uno,uno,DET,_,_,_,_
 933-1,BO139,933,studio,studio,studio,NOUN,_,_,_,_
 933-2,BO139,933,sui,sui,su+il,ADP+DET,_,_,_,_
@@ -4284,6 +4297,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 980-4,BO139,980,la,la,il,DET,_,_,_,_
 980-5,BO139,980,carne,carne,carne,NOUN,_,_,_,_
 981-0,BO139,981,((ride)),((ride)),NVB,NVB,_,_,_,_
+982-0,BO145,982,mh,mh,mh,INTJ,_,_,_,_
 983-0,BO145,983,e,e,e,CCONJ,_,_,_,_
 983-1,BO145,983,perché,perché,perché,SCONJ,_,_,_,_
 983-2,BO145,983,la,la,il,DET,_,_,_,_
@@ -4498,6 +4512,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1035-0,BO139,1035,wund[erbar],wunderbar,wunderbar,X,_,Language=deu,_,_
 1036-0,BO145,1036,[no,no,no,ADV,_,_,_,_
 1036-1,BO145,1036,ti]po,tipo,tipo,NOUN,_,_,_,_
+1036-2,BO145,1036,tpo,tpo,tipo,NOUN,_,_,_,_
 1036-3,BO145,1036,m',m',mi,PRON,_,_,_,SpaceAfter=No
 1036-4,BO145,1036,ha,ha,avere,AUX,_,_,_,_
 1036-5,BO145,1036,detto,detto,dire,VERB,_,_,_,_
@@ -4812,16 +4827,27 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1101-4,BO147,1101,santo,santo,santo,ADJ,_,_,_,_
 1101-5,BO147,1101,è,è,essere,AUX,_,_,_,_
 1101-6,BO147,1101,m:h,mh,mh,INTJ,_,_,_,_
+1102-0,BO146,1102,è,è,essere,AUX,_,_,_,_
+1102-1,BO146,1102,uno,uno,uno,PRON,_,_,_,_
 1103-0,BO145,1103,CHI,chi,chi,PRON,_,_,_,_
 1103-1,BO145,1103,È:?,è,essere,VERB,_,_,_,_
 1103-2,BO145,1103,voglio,voglio,volere,AUX,_,_,_,_
 1103-3,BO145,1103,s[ape:(re)],sapere,sapere,VERB,_,_,_,_
+1104-0,BO146,1104,[uno,uno,uno,PRON,_,_,_,_
+1104-1,BO146,1104,che,che,che,PRON,_,_,_,_
+1104-2,BO146,1104,m',m',mi,PRON,_,_,_,SpaceAfter=No
+1104-3,BO146,1104,(ha,ha,avere,AUX,_,_,_,_
+1104-4,BO146,1104,s]critto,scritto,scrivere,VERB,_,_,_,_
 1104-5,BO146,1104,xx,xx,x,X,_,_,_,_
 1104-6,BO146,1104,xxx,xxx,x,X,_,_,_,_
+1104-7,BO146,1104,prima,prima,prima,ADV,_,_,_,_
 1104-8,BO146,1104,xxx,xxx,x,X,_,_,_,_
 1104-9,BO146,1104,xx,xx,x,X,_,_,_,_
+1104-10,BO146,1104,prima,prima,prima,ADV,_,_,_,_
 1104-11,BO146,1104,[xxxxxxxxxx,xxxxxxxxxx,x,X,_,_,_,_
 1104-12,BO146,1104,xx,xx,x,X,_,_,_,_
+1104-13,BO146,1104,pri]mo,primo,primo,ADJ,_,_,_,_
+1104-14,BO146,1104,anno,anno,anno,NOUN,_,_,_,_
 1105-0,BO145,1105,[quando]?,quando,quando,SCONJ,_,_,_,_
 1106-0,BO147,1106,[è,è,essere,AUX,_,_,_,_
 1106-1,BO147,1106,uno,uno,uno,PRON,_,_,_,_

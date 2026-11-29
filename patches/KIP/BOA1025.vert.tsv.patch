@@ -1,536 +1,246 @@
 --- a/tsv/BOA1025.vert.tsv
 +++ b/tsv/BOA1025.vert.tsv
-@@ -1,7 +1,7 @@
- token_id	speaker	tu_id	id	span	form	lemma	upos	xpos	feats	deprel	type	meta_label	code_variation	jefferson_feats	align	prolongations	pace	guesses	overlaps
--0-0	BO117	0	0	okay.	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|PauseAfter=Yes	Begin=1.33	_	_	_	_
-+0-0	BO117	0	0	okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|PauseAfter=Yes	Begin=1.33	_	_	_	_
- 0-1	BO117	0	1	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
--0-2	BO117	0	2	sì.	sì	sì	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
-+0-2	BO117	0	2	sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	_
- 0-3	BO117	0	3	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 0-4	BO117	0	4	dica.	dica	dire	VERB	_	_	_	linguistic	_	_	Intonation=Falling	End=2.475	_	_	_	_
- 1-0	BO005	1	0	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	Begin=2.69	_	_	_	_
-@@ -11,7 +11,7 @@
- 1-4	BO005	1	4	pensato	pensato	pensare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1-5	BO005	1	5	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1-6	BO005	1	6	fare	fare	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1-7	BO005	1	7	la	la	la	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1-7	BO005	1	7	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1-8	BO005	1	8	ricerca	ricerca	ricerca	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1-9	BO005	1	9	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1-10	BO005	1	10	paragoni	paragoni	paragone	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -23,7 +23,7 @@
- 1-14	BO005	1	14	cortesia	cortesia	cortesia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1-15	BO005	1	15	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1-16	BO005	1	16	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
--1-17	BO005	1	17	suoi	suoi	suo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1-17	BO005	1	17	suoi	suoi	suo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1-18	BO005	1	18	usi	usi	uso	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1-19	BO005	1	19	tra	tra	tra	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1-20	BO005	1	20	tra	tra	tra	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -33,7 +33,7 @@
- 1-24	BO005	1	24	europeo.	europeo	europeo	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=9.34	_	_	_	_
- 2-0	BO117	2	0	a:h,	ah	ah	INTJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=9.42	0x1	_	_	_
- 2-1	BO117	2	1	benissimo.	benissimo	bene	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=10.3	_	_	_	_
--3-0	BO005	3	0	sì.	sì	sì	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=10.5	_	_	_	_
-+3-0	BO005	3	0	sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=10.5	_	_	_	_
- 3-1	BO005	3	1	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 3-2	BO005	3	2	e:h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	End=11.52	0x1	_	_	_
- 4-0	BO005	4	0	per	per	per	ADP	_	_	_	linguistic	_	_	_	Begin=11.66	_	_	_	_
-@@ -50,8 +50,8 @@
- 4-11	BO005	4	11	h[o	ho	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	1-2(0)
- 4-12	BO005	4	12	pensat]o:	pensato	pensare	VERB	_	_	_	linguistic	_	_	_	End=14.998	6x1	_	_	0-6(0)
- 5-0	BO117	5	0	[°u:	u	u	INTJ	_	_	_	linguistic	_	_	Volume=Low	Begin=13.878	0x1	_	_	0-1(0)
--5-1	BO117	5	1	sì.	sì	sì	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	_	_	_	_	0-2(0)
--5-2	BO117	5	2	sì.°]	sì	sì	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	End=14.551	_	_	_	0-2(0)
-+5-1	BO117	5	1	sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	_	_	_	_	0-2(0)
-+5-2	BO117	5	2	sì.°]	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	End=14.551	_	_	_	0-2(0)
- 6-0	BO005	6	0	al	al	a+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=15.706	_	_	_	_
- 6-0a	BO005	6	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 6-0b	BO005	6	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-@@ -65,8 +65,8 @@
- 8-0	BO117	8	0	>mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=18.226	_	Fast=0-2(0)	_	_
- 8-1	BO117	8	1	mh<	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=18.574	_	Fast=0-2(0)	_	_
- 9-0	BO005	9	0	e:h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=18.848	0x1	_	_	_
--9-1	BO005	9	1	cioè	cioè	cioè	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
--9-2	BO005	9	2	ag~	ag~	ag~	PROPN	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+9-1	BO005	9	1	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+9-2	BO005	9	2	ag~	ag~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 9-3	BO005	9	3	>agli	agli	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
- 9-3a	BO005	9	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 9-3b	BO005	9	_	_	gli	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-@@ -78,7 +78,7 @@
- 10-1	BO005	10	1	fatto	fatto	fatto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 10-2	BO005	10	2	di	di	di	ADP	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
+@@ -70,7 +70,7 @@
+ 10-1	BO005	10	1	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 10-2	BO005	10	2	di	di	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	_
  10-3	BO005	10	3	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
--10-4	BO005	10	4	usted	usted	usted	PRON	_	_	_	linguistic	_	_	Lang=es	_	_	_	_	_
-+10-4	BO005	10	4	usted	usted	usted	PRON	_	_	_	linguistic	_	Language=spa	_	_	_	_	_	_
- 10-5	BO005	10	5	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 10-6	BO005	10	6	tu,	tu	tu	PRON	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=22.865	_	_	_	_
- 11-0	BO005	11	0	di	di	di	ADP	_	_	_	linguistic	_	_	_	Begin=23.446	_	_	_	_
-@@ -106,12 +106,12 @@
- 15-5	BO005	15	5	<più	più	più	ADV	_	_	_	linguistic	_	_	_	_	_	Slow=0-3(0)	_	_
- 15-6	BO005	15	6	marcato>	marcato	marcare	VERB	_	_	_	linguistic	_	_	_	_	_	Slow=0-7(0)	_	_
- 15-7	BO005	15	7	i:n	in	in	ADP	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
--15-8	BO005	15	8	america	america	america	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+15-8	BO005	15	8	america	america	America	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 15-9	BO005	15	9	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
--15-10	BO005	15	10	in	in	in	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
--15-11	BO005	15	11	spagna.	spagna	spagna	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	End=29.898	_	_	_	_
-+15-10	BO005	15	10	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+15-11	BO005	15	11	spagna.	spagna	Spagna	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	End=29.898	_	_	_	_
- 16-0	BO117	16	0	m:[h]	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=30.04|End=30.273	0x1	_	_	1-2(2)
--17-0	BO005	17	0	[q]uindi	quindi	quindi	VERB	_	_	_	linguistic	_	_	_	Begin=30.245	_	_	_	0-1(2)
-+17-0	BO005	17	0	[q]uindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	Begin=30.245	_	_	_	0-1(2)
- 17-1	BO005	17	1	volevo	volevo	volere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 17-2	BO005	17	2	avere	avere	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 17-3	BO005	17	3	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -133,7 +133,7 @@
- 19-2	BO005	19	2	i:n	in	in	ADP	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
- 19-3	BO005	19	3	>noi	noi	noi	PRON	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
- 19-4	BO005	19	4	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
--19-5	BO005	19	5	latinoamerica	latinoamerica	latinoamerica	PROPN	_	_	_	linguistic	_	_	_	_	_	Fast=0-13(0)	_	_
-+19-5	BO005	19	5	latinoamerica	latinoamerica	Latinoamerica	PROPN	_	_	_	linguistic	_	_	_	_	_	Fast=0-13(0)	_	_
- 19-7	BO005	19	6	usiamo	usiamo	usare	VERB	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
- 19-8	BO005	19	7	troppo	troppo	troppo	ADV	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
- 19-9	BO005	19	8	come	come	come	SCONJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
-@@ -146,7 +146,7 @@
- 19-16	BO005	19	15	zucchero	zucchero	zucchero	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 19-17	BO005	19	16	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 19-18	BO005	19	17	troppo.	troppo	troppo	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=39.767	_	_	_	_
--20-0	BO005	20	0	cioè:	cioè	cioè	ADV	_	_	_	linguistic	_	_	_	Begin=39.915	3x1	_	_	_
-+20-0	BO005	20	0	cioè:	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	Begin=39.915	3x1	_	_	_
- 20-1	BO005	20	1	lo	lo	lo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 20-2	BO005	20	2	esageriamo	esageriamo	esagerare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 20-3	BO005	20	3	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -154,22 +154,22 @@
- 21-0	BO117	21	0	m:h	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=41.715|End=42.093	0x1	_	_	_
- 22-0	BO005	22	0	come	come	come	ADP	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=42.685	_	_	_	_
- 22-1	BO005	22	1	m:h	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=43.568	0x1	_	_	_
--23-0	BO005	23	0	sì.	sì	sì	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=43.765|End=43.926	_	_	_	_
-+23-0	BO005	23	0	sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=43.765|End=43.926	_	_	_	_
- 24-0	BO005	24	0	°quel[lo].°	quello	quello	PRON	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=44.24|End=44.583	_	_	_	4-6(3)
- 25-0	BO117	25	0	[lei	lei	lei	PRON	_	_	_	linguistic	_	_	_	Begin=44.351	_	_	_	0-3(3)
- 25-1	BO117	25	1	d]i	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(3)
- 25-2	BO117	25	2	dov'	dov'	dove	ADV	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
- 25-3	BO117	25	3	è?	è	essere	AUX	_	_	_	linguistic	_	_	Intonation=Rising	End=45.027	_	_	_	_
--26-0	BO005	26	0	colombia.	colombia	colombia	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	Begin=45.393|End=45.761	_	_	_	_
--27-0	BO117	27	0	colombia.	colombia	colombia	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	Begin=45.808|End=46.314	_	_	_	_
-+26-0	BO005	26	0	colombia.	colombia	Colombia	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	Begin=45.393|End=45.761	_	_	_	_
-+27-0	BO117	27	0	colombia.	colombia	Colombia	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	Begin=45.808|End=46.314	_	_	_	_
- 28-0	BO005	28	0	°mh	mh	mh	INTJ	_	_	_	linguistic	_	_	Volume=Low	Begin=46.311	_	_	_	_
- 28-1	BO005	28	1	m[h°]	mh	mh	INTJ	_	_	_	linguistic	_	_	Volume=Low	End=46.679	_	_	_	1-2(5)
- 29-0	BO117	29	0	[be]nissimo.	benissimo	bene	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=46.58|End=46.988	_	_	_	0-2(5)
- 30-0	BO005	30	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=47.64	_	_	_	_
- 30-1	BO005	30	1	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 30-2	BO005	30	2	volevo	volevo	volere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
--30-3	BO005	30	3	vederlo	vederlo	vedere+lo	CCONJ+PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
--30-3a	BO005	30	_	_	veder	vedere	CCONJ	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+30-3	BO005	30	3	vederlo	vederlo	vedere+lo	VERB+PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+30-3a	BO005	30	_	_	veder	vedere	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 30-3b	BO005	30	_	_	lo	lo	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 30-4	BO005	30	4	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 30-5	BO005	30	5	po',	po'	poco	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=49.0	_	_	_	_
-@@ -202,7 +202,7 @@
- 33-6	BO005	33	6	dice,	dice	dire	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=55.425	_	_	_	_
- 34-0	BO005	34	0	che	che	che	SCONJ	_	_	_	linguistic	_	_	_	Begin=55.465	_	_	_	_
- 34-1	BO005	34	1	su	su	su	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
--34-2	BO005	34	2	sketchengine	sketchengine	sketchengine	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+34-2	BO005	34	2	sketchengine	sketchengine	Sketchengine	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 34-4	BO005	34	3	funziona	funziona	funzionare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 34-5	BO005	34	4	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 34-6	BO005	34	5	po'	po'	poco	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -219,11 +219,11 @@
- 34-17	BO005	34	16	o	o	o	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 34-18	BO005	34	17	no.	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=59.127	_	_	_	_
- 35-0	BO117	35	0	n[o].	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=59.126|End=59.305	_	_	_	1-2(7)
--36-0	BO005	36	0	[a]ssolutamente	assolutamente	assoluto	ADV	_	_	_	linguistic	_	_	_	Begin=59.203	_	_	_	0-1(7)
-+36-0	BO005	36	0	[a]ssolutamente	assolutamente	assolutamente	ADV	_	_	_	linguistic	_	_	_	Begin=59.203	_	_	_	0-1(7)
- 36-1	BO005	36	1	no.	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=59.878	_	_	_	_
- 37-0	BO117	37	0	no.	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=59.921|End=60.081	_	_	_	_
- 38-0	BO117	38	0	no.	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=60.525|End=60.635	_	_	_	_
--39-0	BO005	39	0	okay.	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=60.635|End=60.925	_	_	_	_
-+39-0	BO005	39	0	okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=60.635|End=60.925	_	_	_	_
- 40-0	BO117	40	0	no.	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=61.448|End=61.575	_	_	_	_
- 41-0	BO117	41	0	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	Begin=61.9	_	_	_	_
- 41-1	BO117	41	1	secondo	secondo	secondo	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -252,12 +252,12 @@
- 43-8	BO117	43	8	[qualche]	qualche	qualche	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(10)
- 43-9	BO117	43	9	informazione	informazione	informazione	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 43-10	BO117	43	10	ma,	ma	ma	CCONJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=69.817	_	_	_	_
--44-0	BO005	44	0	[°okay.°]	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=65.325|End=65.779	_	_	_	0-4(9)
--45-0	BO005	45	0	[°okay.°]	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=68.416|End=68.756	_	_	_	0-4(10)
-+44-0	BO005	44	0	[°okay.°]	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=65.325|End=65.779	_	_	_	0-4(9)
-+45-0	BO005	45	0	[°okay.°]	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=68.416|End=68.756	_	_	_	0-4(10)
- 46-0	BO117	46	0	[e::h]	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=70.775	0x2	_	_	0-2(11)
- 46-1	BO117	46	1	no.	no	no	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=71.816	_	_	_	_
- 47-0	BO005	47	0	[°(nemmeno.)°]	nemmeno	nemmeno	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=70.93|End=71.428	_	_	0-7(0)	0-7(11)
--48-0	BO117	48	0	s~	s~	s~	PROPN	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=72.04	_	_	_	_
-+48-0	BO117	48	0	s~	s~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	Begin=72.04	_	_	_	_
- 48-1	BO117	48	1	secondo	secondo	secondo	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 48-2	BO117	48	2	me	me	me	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 48-3	BO117	48	3	può	può	potere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -266,9 +266,9 @@
- 48-6	BO117	48	6	ricerca	ricerca	ricerca	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 48-7	BO117	48	7	più	più	più	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 48-8	BO117	48	8	distribuzionale	distribuzionale	distribuzionale	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
--48-9	BO117	48	9	cioè	cioè	cioè	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+48-9	BO117	48	9	cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 48-10	BO117	48	10	vedere	vedere	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
--48-11	BO117	48	11	effettivamente,	effettivamente	effettivo	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=77.086	_	_	_	_
-+48-11	BO117	48	11	effettivamente,	effettivamente	effettivamente	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=77.086	_	_	_	_
- 49-0	BO117	49	0	e:h	eh	eh	INTJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	Begin=77.621	0x1	_	_	_
- 49-1	BO117	49	1	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	End=78.651	_	_	_	_
- 50-0	BO117	50	0	oltre	oltre	oltre	ADV	_	_	_	linguistic	_	_	_	Begin=78.81	_	_	_	_
-@@ -287,7 +287,7 @@
- 51-0	BO005	51	0	[°sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=82.83	_	_	_	0-2(12)
- 51-1	BO005	51	1	la	la	il	DET	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	0-2(12)
- 51-2	BO005	51	2	freque]nza.	frequenza	frequenza	NOUN	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	_	_	_	_	0-6(12)
--51-3	BO005	51	3	[cox	cox	cox	x	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	0-3(13)
-+51-3	BO005	51	3	[cox	cox	cox	X	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	0-3(13)
- 51-4	BO005	51	4	xx°]	xx	_	_	_	_	_	unknown	_	_	Volume=Low|Syllables=2	End=84.408	_	_	_	0-2(13)
- 52-0	BO117	52	0	[esatto.	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=83.613	_	_	_	0-6(13)
- 52-1	BO117	52	1	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(13)
-@@ -312,7 +312,7 @@
- 53-17	BO117	53	17	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 53-18	BO117	53	18	quali	quali	quale	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 53-19	BO117	53	19	contes[ti].	contesti	contesto	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=92.882	_	_	_	6-8(14)
--54-0	BO005	54	0	[°o]kay.°	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=92.806|End=93.213	_	_	_	0-1(14)
-+54-0	BO005	54	0	[°o]kay.°	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=92.806|End=93.213	_	_	_	0-1(14)
- 55-0	BO117	55	0	mh,	mh	mh	INTJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=93.21|End=93.37	_	_	_	_
- 56-0	BO005	56	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=93.421	_	_	_	_
- 56-1	BO005	56	1	tipo	tipo	tipo	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -335,9 +335,9 @@
- 57-8	BO117	57	8	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 57-9	BO117	57	9	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 57-10	BO117	57	10	domanda.	domanda	domanda	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=99.551	_	_	_	_
--58-0	BO005	58	0	okay.	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=99.701|End=100.061	_	_	_	_
-+58-0	BO005	58	0	okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=99.701|End=100.061	_	_	_	_
- 59-0	BO117	59	0	mh,	mh	mh	INTJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=100.061|End=100.221	_	_	_	_
--60-0	BO005	60	0	°okay.°	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=100.3|End=100.558	_	_	_	_
-+60-0	BO005	60	0	°okay.°	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=100.3|End=100.558	_	_	_	_
- 61-0	BO117	61	0	il	il	il	DET	_	_	_	linguistic	_	_	_	Begin=100.556	_	_	_	_
- 61-1	BO117	61	1	contesto	contesto	contesto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 61-2	BO117	61	2	può	può	potere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -347,7 +347,7 @@
- 61-6	BO117	61	6	contesto	contesto	contesto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 61-7	BO117	61	7	lingui[stico].	linguistico	linguistico	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=103.015	_	_	_	6-11(17)
- 62-0	BO005	62	0	[perfe]tto.	perfetto	perfetto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=102.765	_	_	_	0-5(17)
--62-1	BO005	62	1	°sì.°	sì	sì	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	End=103.488	_	_	_	_
-+62-1	BO005	62	1	°sì.°	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	End=103.488	_	_	_	_
- 63-0	BO117	63	0	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	Begin=103.546	_	_	_	_
- 63-1	BO117	63	1	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 63-2	BO117	63	2	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -358,7 +358,7 @@
- 63-5	BO117	63	5	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 63-6	BO117	63	6	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 63-7	BO117	63	7	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
--63-8	BO117	63	8	dichiarativa,	dichiarativa	dichiarativa	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+63-8	BO117	63	8	dichiarativa,	dichiarativa	dichiarativo	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
- 63-9	BO117	63	9	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 63-10	BO117	63	10	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 63-11	BO117	63	11	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -366,7 +366,7 @@
- 63-13	BO117	63	13	discorso	discorso	discorso	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 63-14	BO117	63	14	più	più	più	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 63-15	BO117	63	15	amp[io],	ampio	ampio	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=107.475	_	_	_	3-5(18)
--64-0	BO005	64	0	[okay].	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=107.3|End=107.662	_	_	_	0-4(?)
-+64-0	BO005	64	0	[okay].	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=107.3|End=107.662	_	_	_	0-4(?)
- 65-0	BO117	65	0	[i]o	io	io	PRON	_	_	_	linguistic	_	_	_	Begin=107.51	_	_	_	0-1(19)
- 65-1	BO117	65	1	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 65-2	BO117	65	2	aspetto	aspetto	aspettare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -388,10 +388,10 @@
- 65-16	BO117	65	16	spess[o	spesso	spesso	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	5-6(21)
- 65-17	BO117	65	17	no],	no	no	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=112.972	_	_	_	0-2(21)
- 66-0	BO005	66	0	[°sì.°]	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=110.345|End=110.523	_	_	_	0-2(20)
--67-0	BO005	67	0	[°ok]ay.	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=112.759	_	_	_	0-2(21)
--67-1	BO005	67	1	[sì.	sì	sì	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	_	_	_	_	0-2(22)
--67-2	BO005	67	2	sì.	sì	sì	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	_	_	_	_	0-2(22)
--67-3	BO005	67	3	sì.°]	sì	sì	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	End=113.738	_	_	_	0-2(22)
-+67-0	BO005	67	0	[°ok]ay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=112.759	_	_	_	0-2(21)
-+67-1	BO005	67	1	[sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	_	_	_	_	0-2(22)
-+67-2	BO005	67	2	sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	_	_	_	_	0-2(22)
-+67-3	BO005	67	3	sì.°]	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	End=113.738	_	_	_	0-2(22)
- 68-0	BO117	68	0	[con	con	con	ADP	_	_	_	linguistic	_	_	_	Begin=113.055	_	_	_	0-3(22)
- 68-1	BO117	68	1	queste	queste	questo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(22)
- 68-2	BO117	68	2	for]me.	forme	forma	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=113.85	_	_	_	0-3(22)
-@@ -406,7 +406,7 @@
- 69-6	BO117	69	6	più	più	più	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 69-7	BO117	69	7	interessante	interessante	interessante	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 69-8	BO117	69	8	s[incera]mente.	sinceramente	sinceramente	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=117.101	_	_	_	1-7(23)
--70-0	BO005	70	0	[okay].	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=116.51|End=116.918	_	_	_	0-4(23)
-+70-0	BO005	70	0	[okay].	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=116.51|End=116.918	_	_	_	0-4(23)
- 71-0	BO005	71	0	ma:	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=117.391|End=117.855	1x1	_	_	_
- 72-0	BO005	72	0	>siccome	siccome	siccome	SCONJ	_	_	_	linguistic	_	_	_	Begin=118.12	_	Fast=0-7(0)	_	_
- 72-1	BO005	72	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	Fast=0-1(0)	_	_
-@@ -415,16 +415,16 @@
- 72-4	BO005	72	4	io	io	io	PRON	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
- 72-5	BO005	72	5	penso	penso	pensare	VERB	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
- 72-6	BO005	72	6	che::<	che	che	SCONJ	_	_	_	linguistic	_	_	_	End=119.891	2x2	Fast=0-3(0)	_	_
--73-0	BO005	73	0	°cioè	cioè	cioè	ADV	_	_	_	linguistic	_	_	Volume=Low	Begin=120.15	_	_	_	_
-+73-0	BO005	73	0	°cioè	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	Volume=Low	Begin=120.15	_	_	_	_
- 73-1	BO005	73	1	non,°	non	non	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Volume=Low	End=120.772	_	_	_	_
- 74-0	BO005	74	0	>non	non	non	ADV	_	_	_	linguistic	_	_	_	Begin=121.331	_	Fast=0-3(0)	_	_
- 74-1	BO005	74	1	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
--74-2	BO005	74	2	mostrerà	mostrerà	mostrere	VERB	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
-+74-2	BO005	74	2	mostrerà	mostrerà	mostrare	VERB	_	_	_	linguistic	_	_	_	_	_	Fast=0-8(0)	_	_
- 74-3	BO005	74	3	tanto	tanto	tanto	ADV	_	_	_	linguistic	_	_	_	_	_	Fast=0-5(0)	_	_
- 74-4	BO005	74	4	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
- 74-5	BO005	74	5	trovo	trovo	trovare	VERB	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	Fast=0-5(0)	_	_
- 74-6	BO005	74	6	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
--74-7	BO005	74	7	esempi	esempi	esempo	NOUN	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
-+74-7	BO005	74	7	esempi	esempi	esempio	NOUN	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
- 74-8	BO005	74	8	[va	va	andare	VERB	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	0-2(24)
- 74-9	BO005	74	9	be]ne	bene	bene	ADV	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	0-2(24)
- 74-10	BO005	74	10	lo	lo	lo	PRON	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
-@@ -465,7 +465,7 @@
- 81-3	BO005	81	3	già	già	già	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 81-4	BO005	81	4	con	con	con	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 81-5	BO005	81	5	lo	lo	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
--81-6	BO005	81	6	sketchengine	sketchengine	sketchengine	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+81-6	BO005	81	6	sketchengine	sketchengine	Sketchengine	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 81-8	BO005	81	7	e:	e	e	CCONJ	_	_	_	linguistic	_	_	_	End=132.758	0x1	_	_	_
- 82-0	BO005	82	0	sempre	sempre	sempre	ADV	_	_	_	linguistic	_	_	_	Begin=133.096	_	_	_	_
- 82-1	BO005	82	1	dice	dice	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -495,32 +495,32 @@
- 89-1	BO117	89	1	i]l	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(28)
- 89-2	BO117	89	2	lemma	lemma	lemma	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 89-3	BO117	89	3	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
--89-4	BO117	89	4	poder.	poder	poder	VERB	_	_	_	linguistic	_	_	Intonation=Falling|Lang=es	End=144.393	_	_	_	_
-+89-4	BO117	89	4	poder.	poder	poder	VERB	_	_	_	linguistic	_	Language=spa	Intonation=Falling	End=144.393	_	_	_	_
- 90-0	BO005	90	0	[°quindi°],	quindi	quindi	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Volume=Low	Begin=143.03|End=143.37	_	_	_	0-6(28)
--91-0	BO005	91	0	okay.	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=145.14|End=145.568	_	_	_	_
-+91-0	BO005	91	0	okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=145.14|End=145.568	_	_	_	_
- 92-0	BO005	92	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=145.94	_	_	_	_
- 92-1	BO005	92	1	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 92-2	BO005	92	2	ho	ho	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 92-3	BO005	92	3	provato	provato	provare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 92-4	BO005	92	4	anche,	anche	anche	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
--92-5	BO005	92	5	okay.	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	End=147.296	_	_	_	_
-+92-5	BO005	92	5	okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	End=147.296	_	_	_	_
- 93-0	BO005	93	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=147.77	_	_	_	_
--93-1	BO005	93	1	quindi	quindi	quindi	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+93-1	BO005	93	1	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 93-2	BO005	93	2	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 93-3	BO005	93	3	mi	mi	mi	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 93-4	BO005	93	4	serve	serve	servire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 93-5	BO005	93	5	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
--93-6	BO005	93	6	no~	no~	no~	ADV	_	_	_	linguistic	_	_	Interrupted=Yes|ProsodicLink=Yes	_	_	_	_	_
-+93-6	BO005	93	6	no~	no~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes|ProsodicLink=Yes	_	_	_	_	_
- 93-7	BO005	93	7	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 93-8	BO005	93	8	ho	ho	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 93-9	BO005	93	9	bisogno	bisogno	bisogno	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 93-10	BO005	93	10	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
--93-11	BO005	93	11	poder	poder	poder	VERB	_	_	_	linguistic	_	_	Lang=es	_	_	_	_	_
-+93-11	BO005	93	11	poder	poder	poder	VERB	_	_	_	linguistic	_	Language=spa	_	_	_	_	_	_
- 93-12	BO005	93	12	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 93-13	BO005	93	13	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
--93-14	BO005	93	14	pueres	pueres	pueres	VERB	_	_	_	linguistic	_	_	Lang=es	_	_	_	_	_
-+93-14	BO005	93	14	pueres	pueres	pueres	VERB	_	_	_	linguistic	_	Language=spa	_	_	_	_	_	_
- 93-15	BO005	93	15	o	o	o	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
--93-16	BO005	93	16	podrias.	podrias	podrias	VERB	_	_	_	linguistic	_	_	Intonation=Falling|Lang=es	End=151.5	_	_	_	_
-+93-16	BO005	93	16	podrias.	podrias	podrias	VERB	_	_	_	linguistic	_	Language=spa	Intonation=Falling	End=151.5	_	_	_	_
- 94-0	BO117	94	0	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	Begin=151.828	_	_	_	_
- 94-1	BO117	94	1	lei	lei	lei	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 94-2	BO117	94	2	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -555,23 +555,23 @@
- 99-1	BO005	99	1	dove:	dove	dove	ADV	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
- 99-2	BO005	99	2	devo	devo	dovere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 99-3	BO005	99	3	fare	fare	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
--99-4	BO005	99	4	click,	click	click	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Lang=en	End=159.788	_	_	_	_
--100-0	BO117	100	0	search.	search	search	VERB	_	_	_	linguistic	_	_	Intonation=Falling|Lang=en	Begin=162.015|End=162.3	_	_	_	_
-+99-4	BO005	99	4	click,	click	click	VERB	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=159.788	_	_	_	_
-+100-0	BO117	100	0	search.	search	search	VERB	_	_	_	linguistic	_	Language=eng	Intonation=Falling	Begin=162.015|End=162.3	_	_	_	_
- 101-0	BO117	101	0	torna	torna	tornare	VERB	_	_	_	linguistic	_	_	_	Begin=163.295	_	_	_	_
- 101-1	BO117	101	1	qua.	qua	qua	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=163.971	_	_	_	_
- 102-0	BO117	102	0	oppure,	oppure	oppure	CCONJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=166.611	_	_	_	_
- 102-1	BO117	102	1	sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=167.434	_	_	_	_
- 103-0	BO117	103	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=169.88|End=170.405	0x2	_	_	_
--104-0	BO005	104	0	°query	query	query	NOUN	_	_	_	linguistic	_	_	Volume=Low|Lang=en	Begin=171.315	_	_	_	_
--104-1	BO005	104	1	types,°	types	type	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Volume=Low|Lang=en	End=171.705	_	_	_	_
--105-0	BO117	105	0	query	query	query	NOUN	_	_	_	linguistic	_	_	Lang=en	Begin=171.705	_	_	_	_
--105-1	BO117	105	1	types,	types	type	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Lang=en	End=172.34	_	_	_	_
--106-0	BO117	106	0	°simple.°	simple	simple	ADJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low|Lang=en	Begin=173.035|End=173.296	_	_	_	_
--107-0	BO005	107	0	°okay.	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=173.626	_	_	_	_
--107-1	BO005	107	1	simple.°	simple	simple	ADJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low|Lang=en	End=174.703	_	_	_	_
-+104-0	BO005	104	0	°query	query	query	NOUN	_	_	_	linguistic	_	Language=eng	Volume=Low	Begin=171.315	_	_	_	_
-+104-1	BO005	104	1	types,°	types	type	NOUN	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising|Volume=Low	End=171.705	_	_	_	_
-+105-0	BO117	105	0	query	query	query	NOUN	_	_	_	linguistic	_	Language=eng	_	Begin=171.705	_	_	_	_
-+105-1	BO117	105	1	types,	types	type	NOUN	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=172.34	_	_	_	_
-+106-0	BO117	106	0	°simple.°	simple	simple	ADJ	_	_	_	linguistic	_	Language=eng	Intonation=Falling|Volume=Low	Begin=173.035|End=173.296	_	_	_	_
-+107-0	BO005	107	0	°okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=173.626	_	_	_	_
-+107-1	BO005	107	1	simple.°	simple	simple	ADJ	_	_	_	linguistic	_	Language=eng	Intonation=Falling|Volume=Low	End=174.703	_	_	_	_
- 108-0	BO005	108	0	e::	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=174.775|End=175.248	0x2	_	_	_
- 109-0	BO117	109	0	o	o	o	CCONJ	_	_	_	linguistic	_	_	_	Begin=175.451	_	_	_	_
--109-1	BO117	109	1	word	word	word	NOUN	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+109-1	BO117	109	1	word	word	word	NOUN	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
- 109-2	BO117	109	2	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 109-3	BO117	109	3	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 109-4	BO117	109	4	vuole.	vuole	volere	VERB	_	_	_	linguistic	_	_	Intonation=Falling	End=176.891	_	_	_	_
-@@ -583,10 +583,10 @@
- 112-0	BO117	112	0	sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=180.612	_	_	_	_
- 112-1	BO117	112	1	sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	End=181.055	_	_	_	_
- 113-0	BO005	113	0	qui,	qui	qui	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=187.696|End=187.876	_	_	_	_
--114-0	BO005	114	0	make	make	make	VERB	_	_	_	linguistic	_	_	Lang=en	Begin=188.09	_	_	_	_
--114-1	BO005	114	1	concordance,	concordance	concordance	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Lang=en	End=188.708	_	_	_	_
-+114-0	BO005	114	0	make	make	make	VERB	_	_	_	linguistic	_	Language=eng	_	Begin=188.09	_	_	_	_
-+114-1	BO005	114	1	concordance,	concordance	concordance	NOUN	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=188.708	_	_	_	_
- 115-0	BO117	115	0	sì.	sì	sì	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=188.726|End=188.865	_	_	_	_
--116-0	BO005	116	0	okay.	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=190.0|End=190.436	_	_	_	_
-+116-0	BO005	116	0	okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=190.0|End=190.436	_	_	_	_
- 117-0	BO005	117	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=190.805|End=191.575	0x2	_	_	_
- 118-0	BO005	118	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=193.321	_	_	_	_
- 118-1	BO005	118	1	quindi::	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	End=194.273	5x2	_	_	_
-@@ -596,7 +596,7 @@
- 119-3	BO005	119	3	po'	po'	poco	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 119-4	BO005	119	4	tutto	tutto	tutto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 119-5	BO005	119	5	questo,	questo	questo	DET	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
--119-6	BO005	119	6	[okay.	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	0-4(31)
-+119-6	BO005	119	6	[okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	_	_	_	_	0-4(31)
- 119-7	BO005	119	7	perfetto].	perfetto	perfetto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=197.482	_	_	_	0-8(31)
- 120-0	BO117	120	0	[ha	ha	avere	AUX	_	_	_	linguistic	_	_	_	Begin=196.825	_	_	_	0-2(32)
- 120-1	BO117	120	1	vist]o?	visto	vedere	VERB	_	_	_	linguistic	_	_	Intonation=Rising	_	_	_	_	0-4(32)
-@@ -618,15 +618,15 @@
- 122-12	BO005	122	12	sto	sto	stare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 122-13	BO005	122	13	cercando,	cercando	cercare	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=202.291	_	_	_	_
- 123-0	BO005	123	0	in	in	in	ADP	_	_	_	linguistic	_	_	_	Begin=202.945	_	_	_	_
--123-1	BO005	123	1	american	american	american	ADJ	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
--123-2	BO005	123	2	spanish	spanish	spanish	ADJ	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
-+123-1	BO005	123	1	american	american	american	ADJ	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+123-2	BO005	123	2	spanish	spanish	spanish	ADJ	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
- 123-3	BO005	123	3	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 123-4	BO005	123	4	poi	poi	poi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 123-5	BO005	123	5	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
--123-6	BO005	123	6	european	european	european	ADJ	_	_	_	linguistic	_	_	Lang=en	_	_	_	_	_
--123-7	BO005	123	7	spani[sh].	spanish	spanish	ADJ	_	_	_	linguistic	_	_	Intonation=Falling|Lang=en	End=205.48	_	_	_	5-7(33)
--124-0	BO117	124	0	[e]satto.	esatto	esatto	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=205.455|End=205.785	_	_	_	0-1(34)
--125-0	BO005	125	0	okay.	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=205.75|End=206.118	_	_	_	_
-+123-6	BO005	123	6	european	european	european	ADJ	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
-+123-7	BO005	123	7	spani[sh].	spanish	spanish	ADJ	_	_	_	linguistic	_	Language=eng	Intonation=Falling	End=205.48	_	_	_	5-7(33)
-+124-0	BO117	124	0	[e]satto.	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=205.455|End=205.785	_	_	_	0-1(34)
-+125-0	BO005	125	0	okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=205.75|End=206.118	_	_	_	_
- 126-0	BO005	126	0	°e	e	e	CCONJ	_	_	_	linguistic	_	_	Volume=Low	Begin=206.613	_	_	_	_
- 126-1	BO005	126	1	[faccio	faccio	fare	VERB	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	0-6(35)
- 126-2	BO005	126	2	un'	un'	uno	DET	_	_	_	linguistic	_	_	SpaceAfter=No|Volume=Low	_	_	_	_	0-3(35)
-@@ -639,7 +639,7 @@
- 127-4	BO117	127	4	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
- 127-5	BO117	127	5	i	i	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 127-6	BO117	127	6	d[ue	due	due	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	1-3(36)
--127-7	BO117	127	7	corpora	corpora	corpora	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(36)
-+127-7	BO117	127	7	corpora	corpora	corpus	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	0-7(36)
- 127-8	BO117	127	8	no],	no	no	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=209.99	_	_	_	0-2(36)
- 128-0	BO005	128	0	[sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	Begin=209.005	_	_	_	0-2(36)
- 128-1	BO005	128	1	i:]	i	il	DET	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	0x1	_	_	0-1(36)
-@@ -647,7 +647,7 @@
- 128-3	BO005	128	3	sì	sì	sì	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 128-4	BO005	128	4	lei	lei	lei	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 128-5	BO005	128	5	aveva	aveva	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
--128-6	BO005	128	6	mo~	mo~	mo~	x	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
-+128-6	BO005	128	6	mo~	mo~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
- 128-7	BO005	128	7	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 128-8	BO005	128	8	aveva	aveva	avere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 128-9	BO005	128	9	mostrato	mostrato	mostrare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -663,7 +663,7 @@
- 128-18a	BO005	128	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 128-18b	BO005	128	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 128-19	BO005	128	19	(guide),	guide	guide	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=214.75	_	_	0-5(0)	_
--129-0	BO117	129	0	esatto.	esatto	esatto	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=214.95|End=215.59	_	_	_	_
-+129-0	BO117	129	0	esatto.	esatto	esatto	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=214.95|End=215.59	_	_	_	_
- 130-0	BO005	130	0	lo	lo	lo	PRON	_	_	_	linguistic	_	_	_	Begin=215.641	_	_	_	_
- 130-1	BO005	130	1	posso	posso	potere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 130-2	BO005	130	2	fare,	fare	fare	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=216.55	_	_	_	_
-@@ -679,10 +679,10 @@
- 132-8	BO005	132	8	nella	nella	in+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 132-8a	BO005	132	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 132-8b	BO005	132	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
--132-9	BO005	132	9	mia	mia	mio	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+132-9	BO005	132	9	mia	mia	mio	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 132-10	BO005	132	10	ricerca	ricerca	ricerca	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
--132-11	BO005	132	11	cio[è],	cioè	cioè	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=221.89	_	_	_	3-4(37)
--133-0	BO117	133	0	[ce]rt[o].	certo	certo	ADV	_	_	_	linguistic	_	_	Intonation=Falling	Begin=221.743|End=222.13	_	_	_	0-2(37),4-5(38)
-+132-11	BO005	132	11	cio[è],	cioè	cioè	CCONJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=221.89	_	_	_	3-4(37)
-+133-0	BO117	133	0	[ce]rt[o].	certo	certo	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=221.743|End=222.13	_	_	_	0-2(37),4-5(38)
- 134-0	BO005	134	0	[fa]re	fare	fare	VERB	_	_	_	linguistic	_	_	_	Begin=222.015	_	_	_	0-2(38)
- 134-1	BO005	134	1	come	come	come	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 134-2	BO005	134	2	un'	un'	uno	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-@@ -706,11 +706,11 @@
- 135-9	BO117	135	9	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 135-10	BO117	135	10	sicuramente	sicuramente	sicuramente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 135-11	BO117	135	11	quella	quella	quello	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
--135-12	BO117	135	12	qualitativa	qualitativa	qualitativa	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+135-12	BO117	135	12	qualitativa	qualitativa	qualitativo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 135-13	BO117	135	13	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 135-14	BO117	135	14	più	più	più	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 135-15	BO117	135	15	interessante.	interessante	interessante	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=230.22	_	_	_	_
--136-0	BO005	136	0	okay.	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=230.22|End=230.639	_	_	_	_
-+136-0	BO005	136	0	okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=230.22|End=230.639	_	_	_	_
- 137-0	BO117	137	0	no,	no	no	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=230.639|End=230.841	_	_	_	_
- 138-0	BO117	138	0	e:h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=231.626	0x1	_	_	_
- 138-1	BO117	138	1	vedere	vedere	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -725,15 +725,15 @@
- 139-2	BO117	139	2	vediamo	vediamo	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 139-3	BO117	139	3	fenomeni	fenomeni	fenomeno	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 139-4	BO117	139	4	diversi.	diversi	diverso	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=237.09	_	_	_	_
--140-0	BO005	140	0	okay.	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=237.305|End=237.573	_	_	_	_
-+140-0	BO005	140	0	okay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=237.305|End=237.573	_	_	_	_
- 141-0	BO117	141	0	è	è	essere	AUX	_	_	_	linguistic	_	_	_	Begin=237.828	_	_	_	_
- 141-1	BO117	141	1	questa	questa	questo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 141-2	BO117	141	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 141-3	BO117	141	3	cosa	cosa	cosa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 141-4	BO117	141	4	interessa[nte].	interessante	interessante	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=239.285	_	_	_	9-12(39)
--142-0	BO005	142	0	[o]kay.	okay	okay	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=239.096|End=239.48	_	_	_	0-1(39)
-+142-0	BO005	142	0	[o]kay.	okay	ok	INTJ	_	_	_	linguistic	_	_	Intonation=Falling	Begin=239.096|End=239.48	_	_	_	0-1(39)
- 143-0	BO005	143	0	ci	ci	ci	PRON	_	_	_	linguistic	_	_	_	Begin=240.563	_	_	_	_
--143-1	BO005	143	1	proverò,	proverò	proverare	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
-+143-1	BO005	143	1	proverò,	proverò	provare	VERB	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
- 143-2	BO005	143	2	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 143-3	BO005	143	3	poi	poi	poi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 143-4	BO005	143	4	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	_	_	_	_
-@@ -761,11 +761,11 @@
- 144-7	BO117	144	8	mh	mh	mh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 144-8	BO117	144	9	appunto	appunto	appunto	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 144-9	BO117	144	10	dicevo	dicevo	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
--144-10	BO117	144	11	anche	anche	anche	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+144-10	BO117	144	11	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 144-11	BO117	144	12	alla	alla	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 144-11a	BO117	144	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 144-11b	BO117	144	_	_	la	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
--144-12	BO117	144	13	sua	sua	suo	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+144-12	BO117	144	13	sua	sua	suo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 144-13	BO117	144	14	collega	collega	collega	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 144-14	BO117	144	15	prima	prima	prima	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 144-15	BO117	144	16	lo	lo	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -783,10 +783,10 @@
- 145-6	BO117	145	6	più	più	più	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 145-7	BO117	145	7	attivo	attivo	attivo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 145-8	BO117	145	8	[no],	no	no	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=254.165	_	_	_	0-2(41)
--146-0	BO005	146	0	[certo]	certo	certo	ADV	_	_	_	linguistic	_	_	_	Begin=253.766	_	_	_	0-5(41)
--146-1	BO005	146	1	sui	sui	su+i	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+146-0	BO005	146	0	[certo]	certo	certo	ADJ	_	_	_	linguistic	_	_	_	Begin=253.766	_	_	_	0-5(41)
-+146-1	BO005	146	1	sui	sui	su+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 146-1a	BO005	146	_	_	su	su	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
--146-1b	BO005	146	_	_	i	i	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+146-1b	BO005	146	_	_	i	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 146-2	BO005	146	2	[sul	sul	su+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(47)
- 146-2a	BO005	146	_	_	su	su	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
- 146-2b	BO005	146	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-@@ -805,8 +805,8 @@
- 147-3	BO117	147	3	dati],	dati	dato	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=256.14	_	_	_	0-4(47)
- 148-0	TO999	148	0	[scusate]	scusate	scusare	VERB	_	_	_	linguistic	_	_	_	Begin=255.458	_	_	_	0-7(47)
- 148-1	TO999	148	1	posso?	posso	potere	VERB	_	_	_	linguistic	_	_	Intonation=Rising	End=256.543	_	_	_	_
--149-0	BO117	149	0	certo	certo	certo	ADV	_	_	_	linguistic	_	_	_	Begin=256.605	_	_	_	_
--149-1	BO117	149	1	certo	certo	certo	ADV	_	_	_	linguistic	_	_	_	End=257.305	_	_	_	_
-+149-0	BO117	149	0	certo	certo	certo	ADJ	_	_	_	linguistic	_	_	_	Begin=256.605	_	_	_	_
-+149-1	BO117	149	1	certo	certo	certo	ADJ	_	_	_	linguistic	_	_	_	End=257.305	_	_	_	_
- 150-0	BO117	150	0	una	una	uno	DET	_	_	_	linguistic	_	_	_	Begin=257.68	_	_	_	_
- 150-1	BO117	150	1	piccola	piccola	piccolo	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 150-2	BO117	150	2	[ricerca	ricerca	ricerca	NOUN	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-7(42)
-@@ -833,7 +833,7 @@
- 156-0	BO005	156	0	°[va]	va	andare	VERB	_	_	_	linguistic	_	_	Volume=Low	Begin=266.666	_	_	_	0-2(44)
- 156-1	BO005	156	1	bene.°	bene	bene	ADV	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	End=267.06	_	_	_	_
- 157-0	BO005	157	0	ah	ah	ah	INTJ	_	_	_	linguistic	_	_	_	Begin=267.611	_	_	_	_
--157-1	BO005	157	1	[okay	okay	okay	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(45)
-+157-1	BO005	157	1	[okay	okay	ok	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	0-4(45)
- 157-2	BO005	157	2	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	0-6(45)
- 157-3	BO005	157	3	xxx]	xxx	_	_	_	_	_	unknown	_	_	Syllables=3	_	_	_	_	0-3(45)
- 157-4	BO005	157	4	grazie	grazie	grazie	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-10-4	BO005	10	4	usted	usted	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++10-4	BO005	10	4	usted	usted	_	_	_	_	_	linguistic	_	Language=spa	_	_	_	_	_	_
+ 10-5	BO005	10	5	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 10-6	BO005	10	6	tu,	tu	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=22.865	_	_	_	_
+ 11-0	BO005	11	0	di	di	_	_	_	_	_	linguistic	_	_	_	Begin=23.446	_	_	_	_
+@@ -99,7 +99,7 @@
+ 15-10	BO005	15	10	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 15-11	BO005	15	11	spagna.	spagna	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=29.898	_	_	_	_
+ 16-0	BO117	16	0	m:[h]	mh	_	_	_	_	_	linguistic	_	_	_	Begin=30.04|End=30.273	0x1	_	_	1-2(2)
+-17-0	BO005	17	0	[q]uindo	quindo	_	_	_	_	_	linguistic	_	_	_	Begin=30.245	_	_	_	0-1(2)
++17-0	BO005	17	0	[q]uindi	quindi	_	_	_	_	_	linguistic	_	_	_	Begin=30.245	_	_	_	0-1(2)
+ 17-1	BO005	17	1	volevo	volevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 17-2	BO005	17	2	avere	avere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 17-3	BO005	17	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -119,20 +119,19 @@
+ 19-2	BO005	19	2	i:n	in	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
+ 19-3	BO005	19	3	>noi	noi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
+ 19-4	BO005	19	4	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
+-19-5	BO005	19	5	latino	latino	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+-19-6	BO005	19	6	america	america	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+-19-7	BO005	19	7	usiamo	usiamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+-19-8	BO005	19	8	troppo	troppo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
+-19-9	BO005	19	9	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+-19-10	BO005	19	10	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
+-19-11	BO005	19	11	puoi	puoi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
+-19-12	BO005	19	12	passare	passare	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
+-19-13	BO005	19	13	una<	una	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
+-19-14	BO005	19	14	<tazzi:na>	tazzina	_	_	_	_	_	linguistic	_	_	_	_	4x1	Slow=0-7(0)	_	_
+-19-15	BO005	19	15	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-19-16	BO005	19	16	zucchero	zucchero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-19-17	BO005	19	17	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-19-18	BO005	19	18	troppo.	troppo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=39.767	_	_	_	_
++19-5	BO005	19	5	latinoamerica	latinoamerica	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-13(0)	_	_
++19-7	BO005	19	6	usiamo	usiamo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
++19-8	BO005	19	7	troppo	troppo	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-6(0)	_	_
++19-9	BO005	19	8	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
++19-10	BO005	19	9	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-2(0)	_	_
++19-11	BO005	19	10	puoi	puoi	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-4(0)	_	_
++19-12	BO005	19	11	passare	passare	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-7(0)	_	_
++19-13	BO005	19	12	una<	una	_	_	_	_	_	linguistic	_	_	_	_	_	Fast=0-3(0)	_	_
++19-14	BO005	19	13	<tazzi:na>	tazzina	_	_	_	_	_	linguistic	_	_	_	_	4x1	Slow=0-7(0)	_	_
++19-15	BO005	19	14	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++19-16	BO005	19	15	zucchero	zucchero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++19-17	BO005	19	16	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++19-18	BO005	19	17	troppo.	troppo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=39.767	_	_	_	_
+ 20-0	BO005	20	0	cioè:	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=39.915	3x1	_	_	_
+ 20-1	BO005	20	1	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 20-2	BO005	20	2	esageriamo	esageriamo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -183,23 +182,22 @@
+ 33-6	BO005	33	6	dice,	dice	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=55.425	_	_	_	_
+ 34-0	BO005	34	0	che	che	_	_	_	_	_	linguistic	_	_	_	Begin=55.465	_	_	_	_
+ 34-1	BO005	34	1	su	su	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-2	BO005	34	2	sketch	sketch	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-3	BO005	34	3	engine	engine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-4	BO005	34	4	funziona	funziona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-5	BO005	34	5	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-6	BO005	34	6	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-7	BO005	34	7	così:	così	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
+-34-8	BO005	34	8	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-9	BO005	34	9	dice	dice	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-10	BO005	34	10	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-11	BO005	34	11	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-12	BO005	34	12	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
+-34-13	BO005	34	13	età	età	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-14	BO005	34	14	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-15	BO005	34	15	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-16	BO005	34	16	quello,	quello	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
+-34-17	BO005	34	17	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-34-18	BO005	34	18	no.	no	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=59.127	_	_	_	_
++34-2	BO005	34	2	sketchengine	sketchengine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++34-4	BO005	34	3	funziona	funziona	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++34-5	BO005	34	4	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++34-6	BO005	34	5	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++34-7	BO005	34	6	così:	così	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
++34-8	BO005	34	7	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++34-9	BO005	34	8	dice	dice	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++34-10	BO005	34	9	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++34-11	BO005	34	10	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++34-12	BO005	34	11	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
++34-13	BO005	34	12	età	età	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++34-14	BO005	34	13	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++34-15	BO005	34	14	tutto	tutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++34-16	BO005	34	15	quello,	quello	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++34-17	BO005	34	16	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++34-18	BO005	34	17	no.	no	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=59.127	_	_	_	_
+ 35-0	BO117	35	0	n[o].	no	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=59.126|End=59.305	_	_	_	1-2(7)
+ 36-0	BO005	36	0	[a]ssolutamente	assolutamente	_	_	_	_	_	linguistic	_	_	_	Begin=59.203	_	_	_	0-1(7)
+ 36-1	BO005	36	1	no.	no	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=59.878	_	_	_	_
+@@ -435,9 +433,8 @@
+ 81-3	BO005	81	3	già	già	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 81-4	BO005	81	4	con	con	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 81-5	BO005	81	5	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-81-6	BO005	81	6	sketch	sketch	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-81-7	BO005	81	7	engine	engine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-81-8	BO005	81	8	e:	e	_	_	_	_	_	linguistic	_	_	_	End=132.758	0x1	_	_	_
++81-6	BO005	81	6	sketchengine	sketchengine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++81-8	BO005	81	7	e:	e	_	_	_	_	_	linguistic	_	_	_	End=132.758	0x1	_	_	_
+ 82-0	BO005	82	0	sempre	sempre	_	_	_	_	_	linguistic	_	_	_	Begin=133.096	_	_	_	_
+ 82-1	BO005	82	1	dice	dice	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 82-2	BO005	82	2	questo.	questo	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=134.276	_	_	_	_
+@@ -466,7 +463,7 @@
+ 89-1	BO117	89	1	i]l	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(28)
+ 89-2	BO117	89	2	lemma	lemma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 89-3	BO117	89	3	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-89-4	BO117	89	4	poder.	poder	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=144.393	_	_	_	_
++89-4	BO117	89	4	poder.	poder	_	_	_	_	_	linguistic	_	Language=spa	Intonation=Falling	End=144.393	_	_	_	_
+ 90-0	BO005	90	0	[°quindi°],	quindi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Volume=Low	Begin=143.03|End=143.37	_	_	_	0-6(28)
+ 91-0	BO005	91	0	okay.	okay	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=145.14|End=145.568	_	_	_	_
+ 92-0	BO005	92	0	ma	ma	_	_	_	_	_	linguistic	_	_	_	Begin=145.94	_	_	_	_
+@@ -486,12 +483,12 @@
+ 93-8	BO005	93	8	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 93-9	BO005	93	9	bisogno	bisogno	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 93-10	BO005	93	10	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-93-11	BO005	93	11	poder	poder	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++93-11	BO005	93	11	poder	poder	_	_	_	_	_	linguistic	_	Language=spa	_	_	_	_	_	_
+ 93-12	BO005	93	12	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 93-13	BO005	93	13	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-93-14	BO005	93	14	pueres	pueres	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++93-14	BO005	93	14	pueres	pueres	_	_	_	_	_	linguistic	_	Language=spa	_	_	_	_	_	_
+ 93-15	BO005	93	15	o	o	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-93-16	BO005	93	16	podrias.	podrias	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=151.5	_	_	_	_
++93-16	BO005	93	16	podrias.	podrias	_	_	_	_	_	linguistic	_	Language=spa	Intonation=Falling	End=151.5	_	_	_	_
+ 94-0	BO117	94	0	se	se	_	_	_	_	_	linguistic	_	_	_	Begin=151.828	_	_	_	_
+ 94-1	BO117	94	1	lei	lei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 94-2	BO117	94	2	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -526,23 +523,23 @@
+ 99-1	BO005	99	1	dove:	dove	_	_	_	_	_	linguistic	_	_	_	_	3x1	_	_	_
+ 99-2	BO005	99	2	devo	devo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 99-3	BO005	99	3	fare	fare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-99-4	BO005	99	4	click,	click	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=159.788	_	_	_	_
+-100-0	BO117	100	0	search.	search	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=162.015|End=162.3	_	_	_	_
++99-4	BO005	99	4	click,	click	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=159.788	_	_	_	_
++100-0	BO117	100	0	search.	search	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling	Begin=162.015|End=162.3	_	_	_	_
+ 101-0	BO117	101	0	torna	torna	_	_	_	_	_	linguistic	_	_	_	Begin=163.295	_	_	_	_
+ 101-1	BO117	101	1	qua.	qua	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=163.971	_	_	_	_
+ 102-0	BO117	102	0	oppure,	oppure	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=166.611	_	_	_	_
+ 102-1	BO117	102	1	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=167.434	_	_	_	_
+ 103-0	BO117	103	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=169.88|End=170.405	0x2	_	_	_
+-104-0	BO005	104	0	°query	query	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=171.315	_	_	_	_
+-104-1	BO005	104	1	types,°	types	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Volume=Low	End=171.705	_	_	_	_
+-105-0	BO117	105	0	query	query	_	_	_	_	_	linguistic	_	_	_	Begin=171.705	_	_	_	_
+-105-1	BO117	105	1	types,	types	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=172.34	_	_	_	_
+-106-0	BO117	106	0	°simple.°	simple	_	_	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=173.035|End=173.296	_	_	_	_
++104-0	BO005	104	0	°query	query	_	_	_	_	_	linguistic	_	Language=eng	Volume=Low	Begin=171.315	_	_	_	_
++104-1	BO005	104	1	types,°	types	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising|Volume=Low	End=171.705	_	_	_	_
++105-0	BO117	105	0	query	query	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=171.705	_	_	_	_
++105-1	BO117	105	1	types,	types	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=172.34	_	_	_	_
++106-0	BO117	106	0	°simple.°	simple	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling|Volume=Low	Begin=173.035|End=173.296	_	_	_	_
+ 107-0	BO005	107	0	°okay.	okay	_	_	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	Begin=173.626	_	_	_	_
+-107-1	BO005	107	1	simple.°	simple	_	_	_	_	_	linguistic	_	_	Intonation=Falling|Volume=Low	End=174.703	_	_	_	_
++107-1	BO005	107	1	simple.°	simple	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling|Volume=Low	End=174.703	_	_	_	_
+ 108-0	BO005	108	0	e::	e	_	_	_	_	_	linguistic	_	_	_	Begin=174.775|End=175.248	0x2	_	_	_
+ 109-0	BO117	109	0	o	o	_	_	_	_	_	linguistic	_	_	_	Begin=175.451	_	_	_	_
+-109-1	BO117	109	1	word	word	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++109-1	BO117	109	1	word	word	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
+ 109-2	BO117	109	2	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 109-3	BO117	109	3	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 109-4	BO117	109	4	vuole.	vuole	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=176.891	_	_	_	_
+@@ -554,8 +551,8 @@
+ 112-0	BO117	112	0	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=180.612	_	_	_	_
+ 112-1	BO117	112	1	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=181.055	_	_	_	_
+ 113-0	BO005	113	0	qui,	qui	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=187.696|End=187.876	_	_	_	_
+-114-0	BO005	114	0	make	make	_	_	_	_	_	linguistic	_	_	_	Begin=188.09	_	_	_	_
+-114-1	BO005	114	1	concordance,	concordance	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=188.708	_	_	_	_
++114-0	BO005	114	0	make	make	_	_	_	_	_	linguistic	_	Language=eng	_	Begin=188.09	_	_	_	_
++114-1	BO005	114	1	concordance,	concordance	_	_	_	_	_	linguistic	_	Language=eng	Intonation=WeaklyRising	End=188.708	_	_	_	_
+ 115-0	BO117	115	0	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=188.726|End=188.865	_	_	_	_
+ 116-0	BO005	116	0	okay.	okay	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=190.0|End=190.436	_	_	_	_
+ 117-0	BO005	117	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=190.805|End=191.575	0x2	_	_	_
+@@ -589,13 +586,13 @@
+ 122-12	BO005	122	12	sto	sto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 122-13	BO005	122	13	cercando,	cercando	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=202.291	_	_	_	_
+ 123-0	BO005	123	0	in	in	_	_	_	_	_	linguistic	_	_	_	Begin=202.945	_	_	_	_
+-123-1	BO005	123	1	american	american	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-123-2	BO005	123	2	spanish	spanish	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++123-1	BO005	123	1	american	american	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++123-2	BO005	123	2	spanish	spanish	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
+ 123-3	BO005	123	3	e	e	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 123-4	BO005	123	4	poi	poi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 123-5	BO005	123	5	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-123-6	BO005	123	6	european	european	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-123-7	BO005	123	7	spani[sh].	spanish	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=205.48	_	_	_	5-7(33)
++123-6	BO005	123	6	european	european	_	_	_	_	_	linguistic	_	Language=eng	_	_	_	_	_	_
++123-7	BO005	123	7	spani[sh].	spanish	_	_	_	_	_	linguistic	_	Language=eng	Intonation=Falling	End=205.48	_	_	_	5-7(33)
+ 124-0	BO117	124	0	[e]satto.	esatto	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=205.455|End=205.785	_	_	_	0-1(34)
+ 125-0	BO005	125	0	okay.	okay	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=205.75|End=206.118	_	_	_	_
+ 126-0	BO005	126	0	°e	e	_	_	_	_	_	linguistic	_	_	Volume=Low	Begin=206.613	_	_	_	_
+@@ -718,24 +715,25 @@
+ 143-16	BO005	143	16	°o	o	_	_	_	_	_	linguistic	_	_	Volume=Low	_	_	_	_	_
+ 143-17	BO005	143	17	[semplicemente],°	semplicemente	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising|Volume=Low	End=246.0	_	_	_	0-13(40)
+ 144-0	BO117	144	0	[mh	mh	_	_	_	_	_	linguistic	_	_	_	Begin=245.33	_	_	_	0-2(40)
+-144-1	BO117	144	1	no]é	noé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(40)
+-144-2	BO117	144	2	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-3	BO117	144	3	ricerchina	ricerchina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-4	BO117	144	4	insomma	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-5	BO117	144	5	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-6	BO117	144	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-7	BO117	144	7	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-8	BO117	144	8	appunto	appunto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-9	BO117	144	9	dicevo	dicevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-10	BO117	144	10	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-11	BO117	144	11	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-12	BO117	144	12	sua	sua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-13	BO117	144	13	collega	collega	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-14	BO117	144	14	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-15	BO117	144	15	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-16	BO117	144	16	scopo	scopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-17	BO117	144	17	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-144-18	BO117	144	18	proprio,	proprio	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=250.651	_	_	_	_
++144-1	BO117	144	1	no]	no	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(40)
++144-19	BO117	144	2	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-2	BO117	144	3	una	una	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-3	BO117	144	4	ricerchina	ricerchina	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-4	BO117	144	5	insomma	insomma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-5	BO117	144	6	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-6	BO117	144	7	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-7	BO117	144	8	mh	mh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-8	BO117	144	9	appunto	appunto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-9	BO117	144	10	dicevo	dicevo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-10	BO117	144	11	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-11	BO117	144	12	alla	alla	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-12	BO117	144	13	sua	sua	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-13	BO117	144	14	collega	collega	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-14	BO117	144	15	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-15	BO117	144	16	lo	lo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-16	BO117	144	17	scopo	scopo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-17	BO117	144	18	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++144-18	BO117	144	19	proprio,	proprio	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=250.651	_	_	_	_
+ 145-0	BO117	145	0	farvi	farvi	_	_	_	_	_	linguistic	_	_	_	Begin=251.09	_	_	_	_
+ 145-1	BO117	145	1	lavorare	lavorare	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 145-2	BO117	145	2	in	in	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -743,7 +741,7 @@
+ 145-4	BO117	145	4	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 145-5	BO117	145	5	po'	po'	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 145-6	BO117	145	6	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-145-7	BO117	145	7	arrivo	arrivo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++145-7	BO117	145	7	attivo	attivo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 145-8	BO117	145	8	[no],	no	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=254.165	_	_	_	0-2(41)
+ 146-0	BO005	146	0	[certo]	certo	_	_	_	_	_	linguistic	_	_	_	Begin=253.766	_	_	_	0-5(41)
+ 146-1	BO005	146	1	sui	sui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_

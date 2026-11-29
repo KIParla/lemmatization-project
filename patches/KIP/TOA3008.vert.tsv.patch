@@ -114,6 +114,15 @@
  608-27	TO052	608	27	mi	mi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  608-28	TO052	608	28	avesse	avesse	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  608-29	TO052	608	29	fatto	fatto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -4641,7 +4643,7 @@
+ 714-3	TO050	714	3	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 714-4	TO050	714	4	abbandonano	abbandonano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 714-5	TO050	714	5	a:[i	ai	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	1-2(146)
+-714-6	TO050	714	6	xxismi:],	xxismi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2641.02	5x1	_	_	0-6(146)
++714-6	TO050	714	6	xxismi:],	xismi	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2641.02	5x1	_	_	0-6(146)
+ 715-0	TO052	715	0	[che	che	_	_	_	_	_	linguistic	_	_	_	Begin=2639.691	_	_	_	0-3(146)
+ 715-1	TO052	715	1	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(146)
+ 715-2	TO052	715	2	che]	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(146)
 @@ -4740,11 +4742,12 @@
  726-4	TO048	726	4	sei	sei	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(151)
  726-5	TO048	726	5	arrivato]	arrivato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(151)
@@ -178,11 +187,20 @@
 -936-11	TO048	936	11	ventanni	ventanni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(212)
 -936-12	TO048	936	12	sì].	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3085.673	_	_	_	0-2(212)
 +936-11	TO048	936	11	vent'	vent'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-8(212)
-+936-15	TO	936	12	anni	anni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++936-15	TO048	936	12	anni	anni	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +936-12	TO048	936	13	sì].	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3085.673	_	_	_	0-2(212)
  937-0	TO050	937	0	[la	la	_	_	_	_	_	linguistic	_	_	_	Begin=3082.835	_	_	_	0-2(211)
  937-1	TO050	937	1	sindrome	sindrome	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(211)
  937-2	TO050	937	2	dell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	0-5(211)
+@@ -5800,7 +5804,7 @@
+ 938-9	TO052	938	9	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-3(213)
+ 938-10	TO052	938	10	bluff].	bluff	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3087.214	_	_	_	0-5(213)
+ 939-0	TO048	939	0	[sì	sì	_	_	_	_	_	linguistic	_	_	_	Begin=3086.466	_	_	_	0-2(213)
+-939-1	TO048	939	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(213)
++939-1	TO048	939	1	sì	sì	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(213)
+ 939-2	TO048	939	2	xx	xx	_	_	_	_	_	unknown	_	_	Syllables=2	_	_	_	_	0-2(213)
+ 939-3	TO048	939	3	sindrome]	sindrome	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-8(213)
+ 939-4	TO048	939	4	dell'	dell'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 @@ -5871,7 +5875,7 @@
  945-5	TO048	945	5	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3109.036	_	_	_	_
  946-0	TO050	946	0	[quella	quella	_	_	_	_	_	linguistic	_	_	_	Begin=3107.173	_	_	_	0-6(215)
@@ -201,15 +219,111 @@
  950-1	TO048	950	1	i	i	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  950-2	TO048	950	2	sofi[sti].	sofisti	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3118.02	_	_	_	4-7(217)
  951-0	TO052	951	0	[è	è	_	_	_	_	_	linguistic	_	_	_	Begin=3117.606	_	_	_	0-1(217)
-@@ -5949,7 +5953,7 @@
+@@ -5947,11 +5951,11 @@
+ 958-16	TO052	958	16	russe:ll,	russell	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3133.897	4x1	_	_	_
+ 959-0	TO050	959	0	ah.	ah	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=3133.897|End=3134.265	_	_	_	_
  960-0	TO052	960	0	[il	il	_	_	_	_	_	linguistic	_	_	_	Begin=3134.395	_	_	_	0-2(221)
- 960-1	TO052	960	1	xxcci	xxcci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(221)
+-960-1	TO052	960	1	xxcci	xxcci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(221)
++960-1	TO052	960	1	xxcci	xcci	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-5(221)
  960-2	TO052	960	2	i]l	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-1(221)
 -960-3	TO052	960	3	x[x~]	xx~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	End=3135.959	_	_	_	1-3(222)
 +960-3	TO052	960	3	x[x]	xx	_	_	_	_	_	linguistic	_	_	_	End=3135.959	_	_	_	1-3(222)
  961-0	TO048	961	0	[il	il	_	_	_	_	_	linguistic	_	_	_	Begin=3134.395	_	_	_	0-2(221)
- 961-1	TO048	961	1	xxcci].	xxcci	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3135.51	_	_	_	0-5(221)
+-961-1	TO048	961	1	xxcci].	xxcci	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3135.51	_	_	_	0-5(221)
++961-1	TO048	961	1	xxcci].	xcci	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3135.51	_	_	_	0-5(221)
  962-0	TO050	962	0	[ci]oè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=3135.741	_	_	_	0-2(222)
+ 962-1	TO050	962	1	qual	qual	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 962-2	TO050	962	2	era?	era	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=3136.598	_	_	_	_
+@@ -6142,7 +6146,7 @@
+ 999-8	TO052	999	8	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 999-9	TO052	999	9	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 999-10	TO052	999	10	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-999-11	TO052	999	11	sè.	sè	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3201.008	_	_	_	_
++999-11	TO052	999	11	sé.	sé	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3201.008	_	_	_	_
+ 1000-0	TO052	1000	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=3202.573	_	_	_	_
+ 1000-1	TO052	1000	1	barbiere	barbiere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1000-2	TO052	1000	2	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -6167,7 +6171,7 @@
+ 1003-11	TO052	1003	11	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1003-12	TO052	1003	12	barba	barba	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1003-13	TO052	1003	13	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1003-14	TO052	1003	14	sè.	sè	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3211.48	_	_	_	_
++1003-14	TO052	1003	14	sé.	sé	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3211.48	_	_	_	_
+ 1004-0	TO052	1004	0	il	il	_	_	_	_	_	linguistic	_	_	_	Begin=3211.831	_	_	_	_
+ 1004-1	TO052	1004	1	barbiere	barbiere	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1004-2	TO052	1004	2	a	a	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -6231,7 +6235,7 @@
+ 1013-3	TO050	1013	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1013-4	TO050	1013	4	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1013-5	TO050	1013	5	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1013-6	TO050	1013	6	sè	sè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1013-6	TO050	1013	6	sé	sé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1013-7	TO050	1013	7	prima	prima	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1013-8	TO050	1013	8	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1013-9	TO050	1013	9	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -6260,7 +6264,7 @@
+ 1015-10	TO050	1015	10	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(232)
+ 1015-11	TO050	1015	11	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(232)
+ 1015-12	TO050	1015	12	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(232)
+-1015-13	TO050	1015	13	sè	sè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(232)
++1015-13	TO050	1015	13	sé	sé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(232)
+ 1015-14	TO050	1015	14	quin]di	quindi	_	_	_	_	_	linguistic	_	_	PauseAfter=Yes	_	_	_	_	0-4(232)
+ 1015-15	TO050	1015	15	(.)	(.)	_	_	_	_	_	shortpause	_	_	_	_	_	_	_	_
+ 1015-16	TO050	1015	16	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -6269,7 +6273,7 @@
+ 1015-19	TO050	1015	19	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1015-20	TO050	1015	20	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1015-21	TO050	1015	21	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1015-22	TO050	1015	22	sè	sè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1015-22	TO050	1015	22	sé	sé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1015-23	TO050	1015	23	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1015-24	TO050	1015	24	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1015-25	TO050	1015	25	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -6309,7 +6313,7 @@
+ 1018-12	TO050	1018	12	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(488)
+ 1018-13	TO050	1018	13	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(488)
+ 1018-14	TO050	1018	14	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(488)
+-1018-15	TO050	1018	15	sè].	sè	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3248.01	_	_	_	0-2(488)
++1018-15	TO050	1018	15	sé].	sé	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3248.01	_	_	_	0-2(488)
+ 1019-0	TO048	1019	0	[(infatti	infatti	_	_	_	_	_	linguistic	_	_	_	Begin=3244.19	_	_	0-7(0)	0-7(488)
+ 1019-1	TO048	1019	1	è,)]	è	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3245.0	_	_	0-1(0)	0-1(488)
+ 1020-0	TO052	1020	0	[no	no	_	_	_	_	_	linguistic	_	_	_	Begin=3244.87	_	_	_	0-2(488)
+@@ -6324,7 +6328,7 @@
+ 1020-9	TO052	1020	9	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(488)
+ 1020-10	TO052	1020	10	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(488)
+ 1020-11	TO052	1020	11	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(488)
+-1020-12	TO052	1020	12	sè].	sè	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3248.0	_	_	_	0-2(488)
++1020-12	TO052	1020	12	sé].	sé	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3248.0	_	_	_	0-2(488)
+ 1021-0	TO050	1021	0	però	però	_	_	_	_	_	linguistic	_	_	_	Begin=3249.97	_	_	_	_
+ 1021-1	TO050	1021	1	secondo	secondo	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1021-2	TO050	1021	2	me	me	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -6406,7 +6410,7 @@
+ 1034-3	TO050	1034	3	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1034-4	TO050	1034	4	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1034-5	TO050	1034	5	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1034-6	TO050	1034	6	sè.	sè	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3273.255	_	_	_	_
++1034-6	TO050	1034	6	sé.	sé	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3273.255	_	_	_	_
+ 1035-0	TO052	1035	0	sì.	sì	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=3273.4|End=3273.806	_	_	_	_
+ 1036-0	TO050	1036	0	quando	quando	_	_	_	_	_	linguistic	_	_	_	Begin=3274.5	_	_	_	_
+ 1036-1	TO050	1036	1	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -6415,7 +6419,7 @@
+ 1036-4	TO050	1036	4	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1036-5	TO050	1036	5	fa	fa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1036-6	TO050	1036	6	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1036-7	TO050	1036	7	sè?	sè	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=3276.163	_	_	_	_
++1036-7	TO050	1036	7	sé?	sé	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=3276.163	_	_	_	_
+ 1037-0	TO050	1037	0	cioè	cioè	_	_	_	_	_	linguistic	_	_	_	Begin=3277.575	_	_	_	_
+ 1037-1	TO050	1037	1	lui	lui	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1037-2	TO050	1037	2	la	la	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+@@ -6437,7 +6441,7 @@
+ 1038-14	TO050	1038	14	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1038-15	TO050	1038	15	te,	te	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
+ 1038-16	TO050	1038	16	da	da	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-1038-17	TO050	1038	17	sè	sè	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1038-17	TO050	1038	17	sé	sé	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1038-18	TO050	1038	18	come	come	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1038-19	TO050	1038	19	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+ 1038-20	TO050	1038	20	dice.	dice	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3283.5	_	_	_	_
 @@ -6621,7 +6625,7 @@
  1071-1	TO052	1071	1	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1071-2	TO052	1071	2	che,	che	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3343.724	_	_	_	_
@@ -219,28 +333,6 @@
  1073-1	TO052	1073	1	c~	c~	_	_	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
  1073-2	TO052	1073	2	eh	eh	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1073-3	TO052	1073	3	ne	ne	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-@@ -7711,7 +7715,7 @@
- 1280-3	TO050	1280	3	pronuncia	pronuncia	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1280-4	TO050	1280	4	davvero	davvero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1280-5	TO050	1280	5	bourdieu?	bourdieu	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=3758.888	_	_	_	_
--1281-0	TO052	1281	0	<bourdieu>.	bourdieu	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=3759.16|End=3759.985	_	Slow=0-8(0)	_	_
-+1281-0	TO052	1281	0	<bourdieu>..	bourdieu..	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=3759.16|End=3759.985	_	Slow=0-8(0)	_	_
- 1282-0	TO050	1282	0	non	non	_	_	_	_	_	linguistic	_	_	_	Begin=3760.315	_	_	_	_
- 1282-1	TO050	1282	1	burdie?	burdie	_	_	_	_	_	linguistic	_	_	Intonation=Rising	End=3761.656	_	_	_	_
- 1283-0	TO052	1283	0	è	è	_	_	_	_	_	linguistic	_	_	_	Begin=3761.84	_	_	_	_
-@@ -7853,10 +7857,10 @@
- 1312-8	TO052	1312	8	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	0-2(310)
- 1312-9	TO052	1312	9	pronuncia].	pronuncia	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3804.955	_	_	_	0-9(310)
- 1313-0	TO048	1313	0	[de	de	_	_	_	_	_	linguistic	_	_	_	Begin=3804.511	_	_	_	0-2(310)
--1313-1	TO048	1313	1	saint]-exupéry.	saint-exupéry	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3805.681	_	_	_	0-5(310)
-+1313-1	TO048	1313	1	saint]~exupéry.	saint~exupéry.	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3805.681	_	_	_	0-5(310)
- 1314-0	TO050	1314	0	eh?	eh	_	_	_	_	_	linguistic	_	_	Intonation=Rising	Begin=3806.253|End=3806.611	_	_	_	_
- 1315-0	TO048	1315	0	<de	de	_	_	_	_	_	linguistic	_	_	_	Begin=3806.975	_	Slow=0-2(0)	_	_
--1315-1	TO048	1315	1	saint-exupéry>.	saint-exupéry	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3808.955	_	Slow=0-13(0)	_	_
-+1315-1	TO048	1315	1	saint-exupéry>.	saint-exupéry.	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=3808.955	_	Slow=0-13(0)	_	_
- 1316-0	TO050	1316	0	perché	perché	_	_	_	_	_	linguistic	_	_	_	Begin=3809.323	_	_	_	_
- 1316-1	TO050	1316	1	io	io	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
- 1316-2	TO050	1316	2	ho	ho	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 @@ -8346,7 +8350,7 @@
  1399-3	TO048	1399	3	e::h	eh	_	_	_	_	_	linguistic	_	_	ProsodicLink=Yes	_	0x2	_	_	_
  1399-4	TO048	1399	4	m:h	mh	_	_	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
@@ -365,7 +457,7 @@
  1933-17	TO048	1933	17	se	se	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1933-18	TO048	1933	18	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -1933-19	TO048	1933	19	diffiicle	diffiicle	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+1933-19	TO048	1933	19	diffiicile	diffiicile	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
++1933-19	TO048	1933	19	diffiicile	difficile	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
  1933-20	TO048	1933	20	capire.	capire	_	_	_	_	_	linguistic	_	_	Intonation=Falling	End=5305.716	_	_	_	_
  1934-0	TO048	1934	0	questa	questa	_	_	_	_	_	linguistic	_	_	_	Begin=5306.079	_	_	_	_
  1934-1	TO048	1934	1	cosa	cosa	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -374,7 +466,7 @@
  1997-0	TO052	1997	0	chiama	chiama	_	_	_	_	_	linguistic	_	_	_	Begin=5455.645	_	_	_	_
  1997-1	TO052	1997	1	<papà:>,	papà	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=5456.893	3x1	Slow=0-4(0)	_	_
 -1998-0	TO052	1998	0	<papà>,	papà	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=5457.126|End=5457.788	_	Slow=0-4(0)	_	_
-+1998-0	TO052	1998	0	<papà>.,	papà.,	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=5457.126|End=5457.788	_	Slow=0-4(0)	_	_
++1998-0	TO052	1998	0	<papà>.	papà	_	_	_	_	_	linguistic	_	_	Intonation=Falling	Begin=5457.126|End=5457.788	_	Slow=0-4(0)	_	_
  1999-0	TO052	1999	0	ridendo,	ridendo	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	Begin=5459.472	_	_	_	_
  1999-1	TO052	1999	1	((ride))	((ride))	_	_	_	_	_	nonverbalbehavior	_	_	_	End=5461.834	_	_	_	_
  2000-0	TO052	2000	0	(mi)	mi	_	_	_	_	_	linguistic	_	_	_	Begin=5462.275	_	_	0-2(0)	_

@@ -43,7 +43,7 @@
 -2-8	BO093	2	8	è	è	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -2-9	BO093	2	9	vero	vero	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -2-10	BO093	2	10	martedì,	martedì	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=17.638	_	_	_	_
--3-0	BO093	3	0	((ride))	((ride))	_	_	_	_	_	linguistic	_	_	_	Begin=17.953	_	_	_	0-4(?)
+-3-0	BO093	3	0	[((ride))]	((ride))	_	_	_	_	_	linguistic	_	_	_	Begin=17.953	_	_	_	0-4(?)
 -3-1	BO093	3	1	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -3-2	BO093	3	2	tu:tti,	tutti	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=19.97	1x1	_	_	_
 -4-0	BO093	4	0	ehe	ehe	_	_	_	_	_	linguistic	_	_	_	Begin=20.714	_	_	_	_
@@ -127,7 +127,7 @@
 +2-8	BO093	2	8	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2-9	BO093	2	9	vero	vero	vero	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +2-10	BO093	2	10	martedì,	martedì	martedì	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=17.638	_	_	_	_
-+3-0	BO093	3	0	((ride))	((ride))	NVB	NVB	_	_	_	linguistic	_	_	_	Begin=17.953	_	_	_	0-4(?)
++3-0	BO093	3	0	[((ride))]	((ride))	NVB	NVB	_	_	_	linguistic	_	_	_	Begin=17.953	_	_	_	0-4(?)
 +3-1	BO093	3	1	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +3-2	BO093	3	2	tu:tti,	tutti	tutto	PRON	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=19.97	1x1	_	_	_
 +4-0	BO093	4	0	ehe	ehe	ehe	INTJ	_	_	_	linguistic	_	_	_	Begin=20.714	_	_	_	_
@@ -403,7 +403,7 @@
 +6-22	BO093	6	22	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +6-23	BO093	6	23	parlare	parlare	parlare	VERB	_	_	_	linguistic	_	_	_	End=42.924	_	_	_	_
 +7-0	BO093	7	0	delle	delle	di+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=44.084	_	_	_	_
-+7-0a	BO093	7	_	_	de	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
++7-0a	BO093	7	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +7-0b	BO093	7	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +7-1	BO093	7	1	dei	dei	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +7-1a	BO093	7	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -1712,7 +1712,7 @@
 +58-4	BO093	58	4	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +58-5	BO093	58	5	corea	corea	corea	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +58-6	BO093	58	6	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+58-7	BO093	58	7	huntington	huntington	Huntington	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++58-7	BO093	58	7	huntington	huntington	Huntington	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +58-8	BO093	58	8	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +58-9	BO093	58	9	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +58-10	BO093	58	10	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1755,8 +1755,8 @@
 -62-5	BO093	62	5	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -62-6	BO093	62	6	xxxte	xxxte	_	_	_	_	_	linguistic	_	_	_	End=435.409	_	_	_	_
 -63-0	BO093	63	0	allora	allora	_	_	_	_	_	linguistic	_	_	_	Begin=436.335|End=437.011	_	_	_	_
--64-0	BO093	64	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=437.807|End=439.079	_	_	_	_
--64-1	BO093	_	0	ovviamente,	ovviamente	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
+-64-0	BO093	64	0	eh	eh	_	_	_	_	_	linguistic	_	_	_	Begin=437.807	_	_	_	_
+-64-1	BO093	64	1	ovviamente,	ovviamente	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=439.079	_	_	_	_
 -65-0	BO093	65	0	quando	quando	_	_	_	_	_	linguistic	_	_	_	Begin=441.656	_	_	_	_
 -65-1	BO093	65	1	si	si	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -65-2	BO093	65	2	considerano	considerano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -1816,8 +1816,8 @@
 +62-5	BO093	62	5	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +62-6	BO093	62	6	xxxte	xxxte	xxxta	NOUN	_	_	_	linguistic	_	_	_	End=435.409	_	_	_	_
 +63-0	BO093	63	0	allora	allora	allora	ADV	_	_	_	linguistic	_	_	_	Begin=436.335|End=437.011	_	_	_	_
-+64-0	BO093	64	0	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=437.807|End=439.079	_	_	_	_
-+64-1	BO093	_	0	ovviamente,	ovviamente	ovviamente	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++64-0	BO093	64	0	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=437.807	_	_	_	_
++64-1	BO093	64	1	ovviamente,	ovviamente	ovviamente	ADV	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=439.079	_	_	_	_
 +65-0	BO093	65	0	quando	quando	quando	SCONJ	_	_	_	linguistic	_	_	_	Begin=441.656	_	_	_	_
 +65-1	BO093	65	1	si	si	si	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +65-2	BO093	65	2	considerano	considerano	considerare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2562,7 +2562,7 @@
 +69-2	BO093	69	2	nel	nel	in+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +69-2a	BO093	69	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +69-2b	BO093	69	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+69-3	BO093	69	3	parkinson	parkinson	parkinson	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++69-3	BO093	69	3	parkinson	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +69-4	BO093	69	4	associamo	associamo	associare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +69-5	BO093	69	5	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +69-6	BO093	69	6	malattia	malattia	malattia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2644,7 +2644,7 @@
 +78-1	BO093	78	1	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +78-2	BO093	78	2	morbo	morbo	morbo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +78-3	BO093	78	3	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+78-4	BO093	78	4	parkinson	parkinson	Parkinson	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++78-4	BO093	78	4	parkinson	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +78-5	BO093	78	5	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +78-6	BO093	78	6	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +78-7	BO093	78	7	grande	grande	grande	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -2658,7 +2658,7 @@
 +78-15	BO093	78	15	demenza,	demenza	demenza	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=526.49	_	_	_	_
 +79-0	BO093	79	0	a::	a	a	ADP	_	_	_	linguistic	_	_	_	Begin=526.841	0x2	_	_	_
 +79-1	BO093	79	1	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+79-2	BO093	79	2	parkinson.	parkinson	parkinson	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=528.691	_	_	_	_
++79-2	BO093	79	2	parkinson.	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	End=528.691	_	_	_	_
 +80-0	BO093	80	0	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=529.288	_	_	_	_
 +80-1	BO093	80	1	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +80-2	BO093	80	2	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -3530,8 +3530,8 @@
 -157-1	BO093	157	1	presenza	presenza	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -157-2	BO093	157	2	di	di	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -157-3	BO093	157	3	un	un	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--157-4	BO093	157	4	aggregato	aggregato	_	_	_	_	_	linguistic	_	_	_	End=975.146	_	_	_	_
--157-5	BO093	_	1	determini	determini	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-157-4	BO093	157	4	aggregato	aggregato	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-157-5	BO093	157	5	determini	determini	_	_	_	_	_	linguistic	_	_	_	End=975.146	_	_	_	_
 -158-0	BO093	158	0	la	la	_	_	_	_	_	linguistic	_	_	_	Begin=975.841|End=976.378	_	_	_	_
 -159-0	BO093	159	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=976.956	0x2	_	_	_
 -159-1	BO093	159	1	l'	l'	_	_	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -4414,7 +4414,7 @@
 -260-12	BO093	260	12	proteine	proteine	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -260-13	BO093	260	13	quindi	quindi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -260-14	BO093	260	14	al	al	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--260-15	BO093	260	15	proteazoma	proteazoma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-260-15	BO093	260	15	proteasoma	proteasoma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -260-16	BO093	260	16	soprattutto	soprattutto	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -260-17	BO093	260	17	ma	ma	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -260-18	BO093	260	18	anche	anche	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4498,7 +4498,7 @@
 -272-1	BO093	272	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -272-2	BO093	272	2	funzionamento	funzionamento	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -272-3	BO093	272	3	del	del	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--272-4	BO093	272	4	proteazoma,	proteazoma	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1553.054	_	_	_	_
+-272-4	BO093	272	4	proteasoma,	proteasoma	_	_	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1553.054	_	_	_	_
 -273-0	BO093	273	0	si	si	_	_	_	_	_	linguistic	_	_	_	Begin=1553.818	_	_	_	_
 -273-1	BO093	273	1	accumulano	accumulano	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -273-2	BO093	273	2	specialmente	specialmente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4613,7 +4613,7 @@
 +133-2	BO093	133	2	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-3	BO093	133	3	morbo	morbo	morbo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-4	BO093	133	4	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+133-5	BO093	133	5	huntington	huntington	Huntington	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++133-5	BO093	133	5	huntington	huntington	Huntington	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-6	BO093	133	6	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-7	BO093	133	7	invece	invece	invece	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +133-8	BO093	133	8	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -4893,11 +4893,11 @@
 +153-3	BO093	153	3	se	se	se	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +153-4	BO093	153	4	dobbiamo	dobbiamo	dovere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +153-5	BO093	153	5	stabilire	stabilire	stabilire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+153-6	BO093	153	6	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++153-6	BO093	153	6	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +153-7	BO093	153	7	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +153-8	BO093	153	8	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +153-9	BO093	153	9	uovo	uovo	uovo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+153-10	BO093	153	10	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++153-10	BO093	153	10	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +153-11	BO093	153	11	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +153-12	BO093	153	12	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +153-13	BO093	153	13	gallina,	gallina	gallina	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=963.221	_	_	_	_
@@ -4918,8 +4918,8 @@
 +157-1	BO093	157	1	presenza	presenza	presenza	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +157-2	BO093	157	2	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +157-3	BO093	157	3	un	un	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+157-4	BO093	157	4	aggregato	aggregato	aggregato	NOUN	_	_	_	linguistic	_	_	_	End=975.146	_	_	_	_
-+157-5	BO093	_	1	determini	determini	determinare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++157-4	BO093	157	4	aggregato	aggregato	aggregato	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++157-5	BO093	157	5	determini	determini	determinare	VERB	_	_	_	linguistic	_	_	_	End=975.146	_	_	_	_
 +158-0	BO093	158	0	la	la	il	DET	_	_	_	linguistic	_	_	_	Begin=975.841|End=976.378	_	_	_	_
 +159-0	BO093	159	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=976.956	0x2	_	_	_
 +159-1	BO093	159	1	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -5295,7 +5295,7 @@
 +199-10	BO093	199	10	aggregati	aggregati	aggregato	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +199-11	BO093	199	11	proteici.	proteici	proteico	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=1180.567	_	_	_	_
 +200-0	BO093	200	0	e::hm	ehm	ehm	INTJ	_	_	_	linguistic	_	_	_	Begin=1183.825|End=1184.401	0x2	_	_	_
-+201-0	BO093	201	0	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	Begin=1185.559	_	_	_	_
++201-0	BO093	201	0	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	Begin=1185.559	_	_	_	_
 +201-1	BO093	201	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +201-2	BO093	201	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +201-3	BO093	201	3	differenza	differenza	differenza	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5344,7 +5344,7 @@
 +207-4	BO093	207	4	neurofibrillari	neurofibrillari	neurofibrillare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +207-5	BO093	207	5	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +207-6	BO093	207	6	proteina	proteina	proteina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+207-7	BO093	207	7	tau	tau	tau	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
++207-7	BO093	207	7	tau	tau	tau	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +207-8	BO093	207	8	iperfosforilata,	iperfosforilata	iperfosforilata	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1220.507	_	_	_	_
 +208-0	BO093	208	0	che	che	che	PRON	_	_	_	linguistic	_	_	_	Begin=1221.028	_	_	_	_
 +208-1	BO093	208	1	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5440,7 +5440,7 @@
 +216-24	BO093	216	24	alfasinucleina.	alfasinucleina	alfasinucleina	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=1270.921	_	_	_	_
 +217-0	BO093	217	0	principalmente	principalmente	principalmente	ADV	_	_	_	linguistic	_	_	_	Begin=1271.589	_	_	_	_
 +217-1	BO093	217	1	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+217-2	BO093	217	2	parkinson,	parkinson	parkinson	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1274.336	_	_	_	_
++217-2	BO093	217	2	parkinson,	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1274.336	_	_	_	_
 +218-0	BO093	218	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=1274.941	_	_	_	_
 +218-1	BO093	218	1	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +218-2	BO093	218	2	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	0x2	_	_	_
@@ -5480,7 +5480,7 @@
 +222-5	BO093	222	5	poliglutammina	poliglutammina	poliglutammina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +222-6	BO093	222	6	come	come	come	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +222-7	BO093	222	7	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+222-8	BO093	222	8	huntington	huntington	huntington	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++222-8	BO093	222	8	huntington	huntington	Huntington	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +222-9	BO093	222	9	abbiamo	abbiamo	avere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +222-10	BO093	222	10	degli	degli	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +222-10a	BO093	222	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -5833,12 +5833,12 @@
 +254-6	BO093	254	6	conformazione	conformazione	conformazione	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +254-7	BO093	254	7	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +254-8	BO093	254	8	foglietto	foglietto	foglietto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+254-9	BO093	254	9	beta,	beta	beta	X	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1474.197	_	_	_	_
++254-9	BO093	254	9	beta,	beta	beta	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1474.197	_	_	_	_
 +255-0	BO093	255	0	questa	questa	questo	DET	_	_	_	linguistic	_	_	_	Begin=1475.217	_	_	_	_
 +255-1	BO093	255	1	conformazione	conformazione	conformazione	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +255-2	BO093	255	2	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +255-3	BO093	255	3	foglietto	foglietto	foglietto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+255-4	BO093	255	4	beta,	beta	beta	X	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1478.037	_	_	_	_
++255-4	BO093	255	4	beta,	beta	beta	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1478.037	_	_	_	_
 +256-0	BO093	256	0	tende	tende	tendere	VERB	_	_	_	linguistic	_	_	_	Begin=1478.965	_	_	_	_
 +256-1	BO093	256	1	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +256-2	BO093	256	2	dare	dare	dare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5870,7 +5870,7 @@
 +260-0	BO093	260	0	e::hm	ehm	ehm	INTJ	_	_	_	linguistic	_	_	_	Begin=1492.751	0x2	_	_	_
 +260-1	BO093	260	1	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +260-2	BO093	260	2	foglietto	foglietto	foglietto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+260-3	BO093	260	3	beta	beta	beta	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
++260-3	BO093	260	3	beta	beta	beta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +260-4	BO093	260	4	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +260-5	BO093	260	5	piace	piace	piacere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +260-6	BO093	260	6	tanto	tanto	tanto	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5888,7 +5888,7 @@
 +260-14	BO093	260	14	al	al	a+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +260-14a	BO093	260	_	_	a	a	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +260-14b	BO093	260	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+260-15	BO093	260	15	proteazoma	proteazoma	proteazoma	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++260-15	BO093	260	15	proteasoma	proteasoma	proteasoma	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +260-16	BO093	260	16	soprattutto	soprattutto	soprattutto	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +260-17	BO093	260	17	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +260-18	BO093	260	18	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -5911,7 +5911,7 @@
 +262-8	BO093	262	8	conformazione	conformazione	conformazione	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +262-9	BO093	262	9	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +262-10	BO093	262	10	foglietto	foglietto	foglietto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+262-11	BO093	262	11	beta	beta	beta	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
++262-11	BO093	262	11	beta	beta	beta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +262-12	BO093	262	12	tendono	tendono	tendere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +262-13	BO093	262	13	a,	a	a	ADP	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1509.392	_	_	_	_
 +263-0	BO093	263	0	come	come	come	SCONJ	_	_	_	linguistic	_	_	_	Begin=1509.871	_	_	_	_
@@ -5990,7 +5990,7 @@
 +272-3	BO093	272	3	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +272-3a	BO093	272	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +272-3b	BO093	272	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+272-4	BO093	272	4	proteazoma,	proteazoma	proteasoma	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1553.054	_	_	_	_
++272-4	BO093	272	4	proteasoma,	proteasoma	proteasoma	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1553.054	_	_	_	_
 +273-0	BO093	273	0	si	si	si	PRON	_	_	_	linguistic	_	_	_	Begin=1553.818	_	_	_	_
 +273-1	BO093	273	1	accumulano	accumulano	accumulare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +273-2	BO093	273	2	specialmente	specialmente	specialmente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -6208,7 +6208,7 @@
 +285-4	BO093	285	4	numero	numero	numero	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +285-5	BO093	285	5	elevato	elevato	elevato	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +285-6	BO093	285	6	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+285-7	BO093	285	7	crescente	crescente	crescere	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
++285-7	BO093	285	7	crescente	crescente	crescente	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +285-8	BO093	285	8	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +285-9	BO093	285	9	neuroni	neuroni	neurone	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +285-10	BO093	285	10	espo~	espo~	esposto	ADJ	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
@@ -6806,7 +6806,7 @@
 -338-13	BO093	338	13	più	più	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -338-14	BO093	338	14	recentemente	recentemente	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -338-15	BO093	338	15	per	per	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
--338-16	BO093	338	16	tidipi	tidipi	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
+-338-16	BO093	338	16	tidipi	tidipi	_	_	_	_	_	linguistic	NormForm=tdp	_	_	_	_	_	_	_
 -338-19	BO093	338	17	quarantatré	quarantatré	_	_	_	_	_	linguistic	_	_	_	End=1948.645	_	_	_	_
 -339-0	BO093	339	0	e::h	eh	_	_	_	_	_	linguistic	_	_	_	Begin=1949.547	0x2	_	_	_
 -339-1	BO093	339	1	il	il	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7532,7 +7532,7 @@
 +316-9	BO093	316	9	folding	folding	folding	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +316-10	BO093	316	10	a:	a	a	ADP	_	_	_	linguistic	_	_	_	_	0x1	_	_	_
 +316-11	BO093	316	11	foglietto	foglietto	foglietto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+316-12	BO093	316	12	beta,	beta	beta	X	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1793.81	_	_	_	_
++316-12	BO093	316	12	beta,	beta	beta	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=1793.81	_	_	_	_
 +317-0	BO093	317	0	in	in	in	ADP	_	_	_	linguistic	_	_	_	Begin=1794.092	_	_	_	_
 +317-1	BO093	317	1	proteine	proteine	proteina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +317-2	BO093	317	2	che	che	che	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7567,7 +7567,7 @@
 +321-3b	BO093	321	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +321-4	BO093	321	4	altra.	altra	altro	PRON	_	_	_	linguistic	_	_	Intonation=Falling	End=1809.405	_	_	_	_
 +322-0	BO093	322	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=1810.152	_	_	_	_
-+322-1	BO093	322	1	qual	qual	quale	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++322-1	BO093	322	1	qual	qual	qual	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +322-2	BO093	322	2	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +322-3	BO093	322	3	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +322-4	BO093	322	4	problema?	problema	problema	NOUN	_	_	_	linguistic	_	_	Intonation=Rising	_	_	_	_	_
@@ -7600,7 +7600,7 @@
 +325-8	BO093	325	8	folding	folding	folding	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +325-9	BO093	325	9	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +325-10	BO093	325	10	foglietto	foglietto	foglietto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+325-11	BO093	325	11	beta	beta	beta	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
++325-11	BO093	325	11	beta	beta	beta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +325-12	BO093	325	12	poi	poi	poi	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +325-13	BO093	325	13	tendono	tendono	tendere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +325-14	BO093	325	14	ad	ad	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7623,7 +7623,7 @@
 +326-7	BO093	326	7	patogeni	patogeni	patogeno	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +326-8	BO093	326	8	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +326-9	BO093	326	9	natura	natura	natura	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+326-10	BO093	326	10	proteica.	proteica	proteica	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=1841.003	_	_	_	_
++326-10	BO093	326	10	proteica.	proteica	proteico	ADJ	_	_	_	linguistic	_	_	Intonation=Falling	End=1841.003	_	_	_	_
 +327-0	BO093	327	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=1842.667	0x2	_	_	_
 +327-1	BO093	327	1	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +327-2	BO093	327	2	stati	stati	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7689,7 +7689,7 @@
 +331-3	BO093	331	3	totalmente	totalmente	totalmente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +331-4	BO093	331	4	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +331-5	BO093	331	5	foglietto	foglietto	foglietto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+331-6	BO093	331	6	beta.	beta	beta	X	_	_	_	linguistic	_	_	Intonation=Falling	End=1873.905	_	_	_	_
++331-6	BO093	331	6	beta.	beta	beta	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=1873.905	_	_	_	_
 +332-0	BO093	332	0	ora	ora	ora	ADV	_	_	_	linguistic	_	_	_	Begin=1874.769	_	_	_	_
 +332-1	BO093	332	1	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +332-2	BO093	332	2	in	in	in	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7710,7 +7710,7 @@
 +332-17	BO093	332	17	alfasinucleina	alfasinucleina	alfasinucleina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +332-18	BO093	332	18	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +332-19	BO093	332	19	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+332-20	BO093	332	20	parkinson,	parkinson	parkinson	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
++332-20	BO093	332	20	parkinson,	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	_	_	_	_	_
 +332-21	BO093	332	21	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +332-22	BO093	332	22	tidipi	tidipi	TDP	NOUN	_	_	_	linguistic	NormForm=tdp	_	_	_	_	_	_	_
 +332-25	BO093	332	23	quarantatré	quarantatré	quarantatré	NUM	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7729,7 +7729,7 @@
 +333-2	BO093	333	2	struttura	struttura	struttura	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +333-3	BO093	333	3	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +333-4	BO093	333	4	foglietto	foglietto	foglietto	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+333-5	BO093	333	5	beta	beta	beta	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
++333-5	BO093	333	5	beta	beta	beta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +333-6	BO093	333	6	tendono	tendono	tendere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +333-7	BO093	333	7	a	a	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +333-8	BO093	333	8	diventare	diventare	diventare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -7830,12 +7830,12 @@
 +338-8	BO093	338	8	alfasinucleina	alfasinucleina	alfasinucleina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +338-9	BO093	338	9	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +338-10	BO093	338	10	proteina	proteina	proteina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+338-11	BO093	338	11	tau	tau	tau	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
++338-11	BO093	338	11	tau	tau	tau	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +338-12	BO093	338	12	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +338-13	BO093	338	13	più	più	più	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +338-14	BO093	338	14	recentemente	recentemente	recentemente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +338-15	BO093	338	15	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+338-16	BO093	338	16	tidipi	tidipi	TDP	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
++338-16	BO093	338	16	tidipi	tidipi	TDP	NOUN	_	_	_	linguistic	NormForm=tdp	_	_	_	_	_	_	_
 +338-19	BO093	338	17	quarantatré	quarantatré	quarantatré	NUM	_	_	_	linguistic	_	_	_	End=1948.645	_	_	_	_
 +339-0	BO093	339	0	e::h	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=1949.547	0x2	_	_	_
 +339-1	BO093	339	1	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -8194,7 +8194,7 @@
 +370-5	BO093	370	5	stiamo	stiamo	stare	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +370-6	BO093	370	6	parlando	parlando	parlare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +370-7	BO093	370	7	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+370-8	BO093	370	8	tutti	tutti	tutti	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
++370-8	BO093	370	8	tutti	tutti	tutto	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +370-9	BO093	370	9	meccanismi	meccanismi	meccanismo	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +370-10	BO093	370	10	come	come	come	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +370-11	BO093	370	11	dire	dire	dire	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9045,7 +9045,7 @@
 +404-11	BO093	404	11	quanto	quanto	quanto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +404-12	BO093	404	12	riguarda	riguarda	riguardare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +404-13	BO093	404	13	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+404-14	BO093	404	14	parkinson	parkinson	parkinson	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++404-14	BO093	404	14	parkinson	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +404-15	BO093	404	15	gli	gli	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +404-16	BO093	404	16	inibitori	inibitori	inibitore	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +404-17	BO093	404	17	ad	ad	a	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9063,14 +9063,14 @@
 +404-25	BO093	404	25	mitocondriale,	mitocondriale	mitocondriale	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2344.591	_	_	_	_
 +405-0	BO093	405	0	provocano	provocano	provocare	VERB	_	_	_	linguistic	_	_	_	Begin=2345.022	_	_	_	_
 +405-1	BO093	405	1	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+405-2	BO093	405	2	parkinson	parkinson	parkinson	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++405-2	BO093	405	2	parkinson	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +405-3	BO093	405	3	familiare	familiare	familiare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +405-4	BO093	405	4	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +405-5	BO093	405	5	questo	questo	questo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +405-6	BO093	405	6	del	del	di+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +405-6a	BO093	405	_	_	di	di	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +405-6b	BO093	405	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+405-7	BO093	405	7	parkinson	parkinson	parkinson	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++405-7	BO093	405	7	parkinson	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +405-8	BO093	405	8	scusa~	scusa~	x	X	_	_	_	linguistic	_	_	Interrupted=Yes	_	_	_	_	_
 +405-9	BO093	405	9	sporadico,	sporadico	sporadico	ADJ	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2351.621	_	_	_	_
 +406-0	BO093	406	0	eh	eh	eh	INTJ	_	_	_	linguistic	_	_	_	Begin=2351.898	_	_	_	_
@@ -9610,7 +9610,7 @@
 +409-8	BO093	409	8	incidenza	incidenza	incidenza	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +409-9	BO093	409	9	elevatissima	elevatissima	elevato	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +409-11	BO093	409	10	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+409-10	BO093	409	11	parkinson,	parkinson	parkinson	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2378.997	_	_	_	_
++409-10	BO093	409	11	parkinson,	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2378.997	_	_	_	_
 +410-0	BO093	410	0	ed	ed	e	CCONJ	_	_	_	linguistic	_	_	_	Begin=2379.443	_	_	_	_
 +410-1	BO093	410	1	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +410-2	BO093	410	2	stata	stata	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9657,7 +9657,7 @@
 +411-11	BO093	411	11	modelli	modelli	modello	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +411-12	BO093	411	12	farmacologici	farmacologici	farmacologico	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +411-13	BO093	411	13	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+411-14	BO093	411	14	parkinson.	parkinson	parkinson	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=2396.878	_	_	_	_
++411-14	BO093	411	14	parkinson.	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	End=2396.878	_	_	_	_
 +412-0	BO093	412	0	proprio	proprio	proprio	ADV	_	_	_	linguistic	_	_	_	Begin=2397.213	_	_	_	_
 +412-1	BO093	412	1	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +412-2	BO093	412	2	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
@@ -9677,7 +9677,7 @@
 +413-8	BO093	413	8	nel	nel	in+il	ADP+DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +413-8a	BO093	413	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +413-8b	BO093	413	_	_	il	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+413-9	BO093	413	9	parkinson,	parkinson	parkinson	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2406.726	_	_	_	_
++413-9	BO093	413	9	parkinson,	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2406.726	_	_	_	_
 +414-0	BO093	414	0	nelle	nelle	in+il	ADP+DET	_	_	_	linguistic	_	_	_	Begin=2407.332	_	_	_	_
 +414-0a	BO093	414	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +414-0b	BO093	414	_	_	le	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
@@ -9687,7 +9687,7 @@
 +414-4	BO093	414	4	forme	forme	forma	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +414-5	BO093	414	5	genetiche	genetiche	genetico	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +414-6	BO093	414	6	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+414-7	BO093	414	7	parkinson	parkinson	parkinson	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++414-7	BO093	414	7	parkinson	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +414-8	BO093	414	8	molte	molte	molto	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +414-9	BO093	414	9	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +414-10	BO093	414	10	queste	queste	questo	PRON	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -9713,7 +9713,7 @@
 +415-6	BO093	415	6	specialmente	specialmente	specialmente	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +415-7	BO093	415	7	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +415-8	BO093	415	8	il	il	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+415-9	BO093	415	9	parkinson	parkinson	parkinson	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++415-9	BO093	415	9	parkinson	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +415-10	BO093	415	10	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +415-11	BO093	415	11	anche	anche	anche	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +415-12	BO093	415	12	per	per	per	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10004,7 +10004,7 @@
 +431-0	BO093	431	0	che	che	che	PRON	_	_	_	linguistic	_	_	_	Begin=2568.432	_	_	_	_
 +431-1	BO093	431	1	sono	sono	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +431-2	BO093	431	2	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+431-3	BO093	431	3	huntington	huntington	huntington	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++431-3	BO093	431	3	huntington	huntington	Huntington	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +431-4	BO093	431	4	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +431-5	BO093	431	5	le	le	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +431-6	BO093	431	6	demenze:	demenze	demenza	NOUN	_	_	_	linguistic	_	_	_	End=2571.854	6x1	_	_	_
@@ -10012,7 +10012,7 @@
 +432-0a	BO093	432	_	_	scusate	scusare	VERB	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +432-0b	BO093	432	_	_	mi	mi	PRON	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +432-1	BO093	432	1	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
-+432-2	BO093	432	2	huntington	huntington	huntington	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++432-2	BO093	432	2	huntington	huntington	Huntington	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +432-3	BO093	432	3	l'	l'	il	DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +432-4	BO093	432	4	alzheimer	alzheimer	alzheimer	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +432-5	BO093	432	5	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10023,13 +10023,13 @@
 +432-10	BO093	432	10	aggregati	aggregati	aggregato	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +432-11	BO093	432	11	di	di	di	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +432-12	BO093	432	12	proteina	proteina	proteina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+432-13	BO093	432	13	tau,	tau	tau	X	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2578.937	_	_	_	_
++432-13	BO093	432	13	tau,	tau	tau	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=2578.937	_	_	_	_
 +433-0	BO093	433	0	e::hm	ehm	ehm	INTJ	_	_	_	linguistic	_	_	_	Begin=2579.838|End=2580.736	0x2	_	_	_
 +434-0	BO093	434	0	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	Begin=2581.098	_	_	_	_
 +434-1	BO093	434	1	perché	perché	perché	SCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +434-2	BO093	434	2	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +434-3	BO093	434	3	proteina	proteina	proteina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+434-4	BO093	434	4	tau	tau	tau	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
++434-4	BO093	434	4	tau	tau	tau	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +434-5	BO093	434	5	è	è	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +434-6	BO093	434	6	una	una	uno	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +434-7	BO093	434	7	proteina	proteina	proteina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10045,7 +10045,7 @@
 +435-2	BO093	435	2	patologiche	patologiche	patologico	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +435-3	BO093	435	3	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +435-4	BO093	435	4	proteina	proteina	proteina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+435-5	BO093	435	5	tau	tau	tau	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
++435-5	BO093	435	5	tau	tau	tau	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +435-6	BO093	435	6	viene	viene	venire	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +435-7	BO093	435	7	iperfosforilata	iperfosforilata	iperfosforilare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +435-8	BO093	435	8	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10121,12 +10121,12 @@
 +436-17	BO093	436	17	fatti	fatti	fare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +436-18	BO093	436	18	da	da	da	ADP	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +436-19	BO093	436	19	proteina	proteina	proteina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+436-20	BO093	436	20	tau	tau	tau	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
++436-20	BO093	436	20	tau	tau	tau	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +436-21	BO093	436	21	iperfosforilata	iperfosforilata	iperfosforilare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +436-22	BO093	436	22	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+436-23	BO093	436	23	alfa	alfa	alfa	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
++436-23	BO093	436	23	alfa	alfa	alfa	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +436-24	BO093	436	24	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+436-25	BO093	436	25	beta	beta	beta	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
++436-25	BO093	436	25	beta	beta	beta	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
  436-26	BO093	436	26	xxxx	xxxx	_	_	_	_	_	unknown	_	_	Syllables=4	_	_	_	_	_
 -436-27	BO093	436	27	che	che	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
 -436-28	BO093	436	28	rimangono	rimangono	_	_	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -10245,7 +10245,7 @@
 +437-0	BO093	437	0	nell'	nell'	in+il	ADP+DET	_	_	_	linguistic	_	_	SpaceAfter=No	Begin=2624.847	_	_	_	_
 +437-0a	BO093	437	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +437-0b	BO093	437	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+437-1	BO093	437	1	huntington	huntington	huntington	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
++437-1	BO093	437	1	huntington	huntington	Huntington	PROPN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +437-2	BO093	437	2	invece	invece	invece	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +437-3	BO093	437	3	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +437-4	BO093	437	4	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -11815,7 +11815,7 @@
 +475-9	BO093	475	9	diventa	diventa	diventare	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +475-10	BO093	475	10	senescente	senescente	senescente	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +475-11	BO093	475	11	e	e	e	CCONJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+475-12	BO093	475	12	distrofica	distrofica	distrofico	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
++475-12	BO093	475	12	distrofica	distrofica	distrofico	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +475-13	BO093	475	13	la	la	il	DET	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +475-14	BO093	475	14	microglia	microglia	microglia	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +475-15	BO093	475	15	non	non	non	ADV	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -13220,7 +13220,7 @@
 +504-12	BO093	504	12	nell'	nell'	in+il	ADP+DET	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +504-12a	BO093	504	_	_	in	in	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +504-12b	BO093	504	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
-+504-13	BO093	504	13	huntington.	huntington	huntington	NOUN	_	_	_	linguistic	_	_	Intonation=Falling	End=3242.318	_	_	_	_
++504-13	BO093	504	13	huntington.	huntington	Huntington	PROPN	_	_	_	linguistic	_	_	Intonation=Falling	End=3242.318	_	_	_	_
 +505-0	BO093	505	0	ma	ma	ma	CCONJ	_	_	_	linguistic	_	_	_	Begin=3242.864	_	_	_	_
 +505-1	BO093	505	1	può	può	potere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +505-2	BO093	505	2	essere	essere	essere	AUX	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -13714,7 +13714,7 @@
 +531-17	BO093	531	17	neurofibrillari	neurofibrillari	neurofibrillare	ADJ	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +531-18	BO093	531	18	contenenti	contenenti	contenere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +531-19	BO093	531	19	proteina	proteina	proteina	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+531-20	BO093	531	20	tau	tau	tau	X	_	_	_	linguistic	_	_	_	_	_	_	_	_
++531-20	BO093	531	20	tau	tau	tau	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
 +531-21	BO093	531	21	xxxxxxx.	xxxxxxx	x	X	_	_	_	linguistic	_	_	Intonation=Falling	End=3458.209	_	_	_	_
 +532-0	BO093	532	0	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	Begin=3458.588	_	_	_	_
 +532-1	BO093	532	1	vide	vide	vedere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_
@@ -14272,7 +14272,7 @@
 +544-34a	BO093	544	_	_	su	su	ADP	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +544-34b	BO093	544	_	_	l'	il	DET	_	_	_	syntactic	_	_	_	_	_	_	_	_
 +544-35	BO093	544	35	azheimer	azheimer	azheimer	NOUN	_	_	_	linguistic	_	_	_	_	_	_	_	_
-+544-36	BO093	544	36	parkinson,	parkinson	parkinson	NOUN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3576.435	_	_	_	_
++544-36	BO093	544	36	parkinson,	parkinson	Parkinson	PROPN	_	_	_	linguistic	_	_	Intonation=WeaklyRising	End=3576.435	_	_	_	_
 +545-0	BO093	545	0	quindi	quindi	quindi	ADV	_	_	_	linguistic	_	_	_	Begin=3577.018	_	_	_	_
 +545-1	BO093	545	1	c'	c'	ci	PRON	_	_	_	linguistic	_	_	SpaceAfter=No	_	_	_	_	_
 +545-2	BO093	545	2	è	è	essere	VERB	_	_	_	linguistic	_	_	_	_	_	_	_	_

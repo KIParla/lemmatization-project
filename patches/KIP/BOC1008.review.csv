@@ -298,7 +298,7 @@ _,_,28-7,BO141,28,e:hm,ehm,ehm,INTJ,_,_,_,_
 _,_,29-0,BO141,29,è,è,essere,AUX,_,_,_,_
 _,_,29-1,BO141,29,è,è,essere,AUX,_,_,_,_
 _,_,29-2,BO141,29,è,è,essere,AUX,_,_,_,_
-_,_,29-3,BO141,29,fa,fa,fare,ADV,_,_,_,_
+_,_,29-3,BO141,29,fa,fa,fare,VERB,_,_,_,_
 _,_,29-4,BO141,29,ehm,ehm,ehm,INTJ,_,_,_,_
 _,_,29-5,BO141,29,è,è,essere,AUX,_,_,_,_
 _,_,29-6,BO141,29,quella,quella,quello,DET,_,_,_,_
@@ -1241,7 +1241,7 @@ _,_,103-10,BO141,103,ehm,ehm,ehm,INTJ,_,_,_,_
 _,_,104-0,BO141,104,porta,porta,portare,VERB,_,_,_,_
 _,_,104-1,BO141,104,avanti,avanti,avanti,ADV,_,_,_,_
 _,_,104-2,BO141,104,eh,eh,eh,INTJ,_,_,_,_
-_,_,104-3,BO141,104,nel~,nel~,in,ADP,_,_,Interrupted=Yes,_
+_,_,104-3,BO141,104,nel~,nel~,x,X,_,_,Interrupted=Yes,_
 _,_,104-4,BO141,104,nello:,nello,in+il,ADP+DET,_,_,_,_
 _,_,104-4a,_,_,_,in,in,ADP,_,_,_,_
 _,_,104-4b,_,_,_,lo,il,DET,_,_,_,_
@@ -1665,7 +1665,7 @@ _,_,134-16,BO141,134,[dalla,dalla,da+il,ADP+DET,_,_,_,_
 _,_,134-16a,_,_,_,da,da,ADP,_,_,_,_
 _,_,134-16b,_,_,_,la,il,DET,_,_,_,_
 _,_,134-17,BO141,134,situazione].,situazione,situazione,NOUN,_,_,Intonation=falling,_
-_,_,135-0,BO117,135,[qual,qual,quale,PRON,_,_,_,_
+_,_,135-0,BO117,135,[qual,qual,qual,PRON,_,_,_,_
 _,_,135-1,BO117,135,è,è,essere,AUX,_,_,_,_
 _,_,135-2,BO117,135,il,il,il,DET,_,_,_,_
 _,_,135-3,BO117,135,rap]porto,rapporto,rapporto,NOUN,_,_,_,_
@@ -1712,7 +1712,7 @@ _,_,137-9a,_,_,_,in,in,ADP,_,_,_,_
 _,_,137-9b,_,_,_,i,il,DET,_,_,_,_
 _,_,137-10,BO141,137,costrutti,costrutti,costrutto,NOUN,_,_,_,_
 _,_,137-11,BO141,137,presentativi,presentativi,presentativo,ADJ,_,_,_,_
-_,_,137-12,BO141,137,ho,ho,ho,ADJ,_,_,_,_
+_,_,137-12,BO141,137,ho,ho,avere,VERB,_,_,_,_
 _,_,137-13,BO141,137,ics,ics,ics,NOUN,_,_,_,_
 _,_,137-14,BO141,137,che,che,che,PRON,_,_,_,_
 _,_,137-15,BO141,137,c',c',ci,PRON,_,_,Truncated=Yes,SpaceAfter=No
@@ -1738,7 +1738,7 @@ _,_,139-2,BO141,139,visto,visto,vedere,VERB,_,_,_,_
 _,_,139-3,BO141,139,come,come,come,ADP,_,_,_,_
 _,_,139-4,BO141,139,il,il,il,DET,_,_,_,_
 OK,_,139-5,BO141,139,brand-new,brand-new,brand-new,ADJ,_,Language=eng,_,_
-OK,_,139-6,BO141,139,ananchored,ananchored,ananchored,ADJ,_,Language=eng,_,_
+WARN,forma non derivabile dallo span — verifica manuale,139-6,BO141,139,ananchored,unanchored,unanchored,ADJ,_,Language=eng,_,_
 _,_,139-7,BO141,139,che,che,che,PRON,_,_,_,_
 _,_,139-8,BO141,139,è,è,essere,AUX,_,_,_,_
 _,_,139-9,BO141,139,quello,quello,quello,PRON,_,_,_,_
@@ -1807,7 +1807,7 @@ _,_,144-0,BO117,144,va,va,andare,VERB,_,_,_,_
 _,_,144-1,BO117,144,"bene,",bene,bene,ADV,_,_,Intonation=weakly_rising,_
 _,_,145-0,BO117,145,"okay,",okay,ok,INTJ,_,_,Intonation=weakly_rising,_
 _,_,146-0,BO117,146,m:::h,mh,mh,INTJ,_,_,_,_
-_,_,147-0,BO117,147,qual,qual,quale,PRON,_,_,_,_
+_,_,147-0,BO117,147,qual,qual,qual,PRON,_,_,_,_
 _,_,147-1,BO117,147,è,è,essere,AUX,_,_,_,_
 _,_,147-2,BO117,147,la,la,il,DET,_,_,_,_
 _,_,147-3,BO117,147,parte,parte,parte,NOUN,_,_,_,_
@@ -2046,7 +2046,7 @@ _,_,162-9,BO141,162,(ama~),ama~,x,X,_,_,Interrupted=Yes,_
 _,_,162-10,BO141,162,del,del,di+il,ADP+DET,_,_,_,_
 _,_,162-10a,_,_,_,di,di,ADP,_,_,_,_
 _,_,162-10b,_,_,_,il,il,DET,_,_,_,_
-OK,_,162-11,BO141,162,marketing,marketing,marketing,NOUN,_,Language=eng,_,_
+_,_,162-11,BO141,162,marketing,marketing,marketing,NOUN,_,_,_,_
 _,_,163-0,BO141,163,perché,perché,perché,SCONJ,_,_,_,_
 _,_,163-1,BO141,163,in,in,in,ADP,_,_,_,_
 _,_,163-2,BO141,163,qualche,qualche,qualche,DET,_,_,_,_
@@ -2188,7 +2188,7 @@ _,_,174-9a,_,_,_,da,da,ADP,_,_,_,_
 _,_,174-9b,_,_,_,il,il,DET,_,_,_,_
 _,_,174-10,BO117,174,[linguaggio,linguaggio,linguaggio,NOUN,_,_,_,_
 _,_,174-11,BO117,174,"manipolatorio],",manipolatorio,manipolatorio,ADJ,_,_,Intonation=weakly_rising,_
-_,_,174-12,BO117,174,cos',cos',cos',PRON,_,_,Truncated=Yes,SpaceAfter=No
+_,_,174-12,BO117,174,cos',cos',cosa,PRON,_,_,Truncated=Yes,SpaceAfter=No
 _,_,174-13,BO117,174,è?,è,essere,AUX,_,_,Intonation=rising,_
 _,_,175-0,BO141,175,"[s::ì,",sì,sì,ADV,_,_,Intonation=weakly_rising,_
 _,_,175-1,BO141,175,sì],sì,sì,ADV,_,_,_,_
@@ -2365,7 +2365,7 @@ _,_,189-0,BO117,189,[ma,ma,ma,CCONJ,_,_,_,_
 _,_,189-1,BO117,189,perché],perché,perché,SCONJ,_,_,_,_
 _,_,189-2,BO117,189,maniopola~,maniopola~,x,X,_,_,Interrupted=Yes,_
 _,_,189-3,BO117,189,cioè,cioè,cioè,CCONJ,_,_,_,_
-_,_,189-4,BO117,189,qual,qual,quale,PRON,_,_,_,_
+_,_,189-4,BO117,189,qual,qual,qual,PRON,_,_,_,_
 _,_,189-5,BO117,189,è,è,essere,AUX,_,_,_,_
 _,_,189-6,BO117,189,(.),(.),PAUSE,NVB,_,_,_,_
 _,_,189-7,BO117,189,il,il,il,DET,_,_,_,_
@@ -2380,7 +2380,7 @@ _,_,190-5,BO117,190,gli,gli,il,DET,_,_,_,_
 _,_,190-6,BO117,190,articoli,articoli,articolo,NOUN,_,_,_,_
 _,_,190-7,BO117,190,"definiti,",definiti,definito,ADJ,_,_,Intonation=weakly_rising,_
 _,_,191-0,BO117,191,abbiam,abbiam,avere,AUX,_,_,_,_
-_,_,191-1,BO117,191,visto,visto,visto,VERB,_,_,_,_
+_,_,191-1,BO117,191,visto,visto,vedere,VERB,_,_,_,_
 _,_,191-2,BO117,191,tutta,tutta,tutto,DET,_,_,_,_
 _,_,191-3,BO117,191,una,una,uno,DET,_,_,_,_
 _,_,191-4,BO117,191,serie,serie,serie,NOUN,_,_,_,_
