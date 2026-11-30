@@ -2,38 +2,38 @@
 
 **50** files · **50** changed · **26** needing review · **24** clean · **161** check items · **4120** auto edits · **26** `@nome -> [...]` anonymizations ignored
 
-**Clean (24):** [BOA1002](../../wip/KIP/BOA1002.csv), [BOA1004](../../wip/KIP/BOA1004.csv), [BOA1005](../../wip/KIP/BOA1005.csv), [BOA1006](../../wip/KIP/BOA1006.csv), [BOA1007](../../wip/KIP/BOA1007.csv), [BOA1008](../../wip/KIP/BOA1008.csv), [BOA1010](../../wip/KIP/BOA1010.csv), [BOA1011](../../wip/KIP/BOA1011.csv), [BOA1012](../../wip/KIP/BOA1012.csv), [BOA1014](../../wip/KIP/BOA1014.csv), [BOA1017](../../wip/KIP/BOA1017.csv), [BOA1025](../../wip/KIP/BOA1025.csv), [BOA3011](../../wip/KIP/BOA3011.csv), [BOA3012](../../wip/KIP/BOA3012.csv), [BOA3013](../../wip/KIP/BOA3013.csv), [BOA3016](../../wip/KIP/BOA3016.csv), [BOA3018](../../wip/KIP/BOA3018.csv), [BOC1009](../../wip/KIP/BOC1009.csv), [BOD1001](../../wip/KIP/BOD1001.csv), [BOD1003](../../wip/KIP/BOD1003.csv), [BOD1004](../../wip/KIP/BOD1004.csv), [TOA3010](../../wip/KIP/TOA3010.csv), [TOC1006](../../wip/KIP/TOC1006.csv), [TOD1002](../../wip/KIP/TOD1002.csv)
+**Clean (24):** [BOA1002](BOA1002.md), [BOA1004](BOA1004.md), [BOA1005](BOA1005.md), [BOA1006](BOA1006.md), [BOA1007](BOA1007.md), [BOA1008](BOA1008.md), [BOA1010](BOA1010.md), [BOA1011](BOA1011.md), [BOA1012](BOA1012.md), [BOA1014](BOA1014.md), [BOA1017](BOA1017.md), [BOA1025](BOA1025.md), [BOA3011](BOA3011.md), [BOA3012](BOA3012.md), [BOA3013](BOA3013.md), [BOA3016](BOA3016.md), [BOA3018](BOA3018.md), [BOC1009](BOC1009.md), [BOD1001](BOD1001.md), [BOD1003](BOD1003.md), [BOD1004](BOD1004.md), [TOA3010](TOA3010.md), [TOC1006](TOC1006.md), [TOD1002](TOD1002.md)
 
 ## Summary — files needing review (26)
 
 | File | Pos WARN | Deleted feat | Time conflict | Form != span | Errors | Auto-applied | WIP CSV |
 |---|---:|---:|---:|---:|---:|---:|---|
-| `TOD1005bis` | 0 | 0 | 8 | 33 | 0 | 263 | [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) |
-| `BOA3017` | 1 | 0 | 6 | 26 | 0 | 189 | [../../wip/KIP/BOA3017.csv](../../wip/KIP/BOA3017.csv) |
-| `TOD1016` | 0 | 0 | 0 | 32 | 0 | 19 | [../../wip/KIP/TOD1016.csv](../../wip/KIP/TOD1016.csv) |
-| `BOD1005` | 0 | 0 | 0 | 8 | 0 | 52 | [../../wip/KIP/BOD1005.csv](../../wip/KIP/BOD1005.csv) |
-| `BOC1001` | 4 | 0 | 0 | 1 | 0 | 34 | [../../wip/KIP/BOC1001.csv](../../wip/KIP/BOC1001.csv) |
-| `BOA3021` | 1 | 0 | 0 | 3 | 0 | 93 | [../../wip/KIP/BOA3021.csv](../../wip/KIP/BOA3021.csv) |
-| `TOD1005` | 1 | 0 | 0 | 3 | 0 | 90 | [../../wip/KIP/TOD1005.csv](../../wip/KIP/TOD1005.csv) |
-| `BOA1001` | 0 | 0 | 0 | 3 | 0 | 41 | [../../wip/KIP/BOA1001.csv](../../wip/KIP/BOA1001.csv) |
-| `BOC1005` | 2 | 0 | 0 | 1 | 0 | 103 | [../../wip/KIP/BOC1005.csv](../../wip/KIP/BOC1005.csv) |
-| `BOD1011` | 0 | 0 | 0 | 3 | 0 | 109 | [../../wip/KIP/BOD1011.csv](../../wip/KIP/BOD1011.csv) |
-| `BOD2018` | 0 | 0 | 0 | 3 (+26 anon) | 0 | 70 | [../../wip/KIP/BOD2018.csv](../../wip/KIP/BOD2018.csv) |
-| `TOA3008` | 0 | 0 | 0 | 3 | 0 | 65 | [../../wip/KIP/TOA3008.csv](../../wip/KIP/TOA3008.csv) |
-| `BOA1009` | 0 | 0 | 2 | 0 | 0 | 41 | [../../wip/KIP/BOA1009.csv](../../wip/KIP/BOA1009.csv) |
-| `BOA3001` | 1 | 0 | 0 | 1 | 0 | 65 | [../../wip/KIP/BOA3001.csv](../../wip/KIP/BOA3001.csv) |
-| `BOA3010` | 0 | 0 | 0 | 2 | 0 | 44 | [../../wip/KIP/BOA3010.csv](../../wip/KIP/BOA3010.csv) |
-| `BOD2009` | 0 | 0 | 0 | 2 | 0 | 49 | [../../wip/KIP/BOD2009.csv](../../wip/KIP/BOD2009.csv) |
-| `TOD1008` | 0 | 0 | 0 | 2 | 0 | 90 | [../../wip/KIP/TOD1008.csv](../../wip/KIP/TOD1008.csv) |
-| `BOA1003` | 1 | 0 | 0 | 0 | 0 | 8 | [../../wip/KIP/BOA1003.csv](../../wip/KIP/BOA1003.csv) |
-| `BOA1015` | 1 | 0 | 0 | 0 | 0 | 18 | [../../wip/KIP/BOA1015.csv](../../wip/KIP/BOA1015.csv) |
-| `BOA3004` | 1 | 0 | 0 | 0 | 0 | 189 | [../../wip/KIP/BOA3004.csv](../../wip/KIP/BOA3004.csv) |
-| `BOA3015` | 0 | 0 | 0 | 1 | 0 | 48 | [../../wip/KIP/BOA3015.csv](../../wip/KIP/BOA3015.csv) |
-| `BOC1008` | 0 | 0 | 0 | 1 | 0 | 29 | [../../wip/KIP/BOC1008.csv](../../wip/KIP/BOC1008.csv) |
-| `BOD2005` | 0 | 0 | 0 | 1 | 0 | 180 | [../../wip/KIP/BOD2005.csv](../../wip/KIP/BOD2005.csv) |
-| `BOD2007` | 0 | 0 | 0 | 1 | 0 | 75 | [../../wip/KIP/BOD2007.csv](../../wip/KIP/BOD2007.csv) |
-| `TOA1006` | 0 | 0 | 0 | 1 | 0 | 32 | [../../wip/KIP/TOA1006.csv](../../wip/KIP/TOA1006.csv) |
-| `TOA3006` | 0 | 0 | 0 | 1 | 0 | 37 | [../../wip/KIP/TOA3006.csv](../../wip/KIP/TOA3006.csv) |
+| [TOD1005bis](TOD1005bis.md) | 0 | 0 | 8 | 33 | 0 | 263 | [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) |
+| [BOA3017](BOA3017.md) | 1 | 0 | 6 | 26 | 0 | 189 | [../../wip/KIP/BOA3017.csv](../../wip/KIP/BOA3017.csv) |
+| [TOD1016](TOD1016.md) | 0 | 0 | 0 | 32 | 0 | 19 | [../../wip/KIP/TOD1016.csv](../../wip/KIP/TOD1016.csv) |
+| [BOD1005](BOD1005.md) | 0 | 0 | 0 | 8 | 0 | 52 | [../../wip/KIP/BOD1005.csv](../../wip/KIP/BOD1005.csv) |
+| [BOC1001](BOC1001.md) | 4 | 0 | 0 | 1 | 0 | 34 | [../../wip/KIP/BOC1001.csv](../../wip/KIP/BOC1001.csv) |
+| [BOA3021](BOA3021.md) | 1 | 0 | 0 | 3 | 0 | 93 | [../../wip/KIP/BOA3021.csv](../../wip/KIP/BOA3021.csv) |
+| [TOD1005](TOD1005.md) | 1 | 0 | 0 | 3 | 0 | 90 | [../../wip/KIP/TOD1005.csv](../../wip/KIP/TOD1005.csv) |
+| [BOA1001](BOA1001.md) | 0 | 0 | 0 | 3 | 0 | 41 | [../../wip/KIP/BOA1001.csv](../../wip/KIP/BOA1001.csv) |
+| [BOC1005](BOC1005.md) | 2 | 0 | 0 | 1 | 0 | 103 | [../../wip/KIP/BOC1005.csv](../../wip/KIP/BOC1005.csv) |
+| [BOD1011](BOD1011.md) | 0 | 0 | 0 | 3 | 0 | 109 | [../../wip/KIP/BOD1011.csv](../../wip/KIP/BOD1011.csv) |
+| [BOD2018](BOD2018.md) | 0 | 0 | 0 | 3 (+26 anon) | 0 | 70 | [../../wip/KIP/BOD2018.csv](../../wip/KIP/BOD2018.csv) |
+| [TOA3008](TOA3008.md) | 0 | 0 | 0 | 3 | 0 | 65 | [../../wip/KIP/TOA3008.csv](../../wip/KIP/TOA3008.csv) |
+| [BOA1009](BOA1009.md) | 0 | 0 | 2 | 0 | 0 | 41 | [../../wip/KIP/BOA1009.csv](../../wip/KIP/BOA1009.csv) |
+| [BOA3001](BOA3001.md) | 1 | 0 | 0 | 1 | 0 | 65 | [../../wip/KIP/BOA3001.csv](../../wip/KIP/BOA3001.csv) |
+| [BOA3010](BOA3010.md) | 0 | 0 | 0 | 2 | 0 | 44 | [../../wip/KIP/BOA3010.csv](../../wip/KIP/BOA3010.csv) |
+| [BOD2009](BOD2009.md) | 0 | 0 | 0 | 2 | 0 | 49 | [../../wip/KIP/BOD2009.csv](../../wip/KIP/BOD2009.csv) |
+| [TOD1008](TOD1008.md) | 0 | 0 | 0 | 2 | 0 | 90 | [../../wip/KIP/TOD1008.csv](../../wip/KIP/TOD1008.csv) |
+| [BOA1003](BOA1003.md) | 1 | 0 | 0 | 0 | 0 | 8 | [../../wip/KIP/BOA1003.csv](../../wip/KIP/BOA1003.csv) |
+| [BOA1015](BOA1015.md) | 1 | 0 | 0 | 0 | 0 | 18 | [../../wip/KIP/BOA1015.csv](../../wip/KIP/BOA1015.csv) |
+| [BOA3004](BOA3004.md) | 1 | 0 | 0 | 0 | 0 | 189 | [../../wip/KIP/BOA3004.csv](../../wip/KIP/BOA3004.csv) |
+| [BOA3015](BOA3015.md) | 0 | 0 | 0 | 1 | 0 | 48 | [../../wip/KIP/BOA3015.csv](../../wip/KIP/BOA3015.csv) |
+| [BOC1008](BOC1008.md) | 0 | 0 | 0 | 1 | 0 | 29 | [../../wip/KIP/BOC1008.csv](../../wip/KIP/BOC1008.csv) |
+| [BOD2005](BOD2005.md) | 0 | 0 | 0 | 1 | 0 | 180 | [../../wip/KIP/BOD2005.csv](../../wip/KIP/BOD2005.csv) |
+| [BOD2007](BOD2007.md) | 0 | 0 | 0 | 1 | 0 | 75 | [../../wip/KIP/BOD2007.csv](../../wip/KIP/BOD2007.csv) |
+| [TOA1006](TOA1006.md) | 0 | 0 | 0 | 1 | 0 | 32 | [../../wip/KIP/TOA1006.csv](../../wip/KIP/TOA1006.csv) |
+| [TOA3006](TOA3006.md) | 0 | 0 | 0 | 1 | 0 | 37 | [../../wip/KIP/TOA3006.csv](../../wip/KIP/TOA3006.csv) |
 
 ## 1. Positional & Jefferson syntax warnings (13)
 

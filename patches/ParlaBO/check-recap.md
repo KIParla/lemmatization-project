@@ -6,8 +6,8 @@
 
 | File | Pos WARN | Deleted feat | Time conflict | Form != span | Errors | Auto-applied | WIP CSV |
 |---|---:|---:|---:|---:|---:|---:|---|
-| `PBB004` | 0 | 0 | 2 | 11 | 0 | 82 | [../../wip/ParlaBO/PBB004.csv](../../wip/ParlaBO/PBB004.csv) |
-| `PBC007` | 0 | 0 | 0 | 2 | 0 | 28 | [../../wip/ParlaBO/PBC007.csv](../../wip/ParlaBO/PBC007.csv) |
+| [PBB004](PBB004.md) | 0 | 0 | 2 | 11 | 0 | 82 | [../../wip/ParlaBO/PBB004.csv](../../wip/ParlaBO/PBB004.csv) |
+| [PBC007](PBC007.md) | 0 | 0 | 0 | 2 | 0 | 28 | [../../wip/ParlaBO/PBC007.csv](../../wip/ParlaBO/PBC007.csv) |
 
 ## 1. Timestamp conflicts (2)
 

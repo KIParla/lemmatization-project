@@ -321,7 +321,7 @@
 - **KPC004** · unit `601` · `601-0` — span `# °c'` -> `#°ch'` · form `c'` -> `ch'` · code_variation: `ContainsVariation=Yes|Code=Underspecified` -> `ContainsVariation=Yes|Code=Underspecified|Language=NO_ISO_CODE` · WIP: [KPC004.csv#L3970](../../wip/KIPasti/KPC004.csv#L3970) · TSV: [KPC004.vert.tsv#L3970](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L3970)
   - before: `# °c' amma fa°`
   - after: `#°ch' amma fa'°`
-- **KPC004** · unit `601` · `601-2` — span `fa°` -> `fa'°` · form `fa` -> `fa'` · transcription_feats: `Volume=Low` -> `Volume=Low|Truncated=Yes` · WIP: [KPC004.csv#L3972](../../wip/KIPasti/KPC004.csv#L3972) · TSV: [KPC004.vert.tsv#L3972](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L3972)
+- **KPC004** · unit `601` · `601-2` — span `fa°` -> `fa'°` · form `fa` -> `fa'` · transcription_feats: `Volume=Low` -> `Truncated=Yes|Volume=Low` · WIP: [KPC004.csv#L3972](../../wip/KIPasti/KPC004.csv#L3972) · TSV: [KPC004.vert.tsv#L3972](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L3972)
   - before: `# °c' amma fa°`
   - after: `#°ch' amma fa'°`
 - **KPC004** · unit `632` · `632-0` — form `xxxx` -> `x` · WIP: [KPC004.csv#L4108](../../wip/KIPasti/KPC004.csv#L4108) · TSV: [KPC004.vert.tsv#L4108](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L4108)

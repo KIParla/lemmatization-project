@@ -2,7 +2,7 @@
 
 **2** files · **2** changed · **0** needing review · **2** clean · **0** check items · **24** auto edits
 
-**Clean (2):** [PTA002](../../wip/ParlaTO/PTA002.csv), [PTB005](../../wip/ParlaTO/PTB005.csv)
+**Clean (2):** [PTA002](PTA002.md), [PTB005](PTB005.md)
 
 No manual checks needed.
 

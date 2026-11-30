@@ -2,13 +2,13 @@
 
 **5** files · **5** changed · **1** needing review · **4** clean · **2** check items · **396** auto edits
 
-**Clean (4):** [KPC001](../../wip/KIPasti/KPC001.csv), [KPC003](../../wip/KIPasti/KPC003.csv), [KPC008](../../wip/KIPasti/KPC008.csv), [KPN014](../../wip/KIPasti/KPN014.csv)
+**Clean (4):** [KPC001](KPC001.md), [KPC003](KPC003.md), [KPC008](KPC008.md), [KPN014](KPN014.md)
 
 ## Summary — files needing review (1)
 
 | File | Pos WARN | Deleted feat | Time conflict | Form != span | Errors | Auto-applied | WIP CSV |
 |---|---:|---:|---:|---:|---:|---:|---|
-| `KPC004` | 2 | 0 | 0 | 0 | 0 | 206 | [../../wip/KIPasti/KPC004.csv](../../wip/KIPasti/KPC004.csv) |
+| [KPC004](KPC004.md) | 2 | 0 | 0 | 0 | 0 | 206 | [../../wip/KIPasti/KPC004.csv](../../wip/KIPasti/KPC004.csv) |
 
 ## 1. Positional & Jefferson syntax warnings (2)
 

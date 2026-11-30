@@ -77,7 +77,7 @@
 - **BOA1001** · unit `627` · `627-1` — span `suo~` -> `suo` · form `suo~` -> `suo` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [BOA1001.csv#L4475](../../wip/KIP/BOA1001.csv#L4475) · TSV: [BOA1001.vert.tsv#L4475](../../../moduli/KIP/tsv/BOA1001.vert.tsv#L4475)
   - before: `ai suo~ al suo scopo.`
   - after: `ai suo al suo scopo.`
-- **BOA1001** · unit `676` · `676-0` — span `[°~kay.°]` -> `[°(o)kay.°]` · form `~kay` -> `okay` · transcription_feats: `Intonation=Falling|Interrupted=Yes|Volume=Low` -> `Intonation=Falling|Volume=Low` · WIP: [BOA1001.csv#L4819](../../wip/KIP/BOA1001.csv#L4819) · TSV: [BOA1001.vert.tsv#L4819](../../../moduli/KIP/tsv/BOA1001.vert.tsv#L4819)
+- **BOA1001** · unit `676` · `676-0` — span `[°~kay.°]` -> `[°(o)kay.°]` · form `~kay` -> `okay` · transcription_feats: `Intonation=Falling|Interrupted=Yes|Volume=Low` -> `Volume=Low|Intonation=Falling` · WIP: [BOA1001.csv#L4819](../../wip/KIP/BOA1001.csv#L4819) · TSV: [BOA1001.vert.tsv#L4819](../../../moduli/KIP/tsv/BOA1001.vert.tsv#L4819)
   - before: `[°~kay.°]`
   - after: `[°(o)kay.°]`
 
@@ -1167,7 +1167,7 @@
 - **BOA3004** · unit `497` · `497-3` — span `mo'` -> `mo` · form `mo'` -> `mo` · transcription_feats: `Truncated=Yes` -> `_` · WIP: [BOA3004.csv#L4158](../../wip/KIP/BOA3004.csv#L4158) · TSV: [BOA3004.vert.tsv#L4158](../../../moduli/KIP/tsv/BOA3004.vert.tsv#L4158)
   - before: `quindi ho detto, mo' vado un attimo in camera, mi metto il pigiama, ritorno in salotto`
   - after: `quindi ho detto, mo vado un attimo in camera, mi metto il pigiama, ritorno in salotto`
-- **BOA3004** · unit `513` · `513-0` — span `marì,` -> `mari',` · form `marì` -> `mari'` · transcription_feats: `Intonation=WeaklyRising` -> `Truncated=Yes|Intonation=WeaklyRising` · WIP: [BOA3004.csv#L4280](../../wip/KIP/BOA3004.csv#L4280) · TSV: [BOA3004.vert.tsv#L4280](../../../moduli/KIP/tsv/BOA3004.vert.tsv#L4280)
+- **BOA3004** · unit `513` · `513-0` — span `marì,` -> `mari',` · form `marì` -> `mari'` · transcription_feats: `Intonation=WeaklyRising` -> `Intonation=WeaklyRising|Truncated=Yes` · WIP: [BOA3004.csv#L4280](../../wip/KIP/BOA3004.csv#L4280) · TSV: [BOA3004.vert.tsv#L4280](../../../moduli/KIP/tsv/BOA3004.vert.tsv#L4280)
   - before: `marì, io ti ruberò l' ultima sigaretta,`
   - after: `mari', io ti ruberò l' ultima sigaretta,`
 - **BOA3004** · unit `525` · `525-0` — span `[ah` -> `[((ride))]` · form `ah` -> `((ride))` · align: `Begin=1440.689` -> `Begin=1440.689|End=1441.969` · WIP: [BOA3004.csv#L4371](../../wip/KIP/BOA3004.csv#L4371) · TSV: [BOA3004.vert.tsv#L4371](../../../moduli/KIP/tsv/BOA3004.vert.tsv#L4371)
@@ -1329,7 +1329,7 @@
 - **BOA3004** · unit `1472` · `1472-3` — span `xx` -> `pulite` · form `xx` -> `pulite` · type: `unknown` -> `linguistic` · WIP: [BOA3004.csv#L10997](../../wip/KIP/BOA3004.csv#L10997) · TSV: [BOA3004.vert.tsv#L10997](../../../moduli/KIP/tsv/BOA3004.vert.tsv#L10997)
   - before: `[xx xx xx xx per non andare più indietro]`
   - after: `[sono solo mani pulite per non andare più indietro]`
-- **BOA3004** · unit `1512` · `1512-0` — span `marì,` -> `mari',` · form `marì` -> `mari'` · transcription_feats: `Intonation=WeaklyRising` -> `Truncated=Yes|Intonation=WeaklyRising` · WIP: [BOA3004.csv#L11365](../../wip/KIP/BOA3004.csv#L11365) · TSV: [BOA3004.vert.tsv#L11365](../../../moduli/KIP/tsv/BOA3004.vert.tsv#L11365)
+- **BOA3004** · unit `1512` · `1512-0` — span `marì,` -> `mari',` · form `marì` -> `mari'` · transcription_feats: `Intonation=WeaklyRising` -> `Intonation=WeaklyRising|Truncated=Yes` · WIP: [BOA3004.csv#L11365](../../wip/KIP/BOA3004.csv#L11365) · TSV: [BOA3004.vert.tsv#L11365](../../../moduli/KIP/tsv/BOA3004.vert.tsv#L11365)
   - before: `marì, se vuoi governare le masse, questo devi fa'`
   - after: `mari', se vuoi governare le masse, questo devi fa'`
 - **BOA3004** · unit `1534` · `1534-4` — span `ammale` -> `a` · form `ammale` -> `a` · WIP: [BOA3004.csv#L11533](../../wip/KIP/BOA3004.csv#L11533) · TSV: [BOA3004.vert.tsv#L11533](../../../moduli/KIP/tsv/BOA3004.vert.tsv#L11533)
@@ -2008,7 +2008,7 @@
 - **BOA3017** · unit `669` · `669-0` — span `(dove)` -> `(do')` · form `dove` -> `do'` · transcription_feats: `_` -> `Truncated=Yes` · WIP: [BOA3017.csv#L2938](../../wip/KIP/BOA3017.csv#L2938) · TSV: [BOA3017.vert.tsv#L2938](../../../moduli/KIP/tsv/BOA3017.vert.tsv#L2938)
   - before: `(dove) (vuoi) (pranzare)(?)`
   - after: `(do') (vuoi) (pranza')(?)`
-- **BOA3017** · unit `669` · `669-2` — span `(pranzare)(?)` -> `(pranza')(?)` · form `pranzare` -> `pranza'` · transcription_feats: `Intonation=Rising` -> `Truncated=Yes|Intonation=Rising` · WIP: [BOA3017.csv#L2940](../../wip/KIP/BOA3017.csv#L2940) · TSV: [BOA3017.vert.tsv#L2940](../../../moduli/KIP/tsv/BOA3017.vert.tsv#L2940)
+- **BOA3017** · unit `669` · `669-2` — span `(pranzare)(?)` -> `(pranza')(?)` · form `pranzare` -> `pranza'` · transcription_feats: `Intonation=Rising` -> `Intonation=Rising|Truncated=Yes` · WIP: [BOA3017.csv#L2940](../../wip/KIP/BOA3017.csv#L2940) · TSV: [BOA3017.vert.tsv#L2940](../../../moduli/KIP/tsv/BOA3017.vert.tsv#L2940)
   - before: `(dove) (vuoi) (pranzare)(?)`
   - after: `(do') (vuoi) (pranza')(?)`
 - **BOA3017** · unit `670` · `670-7` — span `(pranzare)` -> `(pranza')` · form `pranzare` -> `pranza'` · transcription_feats: `_` -> `Truncated=Yes` · WIP: [BOA3017.csv#L2950](../../wip/KIP/BOA3017.csv#L2950) · TSV: [BOA3017.vert.tsv#L2950](../../../moduli/KIP/tsv/BOA3017.vert.tsv#L2950)
@@ -2651,7 +2651,7 @@
 - **BOC1005** · unit `75` · `75-6` — span `rra` -> `fra` · form `rra` -> `fra` · WIP: [BOC1005.csv#L771](../../wip/KIP/BOC1005.csv#L771) · TSV: [BOC1005.vert.tsv#L771](../../../moduli/KIP/tsv/BOC1005.vert.tsv#L771)
   - before: `e:h ci possa essere un confronto rra gli insegnanti,`
   - after: `e:h ci possa essere un confronto fra gli insegnanti,`
-- **BOC1005** · unit `79` · `79-1` — span `pesando,°` -> `pensando,°` · form `pesando` -> `pensando` · WIP: [BOC1005.csv#L786](../../wip/KIP/BOC1005.csv#L786) · TSV: [BOC1005.vert.tsv#L786](../../../moduli/KIP/tsv/BOC1005.vert.tsv#L786)
+- **BOC1005** · unit `79` · `79-1` — span `pesando,°` -> `pensando,°` · form `pesando` -> `pensando` · transcription_feats: `Intonation=WeaklyRising|Volume=Low` -> `Volume=Low|Intonation=WeaklyRising` · WIP: [BOC1005.csv#L786](../../wip/KIP/BOC1005.csv#L786) · TSV: [BOC1005.vert.tsv#L786](../../../moduli/KIP/tsv/BOC1005.vert.tsv#L786)
   - before: `°sto pesando,°`
   - after: `°sto pensando,°`
 - **BOC1005** · unit `87` · `87-6` — span `oggetivo,` -> `oggettivo,` · form `oggetivo` -> `oggettivo` · WIP: [BOC1005.csv#L842](../../wip/KIP/BOC1005.csv#L842) · TSV: [BOC1005.vert.tsv#L842](../../../moduli/KIP/tsv/BOC1005.vert.tsv#L842)
