@@ -1,6 +1,6 @@
 # Auto-Applied Edits Recap — KIP
 
-**50** files · **4120** transcription/positional edits · **232621** PoS annotations · **17924** syntactic rows
+**50** files · **4047** transcription/positional edits · **232621** PoS annotations · **17924** syntactic rows
 
 | File | Added | Deleted/merged | Span/form | Feature/var | PosRefresh | PoS ann | Syntactic |
 |---|---:|---:|---:|---:|---:|---:|---:|
@@ -12,7 +12,7 @@
 | [BOA1006](../../wip/KIP/BOA1006.csv) | 0 | 0 | 2 | 2 | 2 | 1204 | 140 |
 | [BOA1007](../../wip/KIP/BOA1007.csv) | 0 | 3 | 5 | 0 | 2 | 380 | 30 |
 | [BOA1008](../../wip/KIP/BOA1008.csv) | 0 | 0 | 0 | 0 | 0 | 389 | 24 |
-| [BOA1009](../../wip/KIP/BOA1009.csv) | 3 | 7 | 19 | 4 | 8 | 1309 | 154 |
+| [BOA1009](../../wip/KIP/BOA1009.csv) | 3 | 7 | 14 | 4 | 8 | 1309 | 154 |
 | [BOA1010](../../wip/KIP/BOA1010.csv) | 2 | 6 | 16 | 26 | 6 | 4027 | 324 |
 | [BOA1011](../../wip/KIP/BOA1011.csv) | 1 | 0 | 5 | 0 | 1 | 562 | 98 |
 | [BOA1012](../../wip/KIP/BOA1012.csv) | 0 | 1 | 4 | 0 | 1 | 516 | 46 |
@@ -28,30 +28,30 @@
 | [BOA3013](../../wip/KIP/BOA3013.csv) | 0 | 1 | 4 | 0 | 1 | 1724 | 44 |
 | [BOA3015](../../wip/KIP/BOA3015.csv) | 7 | 0 | 38 | 0 | 3 | 3993 | 194 |
 | [BOA3016](../../wip/KIP/BOA3016.csv) | 0 | 0 | 5 | 2 | 5 | 2996 | 160 |
-| [BOA3017](../../wip/KIP/BOA3017.csv) | 10 | 16 | 101 | 19 | 43 | 4422 | 217 |
+| [BOA3017](../../wip/KIP/BOA3017.csv) | 10 | 16 | 75 | 19 | 43 | 4422 | 217 |
 | [BOA3018](../../wip/KIP/BOA3018.csv) | 4 | 3 | 23 | 2 | 7 | 4335 | 290 |
 | [BOA3021](../../wip/KIP/BOA3021.csv) | 7 | 3 | 37 | 35 | 11 | 11209 | 826 |
 | [BOC1001](../../wip/KIP/BOC1001.csv) | 1 | 1 | 15 | 8 | 9 | 1648 | 198 |
-| [BOC1005](../../wip/KIP/BOC1005.csv) | 9 | 1 | 54 | 32 | 7 | 3526 | 356 |
+| [BOC1005](../../wip/KIP/BOC1005.csv) | 9 | 1 | 52 | 32 | 6 | 3526 | 356 |
 | [BOC1008](../../wip/KIP/BOC1008.csv) | 0 | 0 | 9 | 20 | 0 | 2389 | 276 |
 | [BOC1009](../../wip/KIP/BOC1009.csv) | 0 | 0 | 3 | 0 | 0 | 1427 | 116 |
 | [BOD1001](../../wip/KIP/BOD1001.csv) | 6 | 38 | 100 | 1303 | 3 | 13478 | 1065 |
-| [BOD1003](../../wip/KIP/BOD1003.csv) | 14 | 0 | 84 | 0 | 6 | 8803 | 510 |
+| [BOD1003](../../wip/KIP/BOD1003.csv) | 14 | 0 | 68 | 0 | 6 | 8803 | 510 |
 | [BOD1004](../../wip/KIP/BOD1004.csv) | 16 | 17 | 87 | 0 | 2 | 6859 | 848 |
 | [BOD1005](../../wip/KIP/BOD1005.csv) | 4 | 0 | 36 | 12 | 0 | 7277 | 505 |
 | [BOD1011](../../wip/KIP/BOD1011.csv) | 7 | 12 | 82 | 7 | 1 | 11689 | 1176 |
-| [BOD2005](../../wip/KIP/BOD2005.csv) | 8 | 16 | 104 | 44 | 8 | 5630 | 302 |
+| [BOD2005](../../wip/KIP/BOD2005.csv) | 8 | 16 | 103 | 44 | 8 | 5630 | 302 |
 | [BOD2007](../../wip/KIP/BOD2007.csv) | 9 | 4 | 39 | 3 | 20 | 4943 | 226 |
 | [BOD2009](../../wip/KIP/BOD2009.csv) | 0 | 0 | 42 | 0 | 7 | 5663 | 358 |
-| [BOD2018](../../wip/KIP/BOD2018.csv) | 0 | 3 | 62 | 0 | 5 | 4640 | 206 |
+| [BOD2018](../../wip/KIP/BOD2018.csv) | 0 | 3 | 57 | 0 | 5 | 4640 | 206 |
 | [TOA1006](../../wip/KIP/TOA1006.csv) | 0 | 0 | 18 | 12 | 2 | 5931 | 511 |
-| [TOA3006](../../wip/KIP/TOA3006.csv) | 0 | 0 | 18 | 6 | 13 | 4257 | 240 |
-| [TOA3008](../../wip/KIP/TOA3008.csv) | 4 | 0 | 46 | 4 | 11 | 11749 | 709 |
+| [TOA3006](../../wip/KIP/TOA3006.csv) | 0 | 0 | 16 | 6 | 13 | 4257 | 240 |
+| [TOA3008](../../wip/KIP/TOA3008.csv) | 4 | 0 | 43 | 4 | 11 | 11749 | 709 |
 | [TOA3010](../../wip/KIP/TOA3010.csv) | 4 | 3 | 15 | 0 | 10 | 2768 | 136 |
 | [TOC1006](../../wip/KIP/TOC1006.csv) | 2 | 0 | 4 | 18 | 3 | 1630 | 158 |
 | [TOD1002](../../wip/KIP/TOD1002.csv) | 4 | 2 | 32 | 40 | 2 | 9465 | 877 |
 | [TOD1005](../../wip/KIP/TOD1005.csv) | 3 | 11 | 60 | 2 | 14 | 8572 | 691 |
-| [TOD1005bis](../../wip/KIP/TOD1005bis.csv) | 32 | 30 | 172 | 2 | 27 | 6776 | 596 |
+| [TOD1005bis](../../wip/KIP/TOD1005bis.csv) | 32 | 30 | 160 | 2 | 27 | 6776 | 596 |
 | [TOD1008](../../wip/KIP/TOD1008.csv) | 1 | 0 | 8 | 81 | 0 | 11340 | 1388 |
 | [TOD1016](../../wip/KIP/TOD1016.csv) | 2 | 0 | 10 | 3 | 4 | 10211 | 991 |
 
@@ -386,7 +386,7 @@
 </details>
 
 <details>
-<summary><strong>BOA1009</strong> — 41 auto edits (add=3, drop=7, span_form=19, feature=4, pos_refresh=8)</summary>
+<summary><strong>BOA1009</strong> — 36 auto edits (add=3, drop=7, span_form=14, feature=4, pos_refresh=8)</summary>
 
 #### Added tokens (3)
 
@@ -424,23 +424,17 @@
   - before: `[ci enne erre].`
   - after: `[cienneerre]`
 
-#### Transcription span/form edits (19)
+#### Transcription span/form edits (14)
 
 - **BOA1009** · unit `41` · `41-16` — span `[elle` -> `[elledue]` · form `elle` -> `elledue` · transcription_feats: `_` -> `NormForm=L2`; align: `_` -> `End=100.63`; overlaps: `0-4(21)` -> `0-7(21)` · WIP: [BOA1009.csv#L354](../../wip/KIP/BOA1009.csv#L354) · TSV: [BOA1009.vert.tsv#L297](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA1009.vert.tsv#L297)
   - before: `[>sì sì< i]nfatti comunque un po' di m[ateriale usato] quello [del] corso … (18 tok) … italiano [elle due],`
   - after: `[>sì sì< i]nfatti comunque un po' di m[ateriale usato] quello [del] corso … (17 tok) … dell' italiano [elledue]`
-- **BOA1009** · unit `44` · `44-0` — span `[e::]h` -> `=[e::]h` · WIP: [BOA1009.csv#L358](../../wip/KIP/BOA1009.csv#L358) · TSV: [BOA1009.vert.tsv#L302](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA1009.vert.tsv#L302)
-  - before: `[e::]h mh`
-  - after: `=[e::]h mh`
 - **BOA1009** · unit `50` · `50-0` — span `materliali` -> `materiali` · form `materliali` -> `materiali` · WIP: [BOA1009.csv#L417](../../wip/KIP/BOA1009.csv#L417) · TSV: [BOA1009.vert.tsv#L353](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA1009.vert.tsv#L353)
   - before: `materliali bibliograf[ie cose],`
   - after: `materiali bibliograf[ie cose],`
 - **BOA1009** · unit `67` · `67-2` — span `broke[rs].` -> `ex-broke[rs].` · form `brokers` -> `ex-brokers` · WIP: [BOA1009.csv#L561](../../wip/KIP/BOA1009.csv#L561) · TSV: [BOA1009.vert.tsv#L486](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA1009.vert.tsv#L486)
   - before: `gli ex broke[rs].`
   - after: `gli ex-broke[rs].`
-- **BOA1009** · unit `74` · `74-8` — span `questi:` -> `questi:=` · WIP: [BOA1009.csv#L608](../../wip/KIP/BOA1009.csv#L608) · TSV: [BOA1009.vert.tsv#L531](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA1009.vert.tsv#L531)
-  - before: `[pe]rò qualcosa c' è una associazione di appunto questi: ex m:h`
-  - after: `[pe]rò qualcosa c' è una associazione di appunto questi:= ex m:h`
 - **BOA1009** · unit `76` · `76-3` — span `co` -> `co~` · form `co` -> `co~` · transcription_feats: `_` -> `Interrupted=Yes` · WIP: [BOA1009.csv#L616](../../wip/KIP/BOA1009.csv#L616) · TSV: [BOA1009.vert.tsv#L539](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA1009.vert.tsv#L539)
   - before: `[lei con]osce lei co conosce questa scuola torine~ del piemonte dove hanno … (21 tok) … cosa diversa sì]`
   - after: `[lei con]osce lei co~ conosce questa scuola torine~ del piemonte dove hanno … (21 tok) … cosa diversa sì]`
@@ -450,15 +444,6 @@
 - **BOA1009** · unit `114` · `114-5` — span `[xx` -> `[ex-broker` · form `xx` -> `ex-broker` · type: `unknown` -> `linguistic` · WIP: [BOA1009.csv#L952](../../wip/KIP/BOA1009.csv#L952) · TSV: [BOA1009.vert.tsv#L836](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA1009.vert.tsv#L836)
   - before: `le interessa parlare con ex [xx perché] loro mh li conosc[ono],`
   - after: `le interessa parlare con [ex-broker perché] loro mh li conosc[ono],`
-- **BOA1009** · unit `132` · `132-1` — span `data::` -> `data::=` · WIP: [BOA1009.csv#L1082](../../wip/KIP/BOA1009.csv#L1082) · TSV: [BOA1009.vert.tsv#L960](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA1009.vert.tsv#L960)
-  - before: `come data:: eh ipotizzata o come:`
-  - after: `come data::= eh ipotizzata o come:`
-- **BOA1009** · unit `143` · `143-8` — span `che` -> `che=` · WIP: [BOA1009.csv#L1187](../../wip/KIP/BOA1009.csv#L1187) · TSV: [BOA1009.vert.tsv#L1059](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA1009.vert.tsv#L1059)
-  - before: `[credo anche di essermi imbattu]ta in alcuni articoli che pre~ pre~ presi … (17 tok) … avevo visto brokering,`
-  - after: `[credo anche di essermi imbattu]ta in alcuni articoli che= pre~= pre~ presi … (17 tok) … avevo visto brokering,`
-- **BOA1009** · unit `143` · `143-9` — span `pre~` -> `pre~=` · transcription_feats: `Interrupted=Yes|ProsodicLink=Yes` -> `ProsodicLink=Yes` · WIP: [BOA1009.csv#L1188](../../wip/KIP/BOA1009.csv#L1188) · TSV: [BOA1009.vert.tsv#L1060](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA1009.vert.tsv#L1060)
-  - before: `[credo anche di essermi imbattu]ta in alcuni articoli che pre~ pre~ presi … (17 tok) … avevo visto brokering,`
-  - after: `[credo anche di essermi imbattu]ta in alcuni articoli che= pre~= pre~ presi … (17 tok) … avevo visto brokering,`
 - **BOA1009** · unit `152` · `152-17` — span `l'` -> `di` · form `l'` -> `di` · space_after: `SpaceAfter=No` -> `_` · WIP: [BOA1009.csv#L1295](../../wip/KIP/BOA1009.csv#L1295) · TSV: [BOA1009.vert.tsv#L1159](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA1009.vert.tsv#L1159)
   - unit: `[e d]a quel [punto di vi]sta comunque ho tutto il materiale della … (23 tok) … sordi c[he udenti].`
 - **BOA1009** · unit `154` · `154-16` — span `da` -> `la` · form `da` -> `la` · WIP: [BOA1009.csv#L1322](../../wip/KIP/BOA1009.csv#L1322) · TSV: [BOA1009.vert.tsv#L1182](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA1009.vert.tsv#L1182)
@@ -1743,7 +1728,7 @@
 </details>
 
 <details>
-<summary><strong>BOA3017</strong> — 189 auto edits (add=10, drop=16, span_form=101, feature=19, pos_refresh=43)</summary>
+<summary><strong>BOA3017</strong> — 163 auto edits (add=10, drop=16, span_form=75, feature=19, pos_refresh=43)</summary>
 
 #### Added tokens (10)
 
@@ -1773,7 +1758,7 @@
   - after: `[xx] (.) xx (disperata)`
 - **BOA3017** · unit `679` · `679-11` — add `>che` (form `che`, `linguistic`) · WIP: [BOA3017.csv#L2984](../../wip/KIP/BOA3017.csv#L2984) · TSV: [BOA3017.vert.tsv#L2847](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L2847)
   - before: `>pensavoche ne so< mezz:o~ mh undici e cinquanta mezzogiorno a (mangiare)`
-  - after: `>pensavo< >che ne so<= mezz:o~ mh undici e cinquanta mezzogiorno a (magna')`
+  - after: `>pensavo< >che ne so< mezz:o~ mh undici e cinquanta mezzogiorno a (magna')`
 - **BOA3017** · unit `1055` · `1055-1` — add `(.)` (form `(.)`, `shortpause`) (End=1654.179 ← `1055-0`) · WIP: [BOA3017.csv#L4599](../../wip/KIP/BOA3017.csv#L4599) · TSV: [BOA3017.vert.tsv#L4402](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L4402)
   - before: `[immaginavo]`
   - after: `[immaginavo] (.)`
@@ -1829,7 +1814,7 @@
   - before: `[mh mh]`
   - after: `[mhmh]`
 
-#### Transcription span/form edits (101)
+#### Transcription span/form edits (75)
 
 - **BOA3017** · unit `7` · `7-2` — span `qua~` -> `quattro` · form `qua~` -> `quattro` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [BOA3017.csv#L34](../../wip/KIP/BOA3017.csv#L34) · TSV: [BOA3017.vert.tsv#L32](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L32)
   - before: `[ma già] qua~ >cioè< quattro [poi (sono) tanti]`
@@ -1837,12 +1822,6 @@
 - **BOA3017** · unit `22` · `22-4` — span `mbare` -> `'mbare` · form `mbare` -> `'mbare` · transcription_feats: `_` -> `Truncated=Yes` · WIP: [BOA3017.csv#L87](../../wip/KIP/BOA3017.csv#L87) · TSV: [BOA3017.vert.tsv#L85](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L85)
   - before: `non saprei come scrivere mbare però ((ride))`
   - after: `non saprei come scrivere 'mbare però ((ride))`
-- **BOA3017** · unit `32` · `32-0` — span `no` -> `no=` · WIP: [BOA3017.csv#L115](../../wip/KIP/BOA3017.csv#L115) · TSV: [BOA3017.vert.tsv#L112](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L112)
-  - before: `no p~ eh a a prendere un caffè`
-  - after: `no= p~ eh a a prendere un caffè`
-- **BOA3017** · unit `38` · `38-10` — span `ci` -> `ci=` · WIP: [BOA3017.csv#L145](../../wip/KIP/BOA3017.csv#L145) · TSV: [BOA3017.vert.tsv#L142](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L142)
-  - before: `(xx ma io da pallotti ci piglio le paste >cioè:< ci prend[o: mh le brio~])`
-  - after: `(xx ma io da pallotti ci piglio le paste >cioè:< ci= prend[o: mh le brio~])`
 - **BOA3017** · unit `41` · `41-1` — span `xxx` -> `ce` · form `xxx` -> `ce` · type: `unknown` -> `linguistic` · WIP: [BOA3017.csv#L154](../../wip/KIP/BOA3017.csv#L154) · TSV: [BOA3017.vert.tsv#L151](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L151)
   - before: `([n]on) xxx le brioche [xxxx]`
   - after: `([n]on) ce l' ha le brioche [xxxx]`
@@ -1858,54 +1837,33 @@
 - **BOA3017** · unit `113` · `113-0` — span `[°mh` -> `[°mhmh°]` · form `mh` -> `mhmh` · align: `Begin=171.595` -> `Begin=171.595|End=171.925`; overlaps: `0-2(24)` -> `0-4(24)` · WIP: [BOA3017.csv#L498](../../wip/KIP/BOA3017.csv#L498) · TSV: [BOA3017.vert.tsv#L477](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L477)
   - before: `[°mh mh°]`
   - after: `[°mhmh°]`
-- **BOA3017** · unit `133` · `133-7` — span `[le` -> `[le=` · WIP: [BOA3017.csv#L595](../../wip/KIP/BOA3017.csv#L595) · TSV: [BOA3017.vert.tsv#L569](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L569)
-  - before: `°boh ve[dendo° vedendo le]: trascrizioni: d' inglese [le translation e:h] ((ride))`
-  - after: `°boh ve[dendo° vedendo le]: trascrizioni: d' inglese [le= translation e:h] ((ride))`
-- **BOA3017** · unit `145` · `145-2` — span `della` -> `della=` · WIP: [BOA3017.csv#L671](../../wip/KIP/BOA3017.csv#L671) · TSV: [BOA3017.vert.tsv#L643](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L643)
-  - before: `il problema della bocc[a:] mh`
-  - after: `il problema della= bocc[a:] mh`
 - **BOA3017** · unit `146` · `146-0` — span `[mh` -> `[mhmhmh]` · form `mh` -> `mhmhmh` · align: `Begin=222.638` -> `Begin=222.638|End=222.948`; overlaps: `0-2(30)` -> `0-2(30),4-6(30)` · WIP: [BOA3017.csv#L676](../../wip/KIP/BOA3017.csv#L676) · TSV: [BOA3017.vert.tsv#L646](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L646)
   - before: `[mh mh]`
   - after: `[mhmhmh]`
 - **BOA3017** · unit `147` · `147-0` — span `quelli` -> `quindi` · form `quelli` -> `quindi` · WIP: [BOA3017.csv#L677](../../wip/KIP/BOA3017.csv#L677) · TSV: [BOA3017.vert.tsv#L648](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L648)
   - before: `quelli il problema è che a volte`
   - after: `quindi il problema è che a volte`
-- **BOA3017** · unit `148` · `148-4` — span `per` -> `per=` · WIP: [BOA3017.csv#L688](../../wip/KIP/BOA3017.csv#L688) · TSV: [BOA3017.vert.tsv#L659](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L659)
-  - before: `>cioè< più che altro per la mh`
-  - after: `>cioè< più che altro per= la mh`
 - **BOA3017** · unit `161` · `161-0` — span `[mh` -> `[mhmhmh]` · form `mh` -> `mhmhmh` · align: `Begin=248.511` -> `Begin=248.511|End=249.201`; overlaps: `0-2(35)` -> `0-2(35),4-6(35)` · WIP: [BOA3017.csv#L764](../../wip/KIP/BOA3017.csv#L764) · TSV: [BOA3017.vert.tsv#L723](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L723)
   - before: `[mh mh mh]`
   - after: `[mhmhmh]`
-- **BOA3017** · unit `173` · `173-0` — span `eh` -> `eh=` · WIP: [BOA3017.csv#L839](../../wip/KIP/BOA3017.csv#L839) · TSV: [BOA3017.vert.tsv#L796](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L796)
-  - before: `eh poi: mh`
-  - after: `eh= poi: mh`
 - **BOA3017** · unit `200` · `200-2` — span `avra` -> `avrà` · form `avra` -> `avrà` · WIP: [BOA3017.csv#L981](../../wip/KIP/BOA3017.csv#L981) · TSV: [BOA3017.vert.tsv#L924](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L924)
   - before: `vabbè c' avra pure lei da studia(re)`
   - after: `vabbè c' avrà pure lei da studia(re)`
 - **BOA3017** · unit `221` · `221-2` — span `(è` -> `è` · WIP: [BOA3017.csv#L1061](../../wip/KIP/BOA3017.csv#L1061) · TSV: [BOA3017.vert.tsv#L1000](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1000)
   - before: `allora s' (è messa (da) seduta sul e:h m::h`
-  - after: `allora s' è messa (da) seduta= sul= e:h m::h`
-- **BOA3017** · unit `221` · `221-5` — span `seduta` -> `seduta=` · WIP: [BOA3017.csv#L1064](../../wip/KIP/BOA3017.csv#L1064) · TSV: [BOA3017.vert.tsv#L1003](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1003)
-  - before: `allora s' (è messa (da) seduta sul e:h m::h`
-  - after: `allora s' è messa (da) seduta= sul= e:h m::h`
-- **BOA3017** · unit `221` · `221-6` — span `sul` -> `sul=` · WIP: [BOA3017.csv#L1065](../../wip/KIP/BOA3017.csv#L1065) · TSV: [BOA3017.vert.tsv#L1004](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1004)
-  - before: `allora s' (è messa (da) seduta sul e:h m::h`
-  - after: `allora s' è messa (da) seduta= sul= e:h m::h`
+  - after: `allora s' è messa (da) seduta sul e:h m::h`
 - **BOA3017** · unit `223` · `223-0` — span `[mh` -> `[mhmh]` · form `mh` -> `mhmh` · align: `Begin=364.982` -> `Begin=364.982|End=365.392`; overlaps: `0-2(47)` -> `0-4(47)` · WIP: [BOA3017.csv#L1082](../../wip/KIP/BOA3017.csv#L1082) · TSV: [BOA3017.vert.tsv#L1017](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1017)
   - before: `[mh mh]`
   - after: `[mhmh]`
 - **BOA3017** · unit `235` · `235-1` — span `((esclamazione_sorpresa))` -> `AHH` · form `((esclamazione_sorpresa))` -> `ahh` · transcription_feats: `_` -> `Volume=High` · WIP: [BOA3017.csv#L1130](../../wip/KIP/BOA3017.csv#L1130) · TSV: [BOA3017.vert.tsv#L1066](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1066)
   - before: `lei ((esclamazione_sorpresa))`
   - after: `lei AHH`
-- **BOA3017** · unit `250` · `250-6` — span `più` -> `più=` · WIP: [BOA3017.csv#L1169](../../wip/KIP/BOA3017.csv#L1169) · TSV: [BOA3017.vert.tsv#L1105](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1105)
-  - before: `[vabbè scusa è sta~] è stato più x~ mh >cioè< cosa eh xx è stato pi[ù:::]`
-  - after: `[vabbè scusa è sta~] è stato più= x mh >cioè< cosa eh christian è stato pi[ù:::]`
 - **BOA3017** · unit `250` · `250-7` — span `x~` -> `x` · form `x~` -> `x` · transcription_feats: `Interrupted=Yes|ProsodicLink=Yes` -> `ProsodicLink=Yes` · WIP: [BOA3017.csv#L1170](../../wip/KIP/BOA3017.csv#L1170) · TSV: [BOA3017.vert.tsv#L1106](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1106)
   - before: `[vabbè scusa è sta~] è stato più x~ mh >cioè< cosa eh xx è stato pi[ù:::]`
-  - after: `[vabbè scusa è sta~] è stato più= x mh >cioè< cosa eh christian è stato pi[ù:::]`
+  - after: `[vabbè scusa è sta~] è stato più x mh >cioè< cosa eh christian è stato pi[ù:::]`
 - **BOA3017** · unit `250` · `250-12` — span `xx` -> `christian` · form `xx` -> `christian` · type: `unknown` -> `linguistic` · WIP: [BOA3017.csv#L1175](../../wip/KIP/BOA3017.csv#L1175) · TSV: [BOA3017.vert.tsv#L1111](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1111)
   - before: `[vabbè scusa è sta~] è stato più x~ mh >cioè< cosa eh xx è stato pi[ù:::]`
-  - after: `[vabbè scusa è sta~] è stato più= x mh >cioè< cosa eh christian è stato pi[ù:::]`
+  - after: `[vabbè scusa è sta~] è stato più x mh >cioè< cosa eh christian è stato pi[ù:::]`
 - **BOA3017** · unit `260` · `260-2` — span `doveva` -> `dovevo` · form `doveva` -> `dovevo` · WIP: [BOA3017.csv#L1203](../../wip/KIP/BOA3017.csv#L1203) · TSV: [BOA3017.vert.tsv#L1137](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1137)
   - before: `[se non doveva essere s]puttanata ormai lo sono`
   - after: `[se non dovevo essere s]puttanata ormai lo sono`
@@ -1918,30 +1876,18 @@
 - **BOA3017** · unit `312` · `312-0` — span `mh` -> `mhmh` · form `mh` -> `mhmh` · align: `Begin=484.749` -> `Begin=484.749|End=485.159` · WIP: [BOA3017.csv#L1469](../../wip/KIP/BOA3017.csv#L1469) · TSV: [BOA3017.vert.tsv#L1397](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1397)
   - before: `mh mh`
   - after: `mhmh`
-- **BOA3017** · unit `314` · `314-0` — span `[ba]dibidib` -> `=[ba]dibidib` · WIP: [BOA3017.csv#L1471](../../wip/KIP/BOA3017.csv#L1471) · TSV: [BOA3017.vert.tsv#L1400](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1400)
-  - before: `[ba]dibidib eh?`
-  - after: `=[ba]dibidib eh?`
 - **BOA3017** · unit `326` · `326-3` — span `vasiniko]` -> `vasinikò]` · form `vasiniko` -> `vasinikò` · WIP: [BOA3017.csv#L1508](../../wip/KIP/BOA3017.csv#L1508) · TSV: [BOA3017.vert.tsv#L1437](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1437)
   - before: `[ma non è vasiniko]`
   - after: `[ma non è vasinikò]`
 - **BOA3017** · unit `327` · `327-0` — span `[mh` -> `[mhmh]` · form `mh` -> `mhmh` · align: `Begin=505.884` -> `Begin=505.884|End=506.3`; overlaps: `0-2(80)` -> `0-4(80)` · WIP: [BOA3017.csv#L1509](../../wip/KIP/BOA3017.csv#L1509) · TSV: [BOA3017.vert.tsv#L1438](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1438)
   - before: `[mh mh]`
   - after: `[mhmh]`
-- **BOA3017** · unit `345` · `345-4` — span `cui` -> `cui=` · WIP: [BOA3017.csv#L1605](../../wip/KIP/BOA3017.csv#L1605) · TSV: [BOA3017.vert.tsv#L1530](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1530)
-  - before: `x un' in[tervista in cui x ava]`
-  - after: `x un' in[tervista in cui= x ava~]`
 - **BOA3017** · unit `345` · `345-6` — span `ava]` -> `ava~]` · form `ava` -> `ava~` · transcription_feats: `_` -> `Interrupted=Yes` · WIP: [BOA3017.csv#L1607](../../wip/KIP/BOA3017.csv#L1607) · TSV: [BOA3017.vert.tsv#L1532](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1532)
   - before: `x un' in[tervista in cui x ava]`
-  - after: `x un' in[tervista in cui= x ava~]`
-- **BOA3017** · unit `365` · `365-0` — span `[gott]lieb` -> `=[gott]lieb` · WIP: [BOA3017.csv#L1698](../../wip/KIP/BOA3017.csv#L1698) · TSV: [BOA3017.vert.tsv#L1617](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1617)
-  - before: `[gott]lieb eh ((ride))`
-  - after: `=[gott]lieb eh ((ride))`
-- **BOA3017** · unit `397` · `397-5` — span `>cioè<` -> `>cioè<=` · WIP: [BOA3017.csv#L1794](../../wip/KIP/BOA3017.csv#L1794) · TSV: [BOA3017.vert.tsv#L1713](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1713)
-  - before: `>cioè< però una cosa u~ >cioè< xx viene perché almeno bippi tanto … (17 tok) … non devi trascrivere`
-  - after: `>cioè< però una cosa u~ >cioè<= xx conviene perché almeno bippi tanto … (17 tok) … non devi trascrivere`
+  - after: `x un' in[tervista in cui x ava~]`
 - **BOA3017** · unit `397` · `397-7` — span `viene` -> `conviene` · form `viene` -> `conviene` · WIP: [BOA3017.csv#L1796](../../wip/KIP/BOA3017.csv#L1796) · TSV: [BOA3017.vert.tsv#L1715](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1715)
   - before: `>cioè< però una cosa u~ >cioè< xx viene perché almeno bippi tanto … (17 tok) … non devi trascrivere`
-  - after: `>cioè< però una cosa u~ >cioè<= xx conviene perché almeno bippi tanto … (17 tok) … non devi trascrivere`
+  - after: `>cioè< però una cosa u~ >cioè< xx conviene perché almeno bippi tanto … (17 tok) … non devi trascrivere`
 - **BOA3017** · unit `405` · `405-1` — span `x` -> `picc'` · form `x` -> `picc'` · type: `unknown` -> `linguistic`; code_variation: `_` -> `Dialect=Yes`; transcription_feats: `Syllables=1` -> `Syllables=1|Truncated=Yes` · WIP: [BOA3017.csv#L1819](../../wip/KIP/BOA3017.csv#L1819) · TSV: [BOA3017.vert.tsv#L1738](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L1738)
   - before: `u x d mammt`
   - after: `u picc' d mammt`
@@ -1957,9 +1903,6 @@
 - **BOA3017** · unit `499` · `499-6` — span `(ammazzi)` -> `ammazzi)` · WIP: [BOA3017.csv#L2166](../../wip/KIP/BOA3017.csv#L2166) · TSV: [BOA3017.vert.tsv#L2072](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L2072)
   - before: `(volevo fare una battuta che m' (ammazzi)`
   - after: `(volevo fare una battuta che m' ammazzi)`
-- **BOA3017** · unit `515` · `515-1` — span `è` -> `è=` · WIP: [BOA3017.csv#L2218](../../wip/KIP/BOA3017.csv#L2218) · TSV: [BOA3017.vert.tsv#L2114](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L2114)
-  - before: `[è è ti]po [mh]`
-  - after: `[è è= ti]po [mh]`
 - **BOA3017** · unit `530` · `530-3` — span `cos'` -> `COS'` · transcription_feats: `_` -> `Volume=High` · WIP: [BOA3017.csv#L2273](../../wip/KIP/BOA3017.csv#L2273) · TSV: [BOA3017.vert.tsv#L2167](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L2167)
   - before: `O:H NON SAI cos' è IL BADIL[E]`
   - after: `O:H NON SAI COS' È IL BADIL[E]`
@@ -1996,9 +1939,6 @@
 - **BOA3017** · unit `622` · `622-3` — span `xxxs` -> `xxxx` · form `xxxs` -> `xxxx` · WIP: [BOA3017.csv#L2652](../../wip/KIP/BOA3017.csv#L2652) · TSV: [BOA3017.vert.tsv#L2533](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L2533)
   - before: `[nel] sens~ no xxxs ti ringraz[io del pensiero però]`
   - after: `[nel] sens~ no xxxx ti ringraz[io del pensiero però]`
-- **BOA3017** · unit `638` · `638-0` — span `>cioè<` -> `=>cioè<` · WIP: [BOA3017.csv#L2741](../../wip/KIP/BOA3017.csv#L2741) · TSV: [BOA3017.vert.tsv#L2616](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L2616)
-  - before: `>cioè< m:::h`
-  - after: `=>cioè< m:::h`
 - **BOA3017** · unit `660` · `660-4` — span `(mangiare)` -> `(mangia')` · form `mangiare` -> `mangia'` · transcription_feats: `_` -> `Truncated=Yes` · WIP: [BOA3017.csv#L2894](../../wip/KIP/BOA3017.csv#L2894) · TSV: [BOA3017.vert.tsv#L2763](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L2763)
   - before: `(ma te lo puoi (mangiare) dopo?)`
   - after: `(ma te lo puoi (mangia') dopo?)`
@@ -2016,13 +1956,10 @@
   - after: `e ma alle undici e mezza (dobbiamo) (pranza')`
 - **BOA3017** · unit `679` · `679-0` — span `>pensavoche` -> `>pensavo<` · form `pensavoche` -> `pensavo` · WIP: [BOA3017.csv#L2983](../../wip/KIP/BOA3017.csv#L2983) · TSV: [BOA3017.vert.tsv#L2847](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L2847)
   - before: `>pensavoche ne so< mezz:o~ mh undici e cinquanta mezzogiorno a (mangiare)`
-  - after: `>pensavo< >che ne so<= mezz:o~ mh undici e cinquanta mezzogiorno a (magna')`
-- **BOA3017** · unit `679` · `679-2` — span `so<` -> `so<=` · WIP: [BOA3017.csv#L2986](../../wip/KIP/BOA3017.csv#L2986) · TSV: [BOA3017.vert.tsv#L2849](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L2849)
-  - before: `>pensavoche ne so< mezz:o~ mh undici e cinquanta mezzogiorno a (mangiare)`
-  - after: `>pensavo< >che ne so<= mezz:o~ mh undici e cinquanta mezzogiorno a (magna')`
+  - after: `>pensavo< >che ne so< mezz:o~ mh undici e cinquanta mezzogiorno a (magna')`
 - **BOA3017** · unit `679` · `679-10` — span `(mangiare)` -> `(magna')` · form `mangiare` -> `magna'` · transcription_feats: `_` -> `Truncated=Yes` · WIP: [BOA3017.csv#L2994](../../wip/KIP/BOA3017.csv#L2994) · TSV: [BOA3017.vert.tsv#L2857](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L2857)
   - before: `>pensavoche ne so< mezz:o~ mh undici e cinquanta mezzogiorno a (mangiare)`
-  - after: `>pensavo< >che ne so<= mezz:o~ mh undici e cinquanta mezzogiorno a (magna')`
+  - after: `>pensavo< >che ne so< mezz:o~ mh undici e cinquanta mezzogiorno a (magna')`
 - **BOA3017** · unit `680` · `680-8` — span `(partire)` -> `(partire)|` · WIP: [BOA3017.csv#L3003](../../wip/KIP/BOA3017.csv#L3003) · TSV: [BOA3017.vert.tsv#L2866](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L2866)
   - before: `eh e (poi) dopo verso le venticinque (dobbiamo) (partire)`
   - after: `eh e (poi) dopo verso le venticinque (dobbiamo) (partire)|`
@@ -2035,9 +1972,6 @@
 - **BOA3017** · unit `691` · `691-0` — span `solo` -> `so` · form `solo` -> `so` · WIP: [BOA3017.csv#L3051](../../wip/KIP/BOA3017.csv#L3051) · TSV: [BOA3017.vert.tsv#L2915](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L2915)
   - before: `solo che la programmazione è alle due fino alle cinque sei (poi) basta`
   - after: `so che la programmazione è alle due fino alle cinque sei (poi) basta`
-- **BOA3017** · unit `735` · `735-1` — span `>cioè<` -> `>cioè<=` · WIP: [BOA3017.csv#L3200](../../wip/KIP/BOA3017.csv#L3200) · TSV: [BOA3017.vert.tsv#L3054](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L3054)
-  - before: `[non >cioè< n~ non mi era neanche passat]o:`
-  - after: `[non >cioè<= n~ non mi era neanche passat]o:`
 - **BOA3017** · unit `775` · `775-0` — span `mh` -> `mhmh` · form `mh` -> `mhmh` · align: `Begin=1206.072` -> `Begin=1206.072|End=1206.497` · WIP: [BOA3017.csv#L3396](../../wip/KIP/BOA3017.csv#L3396) · TSV: [BOA3017.vert.tsv#L3243](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L3243)
   - before: `mh mh`
   - after: `mhmh`
@@ -2053,33 +1987,12 @@
 - **BOA3017** · unit `829` · `829-2` — span `esse` -> `esseoesse` · form `esse` -> `esseoesse` · transcription_feats: `_` -> `NormForm=S.O.S`; align: `End=1294.776` -> `Begin=1293.995|End=1294.776` · WIP: [BOA3017.csv#L3601](../../wip/KIP/BOA3017.csv#L3601) · TSV: [BOA3017.vert.tsv#L3441](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L3441)
   - before: `esse o esse`
   - after: `esseoesse`
-- **BOA3017** · unit `927` · `927-4` — span `pr~` -> `pr~=` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [BOA3017.csv#L3923](../../wip/KIP/BOA3017.csv#L3923) · TSV: [BOA3017.vert.tsv#L3759](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L3759)
-  - before: `le avevano rubato un pr~ un eh non mh un dildo che … (17 tok) … nel eh ((ride))`
-  - after: `le avevano rubato un pr~= un eh non mh un dildo che … (17 tok) … nel eh ((ride))`
-- **BOA3017** · unit `927` · `927-13` — span `aveva` -> `aveva=` · WIP: [BOA3017.csv#L3932](../../wip/KIP/BOA3017.csv#L3932) · TSV: [BOA3017.vert.tsv#L3768](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L3768)
-  - before: `le avevano rubato un pr~ un eh non mh un dildo che … (17 tok) … nel eh ((ride))`
-  - after: `le avevano rubato un pr~= un eh non mh un dildo che … (17 tok) … nel eh ((ride))`
 - **BOA3017** · unit `933` · `933-13` — span `deol` -> `del` · form `deol` -> `del` · WIP: [BOA3017.csv#L3990](../../wip/KIP/BOA3017.csv#L3990) · TSV: [BOA3017.vert.tsv#L3812](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L3812)
   - before: `uno studio sui riti magici nella sicilia tipo dell' ottoce~ metti una roba deol genere`
   - after: `uno studio sui riti magici nella sicilia tipo dell' ottoce~ metti una roba del genere`
-- **BOA3017** · unit `935` · `935-0` — span `e:h` -> `=e:h` · WIP: [BOA3017.csv#L3997](../../wip/KIP/BOA3017.csv#L3997) · TSV: [BOA3017.vert.tsv#L3817](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L3817)
-  - before: `e:h m:h`
-  - after: `=e:h m:h`
 - **BOA3017** · unit `941` · `941-0` — span `[(entrare)` -> `[(entra')` · form `entrare` -> `entra'` · transcription_feats: `_` -> `Truncated=Yes` · WIP: [BOA3017.csv#L4063](../../wip/KIP/BOA3017.csv#L4063) · TSV: [BOA3017.vert.tsv#L3881](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L3881)
   - before: `[(entrare) in came]ra (poi) x m:h`
-  - after: `[(entra') in came]ra (poi)= x m:h`
-- **BOA3017** · unit `941` · `941-3` — span `(poi)` -> `(poi)=` · WIP: [BOA3017.csv#L4066](../../wip/KIP/BOA3017.csv#L4066) · TSV: [BOA3017.vert.tsv#L3884](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L3884)
-  - before: `[(entrare) in came]ra (poi) x m:h`
-  - after: `[(entra') in came]ra (poi)= x m:h`
-- **BOA3017** · unit `949` · `949-3` — span `fa` -> `fa=` · WIP: [BOA3017.csv#L4132](../../wip/KIP/BOA3017.csv#L4132) · TSV: [BOA3017.vert.tsv#L3948](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L3948)
-  - before: `guarda tua figlia fa (parte o: i) di: mh >cioè< fa dei … (17 tok) … in casa così`
-  - after: `guarda tua figlia fa= (parte= o: i)= di: mh >cioè< fa dei … (17 tok) … in casa così`
-- **BOA3017** · unit `949` · `949-4` — span `(parte` -> `(parte=` · WIP: [BOA3017.csv#L4133](../../wip/KIP/BOA3017.csv#L4133) · TSV: [BOA3017.vert.tsv#L3949](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L3949)
-  - before: `guarda tua figlia fa (parte o: i) di: mh >cioè< fa dei … (17 tok) … in casa così`
-  - after: `guarda tua figlia fa= (parte= o: i)= di: mh >cioè< fa dei … (17 tok) … in casa così`
-- **BOA3017** · unit `949` · `949-6` — span `i)` -> `i)=` · WIP: [BOA3017.csv#L4135](../../wip/KIP/BOA3017.csv#L4135) · TSV: [BOA3017.vert.tsv#L3951](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L3951)
-  - before: `guarda tua figlia fa (parte o: i) di: mh >cioè< fa dei … (17 tok) … in casa così`
-  - after: `guarda tua figlia fa= (parte= o: i)= di: mh >cioè< fa dei … (17 tok) … in casa così`
+  - after: `[(entra') in came]ra (poi) x m:h`
 - **BOA3017** · unit `954` · `954-0` — span `[x` -> `[no` · form `x` -> `no` · type: `unknown` -> `linguistic` · WIP: [BOA3017.csv#L4167](../../wip/KIP/BOA3017.csv#L4167) · TSV: [BOA3017.vert.tsv#L3983](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L3983)
   - before: `[x l' inf]ormazione solo la loro: lettura la:`
   - after: `[no l' inf]ormazione solo la loro: lettura la:`
@@ -2089,9 +2002,6 @@
 - **BOA3017** · unit `1004` · `1004-3` — span `lavorande` -> `lavorando` · form `lavorande` -> `lavorando` · WIP: [BOA3017.csv#L4400](../../wip/KIP/BOA3017.csv#L4400) · TSV: [BOA3017.vert.tsv#L4210](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L4210)
   - before: `>cioè< adesso sto lavorande ad altre trascrizioni prima quindi`
   - after: `>cioè< adesso sto lavorando ad altre trascrizioni prima quindi`
-- **BOA3017** · unit `1018` · `1018-0` — span `sì` -> `sì=` · WIP: [BOA3017.csv#L4447](../../wip/KIP/BOA3017.csv#L4447) · TSV: [BOA3017.vert.tsv#L4257](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L4257)
-  - before: `sì ma: mh`
-  - after: `sì= ma: mh`
 - **BOA3017** · unit `1036` · `1036-4` — span `(ha` -> `ha` · WIP: [BOA3017.csv#L4517](../../wip/KIP/BOA3017.csv#L4517) · TSV: [BOA3017.vert.tsv#L4325](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L4325)
   - before: `[no ti]po tpo m' (ha detto e::h è strano`
   - after: `[no ti]po tpo m' ha detto e::h è strano`
@@ -2128,9 +2038,6 @@
 - **BOA3017** · unit `1114` · `1114-5` — span `(pia)` -> `(lia)` · form `pia` -> `lia` · WIP: [BOA3017.csv#L4902](../../wip/KIP/BOA3017.csv#L4902) · TSV: [BOA3017.vert.tsv#L4696](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L4696)
   - before: `[sì: è] quella che conosce (pia)`
   - after: `[sì: è] quella che conosce (lia)`
-- **BOA3017** · unit `1134` · `1134-0` — span `puoi` -> `puoi=` · WIP: [BOA3017.csv#L4953](../../wip/KIP/BOA3017.csv#L4953) · TSV: [BOA3017.vert.tsv#L4747](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L4747)
-  - before: `puoi fa::~ e:h i cosi i medicinali quelli omeopatici?`
-  - after: `puoi= fa::~ e:h i cosi i medicinali quelli omeopatici?`
 - **BOA3017** · unit `1151` · `1151-0` — span `metti` -> `mette` · form `metti` -> `mette` · WIP: [BOA3017.csv#L5040](../../wip/KIP/BOA3017.csv#L5040) · TSV: [BOA3017.vert.tsv#L4832](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOA3017.vert.tsv#L4832)
   - before: `metti i tocchi`
   - after: `mette i tocchi`
@@ -2591,7 +2498,7 @@
 </details>
 
 <details>
-<summary><strong>BOC1005</strong> — 103 auto edits (add=9, drop=1, span_form=54, feature=32, pos_refresh=7)</summary>
+<summary><strong>BOC1005</strong> — 100 auto edits (add=9, drop=1, span_form=52, feature=32, pos_refresh=6)</summary>
 
 #### Added tokens (9)
 
@@ -2629,7 +2536,7 @@
   - before: `[avvi]ene poi anche oggi [eh, nel senso che] i laboratori lin[guistici sono] … (40 tok) … lavoro più individuale,`
   - after: `[avvi]ene poi anche oggi [eh, nel senso che] i laboratori lin[guistici sono] … (39 tok) … lavoro più individuale,`
 
-#### Transcription span/form edits (54)
+#### Transcription span/form edits (52)
 
 - **BOC1005** · unit `9` · `9-4` — span `(intende` -> `intende` · WIP: [BOC1005.csv#L51](../../wip/KIP/BOC1005.csv#L51) · TSV: [BOC1005.vert.tsv#L51](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOC1005.vert.tsv#L51)
   - before: `intanto che cosa s' (intende con valutazione testing,`
@@ -2675,12 +2582,6 @@
 - **BOC1005** · unit `123` · `123-4` — span `tirocionio?` -> `tirocinio?` · form `tirocionio` -> `tirocinio` · WIP: [BOC1005.csv#L1127](../../wip/KIP/BOC1005.csv#L1127) · TSV: [BOC1005.vert.tsv#L1058](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOC1005.vert.tsv#L1058)
   - before: `dove [stai::] svolgendo il tirocionio?`
   - after: `dove [stai::] svolgendo il tirocinio?`
-- **BOC1005** · unit `127` · `127-0` — span `[a]` -> `[a` · WIP: [BOC1005.csv#L1142](../../wip/KIP/BOC1005.csv#L1142) · TSV: [BOC1005.vert.tsv#L1071](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOC1005.vert.tsv#L1071)
-  - before: `[a] @nomeluogo,`
-  - after: `[a @nomeluogo,]`
-- **BOC1005** · unit `127` · `127-1` — span `@nomeluogo,` -> `@nomeluogo,]` · transcription_feats: `Intonation=WeaklyRising|Anonymized=Yes` -> `Anonymized=Yes|Intonation=WeaklyRising` · WIP: [BOC1005.csv#L1143](../../wip/KIP/BOC1005.csv#L1143) · TSV: [BOC1005.vert.tsv#L1072](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOC1005.vert.tsv#L1072)
-  - before: `[a] @nomeluogo,`
-  - after: `[a @nomeluogo,]`
 - **BOC1005** · unit `128` · `128-4` — span `cat,` -> `ket,` · form `cat` -> `ket` · WIP: [BOC1005.csv#L1148](../../wip/KIP/BOC1005.csv#L1148) · TSV: [BOC1005.vert.tsv#L1077](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOC1005.vert.tsv#L1077)
   - before: `e: ho corretto:: i cat,`
   - after: `e: ho corretto:: i ket,`
@@ -2796,10 +2697,9 @@
 
 - **32×** code_variation: `_` -> `Language=eng` (e.g. unit `207` · [BOC1005.csv#L1860](../../wip/KIP/BOC1005.csv#L1860))
 
-#### Refreshed positional columns (7)
+#### Refreshed positional columns (6)
 
 - **BOC1005** · unit `91` · `91-11` — prolongations: `6x1` -> `7x1` · WIP: [BOC1005.csv#L884](../../wip/KIP/BOC1005.csv#L884) · TSV: [BOC1005.vert.tsv#L831](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOC1005.vert.tsv#L831)
-- **BOC1005** · unit `127` · `127-1` — overlaps: `_` -> `0-10(23)` · WIP: [BOC1005.csv#L1143](../../wip/KIP/BOC1005.csv#L1143) · TSV: [BOC1005.vert.tsv#L1072](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOC1005.vert.tsv#L1072)
 - **BOC1005** · unit `277` · `277-7` — overlaps: `4-6(56)` -> `_` · WIP: [BOC1005.csv#L2541](../../wip/KIP/BOC1005.csv#L2541) · TSV: [BOC1005.vert.tsv#L2324](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOC1005.vert.tsv#L2324)
 - **BOC1005** · unit `277` · `277-14` — overlaps: `_` -> `0-2(56)` · WIP: [BOC1005.csv#L2542](../../wip/KIP/BOC1005.csv#L2542) · TSV: [BOC1005.vert.tsv#L2317](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOC1005.vert.tsv#L2317)
 - **BOC1005** · unit `389` · `389-16` — overlaps: `0-5(?)` -> `0-7(?)` · WIP: [BOC1005.csv#L3540](../../wip/KIP/BOC1005.csv#L3540) · TSV: [BOC1005.vert.tsv#L3218](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOC1005.vert.tsv#L3218)
@@ -3542,7 +3442,7 @@
 </details>
 
 <details>
-<summary><strong>BOD1003</strong> — 104 auto edits (add=14, span_form=84, pos_refresh=6)</summary>
+<summary><strong>BOD1003</strong> — 88 auto edits (add=14, span_form=68, pos_refresh=6)</summary>
 
 #### Added tokens (14)
 
@@ -3589,7 +3489,7 @@
   - before: `nessuno mi vieta di andare a confrontare due insiemi (.) e per … (28 tok) … a un altro.`
   - after: `nessuno mi vieta di andare a confrontare due insiemi (.) e per … (29 tok) … a un altro.`
 
-#### Transcription span/form edits (84)
+#### Transcription span/form edits (68)
 
 - **BOD1003** · unit `34` · `34-6` — span `(hai` -> `hai` · WIP: [BOD1003.csv#L393](../../wip/KIP/BOD1003.csv#L393) · TSV: [BOD1003.vert.tsv#L365](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L365)
   - before: `dopo un po' (dico) scusa m' (hai preso in giro?`
@@ -3614,9 +3514,6 @@
 - **BOD1003** · unit `92` · `92-8` — span `risltato` -> `risultato` · form `risltato` -> `risultato` · WIP: [BOD1003.csv#L1022](../../wip/KIP/BOD1003.csv#L1022) · TSV: [BOD1003.vert.tsv#L963](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L963)
   - before: `la vediamo al rovescio e cioè vediamo il risltato di quello che … (20 tok) … lo utilizziamo ribaltato.`
   - after: `la vediamo al rovescio e cioè vediamo il risultato di quello che … (20 tok) … lo utilizziamo ribaltato.`
-- **BOD1003** · unit `95` · `95-9` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L1056](../../wip/KIP/BOD1003.csv#L1056) · TSV: [BOD1003.vert.tsv#L995](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L995)
-  - before: `da zero (.) a nove (.) in maniera identica cioè (.) se … (17 tok) … andiamo (.) a:`
-  - after: `da zero (.) a nove (.) in maniera identica cioé (.) se … (17 tok) … andiamo (.) a:`
 - **BOD1003** · unit `122` · `122-3` — span `risultanto` -> `risultato` · form `risultanto` -> `risultato` · WIP: [BOD1003.csv#L1391](../../wip/KIP/BOD1003.csv#L1391) · TSV: [BOD1003.vert.tsv#L1320](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L1320)
   - before: `vabbè è un risultanto che è importante.`
   - after: `vabbè è un risultato che è importante.`
@@ -3650,9 +3547,6 @@
 - **BOD1003** · unit `206` · `206-6` — span `maggiorparte` -> `maggior` · form `maggiorparte` -> `maggior` · WIP: [BOD1003.csv#L2399](../../wip/KIP/BOD1003.csv#L2399) · TSV: [BOD1003.vert.tsv#L2276](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L2276)
   - before: `>gauss era estremamente pratico cioè la maggiorparte dei matematici fanno delle cose incasinate<`
   - after: `>gauss era estremamente pratico cioè la maggior parte dei matematici fanno delle cose incasinate<`
-- **BOD1003** · unit `219` · `219-11` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L2538](../../wip/KIP/BOD1003.csv#L2538) · TSV: [BOD1003.vert.tsv#L2404](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L2404)
-  - before: `se avessimo bisogno come (.) come diceva gauss di infinite (.) cioè … (22 tok) … di infinite tesserine`
-  - after: `se avessimo bisogno come (.) come diceva gauss di infinite (.) cioé … (22 tok) … di infinite tesserine`
 - **BOD1003** · unit `229` · `229-3` — span `apposto` -> `a` · form `apposto` -> `a` · align: `End=1001.043` -> `_` · WIP: [BOD1003.csv#L2640](../../wip/KIP/BOD1003.csv#L2640) · TSV: [BOD1003.vert.tsv#L2500](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L2500)
   - before: `e dopo sono apposto`
   - after: `e dopo sono a posto`
@@ -3689,9 +3583,6 @@
 - **BOD1003** · unit `326` · `326-5` — span `gesto` -> `gesso` · form `gesto` -> `gesso` · WIP: [BOD1003.csv#L3732](../../wip/KIP/BOD1003.csv#L3732) · TSV: [BOD1003.vert.tsv#L3525](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L3525)
   - before: `se io ho (.) questo gesto e questo gesso fisicamente sono separati … (27 tok) … due cosa faccio?`
   - after: `se io ho (.) questo gesso e questo gesso fisicamente sono separati … (27 tok) … due cosa faccio?`
-- **BOD1003** · unit `348` · `348-5` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L3952](../../wip/KIP/BOD1003.csv#L3952) · TSV: [BOD1003.vert.tsv#L3741](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L3741)
-  - before: `un numero che (.) dipende cioè per la scala automaticamente questo oggetto … (25 tok) … resta condivisa no?`
-  - after: `un numero che (.) dipende cioé per la scala automaticamente questo oggetto … (25 tok) … resta condivisa no?`
 - **BOD1003** · unit `353` · `353-6` — span `tr~` -> `trasformazione` · form `tr~` -> `trasformazione` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [BOD1003.csv#L4010](../../wip/KIP/BOD1003.csv#L4010) · TSV: [BOD1003.vert.tsv#L3799](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L3799)
   - before: `quello che abbiamo semplicemente facendo questa tr~ piccola trasformazione`
   - after: `quello che abbiamo semplicemente facendo questa trasformazione piccola trasformazione`
@@ -3704,15 +3595,9 @@
 - **BOD1003** · unit `372` · `372-4` — span `z~` -> `zeta` · form `z~` -> `zeta` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [BOD1003.csv#L4225](../../wip/KIP/BOD1003.csv#L4225) · TSV: [BOD1003.vert.tsv#L3998](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L3998)
   - before: `nella funzione finale e z~ eh meno [zeta]`
   - after: `nella funzione finale e zeta eh meno [zeta]`
-- **BOD1003** · unit `396` · `396-2` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L4362](../../wip/KIP/BOD1003.csv#L4362) · TSV: [BOD1003.vert.tsv#L4131](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L4131)
-  - before: `dati (.) cioè noi dovremmo avere un istogramma con infinite sbarrette giusto?`
-  - after: `dati (.) cioé noi dovremmo avere un istogramma con infinite sbarrette giusto?`
 - **BOD1003** · unit `398` · `398-0` — span `perchèce` -> `perché` · form `perchèce` -> `perché` · WIP: [BOD1003.csv#L4375](../../wip/KIP/BOD1003.csv#L4375) · TSV: [BOD1003.vert.tsv#L4144](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L4144)
   - before: `perchèce l' avremmo che tende all' infinito eccetera eccetera.`
   - after: `perché ce l' avremmo che tende all' infinito eccetera eccetera.`
-- **BOD1003** · unit `410` · `410-0` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L4496](../../wip/KIP/BOD1003.csv#L4496) · TSV: [BOD1003.vert.tsv#L4252](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L4252)
-  - before: `cioè (.) esse`
-  - after: `cioé (.) esse`
 - **BOD1003** · unit `412` · `412-8` — span `perchèall'` -> `perché` · form `perchèall'` -> `perché` · space_after: `SpaceAfter=No` -> `_` · WIP: [BOD1003.csv#L4515](../../wip/KIP/BOD1003.csv#L4515) · TSV: [BOD1003.vert.tsv#L4269](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L4269)
   - before: `ma noi non lo facciamo andare all' infinito perchèall' infinito ci vorrebbe … (28 tok) … lo stimiamo così.`
   - after: `ma noi non lo facciamo andare all' infinito perché infinito ci vorrebbe … (28 tok) … lo stimiamo così.`
@@ -3722,18 +3607,9 @@
 - **BOD1003** · unit `412` · `412-18` — span `no~` -> `non` · form `no~` -> `non` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [BOD1003.csv#L4525](../../wip/KIP/BOD1003.csv#L4525) · TSV: [BOD1003.vert.tsv#L4279](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L4279)
   - before: `ma noi non lo facciamo andare all' infinito perchèall' infinito ci vorrebbe … (28 tok) … lo stimiamo così.`
   - after: `ma noi non lo facciamo andare all' infinito perché infinito ci vorrebbe … (28 tok) … lo stimiamo così.`
-- **BOD1003** · unit `416` · `416-5` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L4564](../../wip/KIP/BOD1003.csv#L4564) · TSV: [BOD1003.vert.tsv#L4316](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L4316)
-  - before: `da ogni dato ci calcoliamo cioè dall' insieme dei dati ci calcoliamo … (20 tok) … lo sabbiam fare`
-  - after: `da ogni dato ci calcoliamo cioé dall' insieme dei dati ci calcoliamo … (20 tok) … lo sappiam fare`
 - **BOD1003** · unit `416` · `416-18` — span `sabbiam` -> `sappiam` · form `sabbiam` -> `sappiam` · WIP: [BOD1003.csv#L4581](../../wip/KIP/BOD1003.csv#L4581) · TSV: [BOD1003.vert.tsv#L4329](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L4329)
   - before: `da ogni dato ci calcoliamo cioè dall' insieme dei dati ci calcoliamo … (20 tok) … lo sabbiam fare`
-  - after: `da ogni dato ci calcoliamo cioé dall' insieme dei dati ci calcoliamo … (20 tok) … lo sappiam fare`
-- **BOD1003** · unit `432` · `432-1` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L4715](../../wip/KIP/BOD1003.csv#L4715) · TSV: [BOD1003.vert.tsv#L4459](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L4459)
-  - before: `e cioè (.) è l' area (.) compresa tra (.) la curva (.) e l' asse`
-  - after: `e cioé (.) è l' area (.) compresa tra (.) la curva (.) e l' asse`
-- **BOD1003** · unit `442` · `442-10` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L4847](../../wip/KIP/BOD1003.csv#L4847) · TSV: [BOD1003.vert.tsv#L4579](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L4579)
-  - before: `in orizzontale (.) ci sono i:: (.) i centesimi e cioè`
-  - after: `in orizzontale (.) ci sono i:: (.) i centesimi e cioé`
+  - after: `da ogni dato ci calcoliamo cioè dall' insieme dei dati ci calcoliamo … (20 tok) … lo sappiam fare`
 - **BOD1003** · unit `467` · `467-3` — span `perchèsiamo` -> `perché` · form `perchèsiamo` -> `perché` · WIP: [BOD1003.csv#L5064](../../wip/KIP/BOD1003.csv#L5064) · TSV: [BOD1003.vert.tsv#L4792](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L4792)
   - before: `si ferma semplicemente perchèsiamo arrivati a zero quattro nove nove cioè manca … (21 tok) … a zero cinque.`
   - after: `si ferma semplicemente perché siamo arrivati a zero quattro nove nove cioè … (22 tok) … a zero cinque.`
@@ -3743,26 +3619,6 @@
 - **BOD1003** · unit `468` · `468-5` — span `perchèdi` -> `perché` · form `perchèdi` -> `perché` · WIP: [BOD1003.csv#L5088](../../wip/KIP/BOD1003.csv#L5088) · TSV: [BOD1003.vert.tsv#L4815](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L4815)
   - before: `in totale zero cinque (.) perchèdi qua (.) siccome è una probabilità … (27 tok) … colorato in azzurro`
   - after: `in totale zero cinque (.) perché di qua (.) siccome è una … (28 tok) … colorato in azzurro`
-- **BOD1003** · unit `471` · `471-9` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L5159](../../wip/KIP/BOD1003.csv#L5159) · TSV: [BOD1003.vert.tsv#L4883](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L4883)
-  - before: `eh: non non stanno a far la tabella doppia cioè non: (.) … (30 tok) … specchio e fatto.`
-  - after: `eh: non non stanno a far la tabella doppia cioé non: (.) … (30 tok) … specchio e fatto.`
-- **BOD1003** · unit `551` · `551-25` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L5783](../../wip/KIP/BOD1003.csv#L5783) · TSV: [BOD1003.vert.tsv#L5487](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L5487)
-  - unit: `se io questa qui me la spezzo in due (.) e devo … (31 tok) … minore di uno.`
-- **BOD1003** · unit `552` · `552-0` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L5789](../../wip/KIP/BOD1003.csv#L5789) · TSV: [BOD1003.vert.tsv#L5493](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L5493)
-  - before: `cioè l' area`
-  - after: `cioé l' area`
-- **BOD1003** · unit `555` · `555-0` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L5815](../../wip/KIP/BOD1003.csv#L5815) · TSV: [BOD1003.vert.tsv#L5519](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L5519)
-  - before: `cioè dal punto di vista grafico`
-  - after: `cioé dal punto di vista grafico`
-- **BOD1003** · unit `562` · `562-0` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L5849](../../wip/KIP/BOD1003.csv#L5849) · TSV: [BOD1003.vert.tsv#L5551](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L5551)
-  - before: `cioè l' area (.) vedete che (è) colorata in azzurro apposta.`
-  - after: `cioé l' area (.) vedete che (è) colorata in azzurro apposta.`
-- **BOD1003** · unit `565` · `565-9` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L5896](../../wip/KIP/BOD1003.csv#L5896) · TSV: [BOD1003.vert.tsv#L5598](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L5598)
-  - before: `se zeta io lo prendo (.) uguale a sigma cioè è uno … (25 tok) … tabella è normale<`
-  - after: `se zeta io lo prendo (.) uguale a sigma cioé è uno … (25 tok) … tabella è normale<`
-- **BOD1003** · unit `574` · `574-0` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L5966](../../wip/KIP/BOD1003.csv#L5966) · TSV: [BOD1003.vert.tsv#L5668](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L5668)
-  - before: `cioè tra`
-  - after: `cioé tra`
 - **BOD1003** · unit `605` · `605-19` — span `misura` -> `misure` · form `misura` -> `misure` · WIP: [BOD1003.csv#L6290](../../wip/KIP/BOD1003.csv#L6290) · TSV: [BOD1003.vert.tsv#L5978](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L5978)
   - unit: `di sotto e di sopra (.) io mi devo aspettare una misura … (27 tok) … niente di male<`
 - **BOD1003** · unit `618` · `618-2` — span `an~` -> `andassi` · form `an~` -> `andassi` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [BOD1003.csv#L6446](../../wip/KIP/BOD1003.csv#L6446) · TSV: [BOD1003.vert.tsv#L6118](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L6118)
@@ -3793,9 +3649,6 @@
 - **BOD1003** · unit `669` · `669-12` — span `da` -> `dà` · form `da` -> `dà` · WIP: [BOD1003.csv#L6882](../../wip/KIP/BOD1003.csv#L6882) · TSV: [BOD1003.vert.tsv#L6529](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L6529)
   - before: `la vostra tabella (.) sostanzialmente vi da la parte destra non vi … (25 tok) … foste allo specchio.`
   - after: `la vostra tabella (.) sostanzialmente vi dà la parte destra non vi … (25 tok) … foste allo specchio.`
-- **BOD1003** · unit `685` · `685-0` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [BOD1003.csv#L7112](../../wip/KIP/BOD1003.csv#L7112) · TSV: [BOD1003.vert.tsv#L6741](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L6741)
-  - before: `cioè (.) la probabilità`
-  - after: `cioé (.) la probabilità`
 - **BOD1003** · unit `733` · `733-4` — span `ragionamente` -> `ragionamento` · form `ragionamente` -> `ragionamento` · WIP: [BOD1003.csv#L7520](../../wip/KIP/BOD1003.csv#L7520) · TSV: [BOD1003.vert.tsv#L7111](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD1003.vert.tsv#L7111)
   - before: `proviamo a fare il ragionamente con una i due passi assieme`
   - after: `proviamo a fare il ragionamento con una i due passi assieme`
@@ -4690,7 +4543,7 @@
 </details>
 
 <details>
-<summary><strong>BOD2005</strong> — 180 auto edits (add=8, drop=16, span_form=104, feature=44, pos_refresh=8)</summary>
+<summary><strong>BOD2005</strong> — 179 auto edits (add=8, drop=16, span_form=103, feature=44, pos_refresh=8)</summary>
 
 #### Added tokens (8)
 
@@ -4770,7 +4623,7 @@
   - before: `[per quanto mia mamma veramente è una] persona più:: tranquilla di questo … (18 tok) … in senso che::`
   - after: `[per quanto mia mamma veramente è una] persona più:: tranquilla di questo … (17 tok) … in senso che::`
 
-#### Transcription span/form edits (104)
+#### Transcription span/form edits (103)
 
 - **BOD2005** · unit `19` · `19-5` — span `venie` -> `venire` · form `venie` -> `venire` · WIP: [BOD2005.csv#L151](../../wip/KIP/BOD2005.csv#L151) · TSV: [BOD2005.vert.tsv#L145](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2005.vert.tsv#L145)
   - before: `[con] mattia:, giuliana, e deve venie un altro coinquilino`
@@ -4790,9 +4643,6 @@
 - **BOD2005** · unit `70` · `70-1` — span `capi` -> `capi'` · form `capi` -> `capi'` · transcription_feats: `_` -> `Truncated=Yes` · WIP: [BOD2005.csv#L541](../../wip/KIP/BOD2005.csv#L541) · TSV: [BOD2005.vert.tsv#L520](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2005.vert.tsv#L520)
   - before: `eh capi comunque è una casa vecchia però:: cioè`
   - after: `eh capi' comunque è una casa vecchia però:: cioè`
-- **BOD2005** · unit `99` · `99-0` — span `[mado:'` -> `[mado':` · WIP: [BOD2005.csv#L731](../../wip/KIP/BOD2005.csv#L731) · TSV: [BOD2005.vert.tsv#L690](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2005.vert.tsv#L690)
-  - before: `[mado:' per me era belli]ssimo`
-  - after: `[mado': per me era belli]ssimo`
 - **BOD2005** · unit `114` · `114-1` — span `[pittbull` -> `[pitbull` · form `pittbull` -> `pitbull` · WIP: [BOD2005.csv#L877](../../wip/KIP/BOD2005.csv#L877) · TSV: [BOD2005.vert.tsv#L822](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2005.vert.tsv#L822)
   - before: `il [pittbull mi chiama~ mi chiamava]no il pittbull che poi`
   - after: `il [pitbull mi chiama~ mi chiamava]no il pitbull che poi`
@@ -5435,7 +5285,7 @@
 </details>
 
 <details>
-<summary><strong>BOD2018</strong> — 70 auto edits (drop=3, span_form=62, pos_refresh=5)</summary>
+<summary><strong>BOD2018</strong> — 65 auto edits (drop=3, span_form=57, pos_refresh=5)</summary>
 
 #### Deleted / merged tokens (3)
 
@@ -5449,7 +5299,7 @@
   - before: `mh mh`
   - after: `mhmh`
 
-#### Transcription span/form edits (62)
+#### Transcription span/form edits (57)
 
 - **BOD2018** · unit `20` · `20-3` — form `@nomepaese` -> `[TOWN_NAME]` · WIP: [BOD2018.csv#L150](../../wip/KIP/BOD2018.csv#L150) · TSV: [BOD2018.vert.tsv#L134](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L134)
   - unit: `io abito a @nomepaese e:: a piedi: una decina di: minuti ci metto`
@@ -5458,12 +5308,6 @@
 - **BOD2018** · unit `37` · `37-0` — span `si.` -> `sì.` · form `si` -> `sì` · WIP: [BOD2018.csv#L350](../../wip/KIP/BOD2018.csv#L350) · TSV: [BOD2018.vert.tsv#L320](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L320)
   - before: `si. cioè diciamo che io ho sempre vissuto:: fin da piccola con … (40 tok) … quindi i fi:gli:,`
   - after: `sì. cioè diciamo che io ho sempre vissuto:: fin da piccola con … (40 tok) … quindi i fi:gli:,`
-- **BOD2018** · unit `45` · `45-4` — span `un` -> `un=` · WIP: [BOD2018.csv#L474](../../wip/KIP/BOD2018.csv#L474) · TSV: [BOD2018.vert.tsv#L440](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L440)
-  - before: `sì alla fine è un rapporto: m:h amichevole.`
-  - after: `sì alla fine è un= rapporto: m:h amichevole.`
-- **BOD2018** · unit `49` · `49-2` — span `stanza` -> `stanza=` · WIP: [BOD2018.csv#L500](../../wip/KIP/BOD2018.csv#L500) · TSV: [BOD2018.vert.tsv#L464](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L464)
-  - before: `la mia stanza preferi:ta: a::h in realtà:: una volta era il bagno.`
-  - after: `la mia stanza= preferi:ta: a::h in realtà:: una volta era il bagno.`
 - **BOD2018** · unit `68` · `68-8` — form `@nomepaese` -> `[TOWN_NAME]` · WIP: [BOD2018.csv#L709](../../wip/KIP/BOD2018.csv#L709) · TSV: [BOD2018.vert.tsv#L667](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L667)
   - unit: `anche perché: abito: diciamo: in una periferia (cioè) @nomepaese è piccola.`
 - **BOD2018** · unit `75` · `75-20` — span `si` -> `sì` · form `si` -> `sì` · WIP: [BOD2018.csv#L810](../../wip/KIP/BOD2018.csv#L810) · TSV: [BOD2018.vert.tsv#L764](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L764)
@@ -5501,15 +5345,9 @@
 - **BOD2018** · unit `203` · `203-2` — span `pubblici?` -> `pubblici` · transcription_feats: `Intonation=Rising` -> `_` · WIP: [BOD2018.csv#L2299](../../wip/KIP/BOD2018.csv#L2299) · TSV: [BOD2018.vert.tsv#L2200](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L2200)
   - before: `di spazi pubblici?`
   - after: `di spazi pubblici`
-- **BOD2018** · unit `207` · `207-0` — span `sì` -> `sì=` · WIP: [BOD2018.csv#L2318](../../wip/KIP/BOD2018.csv#L2318) · TSV: [BOD2018.vert.tsv#L2219](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L2219)
-  - before: `sì sì sì sì assolutamente vabbè quello è un po': il centro:: … (18 tok) … tutte le città.`
-  - after: `sì= sì= sì sì assolutamente vabbè quello è un po' il centro:: … (18 tok) … tutte le città.`
-- **BOD2018** · unit `207` · `207-1` — span `sì` -> `sì=` · WIP: [BOD2018.csv#L2319](../../wip/KIP/BOD2018.csv#L2319) · TSV: [BOD2018.vert.tsv#L2220](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L2220)
-  - before: `sì sì sì sì assolutamente vabbè quello è un po': il centro:: … (18 tok) … tutte le città.`
-  - after: `sì= sì= sì sì assolutamente vabbè quello è un po' il centro:: … (18 tok) … tutte le città.`
 - **BOD2018** · unit `207` · `207-9` — span `po':` -> `po'` · WIP: [BOD2018.csv#L2327](../../wip/KIP/BOD2018.csv#L2327) · TSV: [BOD2018.vert.tsv#L2228](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L2228)
   - before: `sì sì sì sì assolutamente vabbè quello è un po': il centro:: … (18 tok) … tutte le città.`
-  - after: `sì= sì= sì sì assolutamente vabbè quello è un po' il centro:: … (18 tok) … tutte le città.`
+  - after: `sì sì sì sì assolutamente vabbè quello è un po' il centro:: … (18 tok) … tutte le città.`
 - **BOD2018** · unit `229` · `229-0` — span `[si].` -> `[sì].` · form `si` -> `sì` · WIP: [BOD2018.csv#L2514](../../wip/KIP/BOD2018.csv#L2514) · TSV: [BOD2018.vert.tsv#L2409](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L2409)
   - before: `[si].`
   - after: `[sì].`
@@ -5550,9 +5388,6 @@
   - after: `[ma] in realtà anche a bologna stanno a fa' un po' 'sto lavoro.`
 - **BOD2018** · unit `314` · `314-7` — form `@nomepaese` -> `[TOWN_NAME]` · WIP: [BOD2018.csv#L3585](../../wip/KIP/BOD2018.csv#L3585) · TSV: [BOD2018.vert.tsv#L3424](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L3424)
   - unit: `mentre un paesin~ un: piccolo centro come @nomepaese dove c' è una … (32 tok) … via d' uscita`
-- **BOD2018** · unit `321` · `321-8` — span `strada:` -> `strada:=` · WIP: [BOD2018.csv#L3696](../../wip/KIP/BOD2018.csv#L3696) · TSV: [BOD2018.vert.tsv#L3535](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L3535)
-  - before: `no in realtà son trentacinque chilometri ma: la strada: è:: mh cioè è vecchia`
-  - after: `no in realtà son trentacinque chilometri ma: la strada:= è:: mh cioè è vecchia`
 - **BOD2018** · unit `322` · `322-15` — form `@nomepaese` -> `[TOWN_NAME]` · WIP: [BOD2018.csv#L3717](../../wip/KIP/BOD2018.csv#L3717) · TSV: [BOD2018.vert.tsv#L3556](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L3556)
   - unit: `e quindi ci metti ta:nto tempo poi è l' unica strada che … (17 tok) … a @nomepaese e:::`
 - **BOD2018** · unit `332` · `332-0` — span `mh` -> `mhmh` · form `mh` -> `mhmh` · align: `Begin=1328.36` -> `Begin=1328.36|End=1328.92` · WIP: [BOD2018.csv#L3792](../../wip/KIP/BOD2018.csv#L3792) · TSV: [BOD2018.vert.tsv#L3629](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/BOD2018.vert.tsv#L3629)
@@ -5703,19 +5538,13 @@
 </details>
 
 <details>
-<summary><strong>TOA3006</strong> — 37 auto edits (span_form=18, feature=6, pos_refresh=13)</summary>
+<summary><strong>TOA3006</strong> — 35 auto edits (span_form=16, feature=6, pos_refresh=13)</summary>
 
-#### Transcription span/form edits (18)
+#### Transcription span/form edits (16)
 
 - **TOA3006** · unit `5` · `5-4` — span `che,` -> `che` · transcription_feats: `Intonation=WeaklyRising` -> `_` · WIP: [TOA3006.csv#L39](../../wip/KIP/TOA3006.csv#L39) · TSV: [TOA3006.vert.tsv#L37](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOA3006.vert.tsv#L37)
   - before: `ci sono::: altre scuole che, sono i teatri stabili alla fine.`
   - after: `ci sono::: altre scuole che sono i teatri stabili alla fine.`
-- **TOA3006** · unit `17` · `17-0` — span `(cioè` -> `(cioé` · form `cioè` -> `cioé` · WIP: [TOA3006.csv#L129](../../wip/KIP/TOA3006.csv#L129) · TSV: [TOA3006.vert.tsv#L123](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOA3006.vert.tsv#L123)
-  - before: `(cioè cioè) (.) manco in lontanamente,`
-  - after: `(cioé cioé) (.) manco in lontanamente,`
-- **TOA3006** · unit `17` · `17-1` — span `cioè)` -> `cioé)` · form `cioè` -> `cioé` · WIP: [TOA3006.csv#L130](../../wip/KIP/TOA3006.csv#L130) · TSV: [TOA3006.vert.tsv#L124](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOA3006.vert.tsv#L124)
-  - before: `(cioè cioè) (.) manco in lontanamente,`
-  - after: `(cioé cioé) (.) manco in lontanamente,`
 - **TOA3006** · unit `23` · `23-0` — form `xx` -> `x` · WIP: [TOA3006.csv#L190](../../wip/KIP/TOA3006.csv#L190) · TSV: [TOA3006.vert.tsv#L182](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOA3006.vert.tsv#L182)
   - unit: `[xx la mia giovinez]za se ne sta andando lentamen[te].`
 - **TOA3006** · unit `29` · `29-12` — span `[extra~],` -> `[extra:],` · form `extra~` -> `extra` · transcription_feats: `Intonation=WeaklyRising|Interrupted=Yes` -> `Intonation=WeaklyRising` · WIP: [TOA3006.csv#L288](../../wip/KIP/TOA3006.csv#L288) · TSV: [TOA3006.vert.tsv#L272](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOA3006.vert.tsv#L272)
@@ -5776,7 +5605,7 @@
 </details>
 
 <details>
-<summary><strong>TOA3008</strong> — 65 auto edits (add=4, span_form=46, feature=4, pos_refresh=11)</summary>
+<summary><strong>TOA3008</strong> — 62 auto edits (add=4, span_form=43, feature=4, pos_refresh=11)</summary>
 
 #### Added tokens (4)
 
@@ -5793,11 +5622,8 @@
   - before: `ma è la sin[drome dell' impostore] io te lo [dico da ventanni sì].`
   - after: `ma è la sin[drome dell' impostore] io te lo [dico da vent' anni sì].`
 
-#### Transcription span/form edits (46)
+#### Transcription span/form edits (43)
 
-- **TOA3008** · unit `68` · `68-0` — span `((ride))` -> `°((ride))°` · transcription_feats: `_` -> `Volume=Low` · WIP: [TOA3008.csv#L355](../../wip/KIP/TOA3008.csv#L355) · TSV: [TOA3008.vert.tsv#L344](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOA3008.vert.tsv#L344)
-  - before: `((ride))`
-  - after: `°((ride))°`
 - **TOA3008** · unit `127` · `127-5` — span `intemedia` -> `intermedia` · form `intemedia` -> `intermedia` · WIP: [TOA3008.csv#L562](../../wip/KIP/TOA3008.csv#L562) · TSV: [TOA3008.vert.tsv#L545](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOA3008.vert.tsv#L545)
   - before: `non ho la la fase intemedia che hanno tutti prima di tornare seri.`
   - after: `non ho la la fase intermedia che hanno tutti prima di tornare seri.`
@@ -5892,12 +5718,6 @@
 - **TOA3008** · unit `1574` · `1574-7` — span `u:nn,` -> `u:n:,` · form `unn` -> `un` · WIP: [TOA3008.csv#L10272](../../wip/KIP/TOA3008.csv#L10272) · TSV: [TOA3008.vert.tsv#L9720](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOA3008.vert.tsv#L9720)
   - before: `klar klaus in realtà non è è: u:nn,`
   - after: `klar klaus in realtà non è è: u:n:,`
-- **TOA3008** · unit `1641` · `1641-4` — span `xxx.°` -> `xxx.` · transcription_feats: `Intonation=Falling|Volume=Low` -> `Intonation=Falling` · WIP: [TOA3008.csv#L10775](../../wip/KIP/TOA3008.csv#L10775) · TSV: [TOA3008.vert.tsv#L10205](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOA3008.vert.tsv#L10205)
-  - before: `[°un buon lavo]ro insomma xxx.° ((ride))`
-  - after: `[°un buon lavo]ro insomma xxx. ((ride))°`
-- **TOA3008** · unit `1641` · `1641-5` — span `((ride))` -> `((ride))°` · transcription_feats: `_` -> `Volume=Low` · WIP: [TOA3008.csv#L10776](../../wip/KIP/TOA3008.csv#L10776) · TSV: [TOA3008.vert.tsv#L10206](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOA3008.vert.tsv#L10206)
-  - before: `[°un buon lavo]ro insomma xxx.° ((ride))`
-  - after: `[°un buon lavo]ro insomma xxx. ((ride))°`
 - **TOA3008** · unit `1647` · `1647-4` — span `minino` -> `minimo` · form `minino` -> `minimo` · WIP: [TOA3008.csv#L10855](../../wip/KIP/TOA3008.csv#L10855) · TSV: [TOA3008.vert.tsv#L10285](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOA3008.vert.tsv#L10285)
   - before: `[<co]mpletamente banale> senza il minino di,`
   - after: `[<co]mpletamente banale> senza il minimo di,`
@@ -6506,7 +6326,7 @@
 </details>
 
 <details>
-<summary><strong>TOD1005bis</strong> — 263 auto edits (add=32, drop=30, span_form=172, feature=2, pos_refresh=27)</summary>
+<summary><strong>TOD1005bis</strong> — 251 auto edits (add=32, drop=30, span_form=160, feature=2, pos_refresh=27)</summary>
 
 #### Added tokens (32)
 
@@ -6635,7 +6455,7 @@
   - after: `poesia preislamica,`
 - **TOD1005bis** · unit `294` · `294-3` — del `rr:eo` (form `rreo`) (prolongations=`1x1` → `294-2` (shifted +3)) · WIP: [TOD1005bis.csv#L1856](../../wip/KIP/TOD1005bis.csv#L1856) · TSV: [TOD1005bis.vert.tsv#L1713](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1713)
   - before: `con l' amo rr:eo che è un' altra lingua semitica estinta (.) dai tempi che furono,`
-  - after: `con l' =amo che è un' altra lingua semitica estinta (.) dai tempi che furono,`
+  - after: `con l' amo che è un' altra lingua semitica estinta (.) dai tempi che furono,`
 - **TOD1005bis** · unit `319` · `319-9` — del `i~` (form `i~`) · WIP: [TOD1005bis.csv#L2046](../../wip/KIP/TOD1005bis.csv#L2046) · TSV: [TOD1005bis.vert.tsv#L1888](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1888)
   - before: `quindi datemi un (.) okay mandatemi u:n (.) periodo i~ in anni`
   - after: `quindi datemi un (.) okay mandatemi u:n (.) periodo in anni`
@@ -6700,23 +6520,17 @@
   - before: `ci possiamo fermare qui e se abbiamo raggiunto questo punto fondamentale,`
   - after: `ci possiamo fermare qui se abbiamo raggiunto questo punto fondamentale,`
 
-#### Transcription span/form edits (172)
+#### Transcription span/form edits (160)
 
 - **TOD1005bis** · unit `29` · `29-0` — span `°xxxxxx°` -> `madha` · form `xxxxxx` -> `madha` · type: `unknown` -> `linguistic`; transcription_feats: `Volume=Low|Syllables=6` -> `Syllables=6`; align: `Begin=65.931|End=67.11` -> `Begin=65.931` · WIP: [TOD1005bis.csv#L178](../../wip/KIP/TOD1005bis.csv#L178) · TSV: [TOD1005bis.vert.tsv#L166](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L166)
   - before: `°xxxxxx°`
   - after: `madha turid alan`
-- **TOD1005bis** · unit `34` · `34-0` — span `e:::h` -> `=e:::h` · WIP: [TOD1005bis.csv#L189](../../wip/KIP/TOD1005bis.csv#L189) · TSV: [TOD1005bis.vert.tsv#L175](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L175)
-  - before: `e:::h mh`
-  - after: `=e:::h mh`
 - **TOD1005bis** · unit `39` · `39-3` — span `di~` -> `dice` · form `di~` -> `dice` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L212](../../wip/KIP/TOD1005bis.csv#L212) · TSV: [TOD1005bis.vert.tsv#L196](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L196)
   - before: `in cui si di~ si dice sempre la stessa cosa. che cosa vuoi adesso.`
   - after: `in cui si dice si dice sempre la stessa cosa. che cosa vuoi adesso.`
 - **TOD1005bis** · unit `114` · `114-2` — span `xxx` -> `'aarada` · form `xxx` -> `'aarada` · type: `unknown` -> `linguistic`; code_variation: `_` -> `Language=ara`; transcription_feats: `Syllables=3` -> `Syllables=3|Truncated=Yes`; align: `End=248.97` -> `_` · WIP: [TOD1005bis.csv#L696](../../wip/KIP/TOD1005bis.csv#L696) · TSV: [TOD1005bis.vert.tsv#L651](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L651)
   - before: `del verbo:, xxx`
   - after: `del verbo:, 'aarada yurid`
-- **TOD1005bis** · unit `122` · `122-3` — span `tutti` -> `tutti=` · WIP: [TOD1005bis.csv#L717](../../wip/KIP/TOD1005bis.csv#L717) · TSV: [TOD1005bis.vert.tsv#L669](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L669)
-  - before: `sì sì sì tutti sono sono sono sicuro che tutti derivino da:`
-  - after: `sì sì sì tutti= sono sono sono sicuro che tutti derivino da:`
 - **TOD1005bis** · unit `127` · `127-0` — span `okay,` -> `okay` · transcription_feats: `Intonation=WeaklyRising` -> `_` · WIP: [TOD1005bis.csv#L762](../../wip/KIP/TOD1005bis.csv#L762) · TSV: [TOD1005bis.vert.tsv#L710](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L710)
   - before: `okay,`
   - after: `okay`
@@ -6788,9 +6602,6 @@
 - **TOD1005bis** · unit `289` · `289-11` — span `xxx>` -> `hegiaz>` · form `xxx` -> `hegiaz` · type: `unknown` -> `linguistic` · WIP: [TOD1005bis.csv#L1830](../../wip/KIP/TOD1005bis.csv#L1830) · TSV: [TOD1005bis.vert.tsv#L1691](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1691)
   - before: `<dalla giordania parte del negev del sinai israele un po' del xxx> in arabia saudita,`
   - after: `<dalla giordania parte del negev del sinai israele un po' del hegiaz> in arabia saudita,`
-- **TOD1005bis** · unit `294` · `294-2` — span `amo` -> `=amo` · form `amo` -> `amorreo` · prolongations: `_` -> `4x1` · WIP: [TOD1005bis.csv#L1856](../../wip/KIP/TOD1005bis.csv#L1856) · TSV: [TOD1005bis.vert.tsv#L1713](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1713)
-  - before: `con l' amo rr:eo che è un' altra lingua semitica estinta (.) dai tempi che furono,`
-  - after: `con l' =amo che è un' altra lingua semitica estinta (.) dai tempi che furono,`
 - **TOD1005bis** · unit `313` · `313-0` — span `questo~` -> `questo` · form `questo~` -> `questo` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L1974](../../wip/KIP/TOD1005bis.csv#L1974) · TSV: [TOD1005bis.vert.tsv#L1822](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1822)
   - before: `questo~ se noi affrontiamo anche que:sta:`
   - after: `questo se noi affrontiamo anche que:sta:`
@@ -6818,9 +6629,6 @@
 - **TOD1005bis** · unit `331` · `331-2` — span `seice~` -> `seicentonovantadue` · form `seice~` -> `seicentonovantadue` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L2113](../../wip/KIP/TOD1005bis.csv#L2113) · TSV: [TOD1005bis.vert.tsv#L1948](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1948)
   - before: `e::h (.) seice~`
   - after: `e::h (.) seicentonovantadue`
-- **TOD1005bis** · unit `341` · `341-0` — span `islamico` -> `=islamico` · WIP: [TOD1005bis.csv#L2148](../../wip/KIP/TOD1005bis.csv#L2148) · TSV: [TOD1005bis.vert.tsv#L1977](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1977)
-  - before: `islamico okay.`
-  - after: `=islamico okay.`
 - **TOD1005bis** · unit `342` · `342-9` — span `sur~` -> `sura` · form `sur~` -> `sura` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L2161](../../wip/KIP/TOD1005bis.csv#L2161) · TSV: [TOD1005bis.vert.tsv#L1988](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1988)
   - before: `seicentodieci la pri~ la rivelazione della prima sura la sur~ del gru~ … (20 tok) … profeta mohamed. okay,`
   - after: `seicentodieci la pri~ la rivelazione della prima sura la sura del gru~ … (20 tok) … profeta mohamed. okay,`
@@ -7007,18 +6815,12 @@
 - **TOD1005bis** · unit `592` · `592-0` — span `è` -> `e` · form `è` -> `e` · WIP: [TOD1005bis.csv#L4016](../../wip/KIP/TOD1005bis.csv#L4016) · TSV: [TOD1005bis.vert.tsv#L3703](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L3703)
   - before: `è cammello maschio giovane.`
   - after: `e cammello maschio giovane.`
-- **TOD1005bis** · unit `596` · `596-0` — span `di` -> `di=` · WIP: [TOD1005bis.csv#L4051](../../wip/KIP/TOD1005bis.csv#L4051) · TSV: [TOD1005bis.vert.tsv#L3736](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L3736)
-  - before: `di e:::h mh`
-  - after: `di= e:::h mh`
 - **TOD1005bis** · unit `606` · `606-0` — span `e:::h` -> `e:::` · form `eh` -> `e` · WIP: [TOD1005bis.csv#L4105](../../wip/KIP/TOD1005bis.csv#L4105) · TSV: [TOD1005bis.vert.tsv#L3790](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L3790)
   - before: `e:::h mh`
   - after: `e::: mh`
 - **TOD1005bis** · unit `608` · `608-0` — span `e` -> `eh` · form `e` -> `eh` · WIP: [TOD1005bis.csv#L4112](../../wip/KIP/TOD1005bis.csv#L4112) · TSV: [TOD1005bis.vert.tsv#L3797](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L3797)
   - before: `e quasi niente.`
   - after: `eh quasi niente.`
-- **TOD1005bis** · unit `621` · `621-0` — span `e::h` -> `=e::h` · WIP: [TOD1005bis.csv#L4166](../../wip/KIP/TOD1005bis.csv#L4166) · TSV: [TOD1005bis.vert.tsv#L3847](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L3847)
-  - before: `e::h mh`
-  - after: `=e::h mh`
 - **TOD1005bis** · unit `673` · `673-0` — span `e:h~` -> `e:h` · form `eh~` -> `eh` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L4387](../../wip/KIP/TOD1005bis.csv#L4387) · TSV: [TOD1005bis.vert.tsv#L4042](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L4042)
   - before: `e:h~ e loro scrivevano la loro lingua che non c' entrava nie~ … (18 tok) … semitica (.) sì:`
   - after: `e:h e loro scrivevano la loro lingua che non c' entrava nie~ … (18 tok) … semitica (.) sì:`
@@ -7052,9 +6854,6 @@
 - **TOD1005bis** · unit `728` · `728-8` — span `(xxx)` -> `lubnaan` · form `xxx` -> `lubnaan` · type: `unknown` -> `linguistic` · WIP: [TOD1005bis.csv#L4732](../../wip/KIP/TOD1005bis.csv#L4732) · TSV: [TOD1005bis.vert.tsv#L4370](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L4370)
   - before: `lo yogurt in <libano> (.) <probabilme:nte> si chiama (xxx)`
   - after: `lo yogurt il <libano> (.) <probabilme:nte> si chiama lubnaan`
-- **TOD1005bis** · unit `743` · `743-0` — span `e:::h` -> `=e:::h` · WIP: [TOD1005bis.csv#L4842](../../wip/KIP/TOD1005bis.csv#L4842) · TSV: [TOD1005bis.vert.tsv#L4476](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L4476)
-  - before: `e:::h mh`
-  - after: `=e:::h mh`
 - **TOD1005bis** · unit `746` · `746-5` — span `oppue` -> `oppure` · form `oppue` -> `oppure` · WIP: [TOD1005bis.csv#L4879](../../wip/KIP/TOD1005bis.csv#L4879) · TSV: [TOD1005bis.vert.tsv#L4513](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L4513)
   - before: `lo potete sciogliere in acqua oppue lo potete masticare se lo mettete … (17 tok) … lo potete mastica`
   - after: `lo potete sciogliere in acqua oppure lo potete masticare se lo mettete … (17 tok) … lo potete masticare`
@@ -7091,18 +6890,12 @@
 - **TOD1005bis** · unit `824` · `824-1` — span `in~` -> `in` · form `in~` -> `in` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L5397](../../wip/KIP/TOD1005bis.csv#L5397) · TSV: [TOD1005bis.vert.tsv#L4985](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L4985)
   - before: `in~ in~ nell' area enorme:`
   - after: `in in nell' area enorme:`
-- **TOD1005bis** · unit `828` · `828-0` — span `e::h` -> `=e::h` · WIP: [TOD1005bis.csv#L5423](../../wip/KIP/TOD1005bis.csv#L5423) · TSV: [TOD1005bis.vert.tsv#L5009](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5009)
-  - before: `e::h mh non si sa bene.`
-  - after: `=e::h mh non si sa bene.`
 - **TOD1005bis** · unit `831` · `831-16` — span `de` -> `de~` · form `de` -> `de~` · transcription_feats: `_` -> `Interrupted=Yes` · WIP: [TOD1005bis.csv#L5460](../../wip/KIP/TOD1005bis.csv#L5460) · TSV: [TOD1005bis.vert.tsv#L5046](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5046)
   - before: `e per comodità gli archeologici hanno detto vabbé t~ tutto quello che … (17 tok) … nord de~ de`
   - after: `e per comodità gli archeologici hanno detto vabbé t~ tutto quello che … (17 tok) … nord de~ de~`
 - **TOD1005bis** · unit `834` · `834-3` — span `una~` -> `una` · form `una~` -> `una` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L5480](../../wip/KIP/TOD1005bis.csv#L5480) · TSV: [TOD1005bis.vert.tsv#L5066](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5066)
   - before: `quindi non è una~ una definizione di parentela linguistica è semplicemente`
   - after: `quindi non è una una definizione di parentela linguistica è semplicemente`
-- **TOD1005bis** · unit `839` · `839-0` — span `e:::h` -> `=e:::h` · WIP: [TOD1005bis.csv#L5515](../../wip/KIP/TOD1005bis.csv#L5515) · TSV: [TOD1005bis.vert.tsv#L5101](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5101)
-  - before: `e:::h m:::h`
-  - after: `=e:::h m:::h`
 - **TOD1005bis** · unit `855` · `855-0` — span `in` -> `il` · form `in` -> `il` · WIP: [TOD1005bis.csv#L5614](../../wip/KIP/TOD1005bis.csv#L5614) · TSV: [TOD1005bis.vert.tsv#L5192](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5192)
   - before: `in alfabeto sudarabico`
   - after: `il mio alfabeto sudarabico`
@@ -7136,18 +6929,12 @@
 - **TOD1005bis** · unit `920` · `920-0` — span `sì~` -> `sì` · form `sì~` -> `sì` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L6131](../../wip/KIP/TOD1005bis.csv#L6131) · TSV: [TOD1005bis.vert.tsv#L5666](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5666)
   - before: `sì~ se vai al british museum loro hanno veramente (.) un sacco di sassi.`
   - after: `sì se vai al british museum loro hanno veramente (.) un sacco di sassi.`
-- **TOD1005bis** · unit `922` · `922-0` — span `e::h` -> `=e::h` · WIP: [TOD1005bis.csv#L6168](../../wip/KIP/TOD1005bis.csv#L6168) · TSV: [TOD1005bis.vert.tsv#L5701](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5701)
-  - before: `e::h m:h`
-  - after: `=e::h m:h`
 - **TOD1005bis** · unit `936` · `936-1` — span `(des~` -> `(is~` · form `des~` -> `is~` · WIP: [TOD1005bis.csv#L6205](../../wip/KIP/TOD1005bis.csv#L6205) · TSV: [TOD1005bis.vert.tsv#L5732](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5732)
   - before: `neghev (des~ deserto) israeliano e nord dell' arabia saudita,`
   - after: `neghev (is~ deserto) israeliano e nord dell' arabia saudita,`
 - **TOD1005bis** · unit `954` · `954-6` — span `già~` -> `già` · form `già~` -> `già` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L6337](../../wip/KIP/TOD1005bis.csv#L6337) · TSV: [TOD1005bis.vert.tsv#L5862](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5862)
   - before: `queste lingue qua dicono loro è già~ è già arabo, questa lingua,`
   - after: `queste lingue qua dicono loro è già è già arabo, questa lingua,`
-- **TOD1005bis** · unit `956` · `956-0` — span `e:h` -> `=e:h` · WIP: [TOD1005bis.csv#L6344](../../wip/KIP/TOD1005bis.csv#L6344) · TSV: [TOD1005bis.vert.tsv#L5869](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5869)
-  - before: `e:h m:h`
-  - after: `=e:h m:h`
 - **TOD1005bis** · unit `969` · `969-9` — span `sono~` -> `sono` · form `sono~` -> `sono` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L6440](../../wip/KIP/TOD1005bis.csv#L6440) · TSV: [TOD1005bis.vert.tsv#L5955](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5955)
   - before: `e quindi riusciamo a farci un' idea di quando sono~ di quando sono successe.`
   - after: `e quindi riusciamo a farci un' idea di quando sono di quando sono successe.`
@@ -7163,9 +6950,6 @@
 - **TOD1005bis** · unit `984` · `984-7` — span `di` -> `in` · form `di` -> `in` · WIP: [TOD1005bis.csv#L6533](../../wip/KIP/TOD1005bis.csv#L6533) · TSV: [TOD1005bis.vert.tsv#L6038](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L6038)
   - before: `e in genere sembra che siano >datati di questo periodo qua<.`
   - after: `e in genere sembra che siano >databili in questo periodo qua<.`
-- **TOD1005bis** · unit `993` · `993-0` — span `e::h` -> `=e::h` · WIP: [TOD1005bis.csv#L6591](../../wip/KIP/TOD1005bis.csv#L6591) · TSV: [TOD1005bis.vert.tsv#L6097](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L6097)
-  - before: `e::h m::h,`
-  - after: `=e::h m::h,`
 - **TOD1005bis** · unit `994` · `994-19` — span `(xxx)` -> `wadi` · form `xxx` -> `wadi` · type: `unknown` -> `linguistic`; align: `End=2544.425` -> `_` · WIP: [TOD1005bis.csv#L6611](../../wip/KIP/TOD1005bis.csv#L6611) · TSV: [TOD1005bis.vert.tsv#L6118](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L6118)
   - before: `io non ho >adesso< la slide di questa. però c' è un' … (20 tok) … trovata a (xxx)`
   - after: `io non ho >adesso< la slide di questa. però c' è un' … (20 tok) … a wadi sirhan`

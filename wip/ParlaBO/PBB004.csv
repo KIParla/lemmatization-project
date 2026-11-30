@@ -563,7 +563,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 104-19,BOI012,104,cioè:,cioè,cioè,CCONJ,_,_,_,_
 104-20,BOI012,104,>gina<],gina,Gina,PROPN,_,_,_,_
 105-0,BOI013,105,[°m:h°],mh,mh,INTJ,_,_,_,_
-106-0,BOI013,106,#[°ma°,ma,ma,CCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
+106-0,BOI013,106,# [°ma°,ma,ma,CCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
 106-1,BOI013,106,non],non,non,ADV,_,ContainsVariation=Yes|Code=Underspecified,_,_
 106-2,BOI013,106,c',c',ci,PRON,_,ContainsVariation=Yes|Code=Underspecified,_,SpaceAfter=No
 106-3,BOI013,106,entra,entra,entrare,VERB,_,ContainsVariation=Yes|Code=Underspecified,_,_
@@ -792,10 +792,10 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 149-1,BOI013,149,vuole,vuole,volere,AUX,_,_,_,_
 149-2,BOI013,149,QUALCOSA,qualcosa,qualcosa,PRON,_,_,_,_
 149-3,BOI013,149,signora?,signora,signora,NOUN,_,_,_,_
-150-0,BOI013,150,ne,ne,ne,PRON,_,ContainsVariation=Yes|Code=Underspecified,_,_
-150-1,BOI013,150,vuole,vuole,volere,VERB,_,ContainsVariation=Yes|Code=Underspecified,_,_
-150-2,BOI013,150,ma,ma,ma,CCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
-150-3,BOI013,150,ma,ma,ma,CCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
+150-0,BOI013,150,# ne,ne,ne,PRON,_,ContainsVariation=Yes|Code=Underspecified,_,_
+150-1,BOI013,150,vuole?,vuole,volere,VERB,_,ContainsVariation=Yes|Code=Underspecified,_,_
+150-2,BOI013,150,>ma,ma,ma,CCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
+150-3,BOI013,150,ma<,ma,ma,CCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
 150-4,BOI013,150,sa,sa,_,PRON,_,ContainsVariation=Yes|Code=Underspecified|Dialect=Yes,_,_
 150-5,BOI013,150,vut,vut,_,VERB,_,ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=vlair,_,_
 150-6,BOI013,150,(.),(.),PAUSE,NVB,_,ContainsVariation=Yes,_,_
@@ -2101,7 +2101,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 372-8,BOI012,372,(.),(.),PAUSE,NVB,_,_,_,_
 372-9,BOI012,372,porrettana?,porrettana,Porrettana,PROPN,_,_,_,_
 372-10,BOI012,372,[>mi,mi,mi,PRON,_,_,_,_
-372-11,BOI012,372,sembra<?],sembra,sembrare,VERB,_,_,_,_
+372-11,BOI012,372,sembra<]?,sembra,sembrare,VERB,_,_,_,_
 373-0,BOR005,373,[mhmh],mhmh,mhmh,INTJ,_,_,_,_
 374-0,BOI012,374,di:,di,di,ADP,_,_,_,_
 374-1,BOI012,374,dopo,dopo,dopo,ADV,_,_,_,_
@@ -2148,7 +2148,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 381-4,BOR005,381,della,della,di+il,ADP+DET,_,_,_,_
 381-4a,_,_,_,di,di,ADP,_,_,_,_
 381-4b,_,_,_,la,il,DET,_,_,_,_
-381-5,BOR005,381,f[univia<?],funivia,funivia,NOUN,_,_,_,_
+381-5,BOR005,381,f[univia<]?,funivia,funivia,NOUN,_,_,_,_
 382-0,BOI013,382,[sì],sì,sì,ADV,_,_,_,_
 382-1,BOI013,382,(.),(.),PAUSE,NVB,_,_,_,_
 382-2,BOI013,382,>sì,sì,sì,ADV,_,_,_,_
@@ -2386,17 +2386,17 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 426-0,BOI012,426,((ride)),((ride)),NVB,NVB,_,_,_,_
 427-0,BOI013,427,oh,oh,oh,INTJ,_,_,_,_
 427-1,BOI013,427,((ride)),((ride)),NVB,NVB,_,_,_,_
-428-0,BOI013,428,eh,eh,eh,INTJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
+428-0,BOI013,428,# eh,eh,eh,INTJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
 428-1,BOI013,428,beh,beh,beh,INTJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
 428-2,BOI013,428,che,che,che,SCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
 428-3,BOI013,428,bo',bo',_,VERB,_,ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=volere,_,_
 429-0,BOI012,429,(°>tu,tu,tu,PRON,_,_,_,_
 429-1,BOI012,429,hai,hai,avere,AUX,_,_,_,_
 429-2,BOI012,429,visto<°),visto,vedere,VERB,_,_,_,_
-430-0,BOR005,430,che,che,che,SCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
+430-0,BOR005,430,# che,che,che,SCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
 430-1,BOR005,430,bo',bo',_,VERB,_,ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=volere,_,_
-431-0,BOI013,431,ch[e,che,che,SCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
-431-1,BOI013,431,bo'],bo',_,VERB,_,ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=volere,_,_
+431-0,BOI013,431,# >ch[e,che,che,SCONJ,_,ContainsVariation=Yes|Code=Underspecified,_,_
+431-1,BOI013,431,bo']<,bo',_,VERB,_,ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=volere,_,_
 432-0,BOI012,432,[>sto<],sto,stare,AUX,_,_,_,_
 432-1,BOI012,432,sto,sto,stare,AUX,_,_,_,_
 432-2,BOI012,432,ridendo::,ridendo,ridere,VERB,_,_,_,_
@@ -2705,7 +2705,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 480-2,BOR005,480,vede,vede,vedere,VERB,_,_,_,_
 480-3,BOR005,480,anche,anche,anche,ADV,_,_,_,_
 480-4,BOR005,480,l',l',il,DET,_,_,_,SpaceAfter=No
-480-5,BOR005,480,"aeropor[to<,]",aeroporto,aeroporto,NOUN,_,_,_,_
+480-5,BOR005,480,"aeropor[to<],",aeroporto,aeroporto,NOUN,_,_,_,_
 481-0,BOI013,481,[sì],sì,sì,ADV,_,_,_,_
 482-0,BOI012,482,[anche],anche,anche,ADV,_,_,_,_
 482-1,BOI012,482,lo,lo,il,DET,_,_,_,_
@@ -3140,7 +3140,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 549-4,BOI013,549,madonna,madonna,Madonna,PROPN,_,_,_,_
 549-5,BOI013,549,di,di,di,ADP,_,_,_,_
 549-6,BOI013,549,san,san,santo,ADJ,_,_,_,_
-549-7,BOI013,549,"lu[ca<,]",luca,Luca,PROPN,_,_,_,_
+549-7,BOI013,549,"lu[ca<],",luca,Luca,PROPN,_,_,_,_
 550-0,BOR005,550,[m]hmh,mhmh,mhmh,INTJ,_,_,_,_
 551-0,BOI013,551,è,è,essere,AUX,_,_,_,_
 551-1,BOI013,551,scura,scura,scuro,ADJ,_,_,_,_
@@ -5826,7 +5826,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1025-5,BOI012,1025,"brusha:,",brusha,Brusha,PROPN,_,_,_,_
 1025-6,BOI012,1025,>cioè,cioè,cioè,CCONJ,_,_,_,_
 1025-7,BOI012,1025,tutta::<,tutta,tutto,DET,_,_,_,_
-1026-0,BOI012,1026,#la,la,il,DET,_,ContainsVariation=Yes|Code=Underspecified,_,_
+1026-0,BOI012,1026,# la,la,il,DET,_,ContainsVariation=Yes|Code=Underspecified,_,_
 1026-1,BOI012,1026,balotta,balotta,balotta,NOUN,_,ContainsVariation=Yes|Code=Underspecified,_,_
 1026-2,BOI012,1026,dei,dei,di+il,ADP+DET,_,ContainsVariation=Yes|Code=Underspecified,_,_
 1026-2a,_,_,_,di,di,ADP,_,_,_,_
@@ -5856,7 +5856,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 1029-12,BOR005,1029,>qualche,qualche,qualche,DET,_,_,_,_
 1029-13,BOR005,1029,volta,volta,volta,NOUN,_,_,_,_
 1029-14,BOR005,1029,[vi,vi,vi,PRON,_,_,_,_
-1029-15,BOR005,1029,capita<?],capita,capitare,VERB,_,_,_,_
+1029-15,BOR005,1029,capita<]?,capita,capitare,VERB,_,_,_,_
 1030-0,BOI013,1030,[ITALIANA],italiana,italiano,ADJ,_,_,_,_
 1031-0,BOI012,1031,io,io,io,PRON,_,_,_,_
 1031-1,BOI012,1031,tutta,tutta,tutto,DET,_,_,_,_

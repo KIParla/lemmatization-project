@@ -1,6 +1,6 @@
 # Patch Recap — TOD1005bis
 
-**41** check items · **263** auto edits · **6776** PoS annotations · **596** syntactic rows
+**42** check items · **251** auto edits · **6776** PoS annotations · **596** syntactic rows
 WIP: [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) · TSV: [TOD1005bis.vert.tsv](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv)
 
 ## Checks needed
@@ -24,7 +24,7 @@ WIP: [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) · TSV: [TOD10
 - [ ] **TOD1005bis** · unit `989` · `989-0` [tsv_after_apply] — Begin=2527.556 conflict: `990-0` already has Begin=2529.397 · WIP: [../../wip/KIP/TOD1005bis.csv#L6563](../../wip/KIP/TOD1005bis.csv#L6563) · TSV: [TOD1005bis.vert.tsv#L6068](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L6068)
   - before: `°ta::°`
 
-### 2. Form not derivable from span (excluding anonymizations) (33)
+### 2. Form not derivable from span (excluding anonymizations) (34)
 
 - [ ] **TOD1005bis** · unit `11` · `11-3` [wip_csv] — span `richierebbe` -> form `richierebbe` -> `richiederebbe` · WIP: [../../wip/KIP/TOD1005bis.csv#L76](../../wip/KIP/TOD1005bis.csv#L76) · TSV: [TOD1005bis.vert.tsv#L70](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L70)
   - unit: `ovviamente questo non richierebbe un lavoro (.) infinito,`
@@ -34,6 +34,8 @@ WIP: [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) · TSV: [TOD10
   - unit: `si applica quello che si chiama il meotodo comparativo,`
 - [ ] **TOD1005bis** · unit `240` · `240-8` [wip_csv] — span `indo` -> form `indo` -> `indoeuropeo` · WIP: [../../wip/KIP/TOD1005bis.csv#L1545](../../wip/KIP/TOD1005bis.csv#L1545) · TSV: [TOD1005bis.vert.tsv#L1431](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1431)
   - unit: `andando indietro indietro indietro proviamo a ricostruire questo indo quindi la domanda è`
+- [ ] **TOD1005bis** · unit `294` · `294-2` [wip_csv] — span `amo` -> form `amo` -> `amorreo` · WIP: [../../wip/KIP/TOD1005bis.csv#L1856](../../wip/KIP/TOD1005bis.csv#L1856) · TSV: [TOD1005bis.vert.tsv#L1713](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1713)
+  - unit: `con l' amo che è un' altra lingua semitica estinta (.) dai tempi che furono,`
 - [ ] **TOD1005bis** · unit `333` · `333-2` [wip_csv] — span `seicento,` -> form `seicento` -> `seicentodieci` · WIP: [../../wip/KIP/TOD1005bis.csv#L2116](../../wip/KIP/TOD1005bis.csv#L2116) · TSV: [TOD1005bis.vert.tsv#L1952](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1952)
   - unit: `prima sura, seicento,`
 - [ ] **TOD1005bis** · unit `336` · `336-3` [wip_csv] — span `caledario` -> form `caledario` -> `calendario` · WIP: [../../wip/KIP/TOD1005bis.csv#L2123](../../wip/KIP/TOD1005bis.csv#L2123) · TSV: [TOD1005bis.vert.tsv#L1958](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1958)
@@ -222,7 +224,7 @@ WIP: [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) · TSV: [TOD10
   - after: `poesia preislamica,`
 - **TOD1005bis** · unit `294` · `294-3` — del `rr:eo` (form `rreo`) (prolongations=`1x1` → `294-2` (shifted +3)) · WIP: [TOD1005bis.csv#L1856](../../wip/KIP/TOD1005bis.csv#L1856) · TSV: [TOD1005bis.vert.tsv#L1713](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1713)
   - before: `con l' amo rr:eo che è un' altra lingua semitica estinta (.) dai tempi che furono,`
-  - after: `con l' =amo che è un' altra lingua semitica estinta (.) dai tempi che furono,`
+  - after: `con l' amo che è un' altra lingua semitica estinta (.) dai tempi che furono,`
 - **TOD1005bis** · unit `319` · `319-9` — del `i~` (form `i~`) · WIP: [TOD1005bis.csv#L2046](../../wip/KIP/TOD1005bis.csv#L2046) · TSV: [TOD1005bis.vert.tsv#L1888](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1888)
   - before: `quindi datemi un (.) okay mandatemi u:n (.) periodo i~ in anni`
   - after: `quindi datemi un (.) okay mandatemi u:n (.) periodo in anni`
@@ -287,23 +289,17 @@ WIP: [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) · TSV: [TOD10
   - before: `ci possiamo fermare qui e se abbiamo raggiunto questo punto fondamentale,`
   - after: `ci possiamo fermare qui se abbiamo raggiunto questo punto fondamentale,`
 
-### Transcription span/form edits (172)
+### Transcription span/form edits (160)
 
 - **TOD1005bis** · unit `29` · `29-0` — span `°xxxxxx°` -> `madha` · form `xxxxxx` -> `madha` · type: `unknown` -> `linguistic`; transcription_feats: `Volume=Low|Syllables=6` -> `Syllables=6`; align: `Begin=65.931|End=67.11` -> `Begin=65.931` · WIP: [TOD1005bis.csv#L178](../../wip/KIP/TOD1005bis.csv#L178) · TSV: [TOD1005bis.vert.tsv#L166](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L166)
   - before: `°xxxxxx°`
   - after: `madha turid alan`
-- **TOD1005bis** · unit `34` · `34-0` — span `e:::h` -> `=e:::h` · WIP: [TOD1005bis.csv#L189](../../wip/KIP/TOD1005bis.csv#L189) · TSV: [TOD1005bis.vert.tsv#L175](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L175)
-  - before: `e:::h mh`
-  - after: `=e:::h mh`
 - **TOD1005bis** · unit `39` · `39-3` — span `di~` -> `dice` · form `di~` -> `dice` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L212](../../wip/KIP/TOD1005bis.csv#L212) · TSV: [TOD1005bis.vert.tsv#L196](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L196)
   - before: `in cui si di~ si dice sempre la stessa cosa. che cosa vuoi adesso.`
   - after: `in cui si dice si dice sempre la stessa cosa. che cosa vuoi adesso.`
 - **TOD1005bis** · unit `114` · `114-2` — span `xxx` -> `'aarada` · form `xxx` -> `'aarada` · type: `unknown` -> `linguistic`; code_variation: `_` -> `Language=ara`; transcription_feats: `Syllables=3` -> `Syllables=3|Truncated=Yes`; align: `End=248.97` -> `_` · WIP: [TOD1005bis.csv#L696](../../wip/KIP/TOD1005bis.csv#L696) · TSV: [TOD1005bis.vert.tsv#L651](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L651)
   - before: `del verbo:, xxx`
   - after: `del verbo:, 'aarada yurid`
-- **TOD1005bis** · unit `122` · `122-3` — span `tutti` -> `tutti=` · WIP: [TOD1005bis.csv#L717](../../wip/KIP/TOD1005bis.csv#L717) · TSV: [TOD1005bis.vert.tsv#L669](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L669)
-  - before: `sì sì sì tutti sono sono sono sicuro che tutti derivino da:`
-  - after: `sì sì sì tutti= sono sono sono sicuro che tutti derivino da:`
 - **TOD1005bis** · unit `127` · `127-0` — span `okay,` -> `okay` · transcription_feats: `Intonation=WeaklyRising` -> `_` · WIP: [TOD1005bis.csv#L762](../../wip/KIP/TOD1005bis.csv#L762) · TSV: [TOD1005bis.vert.tsv#L710](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L710)
   - before: `okay,`
   - after: `okay`
@@ -375,9 +371,6 @@ WIP: [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) · TSV: [TOD10
 - **TOD1005bis** · unit `289` · `289-11` — span `xxx>` -> `hegiaz>` · form `xxx` -> `hegiaz` · type: `unknown` -> `linguistic` · WIP: [TOD1005bis.csv#L1830](../../wip/KIP/TOD1005bis.csv#L1830) · TSV: [TOD1005bis.vert.tsv#L1691](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1691)
   - before: `<dalla giordania parte del negev del sinai israele un po' del xxx> in arabia saudita,`
   - after: `<dalla giordania parte del negev del sinai israele un po' del hegiaz> in arabia saudita,`
-- **TOD1005bis** · unit `294` · `294-2` — span `amo` -> `=amo` · form `amo` -> `amorreo` · prolongations: `_` -> `4x1` · WIP: [TOD1005bis.csv#L1856](../../wip/KIP/TOD1005bis.csv#L1856) · TSV: [TOD1005bis.vert.tsv#L1713](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1713)
-  - before: `con l' amo rr:eo che è un' altra lingua semitica estinta (.) dai tempi che furono,`
-  - after: `con l' =amo che è un' altra lingua semitica estinta (.) dai tempi che furono,`
 - **TOD1005bis** · unit `313` · `313-0` — span `questo~` -> `questo` · form `questo~` -> `questo` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L1974](../../wip/KIP/TOD1005bis.csv#L1974) · TSV: [TOD1005bis.vert.tsv#L1822](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1822)
   - before: `questo~ se noi affrontiamo anche que:sta:`
   - after: `questo se noi affrontiamo anche que:sta:`
@@ -405,9 +398,6 @@ WIP: [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) · TSV: [TOD10
 - **TOD1005bis** · unit `331` · `331-2` — span `seice~` -> `seicentonovantadue` · form `seice~` -> `seicentonovantadue` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L2113](../../wip/KIP/TOD1005bis.csv#L2113) · TSV: [TOD1005bis.vert.tsv#L1948](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1948)
   - before: `e::h (.) seice~`
   - after: `e::h (.) seicentonovantadue`
-- **TOD1005bis** · unit `341` · `341-0` — span `islamico` -> `=islamico` · WIP: [TOD1005bis.csv#L2148](../../wip/KIP/TOD1005bis.csv#L2148) · TSV: [TOD1005bis.vert.tsv#L1977](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1977)
-  - before: `islamico okay.`
-  - after: `=islamico okay.`
 - **TOD1005bis** · unit `342` · `342-9` — span `sur~` -> `sura` · form `sur~` -> `sura` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L2161](../../wip/KIP/TOD1005bis.csv#L2161) · TSV: [TOD1005bis.vert.tsv#L1988](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L1988)
   - before: `seicentodieci la pri~ la rivelazione della prima sura la sur~ del gru~ … (20 tok) … profeta mohamed. okay,`
   - after: `seicentodieci la pri~ la rivelazione della prima sura la sura del gru~ … (20 tok) … profeta mohamed. okay,`
@@ -594,18 +584,12 @@ WIP: [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) · TSV: [TOD10
 - **TOD1005bis** · unit `592` · `592-0` — span `è` -> `e` · form `è` -> `e` · WIP: [TOD1005bis.csv#L4016](../../wip/KIP/TOD1005bis.csv#L4016) · TSV: [TOD1005bis.vert.tsv#L3703](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L3703)
   - before: `è cammello maschio giovane.`
   - after: `e cammello maschio giovane.`
-- **TOD1005bis** · unit `596` · `596-0` — span `di` -> `di=` · WIP: [TOD1005bis.csv#L4051](../../wip/KIP/TOD1005bis.csv#L4051) · TSV: [TOD1005bis.vert.tsv#L3736](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L3736)
-  - before: `di e:::h mh`
-  - after: `di= e:::h mh`
 - **TOD1005bis** · unit `606` · `606-0` — span `e:::h` -> `e:::` · form `eh` -> `e` · WIP: [TOD1005bis.csv#L4105](../../wip/KIP/TOD1005bis.csv#L4105) · TSV: [TOD1005bis.vert.tsv#L3790](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L3790)
   - before: `e:::h mh`
   - after: `e::: mh`
 - **TOD1005bis** · unit `608` · `608-0` — span `e` -> `eh` · form `e` -> `eh` · WIP: [TOD1005bis.csv#L4112](../../wip/KIP/TOD1005bis.csv#L4112) · TSV: [TOD1005bis.vert.tsv#L3797](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L3797)
   - before: `e quasi niente.`
   - after: `eh quasi niente.`
-- **TOD1005bis** · unit `621` · `621-0` — span `e::h` -> `=e::h` · WIP: [TOD1005bis.csv#L4166](../../wip/KIP/TOD1005bis.csv#L4166) · TSV: [TOD1005bis.vert.tsv#L3847](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L3847)
-  - before: `e::h mh`
-  - after: `=e::h mh`
 - **TOD1005bis** · unit `673` · `673-0` — span `e:h~` -> `e:h` · form `eh~` -> `eh` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L4387](../../wip/KIP/TOD1005bis.csv#L4387) · TSV: [TOD1005bis.vert.tsv#L4042](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L4042)
   - before: `e:h~ e loro scrivevano la loro lingua che non c' entrava nie~ … (18 tok) … semitica (.) sì:`
   - after: `e:h e loro scrivevano la loro lingua che non c' entrava nie~ … (18 tok) … semitica (.) sì:`
@@ -639,9 +623,6 @@ WIP: [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) · TSV: [TOD10
 - **TOD1005bis** · unit `728` · `728-8` — span `(xxx)` -> `lubnaan` · form `xxx` -> `lubnaan` · type: `unknown` -> `linguistic` · WIP: [TOD1005bis.csv#L4732](../../wip/KIP/TOD1005bis.csv#L4732) · TSV: [TOD1005bis.vert.tsv#L4370](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L4370)
   - before: `lo yogurt in <libano> (.) <probabilme:nte> si chiama (xxx)`
   - after: `lo yogurt il <libano> (.) <probabilme:nte> si chiama lubnaan`
-- **TOD1005bis** · unit `743` · `743-0` — span `e:::h` -> `=e:::h` · WIP: [TOD1005bis.csv#L4842](../../wip/KIP/TOD1005bis.csv#L4842) · TSV: [TOD1005bis.vert.tsv#L4476](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L4476)
-  - before: `e:::h mh`
-  - after: `=e:::h mh`
 - **TOD1005bis** · unit `746` · `746-5` — span `oppue` -> `oppure` · form `oppue` -> `oppure` · WIP: [TOD1005bis.csv#L4879](../../wip/KIP/TOD1005bis.csv#L4879) · TSV: [TOD1005bis.vert.tsv#L4513](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L4513)
   - before: `lo potete sciogliere in acqua oppue lo potete masticare se lo mettete … (17 tok) … lo potete mastica`
   - after: `lo potete sciogliere in acqua oppure lo potete masticare se lo mettete … (17 tok) … lo potete masticare`
@@ -678,18 +659,12 @@ WIP: [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) · TSV: [TOD10
 - **TOD1005bis** · unit `824` · `824-1` — span `in~` -> `in` · form `in~` -> `in` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L5397](../../wip/KIP/TOD1005bis.csv#L5397) · TSV: [TOD1005bis.vert.tsv#L4985](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L4985)
   - before: `in~ in~ nell' area enorme:`
   - after: `in in nell' area enorme:`
-- **TOD1005bis** · unit `828` · `828-0` — span `e::h` -> `=e::h` · WIP: [TOD1005bis.csv#L5423](../../wip/KIP/TOD1005bis.csv#L5423) · TSV: [TOD1005bis.vert.tsv#L5009](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5009)
-  - before: `e::h mh non si sa bene.`
-  - after: `=e::h mh non si sa bene.`
 - **TOD1005bis** · unit `831` · `831-16` — span `de` -> `de~` · form `de` -> `de~` · transcription_feats: `_` -> `Interrupted=Yes` · WIP: [TOD1005bis.csv#L5460](../../wip/KIP/TOD1005bis.csv#L5460) · TSV: [TOD1005bis.vert.tsv#L5046](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5046)
   - before: `e per comodità gli archeologici hanno detto vabbé t~ tutto quello che … (17 tok) … nord de~ de`
   - after: `e per comodità gli archeologici hanno detto vabbé t~ tutto quello che … (17 tok) … nord de~ de~`
 - **TOD1005bis** · unit `834` · `834-3` — span `una~` -> `una` · form `una~` -> `una` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L5480](../../wip/KIP/TOD1005bis.csv#L5480) · TSV: [TOD1005bis.vert.tsv#L5066](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5066)
   - before: `quindi non è una~ una definizione di parentela linguistica è semplicemente`
   - after: `quindi non è una una definizione di parentela linguistica è semplicemente`
-- **TOD1005bis** · unit `839` · `839-0` — span `e:::h` -> `=e:::h` · WIP: [TOD1005bis.csv#L5515](../../wip/KIP/TOD1005bis.csv#L5515) · TSV: [TOD1005bis.vert.tsv#L5101](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5101)
-  - before: `e:::h m:::h`
-  - after: `=e:::h m:::h`
 - **TOD1005bis** · unit `855` · `855-0` — span `in` -> `il` · form `in` -> `il` · WIP: [TOD1005bis.csv#L5614](../../wip/KIP/TOD1005bis.csv#L5614) · TSV: [TOD1005bis.vert.tsv#L5192](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5192)
   - before: `in alfabeto sudarabico`
   - after: `il mio alfabeto sudarabico`
@@ -723,18 +698,12 @@ WIP: [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) · TSV: [TOD10
 - **TOD1005bis** · unit `920` · `920-0` — span `sì~` -> `sì` · form `sì~` -> `sì` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L6131](../../wip/KIP/TOD1005bis.csv#L6131) · TSV: [TOD1005bis.vert.tsv#L5666](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5666)
   - before: `sì~ se vai al british museum loro hanno veramente (.) un sacco di sassi.`
   - after: `sì se vai al british museum loro hanno veramente (.) un sacco di sassi.`
-- **TOD1005bis** · unit `922` · `922-0` — span `e::h` -> `=e::h` · WIP: [TOD1005bis.csv#L6168](../../wip/KIP/TOD1005bis.csv#L6168) · TSV: [TOD1005bis.vert.tsv#L5701](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5701)
-  - before: `e::h m:h`
-  - after: `=e::h m:h`
 - **TOD1005bis** · unit `936` · `936-1` — span `(des~` -> `(is~` · form `des~` -> `is~` · WIP: [TOD1005bis.csv#L6205](../../wip/KIP/TOD1005bis.csv#L6205) · TSV: [TOD1005bis.vert.tsv#L5732](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5732)
   - before: `neghev (des~ deserto) israeliano e nord dell' arabia saudita,`
   - after: `neghev (is~ deserto) israeliano e nord dell' arabia saudita,`
 - **TOD1005bis** · unit `954` · `954-6` — span `già~` -> `già` · form `già~` -> `già` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L6337](../../wip/KIP/TOD1005bis.csv#L6337) · TSV: [TOD1005bis.vert.tsv#L5862](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5862)
   - before: `queste lingue qua dicono loro è già~ è già arabo, questa lingua,`
   - after: `queste lingue qua dicono loro è già è già arabo, questa lingua,`
-- **TOD1005bis** · unit `956` · `956-0` — span `e:h` -> `=e:h` · WIP: [TOD1005bis.csv#L6344](../../wip/KIP/TOD1005bis.csv#L6344) · TSV: [TOD1005bis.vert.tsv#L5869](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5869)
-  - before: `e:h m:h`
-  - after: `=e:h m:h`
 - **TOD1005bis** · unit `969` · `969-9` — span `sono~` -> `sono` · form `sono~` -> `sono` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [TOD1005bis.csv#L6440](../../wip/KIP/TOD1005bis.csv#L6440) · TSV: [TOD1005bis.vert.tsv#L5955](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L5955)
   - before: `e quindi riusciamo a farci un' idea di quando sono~ di quando sono successe.`
   - after: `e quindi riusciamo a farci un' idea di quando sono di quando sono successe.`
@@ -750,9 +719,6 @@ WIP: [../../wip/KIP/TOD1005bis.csv](../../wip/KIP/TOD1005bis.csv) · TSV: [TOD10
 - **TOD1005bis** · unit `984` · `984-7` — span `di` -> `in` · form `di` -> `in` · WIP: [TOD1005bis.csv#L6533](../../wip/KIP/TOD1005bis.csv#L6533) · TSV: [TOD1005bis.vert.tsv#L6038](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L6038)
   - before: `e in genere sembra che siano >datati di questo periodo qua<.`
   - after: `e in genere sembra che siano >databili in questo periodo qua<.`
-- **TOD1005bis** · unit `993` · `993-0` — span `e::h` -> `=e::h` · WIP: [TOD1005bis.csv#L6591](../../wip/KIP/TOD1005bis.csv#L6591) · TSV: [TOD1005bis.vert.tsv#L6097](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L6097)
-  - before: `e::h m::h,`
-  - after: `=e::h m::h,`
 - **TOD1005bis** · unit `994` · `994-19` — span `(xxx)` -> `wadi` · form `xxx` -> `wadi` · type: `unknown` -> `linguistic`; align: `End=2544.425` -> `_` · WIP: [TOD1005bis.csv#L6611](../../wip/KIP/TOD1005bis.csv#L6611) · TSV: [TOD1005bis.vert.tsv#L6118](https://github.com/KIParla/KIP/blob/3898fe6bb92194a56349e928ee57ab8a9bab44cb/tsv/TOD1005bis.vert.tsv#L6118)
   - before: `io non ho >adesso< la slide di questa. però c' è un' … (20 tok) … trovata a (xxx)`
   - after: `io non ho >adesso< la slide di questa. però c' è un' … (20 tok) … a wadi sirhan`

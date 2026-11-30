@@ -1,6 +1,6 @@
 # Patch Check Recap — KIPasti
 
-**5** files · **5** changed · **1** needing review · **4** clean · **2** check items · **396** auto edits
+**5** files · **5** changed · **1** needing review · **4** clean · **2** check items · **369** auto edits
 
 **Clean (4):** [KPC001](KPC001.md), [KPC003](KPC003.md), [KPC008](KPC008.md), [KPN014](KPN014.md)
 
@@ -8,7 +8,7 @@
 
 | File | Pos WARN | Deleted feat | Time conflict | Form != span | Errors | Auto-applied | WIP CSV |
 |---|---:|---:|---:|---:|---:|---:|---|
-| [KPC004](KPC004.md) | 2 | 0 | 0 | 0 | 0 | 206 | [../../wip/KIPasti/KPC004.csv](../../wip/KIPasti/KPC004.csv) |
+| [KPC004](KPC004.md) | 2 | 0 | 0 | 0 | 0 | 203 | [../../wip/KIPasti/KPC004.csv](../../wip/KIPasti/KPC004.csv) |
 
 ## 1. Positional & Jefferson syntax warnings (2)
 
@@ -23,8 +23,8 @@
 
 Full auto-applied log: [applied-recap.md](applied-recap.md)
 
-### Added tokens (11)
-Top patterns: 10× add (linguistic), 1× add (unknown)
+### Added tokens (10)
+Top patterns: 10× add (linguistic)
 
 - **KPC003** · unit `162` · `162-4` — add `a` (form `a`, `linguistic`) (Begin=511.883 ← `162-0`) · WIP: [KPC003.csv#L1035](../../wip/KIPasti/KPC003.csv#L1035) · TSV: [KPC003.vert.tsv#L1007](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC003.vert.tsv#L1007)
   - before: `parto anch' io eh`
@@ -32,15 +32,15 @@ Top patterns: 10× add (linguistic), 1× add (unknown)
 - **KPC004** · unit `68` · `68-5` — add `però<` (form `però`, `linguistic`) (Begin=125.007 ← `68-0`) · WIP: [KPC004.csv#L406](../../wip/KIPasti/KPC004.csv#L406) · TSV: [KPC004.vert.tsv#L380](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC004.vert.tsv#L380)
   - before: `però<parlando lei>con dei suo(i) ami[ci]<,`
   - after: `però< parlando lei >con dei suo(i) ami[ci]<,`
-- **KPC008** · unit `699` · `699-1` — add `]` (form `x`, `unknown`) (End=1725.43 ← `699-0`) · WIP: [KPC008.csv#L5168](../../wip/KIPasti/KPC008.csv#L5168) · TSV: [KPC008.vert.tsv#L4841](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC008.vert.tsv#L4841)
-  - before: `[sì:]`
-  - after: `[sì: ]`
 - **KPN014** · unit `74` · `74-5` — add `vino,` (form `vino`, `linguistic`) (End=188.74 ← `74-4`) · WIP: [KPN014.csv#L370](../../wip/KIPasti/KPN014.csv#L370) · TSV: [KPN014.vert.tsv#L331](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPN014.vert.tsv#L331)
   - before: `ci porteresti una bottiglia di:vino,`
   - after: `ci porteresti una bottiglia di: vino,`
 - **KPC003** · unit `352` · `352-20` — add `(u)n` (form `un`, `linguistic`) · WIP: [KPC003.csv#L2343](../../wip/KIPasti/KPC003.csv#L2343) · TSV: [KPC003.vert.tsv#L2254](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC003.vert.tsv#L2254)
   - before: `mica per altro ma perché lo sai che (.) me fan freddo … (20 tok) … bagnata in spiaggia`
   - after: `mica per altro ma perché lo sai che (.) me fa (u)n … (21 tok) … bagnata in spiaggia`
+- **KPC004** · unit `68` · `68-6` — add `lei` (form `lei`, `linguistic`) · WIP: [KPC004.csv#L408](../../wip/KIPasti/KPC004.csv#L408) · TSV: [KPC004.vert.tsv#L380](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC004.vert.tsv#L380)
+  - before: `però<parlando lei>con dei suo(i) ami[ci]<,`
+  - after: `però< parlando lei >con dei suo(i) ami[ci]<,`
 
 ### Deleted / merged tokens (5)
 Top patterns: 5× merge/delete token
@@ -61,12 +61,12 @@ Top patterns: 5× merge/delete token
   - before: `e i lati non erano tagliati a zig zag con la con … (20 tok) … ma eran dritti`
   - after: `e i lati non erano tagliati a zigzag con la con la … (19 tok) … ma eran dritti`
 
-### Transcription span/form edits (116)
+### Transcription span/form edits (93)
 Top patterns: 9× form `xx` -> `x`, 3× `pappi` -> `puppy`, 3× `(.)` -> `(.)]`, 3× form `xxxx` -> `x`
 
-- **KPC001** · unit `19` · `19-0` — span `# voi` -> `#voi` · WIP: [KPC001.csv#L53](../../wip/KIPasti/KPC001.csv#L53) · TSV: [KPC001.vert.tsv#L49](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC001.vert.tsv#L49)
-  - before: `# voi co fate sabato`
-  - after: `#voi co fate sabato`
+- **KPC001** · unit `57` · `57-4` — span `c~` -> `ci` · form `c~` -> `ci` · transcription_feats: `Interrupted=Yes` -> `_` · WIP: [KPC001.csv#L297](../../wip/KIPasti/KPC001.csv#L297) · TSV: [KPC001.vert.tsv#L283](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC001.vert.tsv#L283)
+  - before: `eh ma là: (.) c~ vogli~ ci vuole più di mezz' ora di strada`
+  - after: `eh ma là: (.) ci vogli~ ci vuole più di mezz' ora di strada`
 - **KPC003** · unit `4` · `4-2` — span `pochini` -> `pochino` · form `pochini` -> `pochino` · WIP: [KPC003.csv#L21](../../wip/KIPasti/KPC003.csv#L21) · TSV: [KPC003.vert.tsv#L21](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC003.vert.tsv#L21)
   - before: `sì un pochini sì li ho fatti in xxx`
   - after: `sì un pochino sì li ho fatti in xxx`
@@ -89,11 +89,11 @@ Top patterns: 189× code_variation: `_` -> `Language=eng`, 25× code_variation: 
 - **KPC003** · unit `84` · `84-7` — `fo`: code_variation: `_` -> `Dialect=Yes|ItalianLemma=fare` · WIP: [KPC003.csv#L529](../../wip/KIPasti/KPC003.csv#L529) · TSV: [KPC003.vert.tsv#L506](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC003.vert.tsv#L506)
 - **KPC004** · unit `24` · `24-3` — `la`: code_variation: `_` -> `Language=eng` · WIP: [KPC004.csv#L161](../../wip/KIPasti/KPC004.csv#L161) · TSV: [KPC004.vert.tsv#L145](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC004.vert.tsv#L145)
 
-### Refreshed positional columns (29)
-Top patterns: 19× overlaps, 4× guesses, 3× pace, 3× prolongations
+### Refreshed positional columns (26)
+Top patterns: 17× overlaps, 4× guesses, 3× pace, 2× prolongations
 
 - **KPC001** · unit `262` · `262-0` — overlaps: `0-5(73)` -> `0-6(73)` · WIP: [KPC001.csv#L1617](../../wip/KIPasti/KPC001.csv#L1617) · TSV: [KPC001.vert.tsv#L1539](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC001.vert.tsv#L1539)
 - **KPC003** · unit `352` · `352-20` — guesses: `_` -> `0-1(0)` · WIP: [KPC003.csv#L2343](../../wip/KIPasti/KPC003.csv#L2343) · TSV: [KPC003.vert.tsv#L2254](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC003.vert.tsv#L2254)
 - **KPC004** · unit `149` · `149-4` — overlaps: `_` -> `X(24)` · WIP: [KPC004.csv#L1030](../../wip/KIPasti/KPC004.csv#L1030) · TSV: [KPC004.vert.tsv#L942](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC004.vert.tsv#L942)
 - **KPC008** · unit `43` · `43-10` — overlaps: `_` -> `X(17)` · WIP: [KPC008.csv#L331](../../wip/KIPasti/KPC008.csv#L331) · TSV: [KPC008.vert.tsv#L315](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC008.vert.tsv#L315)
-- **KPN014** · unit `143` · `143-5` — overlaps: `_` -> `X(21)` · WIP: [KPN014.csv#L729](../../wip/KIPasti/KPN014.csv#L729) · TSV: [KPN014.vert.tsv#L680](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPN014.vert.tsv#L680)
+- **KPC001** · unit `376` · `376-1` — pace: `Fast=0-2` -> `Fast=0-6` · WIP: [KPC001.csv#L2314](../../wip/KIPasti/KPC001.csv#L2314) · TSV: [KPC001.vert.tsv#L2204](https://github.com/KIParla/KIPasti/blob/d2f68652abf0341aabeee46144447cb11573ffd0/tsv/KPC001.vert.tsv#L2204)

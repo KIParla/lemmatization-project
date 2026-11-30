@@ -1,6 +1,6 @@
 # Patch Check Recap — ParlaTO
 
-**2** files · **2** changed · **0** needing review · **2** clean · **0** check items · **24** auto edits
+**2** files · **2** changed · **0** needing review · **2** clean · **0** check items · **16** auto edits
 
 **Clean (2):** [PTA002](PTA002.md), [PTB005](PTB005.md)
 
@@ -10,24 +10,24 @@ No manual checks needed.
 
 Full auto-applied log: [applied-recap.md](applied-recap.md)
 
-### Transcription span/form edits (13)
-Top patterns: 2× `# ma` -> `ma`, 1× `prudono` -> `producono`, 1× `(.)` -> `[(.)`, 1× `[noi]` -> `noi]`
+### Transcription span/form edits (5)
+Top patterns: 1× `prudono` -> `producono`, 1× `(.)` -> `[(.)`, 1× `[noi]` -> `noi]`, 1× `[O]` -> `[O`
 
 - **PTA002** · unit `81` · `81-11` — span `prudono` -> `producono` · form `prudono` -> `producono` · WIP: [PTA002.csv#L306](../../wip/ParlaTO/PTA002.csv#L306) · TSV: [PTA002.vert.tsv#L298](https://github.com/KIParla/ParlaTO/blob/bd67a5cdbc140996bddc7148eb34700b36f55d49/tsv/PTA002.vert.tsv#L298)
   - before: `praticamente (.) ci sono (.) eh ditte come noi (.) che prudono … (18 tok) … e viteria <normale>`
   - after: `praticamente (.) ci sono (.) eh ditte come noi (.) che producono … (18 tok) … e viteria <normale>`
-- **PTB005** · unit `20` · `20-0` — span `# e` -> `e` · WIP: [PTB005.csv#L93](../../wip/ParlaTO/PTB005.csv#L93) · TSV: [PTB005.vert.tsv#L91](https://github.com/KIParla/ParlaTO/blob/bd67a5cdbc140996bddc7148eb34700b36f55d49/tsv/PTB005.vert.tsv#L91)
-  - before: `# e lui ma no zia pia non te ne ncarcà`
-  - after: `e lui ma no zia pia non te ne ncarcà`
 - **PTA002** · unit `106` · `106-7` — span `(.)` -> `[(.)` · WIP: [PTA002.csv#L435](../../wip/ParlaTO/PTA002.csv#L435) · TSV: [PTA002.vert.tsv#L417](https://github.com/KIParla/ParlaTO/blob/bd67a5cdbc140996bddc7148eb34700b36f55d49/tsv/PTA002.vert.tsv#L417)
   - before: `no io gestisco cantieri sto sui cantieri (.) [noi] siamo: un' azienda familiare`
   - after: `no io gestisco cantieri sto sui cantieri [(.) noi] siamo: un' azienda familiare`
-- **PTB005** · unit `21` · `21-0` — span `# tu` -> `tu` · WIP: [PTB005.csv#L103](../../wip/ParlaTO/PTB005.csv#L103) · TSV: [PTB005.vert.tsv#L101](https://github.com/KIParla/ParlaTO/blob/bd67a5cdbc140996bddc7148eb34700b36f55d49/tsv/PTB005.vert.tsv#L101)
-  - before: `# tu non te ne ncarcà e allora ((ride))`
-  - after: `tu non te ne ncarcà e allora ((ride))`
 - **PTA002** · unit `106` · `106-8` — span `[noi]` -> `noi]` · WIP: [PTA002.csv#L436](../../wip/ParlaTO/PTA002.csv#L436) · TSV: [PTA002.vert.tsv#L418](https://github.com/KIParla/ParlaTO/blob/bd67a5cdbc140996bddc7148eb34700b36f55d49/tsv/PTA002.vert.tsv#L418)
   - before: `no io gestisco cantieri sto sui cantieri (.) [noi] siamo: un' azienda familiare`
   - after: `no io gestisco cantieri sto sui cantieri [(.) noi] siamo: un' azienda familiare`
+- **PTA002** · unit `143` · `143-6` — span `[O]` -> `[O` · WIP: [PTA002.csv#L652](../../wip/ParlaTO/PTA002.csv#L652) · TSV: [PTA002.vert.tsv#L620](https://github.com/KIParla/ParlaTO/blob/bd67a5cdbc140996bddc7148eb34700b36f55d49/tsv/PTA002.vert.tsv#L620)
+  - before: `e dare la delibera all' autocircolazione [O] (.) bocciarla`
+  - after: `e dare la delibera all' autocircolazione [O (.)] bocciarla`
+- **PTA002** · unit `143` · `143-7` — span `(.)` -> `(.)]` · WIP: [PTA002.csv#L653](../../wip/ParlaTO/PTA002.csv#L653) · TSV: [PTA002.vert.tsv#L621](https://github.com/KIParla/ParlaTO/blob/bd67a5cdbc140996bddc7148eb34700b36f55d49/tsv/PTA002.vert.tsv#L621)
+  - before: `e dare la delibera all' autocircolazione [O] (.) bocciarla`
+  - after: `e dare la delibera all' autocircolazione [O (.)] bocciarla`
 
 ### Variation / NormForm / feature edits (9)
 Top patterns: 3× code_variation: `ContainsVariation=Yes|Code=Underspecified` -> `ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=incaricare`, 1× code_variation: `ContainsVariation=Yes|Code=Underspecified` -> `ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=essere`, 1× code_variation: `ContainsVariation=Yes|Code=Underspecified` -> `ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=arrivare`, 1× code_variation: `ContainsVariation=Yes|Code=Underspecified` -> `ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=salire`

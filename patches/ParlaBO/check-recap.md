@@ -1,12 +1,12 @@
 # Patch Check Recap — ParlaBO
 
-**2** files · **2** changed · **2** needing review · **0** clean · **15** check items · **110** auto edits
+**2** files · **2** changed · **2** needing review · **0** clean · **15** check items · **92** auto edits
 
 ## Summary — files needing review (2)
 
 | File | Pos WARN | Deleted feat | Time conflict | Form != span | Errors | Auto-applied | WIP CSV |
 |---|---:|---:|---:|---:|---:|---:|---|
-| [PBB004](PBB004.md) | 0 | 0 | 2 | 11 | 0 | 82 | [../../wip/ParlaBO/PBB004.csv](../../wip/ParlaBO/PBB004.csv) |
+| [PBB004](PBB004.md) | 0 | 0 | 2 | 11 | 0 | 64 | [../../wip/ParlaBO/PBB004.csv](../../wip/ParlaBO/PBB004.csv) |
 | [PBC007](PBC007.md) | 0 | 0 | 0 | 2 | 0 | 28 | [../../wip/ParlaBO/PBC007.csv](../../wip/ParlaBO/PBC007.csv) |
 
 ## 1. Timestamp conflicts (2)
@@ -87,7 +87,7 @@ Top patterns: 6× merge/delete token
   - before: `qualche ricordo ha di loro, cosa le è rimasto in presso`
   - after: `qualche ricordo ha di loro, cosa le è rimasto impresso`
 
-### Transcription span/form edits (60)
+### Transcription span/form edits (45)
 Top patterns: 3× `tv` -> `tivu`, 2× `centra]` -> `c'`, 2× `rsa` -> `erressea`, 2× `ch~` -> `che`
 
 - **PBB004** · unit `64` · `64-4` — span `cove` -> `come` · form `cove` -> `come` · WIP: [PBB004.csv#L300](../../wip/ParlaBO/PBB004.csv#L300) · TSV: [PBB004.vert.tsv#L284](https://github.com/KIParla/ParlaBO/blob/55e82be3a0a191e21627e0475c4355600b84047d/tsv/PBB004.vert.tsv#L284)
@@ -96,18 +96,18 @@ Top patterns: 3× `tv` -> `tivu`, 2× `centra]` -> `c'`, 2× `rsa` -> `erressea`
 - **PBC007** · unit `4` · `4-12` — span `sessanta` -> `sessantamila` · form `sessanta` -> `sessantamila` · WIP: [PBC007.csv#L35](../../wip/ParlaBO/PBC007.csv#L35) · TSV: [PBC007.vert.tsv#L33](https://github.com/KIParla/ParlaBO/blob/55e82be3a0a191e21627e0475c4355600b84047d/tsv/PBC007.vert.tsv#L33)
   - before: `questo quartiere è diventato ancora più gra:nde credo che abbia più di sessanta mila persone`
   - after: `questo quartiere è diventato ancora più gra:nde credo che abbia più di sessantamila persone`
-- **PBB004** · unit `106` · `106-0` — span `# [°ma°` -> `#[°ma°` · WIP: [PBB004.csv#L566](../../wip/ParlaBO/PBB004.csv#L566) · TSV: [PBB004.vert.tsv#L539](https://github.com/KIParla/ParlaBO/blob/55e82be3a0a191e21627e0475c4355600b84047d/tsv/PBB004.vert.tsv#L539)
-  - before: `# [°ma° non] c' entra u covid`
-  - after: `#[°ma° non] c' entra u covid`
-- **PBC007** · unit `35` · `35-11` — span `falgnami,` -> `falegnami,` · form `falgnami` -> `falegnami` · WIP: [PBC007.csv#L239](../../wip/ParlaBO/PBC007.csv#L239) · TSV: [PBC007.vert.tsv#L232](https://github.com/KIParla/ParlaBO/blob/55e82be3a0a191e21627e0475c4355600b84047d/tsv/PBC007.vert.tsv#L232)
-  - before: `ad esempio quali (.) questi artigiani che mestieri facevano cioè magari falgnami, [arrotini]?`
-  - after: `ad esempio quali (.) questi artigiani che mestieri facevano cioè magari falegnami, [arrotini]?`
 - **PBB004** · unit `108` · `108-1` — span `centra]` -> `c'` · form `centra` -> `c'` · space_after: `_` -> `SpaceAfter=No`; align: `End=202.11` -> `_` · WIP: [PBB004.csv#L575](../../wip/ParlaBO/PBB004.csv#L575) · TSV: [PBB004.vert.tsv#L548](https://github.com/KIParla/ParlaBO/blob/55e82be3a0a191e21627e0475c4355600b84047d/tsv/PBB004.vert.tsv#L548)
   - before: `[non centra]`
   - after: `[non c' entra]`
+- **PBC007** · unit `35` · `35-11` — span `falgnami,` -> `falegnami,` · form `falgnami` -> `falegnami` · WIP: [PBC007.csv#L239](../../wip/ParlaBO/PBC007.csv#L239) · TSV: [PBC007.vert.tsv#L232](https://github.com/KIParla/ParlaBO/blob/55e82be3a0a191e21627e0475c4355600b84047d/tsv/PBC007.vert.tsv#L232)
+  - before: `ad esempio quali (.) questi artigiani che mestieri facevano cioè magari falgnami, [arrotini]?`
+  - after: `ad esempio quali (.) questi artigiani che mestieri facevano cioè magari falegnami, [arrotini]?`
+- **PBB004** · unit `109` · `109-1` — span `centra]` -> `c'` · form `centra` -> `c'` · space_after: `_` -> `SpaceAfter=No` · WIP: [PBB004.csv#L578](../../wip/ParlaBO/PBB004.csv#L578) · TSV: [PBB004.vert.tsv#L550](https://github.com/KIParla/ParlaBO/blob/55e82be3a0a191e21627e0475c4355600b84047d/tsv/PBB004.vert.tsv#L550)
+  - before: `[ah centra] (.) c' entra`
+  - after: `[ah c' entra] (.) c' entra`
 
-### Variation / NormForm / feature edits (10)
-Top patterns: 2× code_variation: `_` -> `Dialect=Yes`, 2× code_variation: `ContainsVariation=Yes|Code=Underspecified` -> `ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=volere`, 2× code_variation: `_` -> `Language=eng`, 1× code_variation: `_` -> `Dialect=Yes|ItalianLemma=esse`
+### Variation / NormForm / feature edits (11)
+Top patterns: 3× code_variation: `ContainsVariation=Yes|Code=Underspecified` -> `ContainsVariation=Yes|Code=Underspecified|Dialect=Yes|ItalianLemma=volere`, 2× code_variation: `_` -> `Dialect=Yes`, 2× code_variation: `_` -> `Language=eng`, 1× code_variation: `_` -> `Dialect=Yes|ItalianLemma=esse`
 
 - **PBB004** · unit `1` · `1-0` — `[i~`: code_variation: `_` -> `Dialect=Yes` · WIP: [PBB004.csv#L3](../../wip/ParlaBO/PBB004.csv#L3) · TSV: [PBB004.vert.tsv#L3](https://github.com/KIParla/ParlaBO/blob/55e82be3a0a191e21627e0475c4355600b84047d/tsv/PBB004.vert.tsv#L3)
 - **PBC007** · unit `904` · `904-0` — `raus`: code_variation: `_` -> `Language=deu` · WIP: [PBC007.csv#L5856](../../wip/ParlaBO/PBC007.csv#L5856) · TSV: [PBC007.vert.tsv#L5288](https://github.com/KIParla/ParlaBO/blob/55e82be3a0a191e21627e0475c4355600b84047d/tsv/PBC007.vert.tsv#L5288)
@@ -115,8 +115,8 @@ Top patterns: 2× code_variation: `_` -> `Dialect=Yes`, 2× code_variation: `Con
 - **PBB004** · unit `1` · `1-2` — `tamarra`: code_variation: `_` -> `Dialect=Yes` · WIP: [PBB004.csv#L5](../../wip/ParlaBO/PBB004.csv#L5) · TSV: [PBB004.vert.tsv#L5](https://github.com/KIParla/ParlaBO/blob/55e82be3a0a191e21627e0475c4355600b84047d/tsv/PBB004.vert.tsv#L5)
 - **PBB004** · unit `150` · `150-4` — `sa`: code_variation: `ContainsVariation=Yes|Code=Underspecified` -> `ContainsVariation=Yes|Code=Underspecified|Dialect=Yes` · WIP: [PBB004.csv#L799](../../wip/ParlaBO/PBB004.csv#L799) · TSV: [PBB004.vert.tsv#L765](https://github.com/KIParla/ParlaBO/blob/55e82be3a0a191e21627e0475c4355600b84047d/tsv/PBB004.vert.tsv#L765)
 
-### Refreshed positional columns (22)
-Top patterns: 8× overlaps, 8× pace, 5× prolongations, 1× guesses
+### Refreshed positional columns (18)
+Top patterns: 8× overlaps, 5× prolongations, 4× pace, 1× guesses
 
 - **PBB004** · unit `108` · `108-1` — overlaps: `0-6(53)` -> `0-2(53)` · WIP: [PBB004.csv#L575](../../wip/ParlaBO/PBB004.csv#L575) · TSV: [PBB004.vert.tsv#L548](https://github.com/KIParla/ParlaBO/blob/55e82be3a0a191e21627e0475c4355600b84047d/tsv/PBB004.vert.tsv#L548)
 - **PBB004** · unit `108` · `108-2` — overlaps: `_` -> `0-5(53)` · WIP: [PBB004.csv#L576](../../wip/ParlaBO/PBB004.csv#L576) · TSV: [PBB004.vert.tsv#L547](https://github.com/KIParla/ParlaBO/blob/55e82be3a0a191e21627e0475c4355600b84047d/tsv/PBB004.vert.tsv#L547)
