@@ -273,7 +273,7 @@
 - **KPC004** · unit `149` · `149-3` — span `bel]` -> `bel` · WIP: [KPC004.csv#L1029](../../wip/KIPasti/KPC004.csv#L1029) · TSV: [KPC004.vert.tsv#L1029](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L1029)
   - before: `[beh è un bel] (.) un bel film (comunque)`
   - after: `[beh è un bel (.)] un bel film (comunque)`
-- **KPC004** · unit `149` · `149-4` — span `(.)` -> `(.)]` · transcription_feats: `_` -> `Intonation=Falling` · WIP: [KPC004.csv#L1030](../../wip/KIPasti/KPC004.csv#L1030) · TSV: [KPC004.vert.tsv#L1030](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L1030)
+- **KPC004** · unit `149` · `149-4` — span `(.)` -> `(.)]` · WIP: [KPC004.csv#L1030](../../wip/KIPasti/KPC004.csv#L1030) · TSV: [KPC004.vert.tsv#L1030](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L1030)
   - before: `[beh è un bel] (.) un bel film (comunque)`
   - after: `[beh è un bel (.)] un bel film (comunque)`
 - **KPC004** · unit `161` · `161-14` — form `xx` -> `x` · WIP: [KPC004.csv#L1134](../../wip/KIPasti/KPC004.csv#L1134) · TSV: [KPC004.vert.tsv#L1134](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L1134)
@@ -295,7 +295,7 @@
 - **KPC004** · unit `490` · `490-1` — span `pazzere~]` -> `pazzere~` · transcription_feats: `Interrupted=Yes|PauseAfter=Yes` -> `PauseAfter=Yes|Interrupted=Yes` · WIP: [KPC004.csv#L3262](../../wip/KIPasti/KPC004.csv#L3262) · TSV: [KPC004.vert.tsv#L3262](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L3262)
   - before: `[marzo pazzere~] (.) eh esatto marzo pazzerello >apri e chiudi eh< e … (17 tok) … dormire e allora<`
   - after: `[marzo pazzere~ (.)] eh esatto marzo pazzerello >apri e chiudi eh< e … (17 tok) … dormire e allora<`
-- **KPC004** · unit `490` · `490-2` — span `(.)` -> `(.)]` · transcription_feats: `_` -> `Intonation=Falling` · WIP: [KPC004.csv#L3263](../../wip/KIPasti/KPC004.csv#L3263) · TSV: [KPC004.vert.tsv#L3263](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L3263)
+- **KPC004** · unit `490` · `490-2` — span `(.)` -> `(.)]` · WIP: [KPC004.csv#L3263](../../wip/KIPasti/KPC004.csv#L3263) · TSV: [KPC004.vert.tsv#L3263](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L3263)
   - before: `[marzo pazzere~] (.) eh esatto marzo pazzerello >apri e chiudi eh< e … (17 tok) … dormire e allora<`
   - after: `[marzo pazzere~ (.)] eh esatto marzo pazzerello >apri e chiudi eh< e … (17 tok) … dormire e allora<`
 - **KPC004** · unit `534` · `534-0` — span `((continua_a_cantare))` -> `((continua_a_cantare))[` · WIP: [KPC004.csv#L3501](../../wip/KIPasti/KPC004.csv#L3501) · TSV: [KPC004.vert.tsv#L3501](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L3501)
@@ -315,13 +315,13 @@
 - **KPC004** · unit `582` · `582-3` — span `un]` -> `un` · WIP: [KPC004.csv#L3821](../../wip/KIPasti/KPC004.csv#L3821) · TSV: [KPC004.vert.tsv#L3821](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L3821)
   - before: `[°no::° ah è un] (.) è un musical dal vivo [però]`
   - after: `[°no::° ah è un (.)] è un musical dal vivo [però]`
-- **KPC004** · unit `582` · `582-4` — span `(.)` -> `(.)]` · transcription_feats: `_` -> `Intonation=Falling` · WIP: [KPC004.csv#L3822](../../wip/KIPasti/KPC004.csv#L3822) · TSV: [KPC004.vert.tsv#L3822](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L3822)
+- **KPC004** · unit `582` · `582-4` — span `(.)` -> `(.)]` · WIP: [KPC004.csv#L3822](../../wip/KIPasti/KPC004.csv#L3822) · TSV: [KPC004.vert.tsv#L3822](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L3822)
   - before: `[°no::° ah è un] (.) è un musical dal vivo [però]`
   - after: `[°no::° ah è un (.)] è un musical dal vivo [però]`
 - **KPC004** · unit `601` · `601-0` — span `# °c'` -> `#°ch'` · form `c'` -> `ch'` · code_variation: `ContainsVariation=Yes|Code=Underspecified` -> `ContainsVariation=Yes|Code=Underspecified|Language=NO_ISO_CODE` · WIP: [KPC004.csv#L3970](../../wip/KIPasti/KPC004.csv#L3970) · TSV: [KPC004.vert.tsv#L3970](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L3970)
   - before: `# °c' amma fa°`
   - after: `#°ch' amma fa'°`
-- **KPC004** · unit `601` · `601-2` — span `fa°` -> `fa'°` · form `fa` -> `fa'` · transcription_feats: `Volume=Low` -> `Truncated=Yes|Volume=Low` · WIP: [KPC004.csv#L3972](../../wip/KIPasti/KPC004.csv#L3972) · TSV: [KPC004.vert.tsv#L3972](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L3972)
+- **KPC004** · unit `601` · `601-2` — span `fa°` -> `fa'°` · form `fa` -> `fa'` · transcription_feats: `Volume=Low` -> `Volume=Low|Truncated=Yes` · WIP: [KPC004.csv#L3972](../../wip/KIPasti/KPC004.csv#L3972) · TSV: [KPC004.vert.tsv#L3972](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L3972)
   - before: `# °c' amma fa°`
   - after: `#°ch' amma fa'°`
 - **KPC004** · unit `632` · `632-0` — form `xxxx` -> `x` · WIP: [KPC004.csv#L4108](../../wip/KIPasti/KPC004.csv#L4108) · TSV: [KPC004.vert.tsv#L4108](../../../moduli/KIPasti/tsv/KPC004.vert.tsv#L4108)
@@ -386,7 +386,7 @@
 - **KPC008** · unit `43` · `43-9` — span `post[o::]` -> `post[o::` · WIP: [KPC008.csv#L330](../../wip/KIPasti/KPC008.csv#L330) · TSV: [KPC008.vert.tsv#L330](../../../moduli/KIPasti/tsv/KPC008.vert.tsv#L330)
   - before: `però siamo stati ecco a sirmio:ne, che è il post[o::] (.) più … (22 tok) … pieno di tedeschi::`
   - after: `però siamo stati ecco a sirmio:ne, che è il post[o:: ](.) più … (22 tok) … pieno di tedeschi::`
-- **KPC008** · unit `43` · `43-10` — span `(.)` -> `](.)` · transcription_feats: `_` -> `Intonation=Falling` · WIP: [KPC008.csv#L331](../../wip/KIPasti/KPC008.csv#L331) · TSV: [KPC008.vert.tsv#L331](../../../moduli/KIPasti/tsv/KPC008.vert.tsv#L331)
+- **KPC008** · unit `43` · `43-10` — span `(.)` -> `](.)` · WIP: [KPC008.csv#L331](../../wip/KIPasti/KPC008.csv#L331) · TSV: [KPC008.vert.tsv#L331](../../../moduli/KIPasti/tsv/KPC008.vert.tsv#L331)
   - before: `però siamo stati ecco a sirmio:ne, che è il post[o::] (.) più … (22 tok) … pieno di tedeschi::`
   - after: `però siamo stati ecco a sirmio:ne, che è il post[o:: ](.) più … (22 tok) … pieno di tedeschi::`
 - **KPC008** · unit `112` · `112-0` — span `cioè` -> `cioé` · form `cioè` -> `cioé` · WIP: [KPC008.csv#L818](../../wip/KIPasti/KPC008.csv#L818) · TSV: [KPC008.vert.tsv#L818](../../../moduli/KIPasti/tsv/KPC008.vert.tsv#L818)

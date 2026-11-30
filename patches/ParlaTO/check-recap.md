@@ -19,7 +19,7 @@ Top patterns: 2× `# ma` -> `ma`, 1× `prudono` -> `producono`, 1× `(.)` -> `[(
 - **PTB005** · unit `20` · `20-0` — span `# e` -> `e` · WIP: [PTB005.csv#L93](../../wip/ParlaTO/PTB005.csv#L93) · TSV: [PTB005.vert.tsv#L93](../../../moduli/ParlaTO/tsv/PTB005.vert.tsv#L93)
   - before: `# e lui ma no zia pia non te ne ncarcà`
   - after: `e lui ma no zia pia non te ne ncarcà`
-- **PTA002** · unit `106` · `106-7` — span `(.)` -> `[(.)` · transcription_feats: `_` -> `Intonation=Falling` · WIP: [PTA002.csv#L435](../../wip/ParlaTO/PTA002.csv#L435) · TSV: [PTA002.vert.tsv#L435](../../../moduli/ParlaTO/tsv/PTA002.vert.tsv#L435)
+- **PTA002** · unit `106` · `106-7` — span `(.)` -> `[(.)` · WIP: [PTA002.csv#L435](../../wip/ParlaTO/PTA002.csv#L435) · TSV: [PTA002.vert.tsv#L435](../../../moduli/ParlaTO/tsv/PTA002.vert.tsv#L435)
   - before: `no io gestisco cantieri sto sui cantieri (.) [noi] siamo: un' azienda familiare`
   - after: `no io gestisco cantieri sto sui cantieri [(.) noi] siamo: un' azienda familiare`
 - **PTB005** · unit `21` · `21-0` — span `# tu` -> `tu` · WIP: [PTB005.csv#L103](../../wip/ParlaTO/PTB005.csv#L103) · TSV: [PTB005.vert.tsv#L103](../../../moduli/ParlaTO/tsv/PTB005.vert.tsv#L103)
