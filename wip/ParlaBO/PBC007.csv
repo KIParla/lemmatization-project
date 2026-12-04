@@ -2563,7 +2563,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 432-8,BOI019,432,cosa,cosa,cosa,PRON,_,_,_,_
 432-9,BOI019,432,è,è,essere,AUX,_,_,_,_
 432-10,BOI019,432,diventato,diventato,diventare,VERB,_,_,_,_
-432-11,BOI019,432,pai,poi,poi,ADV,_,_,_,_
+432-11,BOI019,432,poi,poi,poi,ADV,_,_,_,_
 433-0,BOI019,433,che,che,che,SCONJ,_,_,_,_
 433-1,BOI019,433,(.),(.),PAUSE,NVB,_,_,_,_
 433-2,BOI019,433,nell',nell',in+il,ADP+DET,_,_,_,SpaceAfter=No
@@ -3211,9 +3211,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 529-8a,_,_,_,di,di,ADP,_,_,_,_
 529-8b,_,_,_,la,il,DET,_,_,_,_
 529-9,BOI019,529,partigiana,partigiana,partigiano,NOUN,_,_,_,_
-530-0,BOI019,530,Nella,nella,in+il,ADP+DET,_,_,_,_
-530-0a,_,_,_,in,in,ADP,_,_,_,_
-530-0b,_,_,_,la,il,DET,_,_,_,_
+530-0,BOI019,530,nella,nella,Nella,PROPN,_,_,_,_
 530-1,BOI019,530,mi,mi,mi,PRON,_,_,_,_
 530-2,BOI019,530,pare,pare,parere,VERB,_,_,_,_
 530-3,BOI019,530,si,si,si,PRON,_,_,_,_
@@ -3327,7 +3325,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 546-2,BOI019,546,paese,paese,paese,NOUN,_,_,_,_
 546-3,BOI019,546,appunto,appunto,appunto,ADV,_,_,_,_
 546-4,BOI019,546,di,di,di,ADP,_,_,_,_
-546-5,BOI019,546,Romagna,Romagna,Romagna,PROPN,_,_,_,_
+546-5,BOI019,546,romagna,romagna,Romagna,PROPN,_,_,_,_
 546-6,BOI019,546,meldola,meldola,Meldola,PROPN,_,_,_,_
 546-7,BOI019,546,forlì,forlì,Forlì,PROPN,_,_,_,_
 547-0,BOI019,547,eh,eh,eh,INTJ,_,_,_,_
@@ -3940,7 +3938,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 653-4a,_,_,_,di,di,ADP,_,_,_,_
 653-4b,_,_,_,il,il,DET,_,_,_,_
 653-5,BOI019,653,genere,genere,genere,NOUN,_,_,_,_
-654-0,BOI019,654,perchè,perchè,perché,SCONJ,_,_,_,_
+654-0,BOI019,654,perché,perché,perché,SCONJ,_,_,_,_
 654-1,BOI019,654,nella,nella,in+il,ADP+DET,_,_,_,_
 654-1a,_,_,_,in,in,ADP,_,_,_,_
 654-1b,_,_,_,la,il,DET,_,_,_,_
@@ -4186,7 +4184,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 681-2,BOI019,681,rifugi,rifugi,rifugio,NOUN,_,_,_,_
 682-0,BOI019,682,sotto,sotto,sotto,ADP,_,_,_,_
 682-1,BOI019,682,terra,terra,terra,NOUN,_,_,_,_
-683-0,BOI019,683,siccom,siccome,siccome,ADV,_,_,_,_
+683-0,BOI019,683,siccome,siccome,siccome,ADV,_,_,_,_
 683-1,BOI019,683,il,il,il,DET,_,_,_,_
 683-2,BOI019,683,mio,mio,mio,PRON,_,_,_,_
 683-3,BOI019,683,è,è,essere,AUX,_,_,_,_
@@ -5853,11 +5851,11 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 903-0,BOI019,903,con,con,con,ADP,_,_,_,_
 903-1,BOI019,903,un,un,uno,DET,_,_,_,_
 903-2,BOI019,903,bache~,bache~,x,X,_,_,Interrupted=Yes,_
-904-0,BOI019,904,raus,raus,raus,X,_,Language=deu,_,_
-904-1,BOI019,904,rau,rau,rau,X,_,_,_,_
-904-2,BOI019,904,au,au,au,X,_,_,_,_
-904-3,BOI019,904,au,au,au,X,_,_,_,_
-904-4,BOI019,904,au,au,au,X,_,_,_,_
+904-0,BOI019,904,raus,raus,raus,ADV,_,Language=deu,_,_
+904-1,BOI019,904,rau,rau,rau,INTJ,_,_,_,_
+904-2,BOI019,904,au,au,au,INTJ,_,_,_,_
+904-3,BOI019,904,au,au,au,INTJ,_,_,_,_
+904-4,BOI019,904,au,au,au,INTJ,_,_,_,_
 905-0,BOI019,905,vabbè,vabbè,vabbè,INTJ,_,_,_,_
 905-1,BOI019,905,non,non,non,ADV,_,_,_,_
 905-2,BOI019,905,ci,ci,ci,PRON,_,_,_,_
