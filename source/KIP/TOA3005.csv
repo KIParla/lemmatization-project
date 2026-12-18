@@ -853,7 +853,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 115-6,TO030,115,principe,principe,principe,NOUN,_,_,_,_
 115-7,TO030,115,mezzosangue,mezzosangue,mezzosangue,NOUN,_,_,_,_
 116-0,TO030,116,capito?,capito,capitare,VERB,_,_,Intonation=Rising,_
-117-0,TO030,117,'sta,'sta,stare,DET,_,_,Truncated=Yes,_
+117-0,TO030,117,sta,sta,stare,DET,_,_,_,_
 117-1,TO030,117,mignotta,mignotta,mignotta,NOUN,_,_,_,_
 118-0,T0032,118,io,io,io,PRON,_,_,_,_
 118-1,T0032,118,per,per,per,ADP,_,_,_,_
@@ -1058,7 +1058,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 138-4,TO030,138,che,che,che,SCONJ,_,_,_,_
 138-5,TO030,138,sia,sia,essere,AUX,_,_,_,_
 138-6,TO030,138,bella,bella,bello,ADJ,_,_,_,_
-138-7,TO030,138,'sta,'sta,questo,DET,_,_,Truncated=Yes,_
+138-7,TO030,138,sta,sta,questo,DET,_,_,_,_
 138-8,TO030,138,foto,foto,foto,NOUN,_,_,_,_
 138-9,TO030,138,eh,eh,eh,INTJ,_,_,_,_
 139-0,TO030,139,dio,dio,dio,INTJ,_,_,_,_
@@ -1078,8 +1078,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 141-9,TO030,141,dio,dio,dio,NOUN,_,_,_,_
 141-10,TO030,141,c',c',ci,PRON,_,_,_,SpaceAfter=No
 141-11,TO030,141,ha,ha,avere,VERB,_,_,_,_
-141-12,TO030,141,'sti~,'sti~,x,X,_,_,Interrupted=Yes|Truncated=Yes,_
-141-13,TO030,141,'ste,'ste,questo,DET,_,_,Truncated=Yes,_
+141-12,TO030,141,sti~,sti~,x,X,_,_,Interrupted=Yes,_
+141-13,TO030,141,ste,ste,questo,DET,_,_,_,_
 141-14,TO030,141,gengive,gengive,gengiva,NOUN,_,_,_,_
 141-15,TO030,141,che,che,che,PRON,_,_,_,_
 141-16,TO030,141,sono,sono,essere,AUX,_,_,_,_
@@ -1092,7 +1092,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 143-1,T0032,143,brutta,brutta,brutto,ADJ,_,_,_,_
 144-0,T0032,144,che,che,che,DET,_,_,_,_
 144-1,T0032,144,brut[ta].,brutta,brutto,ADJ,_,_,Intonation=Falling,_
-145-0,TO030,145,['sta],'sta,questo,DET,_,_,Truncated=Yes,_
+145-0,TO030,145,[sta],sta,questo,DET,_,_,_,_
 145-1,TO030,145,foto,foto,foto,NOUN,_,_,_,_
 145-2,TO030,145,è,è,essere,VERB,_,_,PauseAfter=Yes,_
 145-3,TO030,145,(.),(.),PAUSE,NVB,_,_,_,_
@@ -1132,7 +1132,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 155-0,T0032,155,dicevo,dicevo,dire,VERB,_,_,_,_
 156-0,TO030,156,chi,chi,chi,PRON,_,_,_,_
 156-1,TO030,156,è,è,essere,AUX,_,_,_,_
-156-2,TO030,156,'sta,'sta,questo,DET,_,_,Truncated=Yes,_
+156-2,TO030,156,sta,sta,questo,DET,_,_,_,_
 156-3,TO030,156,maledetta?,maledetta,maledetto,ADJ,_,_,Intonation=Rising,_
 157-0,T0032,157,che,che,che,SCONJ,_,_,_,_
 157-1,T0032,157,non,non,non,ADV,_,_,_,_
@@ -2571,7 +2571,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 373-3a,_,_,_,di,di,ADP,_,_,_,_
 373-3b,_,_,_,i,il,DET,_,_,_,_
 373-4,TO030,373,terroristi,terroristi,terrorista,NOUN,_,_,_,_
-373-5,TO030,373,'sti,'sti,questo,PRON,_,_,Truncated=Yes,_
+373-5,TO030,373,sti,sti,questo,PRON,_,_,_,_
 373-6,TO030,373,qua,qua,qua,ADV,_,_,_,_
 374-0,T0032,374,[eh,eh,eh,INTJ,_,_,_,_
 374-1,T0032,374,ma::],ma,ma,CCONJ,_,_,_,_
@@ -2593,7 +2593,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 376-9,TO030,376,quando,quando,quando,SCONJ,_,_,_,_
 376-10,TO030,376,ha,ha,avere,AUX,_,_,_,_
 376-11,TO030,376,fatto,fatto,fare,VERB,_,_,_,_
-376-12,TO030,376,'sto,'sto,questo,DET,_,_,Truncated=Yes,_
+376-12,TO030,376,sto,sto,questo,DET,_,_,_,_
 376-13,TO030,376,numero,numero,numero,NOUN,_,_,_,_
 376-14,TO030,376,da,da,da,ADP,_,_,_,_
 376-15,TO030,376,circo,circo,circo,NOUN,_,_,_,_
@@ -2923,7 +2923,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 412-11,TO030,412,madre,madre,madre,NOUN,_,_,_,_
 412-12,TO030,412,dice,dice,dire,VERB,_,_,_,_
 412-13,TO030,412,che,che,che,SCONJ,_,_,_,_
-412-14,TO030,412,'sti,'sti,questo,VERB,_,_,Truncated=Yes,_
+412-14,TO030,412,sti,sti,questo,VERB,_,_,_,_
 412-15,TO030,412,qua,qua,qua,ADV,_,_,_,_
 412-16,TO030,412,allo,allo,a+il,ADP+DET,_,_,_,_
 412-16a,_,_,_,a,a,ADP,_,_,_,_
@@ -2961,7 +2961,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 417-1,TO030,417,vero,vero,vero,ADJ,_,_,_,_
 417-2,TO030,417,secondo,secondo,secondo,ADP,_,_,_,_
 417-3,TO030,417,me,me,me,PRON,_,_,_,_
-417-4,TO030,417,'sti,'sti,questo,PRON,_,_,Truncated=Yes,_
+417-4,TO030,417,sti,sti,questo,PRON,_,_,_,_
 417-5,TO030,417,qua,qua,qua,ADV,_,_,_,_
 417-6,TO030,417,creano,creano,creare,VERB,_,_,_,_
 417-7,TO030,417,vespaio,vespaio,vespaio,NOUN,_,_,_,_

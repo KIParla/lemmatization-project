@@ -1054,7 +1054,8 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 201-3,PKP125,201,sei,sei,essere,AUX,_,_,_,_
 201-4,PKP125,201,stata,stata,essere,VERB,_,_,_,_
 201-5,PKP125,201,in,in,in,ADP,_,_,_,_
-201-6,PKP125,201,'st'incident[e]?,'st'incidente?,x,X,_,_,_,_
+201-6,PKP125,201,st',st',questo,DET,_,_,_,SpaceAfter=No
+201-7,PKP125,201,incident[e]?,incidente,incidente,NOUN,_,_,Intonation=Rising,_
 202-0,PKP129,202,[il,il,il,DET,_,_,_,_
 202-1,PKP129,202,n][ove,nove,nove,NUM,_,_,_,_
 202-2,PKP129,202,settembre],settembre,settembre,NOUN,_,_,_,_
@@ -5162,7 +5163,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 793-1,PKP129,793,(.),(.),PAUSE,NVB,_,_,_,_
 793-2,PKP129,793,ma,ma,ma,CCONJ,_,_,_,_
 793-3,PKP129,793,che,che,che,SCONJ,_,_,_,_
-793-4,PKP129,793,'sti,'sti,questo,DET,_,_,Truncated=Yes,_
+793-4,PKP129,793,sti,sti,questo,DET,_,_,_,_
 793-5,PKP129,793,tavoli,tavoli,tavolo,NOUN,_,_,_,_
 793-6,PKP129,793,stann',stann',stare,VERB,_,_,Truncated=Yes,_
 793-7,PKP129,793,scporc,scporc,scporc,VERB,_,_,_,_
@@ -5473,7 +5474,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 827-6,PKP129,827,sta,sta,questo,DET,_,_,_,_
 827-7,PKP129,827,"quarante:na,",quarantena,quarantena,NOUN,_,_,Intonation=WeaklyRising,_
 827-8,PKP129,827,di,di,di,ADP,_,_,_,_
-827-9,PKP129,827,'sto,'sto,questo,DET,_,_,Truncated=Yes,_
+827-9,PKP129,827,sto,sto,questo,DET,_,_,_,_
 827-10,PKP129,827,"coronavi:rus,",coronavirus,coronavirus,NOUN,_,_,Intonation=WeaklyRising,_
 827-11,PKP129,827,eccetera,eccetera,eccetera,ADV,_,_,_,_
 827-12,PKP129,827,ecce:te(ra),eccetera,eccetera,ADV,_,_,_,_
@@ -6077,7 +6078,7 @@ token_id,speaker,tu_id,span,form,lemma,upos,meta_label,code_variation,jefferson_
 887-12,PKP128,887,e,e,e,CCONJ,_,_,_,_
 887-13,PKP128,887,po',po',poco,ADV,_,_,_,_
 887-14,PKP128,887,fa,fa,fare,VERB,_,_,_,_
-887-15,PKP128,887,'ste,'ste,questo,DET,_,_,Truncated=Yes,_
+887-15,PKP128,887,ste,ste,questo,DET,_,_,_,_
 887-16,PKP128,887,nzummat,nzummat,nzummat,NOUN,_,_,_,_
 887-17,PKP128,887,e',e',e,CCONJ,_,_,Truncated=Yes,_
 887-18,PKP128,887,ca:p,cap,cap,INTJ,_,_,_,_
